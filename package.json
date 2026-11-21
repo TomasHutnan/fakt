@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "packs": "node scripts/build-packs.ts",
     "packs:check": "node scripts/build-packs.ts --check",
+    "wikidata:gen": "node scripts/wikidata-gen.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "start": "node src/server/main.ts"
