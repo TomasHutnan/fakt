@@ -178,6 +178,20 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
   let pauses = 0;
   for (let i = 0; i < 600; i++) {
     const phones = [host, zuzka, miro];
+    // The first reveal on the big screen, checked while the host's phone shows it and
+    // before anyone pauses or taps: the reveal then stays for its pace (10 s or more),
+    // since the room waits for the host. Checked after the phones' taps, the room could
+    // already be on the next card while the big screen still showed the reveal.
+    let first = false;
+    if (!reveals && (await host.locator(".q--reveal").count())) {
+      first = true;
+      reveals++;
+      await tv.locator(".screen--tv-reveal").waitFor({ timeout: 3000 }).catch(() => errors.push(`${mode}: tv does not show the reveal`));
+      if (pace !== "Bez limitu") await tv.locator(".screen--tv-reveal .timer").waitFor({ timeout: 3000 }).catch(() => errors.push(`${mode}: no timer on the tv reveal`));
+      else if (await tv.locator(".screen--tv-reveal .timer").count()) errors.push(`${mode}: a timer on the tv reveal without a pace`);
+      if (shots) await tv.screenshot({ path: join(shots, `tv-reveal-${mode}.png`) });
+      await tvFits("reveal");
+    }
     // The host pauses the answers on show, the big screen says so, then it goes on. This
     // must happen before the phones' "next" taps below: the room moves on as soon as all
     // three have tapped (or the pace runs out), and then the reveal is gone. It cannot
@@ -193,14 +207,8 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
         pauses++;
       }
     }
-    const did =await Promise.all(phones.map((p) => step(p).catch(() => true)));
-    if (await tv.locator(".screen--tv-reveal").count()) {
-      if (!reveals++) {
-        if (shots) await tv.screenshot({ path: join(shots, `tv-reveal-${mode}.png`) });
-        await tvFits("reveal");
-        if (pace !== "Bez limitu" && !(await tv.locator(".screen--tv-reveal .timer").count())) errors.push(`${mode}: no timer on the tv reveal`);
-      }
-    }
+    const did = await Promise.all(phones.map((p) => step(p).catch(() => true)));
+    if (reveals && !first && (await tv.locator(".screen--tv-reveal").count())) reveals++;
     // Reload a phone in the middle of the game: it must rejoin its seat.
     if (!reloaded && reveals >= 2) {
       reloaded = true;
