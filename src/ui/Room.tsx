@@ -8,6 +8,9 @@ import { timerShare } from "./timer.ts";
 import { CONNECT_TIMEOUT_MS, type ClientState, type RoomClient } from "../net/client.ts";
 import { CardAnswer, CardFoot, CardHead, describe, NumberInput, OrderInput } from "./Game.tsx";
 import { QuickSettings } from "./QuickSettings.tsx";
+import { Segmented } from "./Screens.tsx";
+import type { Mode } from "../engine/game.ts";
+import type { WipeRule } from "../engine/scoring.ts";
 import { useScrollTop } from "./scroll.ts";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { sk } from "./sk.ts";
@@ -260,6 +263,7 @@ function Lobby({ view, send, onLeave, banner }: Inner) {
         <PlayerList view={view} kick={ctrl ? (id) => send({ type: "kick", id }) : undefined} rename={(name) => send({ type: "rename", name })} />
       </fieldset>
       <p class="field__hint">{summary(view)}</p>
+      {ctrl && view.playable && <LobbySettings view={view} send={send} playable={view.playable} />}
       <div class="actions">
         {ctrl ? (
           <button type="button" class="btn btn--primary btn--block" onClick={() => send({ type: "start" })}>
@@ -304,6 +308,92 @@ function PlayerList({ view, kick, rename }: { view: RoomView; kick?: (id: string
         ),
       )}
     </ul>
+  );
+}
+
+type Patch = Extract<ClientAction, { type: "settings" }>["settings"];
+
+/** The controller's game settings in the lobby; the room changes for everyone at once (packs stay as uploaded). */
+function LobbySettings({ view, send, playable }: { view: RoomView; send: (a: ClientAction) => void; playable: NonNullable<RoomView["playable"]> }) {
+  const s = view.settings;
+  const set = (settings: Patch) => send({ type: "settings", settings });
+  const onOff = [
+    { value: "on", label: sk.on },
+    { value: "off", label: sk.off },
+  ];
+  /** Keeps the chosen difficulties that the new mode has questions for (all of its own if none). */
+  const setMode = (mode: Mode) => {
+    const keep = s.difficulties.filter((d) => playable[mode].includes(d));
+    set({ mode, difficulties: keep.length ? keep : playable[mode] });
+  };
+  return (
+    <details class="field lobby-settings">
+      <summary class="field__label">{sk.lobbySettings}</summary>
+      <div class="stack">
+        <Segmented<Mode>
+          id="lobby-mode"
+          label={sk.mode}
+          value={s.mode}
+          options={[
+            { value: "mix", label: sk.modeMix, disabled: playable.mix.length === 0 },
+            { value: "classic", label: sk.modeClassic, disabled: playable.classic.length === 0 },
+          ]}
+          onChange={setMode}
+        />
+        <Segmented<string>
+          id="lobby-length"
+          label={sk.length}
+          value={s.target != null ? `t${s.target}` : `r${s.rounds}`}
+          options={[
+            { value: "r5", label: sk.rounds(5) },
+            { value: "r10", label: sk.rounds(10) },
+            { value: "r20", label: sk.rounds(20) },
+            { value: "t50", label: sk.target(50) },
+          ]}
+          onChange={(v) => (v.startsWith("t") ? set({ target: Number(v.slice(1)) }) : set({ target: null, rounds: Number(v.slice(1)) }))}
+        />
+        <Segmented<RoomView["settings"]["pace"]>
+          id="lobby-pace"
+          label={sk.pace}
+          value={s.pace}
+          options={[
+            { value: "none", label: sk.paceNone },
+            { value: "calm", label: sk.paceCalm },
+            { value: "fast", label: sk.paceFast },
+          ]}
+          onChange={(pace) => set({ pace })}
+        />
+        <fieldset class="field">
+          <legend class="field__label">{sk.difficulty}</legend>
+          <div class="segmented" role="group">
+            {[1, 2, 3].map((d) => {
+              const on = s.difficulties.includes(d);
+              const next = on ? s.difficulties.filter((x) => x !== d) : [...s.difficulties, d].sort();
+              // Never offer a choice that would leave no questions.
+              const usable = next.some((x) => playable[s.mode].includes(x));
+              return (
+                <button type="button" class="segmented__opt" aria-pressed={on} disabled={!usable} onClick={() => set({ difficulties: next })}>
+                  {sk.difficultyNames[d]}
+                </button>
+              );
+            })}
+          </div>
+        </fieldset>
+        <Segmented<WipeRule>
+          id="lobby-wipe"
+          label={sk.wipeRule}
+          value={s.wipe}
+          options={[
+            { value: "always", label: sk.wipeAlways },
+            { value: "firstFree", label: sk.wipeFirstFree },
+          ]}
+          onChange={(wipe) => set({ wipe })}
+        />
+        <Segmented<string> id="lobby-count" label={sk.showCorrectCount} value={s.showCorrectCount ? "on" : "off"} options={onOff} onChange={(v) => set({ showCorrectCount: v === "on" })} />
+        <Segmented<string> id="lobby-last" label={sk.lastPicks} value={s.lastPicks ? "on" : "off"} options={onOff} onChange={(v) => set({ lastPicks: v === "on" })} />
+        <p class="field__hint">{sk.lobbySettingsHint}</p>
+      </div>
+    </details>
   );
 }
 
