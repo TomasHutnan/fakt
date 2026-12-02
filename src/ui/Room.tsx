@@ -11,6 +11,7 @@ import { QuickSettings } from "./QuickSettings.tsx";
 import { Segmented } from "./Screens.tsx";
 import type { Mode } from "../engine/game.ts";
 import type { WipeRule } from "../engine/scoring.ts";
+import { useScrollTop } from "./scroll.ts";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { sk } from "./sk.ts";
 import { tie } from "./typo.ts";
@@ -127,6 +128,8 @@ const LOST_SEAT: string[] = ["kicked", "expired", "noRoom", "needName", "full", 
 
 export function RoomBody(props: RoomBodyProps) {
   const { view } = props;
+  // A new phase or card starts at the top of the page, so the prompt is in view (the big screen fits the window).
+  useScrollTop(props.screen ? "tv" : `${view.phase}-${view.round}-${view.card?.key ?? view.full?.key ?? ""}`);
   const banner = props.status !== "open" && <p class="notice room-banner" role="status">{sk.reconnecting}</p>;
   if (props.screen) return <TvBody {...props} banner={banner} />;
   switch (view.phase) {

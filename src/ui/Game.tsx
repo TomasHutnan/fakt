@@ -18,6 +18,7 @@ import {
 import { nextPickWorth, orderPoints, pickPoints } from "../engine/scoring.ts";
 import { socialLines, titles } from "../engine/social.ts";
 import { QuickSettings } from "./QuickSettings.tsx";
+import { useScrollTop } from "./scroll.ts";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { cardRef, ratingFields, type CardRef } from "./links.ts";
 import { DEMO, ReportPanel, send } from "./Report.tsx";
@@ -49,6 +50,8 @@ function GameInner({ state, dispatch, onQuit, onPlayAgain, packs }: Props) {
   const s = state;
   // Close the quit dialog whenever the game moves on.
   useEffect(() => setConfirmQuit(false), [s.phase, s.round, s.turn]);
+  // Every new screen starts at the top; only the turn's own answers (play -> turnEnd) stay where the player is.
+  useScrollTop(`${s.round}-${s.turn}-${s.phase === "turnEnd" ? "play" : s.phase}`);
   const totalRounds = s.settings.target == null ? Math.max(s.round, Math.min(s.settings.rounds, s.deck.length)) : null;
 
   if (s.phase === "over") return <GameOver state={s} packs={packs} onHome={onQuit} onPlayAgain={onPlayAgain} />;
