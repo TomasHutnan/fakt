@@ -43,12 +43,12 @@ async function playGame(page: Page, mode: "Klasika" | "Mix", players: string[], 
   // Set when the player leaves a scrolled-down screen: the next screen must start at the top.
   let expectTop = false;
   for (let step = 0; step < 400; step++) {
-    if (await page.locator(".screen--over").count()) return;
     if (expectTop) {
       expectTop = false;
       const y = await page.evaluate(() => window.scrollY);
       if (y !== 0) errors.push(`new screen opened scrolled down (scrollY ${y})`);
     }
+    if (await page.locator(".screen--over").count()) return;
     // Last place picks the pack (every 3rd round with 2+ players).
     if (await page.locator(".q--packpick").count()) {
       packPicks++;
