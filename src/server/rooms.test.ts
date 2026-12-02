@@ -201,6 +201,14 @@ describe("creating rooms", () => {
     expect(host.closed?.code).toBe(CLOSE.busy);
   });
 
+  it("passes a lobby rename on to everyone", () => {
+    const host = create(hub);
+    const guest = join(hub, host.view.code, "Zuzka");
+    guest.act({ type: "rename", name: "Zuzana" });
+    expect(guest.lastError).toBeNull();
+    expect(host.view.players.map((p) => p.name)).toEqual(["Jano", "Zuzana"]);
+  });
+
   it("refuses oversized messages other than create", () => {
     const host = create(hub);
     host.act({ type: "kick", id: "x".repeat(20_000) });

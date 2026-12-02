@@ -141,6 +141,22 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
   if (shots) await tv.screenshot({ path: join(shots, `tv-lobby-${mode}.png`) });
   if (await zuzka.getByRole("button", { name: "Začať hru" }).count()) errors.push("non-host sees the start button");
 
+  // Renaming in the lobby: a taken name is refused on the phone, a free one reaches everyone.
+  await miro.getByRole("button", { name: "Zmeniť meno" }).click();
+  await miro.getByLabel("Nové meno").fill("ZUZKA");
+  await miro.getByRole("button", { name: "Uložiť" }).click();
+  await miro.locator(".room-rename .error", { hasText: "meno" }).waitFor();
+  await miro.getByLabel("Nové meno").fill("Mirko");
+  await miro.getByRole("button", { name: "Uložiť" }).click();
+  await host.locator(".room-player__name", { hasText: "Mirko" }).waitFor();
+  await tv.locator(".room-player", { hasText: "Mirko" }).waitFor();
+  await miro.locator(".room-player__name", { hasText: "Mirko" }).waitFor();
+  if (shots) await miro.screenshot({ path: join(shots, `lobby-renamed-${mode}.png`) });
+  await miro.getByRole("button", { name: "Zmeniť meno" }).click();
+  await miro.getByLabel("Nové meno").fill("Miro");
+  await miro.getByRole("button", { name: "Uložiť" }).click();
+  await host.locator(".room-player__name", { hasText: /^Miro$/ }).waitFor();
+
   await host.getByRole("button", { name: "Začať hru" }).click();
   await tv.locator(".screen--tv-question").waitFor();
   if (shots) await tv.screenshot({ path: join(shots, `tv-question-${mode}.png`) });

@@ -276,6 +276,10 @@ export function App() {
         <RoomScreen
           client={client}
           onLeave={leaveRoom}
+          onName={(name) => {
+            setRoomName(name);
+            persist(KEYS.roomName, name);
+          }}
           onBack={() => {
             client.close();
             setClient(null);

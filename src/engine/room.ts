@@ -144,6 +144,8 @@ export type ClientAction =
   | { type: "pause" }
   | { type: "resume" }
   | { type: "kick"; id: string }
+  /** A player changes their own name (lobby only). */
+  | { type: "rename"; name: string }
   | { type: "again" }
   | { type: "choosePack"; packId: string };
 
@@ -215,6 +217,15 @@ export function joinError(s: RoomState, rawName: string): JoinError | null {
   if (!name) return "badName";
   if (s.players.length >= MAX_PLAYERS) return "full";
   if (s.players.some((p) => p.name.toLocaleLowerCase("sk") === name.toLocaleLowerCase("sk"))) return "nameTaken";
+  return null;
+}
+
+/** Why this player cannot take this new name, or null if they can (keeping their own name is fine). */
+export function renameError(players: Pick<RoomPlayer, "id" | "name">[], id: string, rawName: string): Exclude<JoinError, "full"> | null {
+  const name = cleanName(rawName);
+  if (!name) return "badName";
+  const key = name.toLocaleLowerCase("sk");
+  if (players.some((p) => p.id !== id && p.name.toLocaleLowerCase("sk") === key)) return "nameTaken";
   return null;
 }
 
@@ -304,6 +315,13 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       // A tie-break needs two leaders: with fewer left the game ends on the standings.
       if (next.tiebreak && next.tiebreak.length < 2 && next.phase === "question") return { ...nextCard(next, a.now, packs), tiebreak: null };
       return afterChange(next, a.now, packs);
+    }
+
+    case "rename": {
+      if (s.phase !== "lobby" || !isPlayer(s, a.by) || typeof a.name !== "string" || renameError(s.players, a.by, a.name)) return s;
+      const name = cleanName(a.name)!;
+      if (s.players.some((p) => p.id === a.by && p.name === name)) return s;
+      return { ...s, players: s.players.map((p) => (p.id === a.by ? { ...p, name } : p)) };
     }
 
     case "start": {
