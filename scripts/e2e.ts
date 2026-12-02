@@ -40,7 +40,14 @@ async function playGame(page: Page, mode: "Klasika" | "Mix", players: string[], 
   await page.getByRole("button", { name: "5 kôl" }).click();
   await page.getByRole("button", { name: "Začať hru" }).click();
 
+  // Set when the player leaves a scrolled-down screen: the next screen must start at the top.
+  let expectTop = false;
   for (let step = 0; step < 400; step++) {
+    if (expectTop) {
+      expectTop = false;
+      const y = await page.evaluate(() => window.scrollY);
+      if (y !== 0) errors.push(`new screen opened scrolled down (scrollY ${y})`);
+    }
     if (await page.locator(".screen--over").count()) return;
     // Last place picks the pack (every 3rd round with 2+ players).
     if (await page.locator(".q--packpick").count()) {
@@ -64,6 +71,8 @@ async function playGame(page: Page, mode: "Klasika" | "Mix", players: string[], 
         await page.locator(".report--sent .btn").click();
         reportLinks++;
       }
+      await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+      expectTop = await page.evaluate(() => window.scrollY > 0);
       await page.locator(".turnend .btn--primary").click();
       continue;
     }

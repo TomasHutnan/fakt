@@ -3,11 +3,15 @@ import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { Card } from "../engine/cards.ts";
 import type { TurnResult } from "../engine/game.ts";
 import { nextPickWorth, pickPoints } from "../engine/scoring.ts";
-import type { ClientAction, HiddenCard, MyAnswer, PlayerView, RoomView } from "../engine/room.ts";
+import { MAX_NAME, renameError, type ClientAction, type HiddenCard, type MyAnswer, type PlayerView, type RoomView } from "../engine/room.ts";
 import { timerShare } from "./timer.ts";
 import { CONNECT_TIMEOUT_MS, type ClientState, type RoomClient } from "../net/client.ts";
 import { CardAnswer, CardFoot, CardHead, describe, NumberInput, OrderInput } from "./Game.tsx";
 import { QuickSettings } from "./QuickSettings.tsx";
+import { Segmented } from "./Screens.tsx";
+import type { Mode } from "../engine/game.ts";
+import type { WipeRule } from "../engine/scoring.ts";
+import { useScrollTop } from "./scroll.ts";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { sk } from "./sk.ts";
 import { tie } from "./typo.ts";
@@ -30,9 +34,26 @@ export interface RoomBodyProps {
 }
 
 /** Live room: subscribes to the client and keeps the screen awake. */
-export function RoomScreen({ client, onLeave, onBack }: { client: RoomClient; onLeave: () => void; onBack: () => void }) {
+export function RoomScreen({
+  client,
+  onLeave,
+  onBack,
+  onName,
+}: {
+  client: RoomClient;
+  onLeave: () => void;
+  onBack: () => void;
+  /** The player's name in the room (it can change in the lobby), to offer it next time. */
+  onName?: (name: string) => void;
+}) {
   const [state, setState] = useState<ClientState>(client.state);
   useEffect(() => client.subscribe(setState), [client]);
+  const myName = state.view?.players.find((p) => p.id === state.view?.you)?.name;
+  const onNameRef = useRef(onName);
+  onNameRef.current = onName;
+  useEffect(() => {
+    if (myName) onNameRef.current?.(myName);
+  }, [myName]);
   // A first connection that never opens: offer a retry instead of waiting forever.
   const [stuck, setStuck] = useState(false);
   const waiting = !state.view && !state.error;
@@ -107,6 +128,8 @@ const LOST_SEAT: string[] = ["kicked", "expired", "noRoom", "needName", "full", 
 
 export function RoomBody(props: RoomBodyProps) {
   const { view } = props;
+  // A new phase or card starts at the top of the page, so the prompt is in view (the big screen fits the window).
+  useScrollTop(props.screen ? "tv" : `${view.phase}-${view.round}-${view.card?.key ?? view.full?.key ?? ""}`);
   const banner = props.status !== "open" && <p class="notice room-banner" role="status">{sk.reconnecting}</p>;
   if (props.screen) return <TvBody {...props} banner={banner} />;
   switch (view.phase) {
@@ -237,9 +260,10 @@ function Lobby({ view, send, onLeave, banner }: Inner) {
       {hint && <p class="notice">{hint === "tv" ? sk.bigScreenHint(tvUrl(view.code)) : hint}</p>}
       <fieldset class="field">
         <legend class="field__label">{sk.inRoom(view.players.length)}</legend>
-        <PlayerList view={view} kick={ctrl ? (id) => send({ type: "kick", id }) : undefined} />
+        <PlayerList view={view} kick={ctrl ? (id) => send({ type: "kick", id }) : undefined} rename={(name) => send({ type: "rename", name })} />
       </fieldset>
       <p class="field__hint">{summary(view)}</p>
+      {ctrl && view.playable && <LobbySettings view={view} send={send} playable={view.playable} />}
       <div class="actions">
         {ctrl ? (
           <button type="button" class="btn btn--primary btn--block" onClick={() => send({ type: "start" })}>
@@ -253,24 +277,166 @@ function Lobby({ view, send, onLeave, banner }: Inner) {
   );
 }
 
-function PlayerList({ view, kick }: { view: RoomView; kick?: (id: string) => void }) {
+function PlayerList({ view, kick, rename }: { view: RoomView; kick?: (id: string) => void; rename?: (name: string) => void }) {
+  const [editing, setEditing] = useState(false);
   return (
     <ul class="room-players">
-      {view.players.map((p) => (
+      {view.players.map((p) =>
+        editing && rename && p.id === view.you ? (
+          <li class="room-player" key={p.id}>
+            <Avatar player={p} />
+            <RenameForm view={view} current={p.name} onDone={() => setEditing(false)} rename={rename} />
+          </li>
+        ) : (
         <li class={`room-player${p.connected ? "" : " room-player--away"}`} key={p.id}>
           <Avatar player={p} />
           <span class="room-player__name">{p.name}</span>
           <span class="room-player__tag">
             {[p.id === view.you && sk.youTag, p.id === view.hostId && sk.hostTag, !p.connected && sk.offlineTag].filter(Boolean).join(" · ")}
           </span>
+          {rename && p.id === view.you && (
+            <button type="button" class="btn btn--ghost btn--small" onClick={() => setEditing(true)}>
+              {sk.rename}
+            </button>
+          )}
           {kick && p.id !== view.you && (
             <button type="button" class="btn btn--icon" aria-label={sk.kick(p.name)} onClick={() => kick(p.id)}>
               ×
             </button>
           )}
         </li>
-      ))}
+        ),
+      )}
     </ul>
+  );
+}
+
+type Patch = Extract<ClientAction, { type: "settings" }>["settings"];
+
+/** The controller's game settings in the lobby; the room changes for everyone at once (packs stay as uploaded). */
+function LobbySettings({ view, send, playable }: { view: RoomView; send: (a: ClientAction) => void; playable: NonNullable<RoomView["playable"]> }) {
+  const s = view.settings;
+  const set = (settings: Patch) => send({ type: "settings", settings });
+  const onOff = [
+    { value: "on", label: sk.on },
+    { value: "off", label: sk.off },
+  ];
+  /** Keeps the chosen difficulties that the new mode has questions for (all of its own if none). */
+  const setMode = (mode: Mode) => {
+    const keep = s.difficulties.filter((d) => playable[mode].includes(d));
+    set({ mode, difficulties: keep.length ? keep : playable[mode] });
+  };
+  return (
+    <details class="field lobby-settings">
+      <summary class="field__label">{sk.lobbySettings}</summary>
+      <div class="stack">
+        <Segmented<Mode>
+          id="lobby-mode"
+          label={sk.mode}
+          value={s.mode}
+          options={[
+            { value: "mix", label: sk.modeMix, disabled: playable.mix.length === 0 },
+            { value: "classic", label: sk.modeClassic, disabled: playable.classic.length === 0 },
+          ]}
+          onChange={setMode}
+        />
+        <Segmented<string>
+          id="lobby-length"
+          label={sk.length}
+          value={s.target != null ? `t${s.target}` : `r${s.rounds}`}
+          options={[
+            { value: "r5", label: sk.rounds(5) },
+            { value: "r10", label: sk.rounds(10) },
+            { value: "r20", label: sk.rounds(20) },
+            { value: "t50", label: sk.target(50) },
+          ]}
+          onChange={(v) => (v.startsWith("t") ? set({ target: Number(v.slice(1)) }) : set({ target: null, rounds: Number(v.slice(1)) }))}
+        />
+        <Segmented<RoomView["settings"]["pace"]>
+          id="lobby-pace"
+          label={sk.pace}
+          value={s.pace}
+          options={[
+            { value: "none", label: sk.paceNone },
+            { value: "calm", label: sk.paceCalm },
+            { value: "fast", label: sk.paceFast },
+          ]}
+          onChange={(pace) => set({ pace })}
+        />
+        <fieldset class="field">
+          <legend class="field__label">{sk.difficulty}</legend>
+          <div class="segmented" role="group">
+            {[1, 2, 3].map((d) => {
+              const on = s.difficulties.includes(d);
+              const next = on ? s.difficulties.filter((x) => x !== d) : [...s.difficulties, d].sort();
+              // Never offer a choice that would leave no questions.
+              const usable = next.some((x) => playable[s.mode].includes(x));
+              return (
+                <button type="button" class="segmented__opt" aria-pressed={on} disabled={!usable} onClick={() => set({ difficulties: next })}>
+                  {sk.difficultyNames[d]}
+                </button>
+              );
+            })}
+          </div>
+        </fieldset>
+        <Segmented<WipeRule>
+          id="lobby-wipe"
+          label={sk.wipeRule}
+          value={s.wipe}
+          options={[
+            { value: "always", label: sk.wipeAlways },
+            { value: "firstFree", label: sk.wipeFirstFree },
+          ]}
+          onChange={(wipe) => set({ wipe })}
+        />
+        <Segmented<string> id="lobby-count" label={sk.showCorrectCount} value={s.showCorrectCount ? "on" : "off"} options={onOff} onChange={(v) => set({ showCorrectCount: v === "on" })} />
+        <Segmented<string> id="lobby-last" label={sk.lastPicks} value={s.lastPicks ? "on" : "off"} options={onOff} onChange={(v) => set({ lastPicks: v === "on" })} />
+        <p class="field__hint">{sk.lobbySettingsHint}</p>
+      </div>
+    </details>
+  );
+}
+
+/** Inline name editor for your own row in the lobby; checks the join rules before sending. */
+function RenameForm({ view, current, rename, onDone }: { view: RoomView; current: string; rename: (name: string) => void; onDone: () => void }) {
+  const [name, setName] = useState(current);
+  const [error, setError] = useState<string | null>(null);
+  const ref = useRef<HTMLInputElement>(null);
+  useEffect(() => ref.current?.select(), []);
+  return (
+    <form
+      class="room-rename"
+      onSubmit={(e) => {
+        e.preventDefault();
+        const err = renameError(view.players, view.you ?? "", name);
+        if (err) return setError(sk.roomErrors[err]);
+        rename(name);
+        onDone();
+      }}
+    >
+      <input
+        ref={ref}
+        class="input"
+        aria-label={sk.renameLabel}
+        value={name}
+        maxLength={MAX_NAME}
+        autoComplete="nickname"
+        onInput={(e) => (setName((e.target as HTMLInputElement).value), setError(null))}
+      />
+      <div class="row">
+        <button type="submit" class="btn btn--primary btn--small">
+          {sk.renameSave}
+        </button>
+        <button type="button" class="btn btn--small" onClick={onDone}>
+          {sk.cancel}
+        </button>
+      </div>
+      {error && (
+        <p class="error" role="alert">
+          {error}
+        </p>
+      )}
+    </form>
   );
 }
 

@@ -3,7 +3,8 @@ import type { Pack } from "../content/types.ts";
 import type { PickCard } from "../engine/cards.ts";
 import { ANSWER_SECONDS, DEFAULT_ROOM_SETTINGS, GRACE_MS, type ClientAction, type RoomSettings, type RoomView } from "../engine/room.ts";
 import { CODE_ALPHABET, PROTOCOL, type ServerMessage } from "../net/protocol.ts";
-import { cleanSettings, CLOSE, Hub } from "./rooms.ts";
+import { cleanSettings } from "../engine/room.ts";
+import { CLOSE, Hub } from "./rooms.ts";
 
 const opt = (text: string) => ({ text, why: `${text} why` });
 export const PACK: Pack = {
@@ -199,6 +200,14 @@ describe("creating rooms", () => {
     const host = create(hub);
     for (let i = 0; i < 200 && !host.closed; i++) host.msg({ t: "ping" });
     expect(host.closed?.code).toBe(CLOSE.busy);
+  });
+
+  it("passes a lobby rename on to everyone", () => {
+    const host = create(hub);
+    const guest = join(hub, host.view.code, "Zuzka");
+    guest.act({ type: "rename", name: "Zuzana" });
+    expect(guest.lastError).toBeNull();
+    expect(host.view.players.map((p) => p.name)).toEqual(["Jano", "Zuzana"]);
   });
 
   it("refuses oversized messages other than create", () => {

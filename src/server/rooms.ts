@@ -2,13 +2,13 @@ import { createHash, randomBytes, randomInt, randomUUID } from "node:crypto";
 import type { Pack } from "../content/types.ts";
 import { validatePack } from "../content/validate.ts";
 import {
+  cleanSettings,
   createRoom,
   GRACE_MS,
   joinError,
   reduceRoom,
   viewFor,
   type ClientAction,
-  type Pace,
   type RoomAction,
   type RoomSettings,
   type RoomState,
@@ -556,37 +556,10 @@ function emptyRoom(): RoomState {
   return { players: [] } as unknown as RoomState;
 }
 
-const PACES: Pace[] = ["none", "calm", "fast"];
+// A record, so adding a ClientAction type without listing it here fails the type check.
+const CLIENT_ACTION_TYPES: Record<ClientAction["type"], true> = {
+  start: true, pick: true, bank: true, submitOrder: true, submitNumber: true, submitChoice: true, draft: true, close: true,
+  ready: true, next: true, pause: true, resume: true, kick: true, rename: true, settings: true, again: true, choosePack: true,
+};
+const CLIENT_ACTIONS = new Set<string>(Object.keys(CLIENT_ACTION_TYPES));
 
-const CLIENT_ACTIONS = new Set<string>(["start", "pick", "bank", "submitOrder", "submitNumber", "submitChoice", "draft", "close", "ready", "next", "pause", "resume", "kick", "again", "choosePack"] satisfies ClientAction["type"][]);
-
-/** Settings from a client, checked field by field; null when anything is off. */
-export function cleanSettings(raw: unknown): RoomSettings | null {
-  if (!raw || typeof raw !== "object") return null;
-  const s = raw as Record<string, unknown>;
-  const int = (v: unknown, lo: number, hi: number) => Number.isInteger(v) && (v as number) >= lo && (v as number) <= hi;
-  if (s.mode !== "mix" && s.mode !== "classic") return null;
-  if (!int(s.rounds, 1, 100)) return null;
-  if (s.target !== null && !int(s.target, 1, 1000)) return null;
-  if (s.wipe !== "always" && s.wipe !== "firstFree") return null;
-  if (typeof s.showCorrectCount !== "boolean") return null;
-  if (!PACES.includes(s.pace as Pace)) return null;
-  // Added after the first release: older clients leave it out. (Older clients may
-  // still send doubleFinal, a removed rule; it is ignored.)
-  if (s.lastPicks !== undefined && typeof s.lastPicks !== "boolean") return null;
-  const diffs = s.difficulties;
-  if (!Array.isArray(diffs) || diffs.length === 0 || !diffs.every((d) => d === 1 || d === 2 || d === 3)) return null;
-  const ids = s.packIds;
-  if (!Array.isArray(ids) || ids.length === 0 || ids.length > 200 || !ids.every((id) => typeof id === "string" && id.length <= 100)) return null;
-  return {
-    mode: s.mode,
-    rounds: s.rounds as number,
-    target: s.target as number | null,
-    wipe: s.wipe,
-    showCorrectCount: s.showCorrectCount,
-    pace: s.pace as Pace,
-    lastPicks: s.lastPicks !== false,
-    difficulties: Array.from(new Set(diffs as number[])),
-    packIds: Array.from(new Set(ids as string[])),
-  };
-}

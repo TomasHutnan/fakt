@@ -12,6 +12,7 @@ import {
   joinError,
   MAX_PLAYERS,
   reduceRoom,
+  renameError,
   RESUME_MIN_MS,
   REVEAL_SECONDS,
   viewFor,
@@ -210,6 +211,92 @@ describe("room lobby", () => {
     expect(sim.s.players).toHaveLength(3);
     sim.act("h", { type: "kick", id: "p2" });
     expect(sim.ids).toEqual(["h", "p1"]);
+  });
+
+  it("lets players rename themselves in the lobby, under the join rules", () => {
+    const sim = new Sim(["Jano", "Zuzka", "Miro"]);
+    const names = () => sim.s.players.map((p) => p.name);
+    sim.act("p1", { type: "rename", name: "  Zuzana   K. " });
+    expect(names()).toEqual(["Jano", "Zuzana K.", "Miro"]);
+    // Taken by someone else (any case), empty, or not a string: nothing changes.
+    for (const name of ["miro", "   ", 42 as unknown as string]) {
+      const before = sim.s;
+      sim.act("p1", { type: "rename", name });
+      expect(sim.s).toBe(before);
+    }
+    // A different case of your own name is fine.
+    sim.act("p2", { type: "rename", name: "MIRO" });
+    expect(names()).toEqual(["Jano", "Zuzana K.", "MIRO"]);
+    // The same name changes nothing; a long name is cut like at join.
+    const before = sim.s;
+    sim.act("p2", { type: "rename", name: "MIRO" });
+    expect(sim.s).toBe(before);
+    sim.act("h", { type: "rename", name: "x".repeat(40) });
+    expect(names()[0]).toHaveLength(24);
+    // Not during a game, and not for someone who is not in the room.
+    sim.act("h", { type: "start" });
+    sim.act("p1", { type: "rename", name: "Zuzka" });
+    sim.act("ghost", { type: "rename", name: "Duch" });
+    expect(names()).toEqual(["x".repeat(24), "Zuzana K.", "MIRO"]);
+  });
+
+  it("lets the controller change the settings in the lobby, but not the packs", () => {
+    const sim = new Sim(["Jano", "Zuzka"]);
+    const packIds = sim.s.settings.packIds;
+    sim.act("h", { type: "settings", settings: { mode: "classic", rounds: 5, pace: "fast", wipe: "firstFree", showCorrectCount: true, lastPicks: false } });
+    expect(sim.s.settings).toEqual({ ...sim.s.settings, mode: "classic", rounds: 5, target: null, pace: "fast", wipe: "firstFree", showCorrectCount: true, lastPicks: false, packIds });
+    sim.act("h", { type: "settings", settings: { target: 50 } });
+    expect(sim.s.settings.target).toBe(50);
+    // Packs cannot be changed, unknown keys are ignored.
+    sim.act("h", { type: "settings", settings: { packIds: ["other"], rounds: 20, evil: 1 } as never });
+    expect(sim.s.settings.packIds).toEqual(packIds);
+    expect(sim.s.settings.rounds).toBe(20);
+    expect("evil" in sim.s.settings).toBe(false);
+  });
+
+  it("refuses lobby settings that are invalid, leave no questions or come from someone else", () => {
+    const sim = new Sim(["Jano", "Zuzka"]);
+    for (const settings of [
+      { rounds: 0 },
+      { mode: "bluff" },
+      { difficulties: [] },
+      { difficulties: [3] }, // no question of difficulty 3 in the pack
+      null,
+      [1],
+    ]) {
+      const before = sim.s;
+      sim.act("h", { type: "settings", settings: settings as never });
+      expect(sim.s, JSON.stringify(settings)).toBe(before);
+    }
+    // Classic plays only pick cards: the pack has none of difficulty 2.
+    const before = sim.s;
+    sim.act("h", { type: "settings", settings: { mode: "classic", difficulties: [2] } });
+    expect(sim.s).toBe(before);
+    sim.act("p1", { type: "settings", settings: { rounds: 5 } });
+    expect(sim.s).toBe(before);
+    sim.act("h", { type: "start" });
+    sim.act("h", { type: "settings", settings: { rounds: 5 } });
+    expect(sim.s.settings.rounds).toBe(10);
+  });
+
+  it("tells only the controller in the lobby which difficulties have questions", () => {
+    const sim = new Sim(["Jano", "Zuzka"]);
+    expect(viewFor(sim.s, "h", PACKS).playable).toEqual({ mix: [1, 2], classic: [1] });
+    expect(viewFor(sim.s, "p1", PACKS).playable).toBeNull();
+    expect(viewFor(sim.s, "h").playable).toBeNull();
+    sim.act("h", { type: "start" });
+    expect(viewFor(sim.s, "h", PACKS).playable).toBeNull();
+  });
+
+  it("explains why a new name cannot be used", () => {
+    const players = [
+      { id: "a", name: "Jano" },
+      { id: "b", name: "Zuzka" },
+    ];
+    expect(renameError(players, "a", "zuzka")).toBe("nameTaken");
+    expect(renameError(players, "a", " ")).toBe("badName");
+    expect(renameError(players, "a", "jano")).toBeNull();
+    expect(renameError(players, "a", "Peter")).toBeNull();
   });
 });
 

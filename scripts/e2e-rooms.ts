@@ -143,6 +143,31 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
   if (shots) await tv.screenshot({ path: join(shots, `tv-lobby-${mode}.png`) });
   if (await zuzka.getByRole("button", { name: "Začať hru" }).count()) errors.push("non-host sees the start button");
 
+  // Renaming in the lobby: a taken name is refused on the phone, a free one reaches everyone.
+  await miro.getByRole("button", { name: "Zmeniť meno" }).click();
+  await miro.getByLabel("Nové meno").fill("ZUZKA");
+  await miro.getByRole("button", { name: "Uložiť" }).click();
+  await miro.locator(".room-rename .error", { hasText: "meno" }).waitFor();
+  await miro.getByLabel("Nové meno").fill("Mirko");
+  await miro.getByRole("button", { name: "Uložiť" }).click();
+  await host.locator(".room-player__name", { hasText: "Mirko" }).waitFor();
+  await tv.locator(".room-player", { hasText: "Mirko" }).waitFor();
+  await miro.locator(".room-player__name", { hasText: "Mirko" }).waitFor();
+  if (shots) await miro.screenshot({ path: join(shots, `lobby-renamed-${mode}.png`) });
+  await miro.getByRole("button", { name: "Zmeniť meno" }).click();
+  await miro.getByLabel("Nové meno").fill("Miro");
+  await miro.getByRole("button", { name: "Uložiť" }).click();
+  await host.locator(".room-player__name", { hasText: /^Miro$/ }).waitFor();
+
+  // Lobby settings: only the host has them, and a change reaches the other phones.
+  if (await zuzka.locator(".lobby-settings").count()) errors.push("non-host sees the lobby settings");
+  await host.locator(".lobby-settings summary").click();
+  await host.locator("#lobby-length").getByRole("button", { name: "20 kôl" }).click();
+  await zuzka.locator(".field__hint", { hasText: "20 kôl" }).waitFor();
+  if (shots) await host.screenshot({ path: join(shots, `lobby-settings-${mode}.png`), fullPage: true });
+  await host.locator("#lobby-length").getByRole("button", { name: "10 kôl" }).click();
+  await zuzka.locator(".field__hint", { hasText: "10 kôl" }).waitFor();
+
   await host.getByRole("button", { name: "Začať hru" }).click();
   await tv.locator(".screen--tv-question").waitFor();
   if (shots) await tv.screenshot({ path: join(shots, `tv-question-${mode}.png`) });
