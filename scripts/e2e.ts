@@ -83,6 +83,8 @@ async function playGame(page: Page, mode: "Klasika" | "Mix", players: string[], 
     }
     const pick = page.locator(".q--pick .options button.opt:not([disabled])");
     if (await page.locator(".q--pick").count()) {
+      // Reasons wait for the end of the turn: one could give away other correct options.
+      if (await page.locator(".q--pick .opt__why").count()) errors.push("a reason is shown during a pick turn");
       const bank = page.locator(".q--pick .actions .btn--primary");
       if ((await bank.count()) && (await bank.isEnabled()) && Math.random() < 0.4) await bank.click();
       else await pick.nth(Math.floor(Math.random() * (await pick.count()))).click();

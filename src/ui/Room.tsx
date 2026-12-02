@@ -613,7 +613,7 @@ function PickInput({
               <button type="button" class={`opt${cls}`} disabled={over || !!p} aria-pressed={!!p} onClick={() => send({ type: "pick", option: i })}>
                 <span class="opt__text">{tie(o.text)}</span>
                 {p && <span class="visually-hidden">{` — ${p.correct ? sk.correctMark : sk.wrongMark}`}</span>}
-                {p && <span class="opt__why">{tie(p.why)}</span>}
+                {p?.why && <span class="opt__why">{tie(p.why)}</span>}
               </button>
             </li>
           );

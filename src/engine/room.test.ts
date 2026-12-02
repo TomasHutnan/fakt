@@ -939,11 +939,16 @@ describe("room views", () => {
     const card = sim.s.card as PickCard;
     const right = card.options.findIndex((o) => o.correct);
     sim.act("h", { type: "pick", option: right });
+    // No reason while the turn goes on: it could give away other correct options.
     const mine = viewFor(sim.s, "h").mine;
-    expect(mine).toEqual({ type: "pick", picks: [{ option: right, correct: true, why: card.options[right].why }], status: "playing", points: 1 });
+    expect(mine).toEqual({ type: "pick", picks: [{ option: right, correct: true }], status: "playing", points: 1 });
+    expect(JSON.stringify(viewFor(sim.s, "h"))).not.toContain(card.options[right].why);
     expect(viewFor(sim.s, "p1").mine).toBeNull();
     expect(JSON.stringify(viewFor(sim.s, "p1"))).not.toContain(card.options[right].why);
     expect(viewFor(sim.s, null).mine).toBeNull();
+    // Once the turn is over (banked here), the picks come with their reasons.
+    sim.act("h", { type: "bank" });
+    expect(viewFor(sim.s, "h").mine).toEqual({ type: "pick", picks: [{ option: right, correct: true, why: card.options[right].why }], status: "banked", points: 1 });
   });
 
   it("shows the correct count only with the setting", () => {

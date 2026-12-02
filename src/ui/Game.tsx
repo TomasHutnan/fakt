@@ -212,7 +212,8 @@ function PickTurn({
               >
                 <span class="opt__text">{tie(o.text)}</span>
                 {m.label && <span class="visually-hidden">{` — ${m.label}`}</span>}
-                {(picked || reveal) && <span class="opt__why">{tie(o.why)}</span>}
+                {/* Reasons only once the turn is over: one could give away other correct options. */}
+                {((picked && over) || reveal) && <span class="opt__why">{tie(o.why)}</span>}
               </button>
             </li>
           );

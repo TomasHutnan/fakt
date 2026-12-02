@@ -730,7 +730,8 @@ export function hideCard(card: Card, showCount: boolean): HiddenCard {
 export type MyAnswer =
   | {
       type: "pick";
-      picks: { option: number; correct: boolean; why: string }[];
+      /** `why` only once the turn is over: a reason may give away other correct options. */
+      picks: { option: number; correct: boolean; why?: string }[];
       status: "playing" | "banked" | "busted" | "complete";
       points: number;
     }
@@ -853,7 +854,9 @@ function myAnswer(s: RoomState, id: string): MyAnswer | null {
   if (a.type !== "pick") return a;
   const card = s.card;
   if (card?.type !== "pick") return null;
-  const picks = a.picks.map((i) => ({ option: i, correct: card.options[i].correct, why: card.options[i].why }));
+  // The reasons wait for the end of the turn: one could give away other correct options.
+  const done = a.status !== "playing";
+  const picks = a.picks.map((i) => ({ option: i, correct: card.options[i].correct, ...(done ? { why: card.options[i].why } : {}) }));
   const found = picks.filter((p) => p.correct).length;
   const points = (found < picks.length && s.settings.wipe === "always" ? 0 : pickPoints(found));
   return { type: "pick", picks, status: a.status, points };
