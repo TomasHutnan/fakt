@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { Card } from "../engine/cards.ts";
 import type { TurnResult } from "../engine/game.ts";
 import { nextPickWorth, pickPoints } from "../engine/scoring.ts";
-import type { ClientAction, HiddenCard, MyAnswer, PlayerView, RoomView } from "../engine/room.ts";
+import { MAX_NAME, renameError, type ClientAction, type HiddenCard, type MyAnswer, type PlayerView, type RoomView } from "../engine/room.ts";
 import { timerShare } from "./timer.ts";
 import { CONNECT_TIMEOUT_MS, type ClientState, type RoomClient } from "../net/client.ts";
 import { CardAnswer, CardFoot, CardHead, describe, NumberInput, OrderInput } from "./Game.tsx";
@@ -30,9 +30,24 @@ export interface RoomBodyProps {
 }
 
 /** Live room: subscribes to the client and keeps the screen awake. */
-export function RoomScreen({ client, onLeave, onBack }: { client: RoomClient; onLeave: () => void; onBack: () => void }) {
+export function RoomScreen({
+  client,
+  onLeave,
+  onBack,
+  onName,
+}: {
+  client: RoomClient;
+  onLeave: () => void;
+  onBack: () => void;
+  /** The player's name in the room (it can change in the lobby), to offer it next time. */
+  onName?: (name: string) => void;
+}) {
   const [state, setState] = useState<ClientState>(client.state);
   useEffect(() => client.subscribe(setState), [client]);
+  const myName = state.view?.players.find((p) => p.id === state.view?.you)?.name;
+  useEffect(() => {
+    if (myName) onName?.(myName);
+  }, [myName]);
   // A first connection that never opens: offer a retry instead of waiting forever.
   const [stuck, setStuck] = useState(false);
   const waiting = !state.view && !state.error;
@@ -237,7 +252,7 @@ function Lobby({ view, send, onLeave, banner }: Inner) {
       {hint && <p class="notice">{hint === "tv" ? sk.bigScreenHint(tvUrl(view.code)) : hint}</p>}
       <fieldset class="field">
         <legend class="field__label">{sk.inRoom(view.players.length)}</legend>
-        <PlayerList view={view} kick={ctrl ? (id) => send({ type: "kick", id }) : undefined} />
+        <PlayerList view={view} kick={ctrl ? (id) => send({ type: "kick", id }) : undefined} rename={(name) => send({ type: "rename", name })} />
       </fieldset>
       <p class="field__hint">{summary(view)}</p>
       <div class="actions">
@@ -253,24 +268,80 @@ function Lobby({ view, send, onLeave, banner }: Inner) {
   );
 }
 
-function PlayerList({ view, kick }: { view: RoomView; kick?: (id: string) => void }) {
+function PlayerList({ view, kick, rename }: { view: RoomView; kick?: (id: string) => void; rename?: (name: string) => void }) {
+  const [editing, setEditing] = useState(false);
   return (
     <ul class="room-players">
-      {view.players.map((p) => (
+      {view.players.map((p) =>
+        editing && rename && p.id === view.you ? (
+          <li class="room-player" key={p.id}>
+            <Avatar player={p} />
+            <RenameForm view={view} current={p.name} onDone={() => setEditing(false)} rename={rename} />
+          </li>
+        ) : (
         <li class={`room-player${p.connected ? "" : " room-player--away"}`} key={p.id}>
           <Avatar player={p} />
           <span class="room-player__name">{p.name}</span>
           <span class="room-player__tag">
             {[p.id === view.you && sk.youTag, p.id === view.hostId && sk.hostTag, !p.connected && sk.offlineTag].filter(Boolean).join(" · ")}
           </span>
+          {rename && p.id === view.you && (
+            <button type="button" class="btn btn--ghost btn--small" onClick={() => setEditing(true)}>
+              {sk.rename}
+            </button>
+          )}
           {kick && p.id !== view.you && (
             <button type="button" class="btn btn--icon" aria-label={sk.kick(p.name)} onClick={() => kick(p.id)}>
               ×
             </button>
           )}
         </li>
-      ))}
+        ),
+      )}
     </ul>
+  );
+}
+
+/** Inline name editor for your own row in the lobby; checks the join rules before sending. */
+function RenameForm({ view, current, rename, onDone }: { view: RoomView; current: string; rename: (name: string) => void; onDone: () => void }) {
+  const [name, setName] = useState(current);
+  const [error, setError] = useState<string | null>(null);
+  const ref = useRef<HTMLInputElement>(null);
+  useEffect(() => ref.current?.select(), []);
+  return (
+    <form
+      class="room-rename"
+      onSubmit={(e) => {
+        e.preventDefault();
+        const err = renameError(view.players, view.you ?? "", name);
+        if (err) return setError(sk.roomErrors[err]);
+        rename(name);
+        onDone();
+      }}
+    >
+      <input
+        ref={ref}
+        class="input"
+        aria-label={sk.renameLabel}
+        value={name}
+        maxLength={MAX_NAME}
+        autoComplete="nickname"
+        onInput={(e) => (setName((e.target as HTMLInputElement).value), setError(null))}
+      />
+      <div class="row">
+        <button type="submit" class="btn btn--primary btn--small">
+          {sk.renameSave}
+        </button>
+        <button type="button" class="btn btn--small" onClick={onDone}>
+          {sk.cancel}
+        </button>
+      </div>
+      {error && (
+        <p class="error" role="alert">
+          {error}
+        </p>
+      )}
+    </form>
   );
 }
 

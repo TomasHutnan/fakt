@@ -12,6 +12,7 @@ import {
   joinError,
   MAX_PLAYERS,
   reduceRoom,
+  renameError,
   RESUME_MIN_MS,
   REVEAL_SECONDS,
   viewFor,
@@ -210,6 +211,44 @@ describe("room lobby", () => {
     expect(sim.s.players).toHaveLength(3);
     sim.act("h", { type: "kick", id: "p2" });
     expect(sim.ids).toEqual(["h", "p1"]);
+  });
+
+  it("lets players rename themselves in the lobby, under the join rules", () => {
+    const sim = new Sim(["Jano", "Zuzka", "Miro"]);
+    const names = () => sim.s.players.map((p) => p.name);
+    sim.act("p1", { type: "rename", name: "  Zuzana   K. " });
+    expect(names()).toEqual(["Jano", "Zuzana K.", "Miro"]);
+    // Taken by someone else (any case), empty, or not a string: nothing changes.
+    for (const name of ["miro", "   ", 42 as unknown as string]) {
+      const before = sim.s;
+      sim.act("p1", { type: "rename", name });
+      expect(sim.s).toBe(before);
+    }
+    // A different case of your own name is fine.
+    sim.act("p2", { type: "rename", name: "MIRO" });
+    expect(names()).toEqual(["Jano", "Zuzana K.", "MIRO"]);
+    // The same name changes nothing; a long name is cut like at join.
+    const before = sim.s;
+    sim.act("p2", { type: "rename", name: "MIRO" });
+    expect(sim.s).toBe(before);
+    sim.act("h", { type: "rename", name: "x".repeat(40) });
+    expect(names()[0]).toHaveLength(24);
+    // Not during a game, and not for someone who is not in the room.
+    sim.act("h", { type: "start" });
+    sim.act("p1", { type: "rename", name: "Zuzka" });
+    sim.act("ghost", { type: "rename", name: "Duch" });
+    expect(names()).toEqual(["x".repeat(24), "Zuzana K.", "MIRO"]);
+  });
+
+  it("explains why a new name cannot be used", () => {
+    const players = [
+      { id: "a", name: "Jano" },
+      { id: "b", name: "Zuzka" },
+    ];
+    expect(renameError(players, "a", "zuzka")).toBe("nameTaken");
+    expect(renameError(players, "a", " ")).toBe("badName");
+    expect(renameError(players, "a", "jano")).toBeNull();
+    expect(renameError(players, "a", "Peter")).toBeNull();
   });
 });
 

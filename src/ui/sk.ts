@@ -200,6 +200,9 @@ export const sk = {
   youTag: "ty",
   offlineTag: "odpojený",
   kick: (name: string) => `Odstrániť ${name} z hry`,
+  rename: "Zmeniť meno",
+  renameLabel: "Nové meno",
+  renameSave: "Uložiť",
   waitForHost: (name: string) => `Hru spustí ${name}.`,
   roomSummary: (mode: string, length: string, pace: string, packs: number) =>
     `${mode} · ${length} · ${pace} · ${packs} ${plural(packs, "balíček", "balíčky", "balíčkov")}`,
