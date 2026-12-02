@@ -150,6 +150,7 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
   await miro.getByRole("button", { name: "Uložiť" }).click();
   await host.locator(".room-player__name", { hasText: "Mirko" }).waitFor();
   await tv.locator(".room-player", { hasText: "Mirko" }).waitFor();
+  await miro.locator(".room-player__name", { hasText: "Mirko" }).waitFor();
   if (shots) await miro.screenshot({ path: join(shots, `lobby-renamed-${mode}.png`) });
   await miro.getByRole("button", { name: "Zmeniť meno" }).click();
   await miro.getByLabel("Nové meno").fill("Miro");

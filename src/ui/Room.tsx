@@ -45,8 +45,10 @@ export function RoomScreen({
   const [state, setState] = useState<ClientState>(client.state);
   useEffect(() => client.subscribe(setState), [client]);
   const myName = state.view?.players.find((p) => p.id === state.view?.you)?.name;
+  const onNameRef = useRef(onName);
+  onNameRef.current = onName;
   useEffect(() => {
-    if (myName) onName?.(myName);
+    if (myName) onNameRef.current?.(myName);
   }, [myName]);
   // A first connection that never opens: offer a retry instead of waiting forever.
   const [stuck, setStuck] = useState(false);
