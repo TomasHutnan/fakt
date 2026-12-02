@@ -203,6 +203,8 @@ export const sk = {
   rename: "Zmeniť meno",
   renameLabel: "Nové meno",
   renameSave: "Uložiť",
+  lobbySettings: "Zmeniť nastavenia hry",
+  lobbySettingsHint: "Balíčky ostávajú tie, s ktorými si hru založil.",
   waitForHost: (name: string) => `Hru spustí ${name}.`,
   roomSummary: (mode: string, length: string, pace: string, packs: number) =>
     `${mode} · ${length} · ${pace} · ${packs} ${plural(packs, "balíček", "balíčky", "balíčkov")}`,

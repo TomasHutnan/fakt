@@ -3,7 +3,8 @@ import type { Pack } from "../content/types.ts";
 import type { PickCard } from "../engine/cards.ts";
 import { ANSWER_SECONDS, DEFAULT_ROOM_SETTINGS, GRACE_MS, type ClientAction, type RoomSettings, type RoomView } from "../engine/room.ts";
 import { CODE_ALPHABET, PROTOCOL, type ServerMessage } from "../net/protocol.ts";
-import { cleanSettings, CLOSE, Hub } from "./rooms.ts";
+import { cleanSettings } from "../engine/room.ts";
+import { CLOSE, Hub } from "./rooms.ts";
 
 const opt = (text: string) => ({ text, why: `${text} why` });
 export const PACK: Pack = {

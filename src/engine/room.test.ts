@@ -240,6 +240,54 @@ describe("room lobby", () => {
     expect(names()).toEqual(["x".repeat(24), "Zuzana K.", "MIRO"]);
   });
 
+  it("lets the controller change the settings in the lobby, but not the packs", () => {
+    const sim = new Sim(["Jano", "Zuzka"]);
+    const packIds = sim.s.settings.packIds;
+    sim.act("h", { type: "settings", settings: { mode: "classic", rounds: 5, pace: "fast", wipe: "firstFree", showCorrectCount: true, lastPicks: false } });
+    expect(sim.s.settings).toEqual({ ...sim.s.settings, mode: "classic", rounds: 5, target: null, pace: "fast", wipe: "firstFree", showCorrectCount: true, lastPicks: false, packIds });
+    sim.act("h", { type: "settings", settings: { target: 50 } });
+    expect(sim.s.settings.target).toBe(50);
+    // Packs cannot be changed, unknown keys are ignored.
+    sim.act("h", { type: "settings", settings: { packIds: ["other"], rounds: 20, evil: 1 } as never });
+    expect(sim.s.settings.packIds).toEqual(packIds);
+    expect(sim.s.settings.rounds).toBe(20);
+    expect("evil" in sim.s.settings).toBe(false);
+  });
+
+  it("refuses lobby settings that are invalid, leave no questions or come from someone else", () => {
+    const sim = new Sim(["Jano", "Zuzka"]);
+    for (const settings of [
+      { rounds: 0 },
+      { mode: "bluff" },
+      { difficulties: [] },
+      { difficulties: [3] }, // no question of difficulty 3 in the pack
+      null,
+      [1],
+    ]) {
+      const before = sim.s;
+      sim.act("h", { type: "settings", settings: settings as never });
+      expect(sim.s, JSON.stringify(settings)).toBe(before);
+    }
+    // Classic plays only pick cards: the pack has none of difficulty 2.
+    const before = sim.s;
+    sim.act("h", { type: "settings", settings: { mode: "classic", difficulties: [2] } });
+    expect(sim.s).toBe(before);
+    sim.act("p1", { type: "settings", settings: { rounds: 5 } });
+    expect(sim.s).toBe(before);
+    sim.act("h", { type: "start" });
+    sim.act("h", { type: "settings", settings: { rounds: 5 } });
+    expect(sim.s.settings.rounds).toBe(10);
+  });
+
+  it("tells only the controller in the lobby which difficulties have questions", () => {
+    const sim = new Sim(["Jano", "Zuzka"]);
+    expect(viewFor(sim.s, "h", PACKS).playable).toEqual({ mix: [1, 2], classic: [1] });
+    expect(viewFor(sim.s, "p1", PACKS).playable).toBeNull();
+    expect(viewFor(sim.s, "h").playable).toBeNull();
+    sim.act("h", { type: "start" });
+    expect(viewFor(sim.s, "h", PACKS).playable).toBeNull();
+  });
+
   it("explains why a new name cannot be used", () => {
     const players = [
       { id: "a", name: "Jano" },

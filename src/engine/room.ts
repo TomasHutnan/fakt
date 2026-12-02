@@ -50,6 +50,8 @@ export interface RoomSettings {
   lastPicks: boolean;
 }
 
+export const PACES: Pace[] = ["none", "calm", "fast"];
+
 export const DEFAULT_ROOM_SETTINGS: RoomSettings = {
   mode: "mix",
   rounds: 10,
@@ -146,6 +148,8 @@ export type ClientAction =
   | { type: "kick"; id: string }
   /** A player changes their own name (lobby only). */
   | { type: "rename"; name: string }
+  /** The controller changes the game settings in the lobby; the packs stay as uploaded. */
+  | { type: "settings"; settings: Partial<Omit<RoomSettings, "packIds">> }
   | { type: "again" }
   | { type: "choosePack"; packId: string };
 
@@ -202,6 +206,58 @@ function dealDeck(packs: Pack[], settings: RoomSettings, seen: string[], seed: n
     { packIds: settings.packIds, difficulties: settings.difficulties, types: typesFor(settings.mode), seen: new Set(seen) },
     createRng(seed),
   ).map((e) => `${e.pack.id}/${e.question.id}`);
+}
+
+/** Settings from a client, checked field by field; null when anything is off. */
+export function cleanSettings(raw: unknown): RoomSettings | null {
+  if (!raw || typeof raw !== "object") return null;
+  const s = raw as Record<string, unknown>;
+  const int = (v: unknown, lo: number, hi: number) => Number.isInteger(v) && (v as number) >= lo && (v as number) <= hi;
+  if (s.mode !== "mix" && s.mode !== "classic") return null;
+  if (!int(s.rounds, 1, 100)) return null;
+  if (s.target !== null && !int(s.target, 1, 1000)) return null;
+  if (s.wipe !== "always" && s.wipe !== "firstFree") return null;
+  if (typeof s.showCorrectCount !== "boolean") return null;
+  if (!PACES.includes(s.pace as Pace)) return null;
+  // Added after the first release: older clients leave it out. (Older clients may
+  // still send doubleFinal, a removed rule; it is ignored.)
+  if (s.lastPicks !== undefined && typeof s.lastPicks !== "boolean") return null;
+  const diffs = s.difficulties;
+  if (!Array.isArray(diffs) || diffs.length === 0 || !diffs.every((d) => d === 1 || d === 2 || d === 3)) return null;
+  const ids = s.packIds;
+  if (!Array.isArray(ids) || ids.length === 0 || ids.length > 200 || !ids.every((id) => typeof id === "string" && id.length <= 100)) return null;
+  return {
+    mode: s.mode,
+    rounds: s.rounds as number,
+    target: s.target as number | null,
+    wipe: s.wipe,
+    showCorrectCount: s.showCorrectCount,
+    pace: s.pace as Pace,
+    lastPicks: s.lastPicks !== false,
+    difficulties: Array.from(new Set(diffs as number[])),
+    packIds: Array.from(new Set(ids as string[])),
+  };
+}
+
+/** Settings the controller may change in the lobby (not the packs: they were uploaded with the room). */
+const LOBBY_SETTINGS = ["mode", "rounds", "target", "wipe", "showCorrectCount", "difficulties", "pace", "lastPicks"] as const;
+
+/** The room's settings with a lobby change applied, or null when the change is invalid or leaves no questions. */
+export function changedSettings(s: RoomState, patch: unknown, packs: Pack[]): RoomSettings | null {
+  if (!patch || typeof patch !== "object" || Array.isArray(patch)) return null;
+  const merged: Record<string, unknown> = { ...s.settings };
+  for (const key of LOBBY_SETTINGS) if (Object.hasOwn(patch, key)) merged[key] = (patch as Record<string, unknown>)[key];
+  const next = cleanSettings({ ...merged, packIds: s.settings.packIds });
+  if (!next || dealDeck(packs, next, s.seen, s.seed).length === 0) return null;
+  return next;
+}
+
+/** Difficulties that have questions with the room's packs, by mode (for the lobby settings). */
+function playable(s: RoomState, packs: Pack[]): Record<Mode, number[]> {
+  const out = { mix: [], classic: [] } as Record<Mode, number[]>;
+  for (const mode of ["mix", "classic"] as Mode[])
+    for (const d of [1, 2, 3]) if (dealDeck(packs, { ...s.settings, mode, difficulties: [d] }, s.seen, s.seed).length > 0) out[mode].push(d);
+  return out;
 }
 
 export function cleanName(raw: string): string | null {
@@ -322,6 +378,13 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       const name = cleanName(a.name)!;
       if (s.players.some((p) => p.id === a.by && p.name === name)) return s;
       return { ...s, players: s.players.map((p) => (p.id === a.by ? { ...p, name } : p)) };
+    }
+
+    case "settings": {
+      if (s.phase !== "lobby" || a.by !== controllerId(s)) return s;
+      const next = changedSettings(s, a.settings, packs);
+      if (!next || JSON.stringify(next) === JSON.stringify(s.settings)) return s;
+      return { ...s, settings: next };
     }
 
     case "start": {
@@ -714,6 +777,8 @@ export interface RoomView {
   played: string[];
   /** Big screens watching the room (filled in by the server). */
   screens?: number;
+  /** Lobby, for the controller: difficulties with questions in each mode; null otherwise or without the packs. */
+  playable: Record<Mode, number[]> | null;
 }
 
 export function viewFor(s: RoomState, you: string | null, packs?: Pack[]): RoomView {
@@ -745,6 +810,7 @@ export function viewFor(s: RoomState, you: string | null, packs?: Pack[]): RoomV
     canTiebreak: !packs || tiebreakKey(s.deck, s.deckPos + 1, packs, s.settings.packIds, [...s.seen, ...s.played], s.seed) != null,
     paused: s.phase === "reveal" && s.paused != null,
     played: s.phase === "over" ? s.played : [],
+    playable: s.phase === "lobby" && packs && you != null && you === controllerId(s) ? playable(s, packs) : null,
   };
 }
 

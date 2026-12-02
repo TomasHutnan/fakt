@@ -157,6 +157,15 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
   await miro.getByRole("button", { name: "Uložiť" }).click();
   await host.locator(".room-player__name", { hasText: /^Miro$/ }).waitFor();
 
+  // Lobby settings: only the host has them, and a change reaches the other phones.
+  if (await zuzka.locator(".lobby-settings").count()) errors.push("non-host sees the lobby settings");
+  await host.locator(".lobby-settings summary").click();
+  await host.locator("#lobby-length").getByRole("button", { name: "20 kôl" }).click();
+  await zuzka.locator(".field__hint", { hasText: "20 kôl" }).waitFor();
+  if (shots) await host.screenshot({ path: join(shots, `lobby-settings-${mode}.png`), fullPage: true });
+  await host.locator("#lobby-length").getByRole("button", { name: "10 kôl" }).click();
+  await zuzka.locator(".field__hint", { hasText: "10 kôl" }).waitFor();
+
   await host.getByRole("button", { name: "Začať hru" }).click();
   await tv.locator(".screen--tv-question").waitFor();
   if (shots) await tv.screenshot({ path: join(shots, `tv-question-${mode}.png`) });
