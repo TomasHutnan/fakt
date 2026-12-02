@@ -254,10 +254,17 @@ export function changedSettings(s: RoomState, patch: unknown, packs: Pack[]): Ro
 
 /** Difficulties that have questions with the room's packs, by mode (for the lobby settings). */
 function playable(s: RoomState, packs: Pack[]): Record<Mode, number[]> {
-  const out = { mix: [], classic: [] } as Record<Mode, number[]>;
-  for (const mode of ["mix", "classic"] as Mode[])
-    for (const d of [1, 2, 3]) if (dealDeck(packs, { ...s.settings, mode, difficulties: [d] }, s.seen, s.seed).length > 0) out[mode].push(d);
-  return out;
+  // One pass over the packs (sent with every lobby view): the same filter as
+  // buildDeck, which keeps seen questions at the end, so they count too.
+  const found = { mix: new Set<number>(), classic: new Set<number>() };
+  const types = { mix: typesFor("mix"), classic: typesFor("classic") };
+  for (const pack of packs) {
+    if (!s.settings.packIds.includes(pack.id)) continue;
+    for (const q of pack.questions)
+      for (const mode of ["mix", "classic"] as const) if (types[mode].includes(q.type)) found[mode].add(q.difficulty);
+  }
+  const sorted = (set: Set<number>) => [1, 2, 3].filter((d) => set.has(d));
+  return { mix: sorted(found.mix), classic: sorted(found.classic) };
 }
 
 export function cleanName(raw: string): string | null {
