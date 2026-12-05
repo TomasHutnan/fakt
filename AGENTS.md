@@ -15,14 +15,15 @@ Goals, in the owner's words:
 - Not too obscure. A wrong answer should still be something to laugh about.
 - Packs can be switched off if a topic does not interest the group.
 
-## Status (2026-12-02)
+## Status (2026-12-05)
 
 Live at `fakt.hutnan.dev` on the owner's VPS; `main` builds the image, the owner pulls it. Playtest rounds merged 2026-11-17 and 2026-11-19/20 (scoring, standings, auto-submit, tie-break, titles, room glitches); favourite topics decided but not built (see `notes/Decisions.md`).
 
 - Built: Mix (default) and Classic modes, rooms (everyone on own phone + big screen), last place picks the pack every 3rd round (the double final round was dropped), tie-break for a shared lead (one number card for the tied leaders), social lines and end titles, all formats, per-turn answers drawn in place, 4 designs (Kartotéka default, gallery at `#designs`), post-game ratings (👍/😐/👎) and per-card reports sent in the background to the owner's Google Form, quick settings (design, sound, vibration) during a game, rooms: answers count down and move on with a pace (the host can pause them), big screen fits the window (regions scroll themselves, full screen and close buttons, can open from the players' link), standings after every card (big screen, or phones without one), auto-submit of the current answer at the deadline, pick scoring min(k, 3) with 2–6 true options, quick starts, "+N nové" badges, lobby: rename yourself and the host changes game settings (not packs), new questions scroll to the top, pick reasons only after the turn, opt-in packs (`defaultOn: false`), pack categories (collapsible sections, 18+ last) and search, sticky back bar, vibration/sound settings, import, offline PWA.
 - Content: **48 packs / 1,356 questions** (latest: Šport vo svete +7 chess/hobbyhorsing, Reklamy a znelky 21, Doprava vo svete 26, Burzy, aukcie a drahé veci 27, Ceny kedysi a dnes 31, Veda a vesmír grown to 34, Čierny trh 32, Práva a rovnosť 32, Katastrofy 33) (4 adult, 7 opt-in: Dano Drevo, Politické hlášky, athletics legends and season, Zvláštne jedlá sveta, Práva a rovnosť, Čierny trh). Target of 1,000 reached.
 - Pack categories (2026-11-20): Kultúra, História, Spoločnosť a kauzy (`spolocnost`), Peniaze a firmy (`peniaze`), Zemepis, Veda, Jedlo a pitie (`jedlo`), Jazyk a tradície, Šport, 18+.
-- Next: a spoiler sweep of pick reasons (a correct option's `why` names other options) and a source review (959 cards cite only Wikipedia/Wikidata), then the later planned packs (Burzy, Doprava, scandal packs) and culture packs, a playtest, a Wikidata generator with a fame filter. Full list: `notes/Roadmap.md`.
+- In progress (2026-12-05, branch `content/sweep-sources-reasons`): spoiler sweep of pick reasons and source review, pack by pack. `node scripts/sweep-report.ts [--json] [pack…]` lists per pack the cards citing only wiki pages (967) and correct reasons naming other options (107, loose match); `packs:check` warns on exact names.
+- Next: the scandal packs (owner reads before push), culture packs, a playtest, the Wikidata generator (PoC on `tool/wikidata-gen`). Points stay as they are and there is no separate solo mode (owner, 2026-12-05). Full list: `notes/Roadmap.md`.
 - Owner's notes (not in the repo): `notes/Description.md` is the hub; `notes/Decisions.md` holds the decision log and open questions; `notes/Content.md` the content rules and pipeline; pack lists in `notes/Content/` (Done, Planned, Ideas, Not doing). `docs/research-report.html` is pre-decision research (the notes win where they disagree).
 
 ## Workflow
@@ -78,7 +79,7 @@ src/ui/           Preact screens, storage, Slovak texts (sk.ts), links (report f
 src/designs/      switchable designs: <id>/meta.ts + <id>/design.css (see README there)
 src/server/       Node server in the container: static app, WebSocket room hub with limits and snapshots; runs via type stripping
 src/net/          room protocol (shared) and the browser's reconnecting client
-scripts/          build-packs, screenshots, room-shots, e2e play tests (one phone, rooms), dano-drevo-counts (word counts from subtitles)
+scripts/          build-packs, sweep-report, screenshots, room-shots, e2e play tests (one phone, rooms), dano-drevo-counts (word counts from subtitles)
 docs/             research report
 notes/            symlink to the owner's Obsidian vault (ignored, never commit)
 reference/        owner's reference material (never commit)

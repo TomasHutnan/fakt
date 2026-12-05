@@ -102,10 +102,11 @@ At least 4 items with distinct values; the game uses 4–5 of them. `direction: 
 - **Slovak, natural and correct.** Diacritics always. Sentence case. No full stop after options.
 - **Not too obscure.** Most people at the table should recognise at least a few options. If nobody could get anything, the card is not fun. Aim for difficulty mix ~40 % 1, ~40 % 2, ~20 % 3.
 - **Every option has a one-line `why`**, true or false. It is shown after the card and is half the fun: a surprising fact, a reason, a joke. Longer only when really needed.
+- **A correct option's `why` must not name the card's other options** (true or false): it is shown after the turn and would give the rest away, or the same card in another round. Say "jedna z dvoch najvyšších" instead of naming the other one. `packs:check` warns on exact names; `node scripts/sweep-report.ts` also finds inflected forms.
 - **Order items must not give the order away**: no "PlayStation" next to "PlayStation 2" or "Bengoro" next to "Bengoro II" (the check warns). They also pair up in "which is more" cards.
 - **Wrong options must be plausible.** A wrong option that is obviously wrong is wasted. The best wrong options are the ones people argue about.
 - **Each option must be unambiguously true or false.** If it depends on interpretation, drop it.
-- **Verify every fact against the source.** Prefer Wikipedia (sk/cs/en), official statistics (ŠÚ SR), official sites. If two sources disagree, use neither or explain in `why`.
+- **Verify every fact against the source.** Every card needs at least one non-Wikipedia source that you opened: official statistics (ŠÚ SR, Eurostat), official sites, encyclopaedias (Britannica), reputable media. Wikipedia may be a second source. Several sources go in one string, separated by `; `. If two sources disagree, use neither or explain in `why`.
 - **Mix of types per pack:** roughly 60 % pick, 15 % order, 15 % number, 10 % choice.
 - **Number answers: whole numbers where you can.** Use decimals only when the decimal is the fact itself (Bolt's 9,58 s, the 30,126 Sk euro rate); otherwise pick a unit that gives a whole number. Keep `tolerance` at 1 unit or more unless you really want players to type decimals.
 - Use `asOf` for anything that changes. Prefer stable facts where the choice is free.
