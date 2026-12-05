@@ -11,10 +11,10 @@ questions:
     type: pick
     prompt: Čo patrí do klasických bryndzových halušiek?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Bryndzové_halušky
+    source: "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-slovakia; https://foodperestroika.com/2016/07/06/bryndzove-halusky-slovakias-national-dish/; https://sk.wikipedia.org/wiki/Bryndzové_halušky"
     correct:
       - { text: surové zemiaky, why: "Strúhajú sa najemno a sú základom cesta." }
-      - { text: múka, why: "Spája nastrúhané zemiaky do cesta." }
+      - { text: múka, why: "Spája cesto dokopy." }
       - { text: soľ, why: "Ide do cesta aj do vody, v ktorej sa halušky varia." }
       - { text: bryndza, why: "Bez nej by to boli len halušky; mieša sa s horúcimi haluškami." }
       - { text: slanina, why: "Opražená ide navrch aj s vypraženou masťou." }
@@ -31,15 +31,15 @@ questions:
     type: pick
     prompt: Čo sa dáva do klasického segedínskeho guláša?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Segedínsky_guláš
+    source: "https://sita.sk/byvaniehrou/zabudnite-na-polotovary-pravy-segedinsky-gulas-ako-od-babicky/; https://sk.wikipedia.org/wiki/Segedínsky_guláš"
     note: "Aj https://cs.wikipedia.org/wiki/Segedínský_guláš"
     correct:
       - { text: bravčové mäso, why: "Segedín sa varí najmä z bravčového, z pleca alebo bôčika." }
       - { text: kyslá kapusta, why: "Hlavná surovina, bez nej to nie je segedín." }
-      - { text: cibuľa, why: "Na nej sa kapusta s mäsom dusí." }
+      - { text: cibuľa, why: "Dusí sa na začiatku varenia." }
       - { text: mletá sladká paprika, why: "Dodá farbu aj chuť, podobne ako pri iných gulášoch." }
-      - { text: rasca, why: "Klasické korenie ku kyslej kapuste." }
-      - { text: kyslá smotana, why: "Zjemní kyslú kapustu na konci varenia." }
+      - { text: rasca, why: "Štipka rasce patrí do klasického receptu." }
+      - { text: smotana na varenie, why: "Na konci varenia z omáčky urobí krémovú." }
     wrong:
       - { text: sušené hríby, why: "Tie patria do vianočnej kapustnice, nie do segedínu." }
       - { text: sušené slivky, why: "Typické pre kapustnicu, do segedínu sa nedávajú." }
@@ -52,15 +52,15 @@ questions:
     type: pick
     prompt: Čo patrí do sviečkovej na smotane alebo k nej na tanier?
     difficulty: 1
-    source: https://cs.wikipedia.org/wiki/Svíčková_na_smetaně
+    source: "https://www.ceskatelevize.cz/porady/10084897100-kluci-v-akci/1137-recepty/683-hovezi-svickova-na-smetane/; https://cs.wikipedia.org/wiki/Svíčková_na_smetaně"
     note: "Aj https://sk.wikipedia.org/wiki/Sviečkovica_na_smotane"
     correct:
-      - { text: hovädzie mäso, why: "Najčastejšie takzvaná falošná sviečkovica, čiže časť zadného hovädzieho." }
-      - { text: mrkva, why: "Patrí do koreňovej zeleniny, z ktorej je omáčka." }
-      - { text: zeler, why: "Ďalšia koreňová zelenina, rozmixuje sa do omáčky." }
-      - { text: petržlen, why: "Koreň petržlenu je tretia klasická koreňová zelenina v omáčke." }
+      - { text: hovädzie mäso, why: "Používa sa hovädzie zo zadnej časti, často prešpikované slaninou." }
+      - { text: mrkva, why: "Je hlavnou zložkou zeleninového základu, z ktorého sa robí omáčka." }
+      - { text: zeler, why: "Spolu s inou koreňovou zeleninou sa dusí a rozmixuje do omáčky." }
+      - { text: petržlen, why: "Koreň petržlenu dodá omáčke typickú vôňu." }
       - { text: smotana, why: "Veď je to sviečková na smotane." }
-      - { text: brusnice, why: "Podávajú sa na plátku citróna so šľahačkou." }
+      - { text: brusnice, why: "Podávajú sa na plátku citróna so šľahačkou navrchu." }
       - { text: knedľa, why: "Klasická príloha, najčastejšie žemľová." }
     wrong:
       - { text: kyslá kapusta, why: "Tá patrí k segedínu alebo kapustnici, nie k sviečkovej." }
@@ -72,75 +72,75 @@ questions:
 
   - id: carbonara-suroviny
     type: pick
-    prompt: Čo patrí do carbonary tak, ako ju dnes bežne varia v Taliansku?
+    prompt: Čo patrí do carbonary podľa klasického receptu, ktorý uvádza Taliansky kuchársky zväz (Accademia Italiana della Cucina)?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Carbonara
+    source: "https://tg24.sky.it/salute-e-benessere/approfondimenti/carbonara-ricetta-originale.html; https://en.wikipedia.org/wiki/Carbonara"
     correct:
-      - { text: vajcia alebo žĺtky, why: "Zmiešajú sa so syrom a s horúcimi cestovinami vytvoria krémovú omáčku." }
-      - { text: pecorino romano, why: "Ovčí syr je bežný syr pre carbonaru." }
-      - { text: guanciale, why: "Sušené bravčové líčko je tradičné mäso, niekedy sa nahrádza pancettou." }
-      - { text: čierne korenie, why: "Dáva sa ho poriadne veľa." }
-      - { text: špagety, why: "Najčastejšie cestoviny pre carbonaru." }
+      - { text: vajcia alebo žĺtky, why: "S horúcimi cestovinami vytvoria krémovú omáčku." }
+      - { text: pecorino, why: "Ovčí syr, ktorý sa strúha do omáčky." }
+      - { text: guanciale, why: "Sušené bravčové líčko je tradičné mäso carbonary." }
+      - { text: čierne korenie, why: "Patrí do receptu a dodáva omáčke pikantnosť." }
+      - { text: špagety, why: "Carbonara sa klasicky volá „spaghetti alla carbonara“." }
     wrong:
-      - { text: smotana, why: "Väčšina talianskych receptov ju nemá; staršie recepty ju mali, z väčšiny receptov zmizla až v 90. rokoch." }
-      - { text: zelený hrášok, why: "Hrášok sa pridáva len vo verziách mimo Talianska." }
-      - { text: šampiňóny, why: "Huby pridávajú len verzie mimo Talianska alebo vegetariánske recepty." }
-      - { text: šunka, why: "Šunkou nahrádzajú guanciale len mimo Talianska." }
-      - { text: brokolica, why: "Zelenina do carbonary sa dáva len v zahraničných verziách." }
-      - { text: pór, why: "Patrí medzi zahraničné zeleninové „vylepšenia“." }
+      - { text: smotana, why: "Taliani sa jej v carbonare vyhýbajú, prekrýva pôvodnú chuť." }
+      - { text: zelený hrášok, why: "V klasickom recepte nie je, ten je len z niekoľkých surovín." }
+      - { text: šampiňóny, why: "V klasickom recepte nie sú, ten je len z niekoľkých surovín." }
+      - { text: šunka, why: "Namiesto guanciale sa dáva tradične bravčové líčko, nie šunka." }
+      - { text: brokolica, why: "Zelenina v klasickej carbonare nie je." }
+      - { text: pór, why: "Zelenina v klasickej carbonare nie je." }
 
   - id: paella-valenciana-suroviny
     type: pick
     prompt: Čo patrí do tradičnej paelly valenciany, ktorú Valencijčania považujú za jedinú pravú?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Paella
+    source: "https://www.spain.info/es/receta/paella/; https://www.visitvalencia.com/que-hacer-valencia/gastronomia/que-comer-valencia/receta-paella-valenciana; https://en.wikipedia.org/wiki/Paella"
     correct:
-      - { text: ryža, why: "Základ jedla, najčastejšie odroda bomba." }
-      - { text: králik, why: "Spolu s kuracím hlavné mäso valencijskej paelly." }
-      - { text: kuracie mäso, why: "Klasika valencijskej paelly spolu s králikom." }
-      - { text: šafran, why: "Tradične dáva ryži žltú farbu." }
-      - { text: zelené fazuľky, why: "Ploché zelené fazuľky (ferraura) patria do valencijskej verzie." }
-      - { text: olivový olej, why: "Na ňom sa mäso v panvici opečie." }
-      - { text: paradajky, why: "Patria do tradičného zoznamu surovín." }
+      - { text: ryža, why: "Základ celého jedla." }
+      - { text: králik, why: "Je hlavné mäso valencijskej paelly." }
+      - { text: kuracie mäso, why: "Klasika valencijskej paelly." }
+      - { text: šafran, why: "Tradične dáva jedlu žltú farbu." }
+      - { text: zelené fazuľky, why: "Ploché zelené fazuľky (ferradura) patria do valencijskej verzie." }
+      - { text: olivový olej, why: "Na ňom sa v paelle opečie základ jedla." }
+      - { text: paradajky, why: "Strúhané sa smažia do základu." }
     wrong:
-      - { text: krevety, why: "Morské plody sú v paelle de marisco; do valencijskej podľa Valencijčanov absolútne nepatria." }
+      - { text: krevety, why: "Morské plody sú v morskej paelle, do valencijskej nepatria." }
       - { text: mušle, why: "Patria do morskej paelly, nie do valencijskej." }
-      - { text: kalamáre, why: "Morské plody do paelly valenciany nepatria." }
-      - { text: losos, why: "Ryby sú vo valencijskej paelle podľa Valencijčanov úplne vylúčené." }
+      - { text: kalamáre, why: "Morské plody do valencijskej paelly nepatria." }
+      - { text: losos, why: "Ryba do valencijskej paelly nepatrí." }
       - { text: syr, why: "Do paelly žiadny syr nepatrí." }
 
   - id: tiramisu-suroviny
     type: pick
     prompt: Z čoho sa robí klasické tiramisu?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Tiramisu
+    source: "https://www.dissapore.com/ricette/tiramisu-veneto/; https://en.wikipedia.org/wiki/Tiramisu"
     correct:
-      - { text: piškóty (savoiardi), why: "Podlhovasté piškóty sa namáčajú v káve." }
-      - { text: káva, why: "Do nej sa namáčajú piškóty; „tirami su“ znamená „povzbuď ma“." }
+      - { text: piškóty (savoiardi), why: "Podlhovasté piškóty tvoria vrstvy dezertu." }
+      - { text: káva, why: "Namáčajú sa v nej vrstvy dezertu; „tirami su“ znamená „povzbuď ma“." }
       - { text: mascarpone, why: "Krémový taliansky syr je základ krému." }
-      - { text: vaječné žĺtky, why: "Šľahajú sa s cukrom do krému." }
-      - { text: cukor, why: "Šľahá sa so žĺtkami." }
+      - { text: vaječné žĺtky, why: "Šľahajú sa do krému." }
+      - { text: cukor, why: "Sladí krém." }
       - { text: kakao, why: "Posype sa ním vrch." }
     wrong:
       - { text: tvaroh, why: "Tvarohový krém je domáca náhrada, klasika má mascarpone." }
       - { text: ricotta, why: "Taliansky syr, ale do tiramisu patrí mascarpone." }
       - { text: jahody, why: "Ovocné verzie sú variácie, klasika je kávová." }
-      - { text: želatína, why: "Krém drží vďaka mascarpone a žĺtkom, nie želatíne." }
+      - { text: želatína, why: "Krém sa robí bez želatíny." }
       - { text: banány, why: "Ovocie v klasickom recepte nie je." }
       - { text: puding, why: "Pudingový krém je lacná napodobenina." }
 
   - id: musaka-suroviny
     type: pick
-    prompt: Čo patrí do klasickej gréckej musaky (podľa receptu Nikolaosa Tselementesa)?
+    prompt: Čo patrí do klasickej gréckej musaky s bešamelom?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Moussaka
+    source: "https://secretgreek.com/moussaka-a-multi-layered-origin-story/; https://en.wikipedia.org/wiki/Moussaka"
     correct:
-      - { text: baklažán, why: "Spodná vrstva z opečených plátkov baklažánu." }
-      - { text: mleté jahňacie mäso, why: "Stredná vrstva; v Grécku je mäso najčastejšie jahňacie." }
-      - { text: paradajky, why: "Dusia sa s mletým mäsom." }
-      - { text: cibuľa, why: "Patrí do mäsovej vrstvy." }
+      - { text: baklažán, why: "Spodná vrstva z opečených plátkov." }
+      - { text: mleté mäso (jahňacie alebo hovädzie), why: "Stredná vrstva, najčastejšie z jahňacieho alebo hovädzieho." }
+      - { text: paradajky, why: "Dusia sa do omáčky." }
+      - { text: cibuľa, why: "Dusí sa na začiatku." }
       - { text: bešamel, why: "Vrchná vrstva z bešamelu sa zapečie dozlatista." }
-      - { text: škorica, why: "Tselementes ochucoval mäso škoricou, novým korením a čiernym korením." }
+      - { text: škorica, why: "Štipka škorice či muškátového orieška dodá plnke typickú chuť." }
     wrong:
       - { text: cestoviny, why: "Zapekané cestoviny s mäsom a bešamelom sú pastitsio, iné grécke jedlo." }
       - { text: kyslá kapusta, why: "Do musaky nepatrí." }
@@ -152,38 +152,38 @@ questions:
     type: pick
     prompt: Čo sa dáva do vietnamskej polievky phở (hovädzej verzie) alebo do jej vývaru?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Pho
+    source: "https://thewoksoflife.com/pho-vietnamese-noodle-soup/; https://en.wikipedia.org/wiki/Pho"
     correct:
-      - { text: ryžové rezance, why: "Ploché ryžové rezance bánh phở dali polievke meno." }
-      - { text: hovädzie kosti, why: "Varia sa celé hodiny, aby vznikol vývar." }
+      - { text: ryžové rezance, why: "Ploché ryžové rezance bánh phở sa varia zvlášť a zalejú sa vývarom." }
+      - { text: hovädzie kosti, why: "Varia sa hodiny, aby vznikol voňavý vývar." }
       - { text: badián, why: "Hviezdicovitý aníz je typické korenie vývaru." }
-      - { text: škorica, why: "Často sa používa vietnamská (saigonská) škorica." }
-      - { text: opekaný zázvor, why: "Pripáli sa a ide do vývaru, tlmí vôňu hovädziny." }
-      - { text: opekaná cibuľa, why: "Tiež sa najprv pripáli a potom varí vo vývare." }
-      - { text: klinčeky, why: "Patria medzi koreniny vývaru." }
+      - { text: škorica, why: "Škoricová tyčinka sa opraží s ostatným korením a varí vo vývare." }
+      - { text: opekaný zázvor, why: "Pripáli sa nad plameňom a ide do vývaru." }
+      - { text: opekaná cibuľa, why: "Najprv sa pripáli a potom varí vo vývare." }
+      - { text: klinčeky, why: "Patria medzi opražené koreniny vývaru." }
     wrong:
       - { text: kokosové mlieko, why: "Vývar na phở je číry, kokosové mlieko patrí skôr do thajských kari." }
       - { text: vaječné pšeničné rezance, why: "Phở má ryžové rezance, nie pšeničné." }
       - { text: arašidové maslo, why: "Do phở nepatrí." }
       - { text: smotana, why: "Vývar je číry, bez mliečnych výrobkov." }
-      - { text: kari pasta, why: "Phở nie je kari, jeho vôňa je z badiánu, škorice a zázvoru." }
+      - { text: kari pasta, why: "Phở nie je kari, jeho vôňa je z opražených korenín a zázvoru." }
 
   - id: sushi-druhy
     type: pick
     prompt: Ktoré z týchto japonských jedál sú druhy sushi?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Sushi
+    source: "https://www.japan.travel/en/guide/sushi-in-japan/; https://www.japan-guide.com/e/e2038.html; https://en.wikipedia.org/wiki/Sushi"
     correct:
       - { text: nigiri, why: "Ryžová guľka s plátkom ryby navrchu, najznámejší druh sushi." }
-      - { text: maki, why: "Rolka zabalená v riasach nori." }
+      - { text: maki, why: "Pevne zrolované sushi na bambusovej rohožke." }
       - { text: temaki, why: "Kornútok z nori, ktorý sa je rukami." }
-      - { text: chirashi, why: "Sushi ryža v miske s rybou a zeleninou poukladanou navrchu." }
+      - { text: chirashi, why: "Sushi ryža v miske s rybou navrchu, bez rolovania." }
       - { text: inari, why: "Vrecúško z vyprážaného tofu naplnené sushi ryžou." }
-      - { text: oshizushi, why: "Lisované sushi z drevenej formy, špecialita Osaky." }
+      - { text: oshizushi, why: "Lisované sushi: ryža s rybou sa stlačí v škatuli." }
     wrong:
-      - { text: sashimi, why: "Len tenko krájaná surová ryba bez sushi ryže; často sa s sushi zamieňa." }
+      - { text: sashimi, why: "Len surové morské plody bez sushi ryže; často sa s sushi zamieňa." }
       - { text: tempura, why: "Zelenina či krevety vyprážané v cestíčku." }
-      - { text: gyoza, why: "Plnené taštičky pôvodom z Číny." }
+      - { text: gyoza, why: "Plnené taštičky, ktoré do Japonska prišli z Číny." }
       - { text: yakitori, why: "Grilované kuracie špízy." }
       - { text: udon, why: "Hrubé pšeničné rezance." }
       - { text: mochi, why: "Koláčiky z lepkavej ryže, často sladké." }
@@ -192,63 +192,56 @@ questions:
     type: pick
     prompt: Pri ktorých dvojiciach je správne uvedená hlavná surovina jedla?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Baba_ghanoush
-    note: "Ďalšie zdroje: en.wikipedia Guacamole, Tzatziki, Borscht, Polenta, Couscous, Tofu, Gazpacho, Hummus"
+    source: "https://nahuatl.wired-humanities.org/content/ahuacamolli; https://www.japan-guide.com/e/e2045.html; https://www.spain.info/en/top/most-famous-spanish-food-recipes/; https://ich.unesco.org/en/RL/culture-of-ukrainian-borscht-cooking-01852; https://www.healthline.com/nutrition/is-hummus-healthy"
+    note: "Aj en.wikipedia Guacamole, Borscht, Tofu, Gazpacho, Hummus"
     correct:
-      - { text: guacamole – avokádo, why: "Mexický dip, názov pochádza z jazyka nahuatl a znamená „avokádová omáčka“." }
-      - { text: baba ghanoush – baklažán, why: "Levantský dip z opečeného baklažánu s tahini a citrónom." }
-      - { text: tzatziki – jogurt, why: "Grécka omáčka z jogurtu, uhorky a cesnaku." }
-      - { text: boršč – cvikla, why: "Ukrajinský boršč vďačí za červenú farbu práve cvikle." }
-      - { text: polenta – kukuričná múka, why: "Talianska kaša z kukuričnej múky (kedysi aj z iných obilnín)." }
-      - { text: kuskus – pšeničná krupica, why: "Drobné guľôčky z krupice, základ severoafrickej kuchyne." }
-      - { text: tofu – sója, why: "Vyrába sa zrážaním sójového mlieka." }
+      - { text: guacamole – avokádo, why: "Mexický dip; názov z jazyka nahuatl znamená „avokádová omáčka“." }
+      - { text: boršč – cvikla, why: "Ukrajinský boršč sa varí z vývaru a cvikly (alebo repy či kvasenej repnej šťavy)." }
+      - { text: tofu – sója, why: "Sójový tvaroh lisovaný do kociek podobne ako syr." }
       - { text: gazpacho – paradajky, why: "Studená andalúzska polievka z mixovanej surovej zeleniny, najmä paradajok." }
+      - { text: hummus – cícer, why: "Dip z rozmixovaného cíceru so sezamovou pastou." }
     wrong:
-      - { text: hummus – šošovica, why: "Hummus je arabsky „cícer“ a z cíceru sa aj robí." }
-      - { text: tzatziki – kyslá smotana, why: "Základ tzatziki je jogurt, nie smotana." }
-      - { text: polenta – zemiaky, why: "Polenta je z kukuričnej múky, zemiaky v nej nie sú." }
-      - { text: kuskus – ryža, why: "Kuskus nie je ryža, ale guľôčky z pšeničnej krupice." }
+      - { text: hummus – šošovica, why: "Hummus je z cíceru, nie zo šošovice." }
       - { text: tofu – ryža, why: "Tofu je zo sóje, s ryžou sa len často podáva." }
+      - { text: tofu – cícer, why: "Tofu sa robí zo sóje, nie z cíceru." }
       - { text: guacamole – zelený hrášok, why: "Pravé guacamole je z avokáda, hrášok doň nepatrí." }
-      - { text: baba ghanoush – cuketa, why: "Je z baklažánu, nie z cukety." }
       - { text: gazpacho – tekvica, why: "Gazpacho je paradajkové, tekvica do neho nepatrí." }
+      - { text: gazpacho – zemiaky, why: "Základom gazpacha je surová zelenina, najmä paradajky, nie zemiaky." }
 
   - id: hummus-suroviny
     type: pick
     prompt: Z čoho sa robí klasický hummus?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Hummus
+    source: "https://www.healthline.com/nutrition/is-hummus-healthy; https://en.wikipedia.org/wiki/Hummus"
     correct:
-      - { text: cícer, why: "Slovo hummus znamená po arabsky priamo „cícer“." }
-      - { text: tahini, why: "Pasta z mletého sezamu; celý názov je hummus bi tahini." }
+      - { text: cícer, why: "Hlavná surovina, uvarený sa rozmixuje do hladkého dipu." }
+      - { text: tahini, why: "Pasta z mletého sezamu dodá dipu hladkosť a orechovú chuť." }
       - { text: citrónová šťava, why: "Dodá hummusu sviežu kyslosť." }
       - { text: cesnak, why: "Patrí k základným surovinám." }
-      - { text: olivový olej, why: "Leje sa navrch ako obloha spolu s paprikou a petržlenovou vňaťou." }
+      - { text: olivový olej, why: "Rozmixuje sa do dipu, často sa leje aj navrch." }
     wrong:
       - { text: arašidové maslo, why: "Do klasického hummusu nepatrí, sezamovú pastu nenahrádza." }
-      - { text: jogurt, why: "Hummus je bez mliečnych výrobkov; jogurt je v tzatziki." }
+      - { text: jogurt, why: "Hummus je bez mliečnych výrobkov, krémovosť mu dáva sezamová pasta." }
       - { text: avokádo, why: "To je guacamole." }
       - { text: šošovica, why: "Hummus je z cíceru, nie zo šošovice." }
-      - { text: kyslá smotana, why: "Do hummusu nepatrí." }
+      - { text: kyslá smotana, why: "Hummus je bez mliečnych výrobkov." }
       - { text: baklažán, why: "Baklažánový dip je baba ghanoush." }
 
   - id: caesar-povodny
     type: pick
-    prompt: Čo podľa dcéry Caesara Cardiniho a ďalších svedkov patrilo do pôvodného šalátu Caesar?
+    prompt: Čo patrilo do prvého šalátu Caesar, ktorý v roku 1924 vymyslel Caesar Cardini?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Caesar_salad
+    source: "https://www.ripleys.com/stories/caesar-salad; https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad; https://en.wikipedia.org/wiki/Caesar_salad"
     correct:
-      - { text: rímsky šalát, why: "Celé listy sa pôvodne jedli rukami, držané za stopku." }
-      - { text: krutóny, why: "Opečené na oleji s cesnakom." }
-      - { text: parmezán, why: "Strúhaný parmezán patrí aj do pôvodnej verzie." }
-      - { text: vajce, why: "Krátko povarené (coddled) vajce." }
+      - { text: rímsky šalát, why: "Celé listy sa pôvodne jedli rukami." }
+      - { text: krutóny, why: "Opečené cesnakové krutóny sa pridávajú k listom." }
+      - { text: parmezán, why: "Strúhaný syr patrí aj do pôvodnej verzie." }
+      - { text: vajce, why: "Krátko povarené (coddled) vajce urobilo dresing krémovým." }
       - { text: olivový olej, why: "Základ dresingu." }
-      - { text: worcestrová omáčka, why: "Podľa Cardiniho dcéry bola v pôvodnom recepte namiesto ančovičiek." }
-      - { text: citrónová šťava, why: "Dodáva dresingu kyslosť." }
+      - { text: worcestrová omáčka, why: "Mala dodať dresingu slanú rybaciu chuť." }
     wrong:
-      - { text: ančovičky, why: "Dnes bežné, ale Cardini ich podľa dcéry považoval za príliš výrazné." }
+      - { text: ančovičky, why: "Dnes bežné, ale podľa mnohých opisov ich pridal až Cardiniho brat Alex; Caesar ich nemal v obľube." }
       - { text: grilované kuracie mäso, why: "Kuracie je neskoršia variácia, originál bol bez mäsa." }
-      - { text: dijonská horčica, why: "Horčicu podľa Cardiniho dcéry pôvodný recept nemal." }
       - { text: slanina, why: "Mäso sa do šalátu dostalo až vo variáciách." }
       - { text: majonéza, why: "Moderné dresingy bývajú majonézové, originál ju nemal." }
 
@@ -260,10 +253,10 @@ questions:
     correct:
       - { text: lúpané paradajky, why: "Rozotierajú sa na cesto špirálovitým pohybom." }
       - { text: mozzarella, why: "Mozzarella di Bufala Campana alebo Mozzarella ZTŠ, 80 až 100 g na pizzu." }
-      - { text: čerstvá bazalka, why: "Pár lístkov navrch; spolu s paradajkou a mozzarellou farby talianskej vlajky." }
+      - { text: čerstvá bazalka, why: "Pár čerstvých lístkov navrch dodá pizze zelenú z farieb talianskej vlajky." }
       - { text: extra panenský olivový olej, why: "Pokvapká sa 4 až 5 g od stredu von." }
-      - { text: soľ, why: "Ide do cesta aj na paradajky." }
-      - { text: droždie, why: "Pivovarské droždie je v ceste spolu s múkou, vodou a soľou." }
+      - { text: soľ, why: "Ide do cesta aj navrch na pizzu." }
+      - { text: droždie, why: "Do cesta ide pivovarské droždie spolu s múkou a vodou." }
     wrong:
       - { text: oregano, why: "Oregano s cesnakom patrí na neapolskú Marinaru, na Margheritu nie." }
       - { text: cesnak, why: "Patrí na Marinaru, nie na Margheritu." }
@@ -277,17 +270,17 @@ questions:
     type: pick
     prompt: Čo patrí do klasického gréckeho šalátu (horiatiki), ako sa robí v Grécku?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Greek_salad
+    source: "https://www.getgreece.com/recipes/horiatiki; https://en.wikipedia.org/wiki/Greek_salad"
     correct:
-      - { text: paradajky, why: "Krájajú sa na mesiačiky." }
-      - { text: uhorka, why: "Spolu s paradajkami základ šalátu." }
+      - { text: paradajky, why: "Krájajú sa na nepravidelné mesiačiky." }
+      - { text: uhorka, why: "Krája sa na hrubšie polkolieska." }
       - { text: cibuľa, why: "Krája sa na tenké kolieska." }
-      - { text: feta, why: "Biely syr v slanom náleve." }
+      - { text: feta, why: "Hrubý plát bieleho syra navrchu, nie rozdrobený." }
       - { text: olivy, why: "Typicky kalamata." }
-      - { text: oregano, why: "Grécke oregano spolu so soľou a olivovým olejom tvorí dresing." }
-      - { text: olivový olej, why: "Šťava z oleja a zeleniny sa vytiera chlebom." }
+      - { text: oregano, why: "Sušené grécke oregano dodá šalátu typickú vôňu." }
+      - { text: olivový olej, why: "Šťava zo zeleniny s ním sa vytiera chlebom." }
     wrong:
-      - { text: hlávkový šalát, why: "Pravý horiatiki sa vyznačuje práve tým, že šalát v ňom nie je." }
+      - { text: hlávkový šalát, why: "Pravý horiatiki je bez šalátu, hoci sa tak volá." }
       - { text: mozzarella, why: "Syrom je feta." }
       - { text: kukurica, why: "Do horiatiki nepatrí." }
       - { text: krutóny, why: "Tie patria do šalátu Caesar." }
@@ -298,19 +291,19 @@ questions:
     type: pick
     prompt: Čo patrí do tradičného pesta alla genovese?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Pesto
+    source: "https://www.italia.it/it/liguria/cosa-fare/pesto-alla-genovese; https://en.wikipedia.org/wiki/Pesto"
     correct:
-      - { text: bazalka, why: "Janovská bazalka je hlavná surovina." }
-      - { text: píniové oriešky, why: "Tradičný oriešok, drví sa spolu s cesnakom." }
-      - { text: cesnak, why: "Drví sa v mažiari ako prvý, spolu s píniami." }
+      - { text: bazalka, why: "Janovská bazalka s označením DOP je hlavná surovina." }
+      - { text: píniové oriešky, why: "Tradičný oriešok, drví sa v mažiari." }
+      - { text: cesnak, why: "Drví sa v mažiari spolu so soľou." }
       - { text: extra panenský olivový olej, why: "Spája všetko do pasty." }
-      - { text: parmezán, why: "Mieša sa s ovčím pecorinom." }
-      - { text: pecorino sardo, why: "Sardínsky ovčí syr dopĺňa parmezán." }
+      - { text: parmezán, why: "Tvrdý strúhaný syr z kravského mlieka." }
+      - { text: pecorino, why: "Ostrejší syr z ovčieho mlieka." }
     wrong:
       - { text: mandle, why: "Mandle s paradajkami má sicílske pesto alla trapanese." }
       - { text: sušené paradajky, why: "Červené pestá sú iné variácie, janovské je zelené." }
-      - { text: špenát, why: "Pridáva sa len mimo Talianska, tradičné pesto má z listov len bazalku." }
-      - { text: smotana, why: "Objavila sa až v americkom recepte z roku 1928." }
+      - { text: špenát, why: "Tradičné pesto je zelené len vďaka bazalke." }
+      - { text: smotana, why: "Do tradičného pesta nepatrí." }
       - { text: rukola, why: "Rukolové pesto je moderná variácia." }
       - { text: kešu oriešky, why: "Náhrada pínií mimo Talianska." }
 
@@ -318,15 +311,15 @@ questions:
     type: pick
     prompt: Ktoré z týchto jedál patria do japonskej kuchyne?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_Japanese_dishes
+    source: "https://www.japan-guide.com/e/e2035.html; https://www.japan-guide.com/e/e2316.html; https://en.wikipedia.org/wiki/List_of_Japanese_dishes"
     correct:
-      - { text: tempura, why: "Vyprážanie v cestíčku priniesli do Japonska v 16. storočí portugalskí jezuiti." }
-      - { text: okonomiyaki, why: "Slaná palacinka s mäsom a zeleninou." }
-      - { text: takoyaki, why: "Vyprážané guľky z cestíčka s kúskom chobotnice, pouličné jedlo." }
-      - { text: sukiyaki, why: "Tenké plátky hovädzieho so zeleninou, varia sa priamo pri stole." }
-      - { text: miso polievka, why: "Vývar dashi s miso pastou, tofu či riasami." }
-      - { text: onigiri, why: "Ryžová guľa či trojuholník zabalený v nori." }
-      - { text: tonkatsu, why: "Vyprážaný obaľovaný bravčový rezeň po japonsky." }
+      - { text: tempura, why: "Vyprážanie v cestíčku priniesli do Japonska v 16. storočí Portugalci." }
+      - { text: okonomiyaki, why: "Grilovaná slaná palacinka s morskými plodmi, zeleninou či mäsom." }
+      - { text: takoyaki, why: "Pečené guľky z cestíčka s kúskami chobotnice, pouličné jedlo." }
+      - { text: sukiyaki, why: "Tenké plátky mäsa so zeleninou v sladkej sójovej omáčke, varia sa pri stole a namáčajú v surovom vajci." }
+      - { text: miso polievka, why: "Miso pasta rozpustená vo vývare dashi, často s tofu a riasami." }
+      - { text: onigiri, why: "Ryžová guľa, zvyčajne zabalená v nori a s plnkou." }
+      - { text: tonkatsu, why: "Vyprážaný bravčový rezeň, podáva sa s nastrúhanou kapustou." }
     wrong:
       - { text: kimči, why: "Kvasená zelenina, symbol kórejskej kuchyne." }
       - { text: bibimbap, why: "Kórejská ryža so zeleninou, mäsom a vajcom." }
@@ -340,15 +333,15 @@ questions:
     type: pick
     prompt: Ktoré z týchto jedál pochádzajú z Francúzska?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/French_cuisine
-    note: "Ďalšie zdroje: en.wikipedia Ratatouille, Bouillabaisse, Cassoulet, Tarte Tatin"
+    source: "https://www.france.fr/en/article/cassoulet-french-food-for-the-soul/; https://www.france.fr/en/article/discover-cuisine-french-riviera/; https://www.tastefrance.com/us/recipes/french-classics/beef-bourguignon-boeuf-bourguignon; https://www.nationalgeographic.com/travel/article/deconstructing-tarte-tatin-classic-french-dessert; https://en.wikipedia.org/wiki/French_cuisine"
+    note: "Ďalšie zdroje: https://www.tastefrance.com/us/recipes/french-classics/coq-au-vin, en.wikipedia Ratatouille, Bouillabaisse, Cassoulet, Tarte Tatin"
     correct:
-      - { text: ratatouille, why: "Dusená zelenina z Provensalska, známa aj z animáku o potkanovi." }
-      - { text: bouillabaisse, why: "Rybacia polievka marseillských rybárov." }
-      - { text: cassoulet, why: "Zapekaná fazuľa s mäsom a klobásou z mestečka Castelnaudary." }
-      - { text: tarte Tatin, why: "Obrátený jablkový koláč, pomenovaný po sestrách Tatinových." }
-      - { text: coq au vin, why: "Kohút dusený vo víne." }
-      - { text: bœuf bourguignon, why: "Hovädzie dusené v burgundskom víne." }
+      - { text: ratatouille, why: "Dusená zelenina (cuketa, baklažán, paradajky, cibuľa) z Provensalska a Nice, známa aj z animáku o potkanovi." }
+      - { text: bouillabaisse, why: "Rybacia polievka marseillských rybárov, od roku 1980 má vlastnú chartu." }
+      - { text: cassoulet, why: "Fazuľový hrniec z juhozápadu Francúzska; za vlasť si ho hovoria v Castelnaudary." }
+      - { text: tarte Tatin, why: "Obrátený jablkový koláč s karamelom, pomenovaný po sestrách Tatinových." }
+      - { text: coq au vin, why: "Pôvodne kohút dusený vo víne, klasika burgundskej kuchyne." }
+      - { text: bœuf bourguignon, why: "Hovädzie dusené v červenom víne, klasika Burgundska." }
     wrong:
       - { text: tiramisu, why: "Taliansky dezert zo severovýchodu Talianska." }
       - { text: gazpacho, why: "Studená polievka z juhu Pyrenejského polostrova." }
@@ -361,14 +354,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto jedál pochádzajú zo Španielska (nie z Mexika ani z Latinskej Ameriky)?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Spanish_cuisine
+    source: "https://www.spain.info/en/top/most-famous-spanish-food-recipes/; https://www.spain.info/en/discover-spain/dishes-traditional-cuisine-spain/; https://en.wikipedia.org/wiki/Spanish_cuisine"
     note: "Ďalšie zdroje: en.wikipedia Gazpacho, Patatas bravas, Crema catalana"
     correct:
-      - { text: paella, why: "Ryžové jedlo z Valencie." }
-      - { text: gazpacho, why: "Studená polievka z Andalúzie." }
-      - { text: tortilla de patatas, why: "Španielska tortilla je hrubá omeleta so zemiakmi, nie placka." }
-      - { text: patatas bravas, why: "Vyprážané zemiaky s pikantnou omáčkou, klasické tapas." }
-      - { text: crema catalana, why: "Katalánsky krém s karamelovou kôrkou, takmer ako crème brûlée." }
+      - { text: paella, why: "Ryžové jedlo pôvodom z Valencie." }
+      - { text: gazpacho, why: "Studená polievka, najznámejšia je andalúzska verzia z paradajok, papriky a cesnaku." }
+      - { text: tortilla de patatas, why: "Španielska tortilla je hrubá omeleta z vajec a zemiakov, nie placka." }
+      - { text: patatas bravas, why: "Vyprážané zemiaky s pikantnou omáčkou, klasická tapa." }
+      - { text: crema catalana, why: "Tradičný španielsky dezert, katalánsky krém s karamelovou kôrkou." }
     wrong:
       - { text: tacos, why: "Mexická kukuričná placka s plnkou." }
       - { text: quesadilla, why: "Mexická tortilla so syrom." }
@@ -379,33 +372,34 @@ questions:
 
   - id: scoville-papricky
     type: order
-    prompt: Zoraď papričky od najpálivejšej (podľa hornej hranice na Scovilleho stupnici).
+    prompt: Zoraď papričky od najpálivejšej (podľa uvádzaných hodnôt na Scovilleho stupnici).
     direction: desc
     unit: SHU
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Scoville_scale
+    source: "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/peppers-by-scoville-units/; https://en.wikipedia.org/wiki/Scoville_scale"
+    asOf: "2026-12"
+    note: "Carolina Reaper: priemer 1,64 mil. SHU (Guinness). Ostatné z UF/IFAS: bhut jolokia 1 041 427, habanero 100 000 až 350 000, kajenská 25 000 až 50 000, jalapeño 2 000 až 8 000, sladká paprika 0 (horné hranice)."
     items:
-      - { text: Carolina Reaper, value: 2500000, why: "1,5 až 2,5 milióna SHU." }
-      - { text: bhut jolokia (ghost pepper), value: 1500000, why: "750-tisíc až 1,5 milióna SHU." }
+      - { text: Carolina Reaper, value: 1640000, why: "V priemere asi 1,64 milióna SHU." }
+      - { text: bhut jolokia (ghost pepper), value: 1041427, why: "Okolo 1 milióna SHU." }
       - { text: habanero, value: 350000, why: "100- až 350-tisíc SHU." }
       - { text: kajenské korenie, value: 50000, why: "25- až 50-tisíc SHU." }
-      - { text: jalapeño, value: 10000, why: "2 500 až 10 000 SHU." }
+      - { text: jalapeño, value: 8000, why: "2 000 až 8 000 SHU." }
       - { text: sladká paprika, value: 0, why: "Žiadny kapsaicín, 0 SHU." }
 
   - id: jedla-rok-vzniku
     type: order
-    prompt: Zoraď jedlá podľa roku ich vzniku alebo prvej zmienky, od najstaršieho.
+    prompt: Zoraď jedlá podľa roku ich vzniku alebo prvej písomnej zmienky, od najstaršieho.
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Carbonara
-    note: "Ďalšie zdroje: nariadenie EÚ 97/2010 (Marinara 1734), en.wikipedia Wiener schnitzel, Tiramisu, Sushi (California roll)"
+    source: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32010R0097; https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/speisen/wiener_schnitzel.html; https://www.ricettestoriche.it/2019/04/07/carbonara-history-origins-and-anecdotes-of-a-legendary-recipe/; https://www.dissapore.com/ricette/tiramisu-veneto/"
+    note: "Ďalšie zdroje: en.wikipedia Carbonara, Wiener schnitzel, Tiramisu. Tiramisu: pôvod je sporný, 1972 je rok, keď sa dezert dostal do menu Le Beccherie v Trevise."
     items:
       - { text: pizza Marinara, value: 1734, why: "Podľa nariadenia EÚ o Pizza Napoletana vznikla v roku 1734." }
-      - { text: Wiener Schnitzel, value: 1831, why: "Prvá známa zmienka v kuchárskej knihe je z roku 1831." }
-      - { text: carbonara (prvý známy recept), value: 1952, why: "Prvý známy recept vyšiel v roku 1952 v Chicagu." }
-      - { text: tiramisu (verzia z Trevisa), value: 1969, why: "Podľa reštaurácie Le Beccherie vzniklo 24. decembra 1969." }
-      - { text: California roll, value: 1979, why: "Prvá zmienka v tlači je z novembra 1979." }
+      - { text: Wiener Schnitzel (názov v kuchárskej knihe), value: 1831, why: "Názov „Wiener Schnitzel“ sa prvýkrát objavil v kuchárskej knihe z roku 1831." }
+      - { text: carbonara (prvý známy recept), value: 1952, why: "Prvý známy recept vyšiel v roku 1952 v sprievodcovi chicagskými reštauráciami." }
+      - { text: tiramisu (v menu Le Beccherie), value: 1972, why: "Do menu trevizskej reštaurácie sa dostalo v roku 1972; o pôvod sa dodnes sporí." }
 
   - id: kalorie-suroviny
     type: order
@@ -413,14 +407,14 @@ questions:
     direction: desc
     unit: kcal na 100 g
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Olive_oil
-    note: "Hodnoty z nutričných tabuliek en.wikipedia (USDA): Olive oil 880, Butter 717, Almond 579, Avocado 160, Cucumber 16"
+    source: "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients; https://en.wikipedia.org/wiki/Olive_oil"
+    note: "USDA FoodData Central (SR Legacy): olive oil 171413 = 884, butter 173410 = 717, almonds 170567 = 579, avocados 171705 = 160, cucumber 168409 = 15 kcal na 100 g"
     items:
-      - { text: olivový olej, value: 880, why: "Čistý tuk, okolo 880 kcal." }
+      - { text: olivový olej, value: 884, why: "Čistý tuk, okolo 884 kcal." }
       - { text: maslo, value: 717, why: "Asi štyri pätiny tvorí tuk, 717 kcal." }
       - { text: mandle, value: 579, why: "Orechy sú plné tuku, 579 kcal." }
       - { text: avokádo, value: 160, why: "Na ovocie veľa tuku, ale stále len 160 kcal." }
-      - { text: uhorka, value: 16, why: "Takmer samá voda, 16 kcal." }
+      - { text: uhorka, value: 15, why: "Takmer samá voda, 15 kcal." }
 
   - id: pizza-napoletana-teplota
     type: number
@@ -452,27 +446,27 @@ questions:
     scale: log
     tolerance: 0.15
     asOf: "2026-11"
-    why: "Okolo 2,69 milióna SHU; vyšľachtil ju Ed Currie, autor aj Carolina Reaper."
+    why: "Priemerne 2 693 000 SHU; vyšľachtil ju Ed Currie, autor aj predošlého rekordéra Carolina Reaper."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Pepper_X
+    source: "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706; https://en.wikipedia.org/wiki/Pepper_X"
 
   - id: wiener-schnitzel-hrubka
     type: number
-    prompt: Na akú hrúbku v milimetroch sa podľa klasického postupu krája a vyklepáva teľacie mäso na Wiener Schnitzel?
-    answer: 4
+    prompt: Na akú hrúbku v milimetroch sa podľa receptu viedenského turistického úradu klepe mäso na Wiener Schnitzel? (Recept udáva rozpätie, správna odpoveď je jeho stred.)
+    answer: 3
     unit: mm
     scale: linear
     tolerance: 1
-    why: "Asi 4 mm; rezeň sa potom vypráža v masti či prepustenom masle pri 160 až 170 °C."
+    why: "Recept viedenského turistického úradu udáva 2 až 4 mm, mäso sa teda klepe naozaj tenko."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Wiener_schnitzel
+    source: "https://www.wien.info/de/essen-trinken/wiener-kueche/rezepte/fleisch-fisch/schnitzel-357486; https://en.wikipedia.org/wiki/Wiener_schnitzel"
 
   - id: wiener-schnitzel-maso
     type: choice
     prompt: Z akého mäsa musí byť podľa rakúskeho práva Wiener Schnitzel?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Wiener_schnitzel
-    correct: { text: teľacie, why: "Bravčový sa musí volať „Wiener Schnitzel vom Schwein“ alebo „Schnitzel Wiener Art“." }
+    source: "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/speisen/wiener_schnitzel.html; https://en.wikipedia.org/wiki/Wiener_schnitzel"
+    correct: { text: teľacie, why: "Bravčový sa podľa rakúskeho potravinového kódexu volá „Wiener Schnitzel vom Schwein“ alebo „Schnitzel Wiener Art“." }
     wrong:
       - { text: bravčové, why: "Je lacnejšie a bežné, ale smie sa volať len „Wiener Schnitzel vom Schwein“ alebo „Schnitzel Wiener Art“." }
       - { text: kuracie, why: "Kurací rezeň je populárny napríklad v Izraeli, ale viedenský nie je." }
@@ -482,8 +476,8 @@ questions:
     type: choice
     prompt: V ktorom meste vznikol šalát Caesar?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Caesar_salad
-    correct: { text: Tijuana, why: "V Cardiniho reštaurácii v Mexiku, kam chodili Američania obchádzať prohibíciu." }
+    source: "https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad; https://en.wikipedia.org/wiki/Caesar_salad"
+    correct: { text: Tijuana, why: "V roku 1924 v Cardiniho reštaurácii v tomto mexickom pohraničnom meste." }
     wrong:
       - { text: Rím, why: "S Júliom Cézarom šalát nemá nič spoločné, to je mýtus." }
       - { text: Las Vegas, why: "Šalát vznikol v Mexiku, nie v Nevade." }
@@ -504,8 +498,8 @@ questions:
     type: choice
     prompt: Z čoho sa vyrába tahini, pasta do hummusu?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Tahini
-    correct: { text: zo sezamu, why: "Mleté sezamové semienka, najčastejšie lúpané." }
+    source: "https://www.healthline.com/nutrition/is-hummus-healthy; https://en.wikipedia.org/wiki/Tahini"
+    correct: { text: zo sezamu, why: "Sezamová pasta z mletých sezamových semienok." }
     wrong:
       - { text: z arašidov, why: "Z nich je arašidové maslo." }
       - { text: z cíceru, why: "Cícer je druhá hlavná surovina hummusu, tahini však nie." }
