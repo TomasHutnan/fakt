@@ -30,7 +30,7 @@ questions:
 
   - id: ba-obrazy-nad-100-mil
     type: pick
-    prompt: Ktoré z týchto diel sa predali na aukcii za viac ako 100 miliónov dolárov?
+    prompt: Ktoré z týchto diel sa predali na aukcii za viac ako 100 miliónov dolárov (ceny v čase predaja)?
     difficulty: 2
     tags: [aukcie, umenie]
     source: "https://www.npr.org/sections/thetwo-way/2017/11/16/564527819/da-vinci-portrait-of-christ-sells-for-record-shattering-450-million https://www.npr.org/2022/05/09/1096617152/a-warhol-marilyn-brings-a-record-auction-price-195-million https://www.sothebys.com/en/articles/the-new-york-sales-november-2025-breuer-results"
@@ -40,7 +40,7 @@ questions:
       - { text: Warholova Shot Sage Blue Marilyn, why: "195 miliónov dolárov v máji 2022." }
       - { text: Picassove Les Femmes d'Alger (verzia O), why: "179,4 milióna dolárov v roku 2015." }
       - { text: Munchov Výkrik (pastelová verzia), why: "V roku 2012 sa v Sotheby's predal za 119,9 milióna dolárov." }
-      - { text: Basquiatov obraz bez názvu z roku 1982, why: "V roku 2017 sa predal za 110,5 milióna dolárov." }
+      - { text: Basquiatov obraz bez názvu z roku 1982 (lebka), why: "V roku 2017 sa predal za 110,5 milióna dolárov." }
     wrong:
       - { text: Van Goghov Portrét doktora Gacheta, why: "V roku 1990 sa predal za 82,5 milióna dolárov, teda pod stovkou." }
       - { text: Banksyho Love is in the Bin, why: "Približne 25,4 milióna dolárov v roku 2021." }
@@ -103,7 +103,7 @@ questions:
       - { text: Tesla, why: "Nasdaq, značka TSLA." }
       - { text: Netflix, why: "Nasdaq, značka NFLX." }
       - { text: Starbucks, why: "Nasdaq, značka SBUX." }
-      - { text: PepsiCo, why: "Nasdaq, značka PEP, no jej veľký rival je inde." }
+      - { text: PepsiCo, why: "Nasdaq, značka PEP." }
     wrong:
       - { text: Coca-Cola, why: "Kótovaná na NYSE (KO)." }
       - { text: Disney, why: "NYSE (DIS)." }
@@ -142,10 +142,10 @@ questions:
     source: "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath https://www.cfr.org/timelines/us-financial-crisis https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000950144-08-007081/g15091k1exv99w1.htm"
     correct:
       - { text: Lehman Brothers, why: "V septembri 2008 vyhlásila bankrot, čo odštartovalo najhoršiu fázu krízy." }
-      - { text: Bear Stearns, why: "Na jar 2008 ju s pomocou Fedu prevzala JPMorgan Chase." }
+      - { text: Bear Stearns, why: "Na jar 2008 ju s pomocou Fedu prevzal veľký rival; šlo o prvý veľký šok krízy." }
       - { text: Washington Mutual, why: "V septembri 2008 ju zavrel FDIC; bol to najväčší krach banky v dejinách USA." }
-      - { text: Merrill Lynch, why: "V septembri 2008 sa dohodla na predaji Bank of America (50 miliárd dolárov v akciách)." }
-      - { text: Wachovia, why: "Niekoľko dní po Washington Mutual ju kúpila Wells Fargo." }
+      - { text: Merrill Lynch, why: "V septembri 2008 sa dohodla na predaji veľkej americkej banke (50 miliárd dolárov v akciách)." }
+      - { text: Wachovia, why: "O pár dní po najväčšom bankovom krachu v dejinách USA ju kúpila Wells Fargo." }
     wrong:
       - { text: JPMorgan Chase, why: "Naopak, kupovala: prevzala Bear Stearns aj bankové aktíva Washington Mutual." }
       - { text: Bank of America, why: "Kúpila Merrill Lynch." }
@@ -204,7 +204,7 @@ questions:
       - { text: "Deň po bankrote Lehmanu Fed podporil poisťovňu AIG", why: "AIG bola príliš prepojená so zvyškom trhu." }
       - { text: "Washington Mutual zavrel FDIC 25. septembra 2008", why: "Šlo o najväčší krach banky v dejinách USA." }
       - { text: "Merrill Lynch sa dohodla na predaji Bank of America", why: "Dohoda mala hodnotu 50 miliárd dolárov v akciách." }
-      - { text: "Wachovia skončila v rukách Wells Fargo", why: "Niekoľko dní po páde Washington Mutual." }
+      - { text: "Wachovia skončila v rukách Wells Fargo", why: "O pár dní po najväčšom bankovom krachu v dejinách USA." }
     wrong:
       - { text: "Lehman Brothers zachránila Bank of America", why: "Bank of America radšej kúpila Merrill Lynch; Lehman skrachovala." }
       - { text: "Federálny rezervný systém nechal AIG padnúť", why: "Deň po Lehmane jej Fed poskytol podporu." }
@@ -220,7 +220,7 @@ questions:
     correct:
       - { text: "Bitcoinov môže existovať najviac 21 miliónov", why: "Vydávanie sa po dosiahnutí stropu úplne zastaví." }
       - { text: "Počet nových bitcoinov vytvorených za rok sa v čase automaticky zmenšuje na polovicu", why: "Až kým vydávanie úplne neskončí." }
-      - { text: "Prvá známa obchodná transakcia s bitcoinom bola 22. mája 2010", why: "Programátor Laszlo Hanyecz za ňu dostal dve pizze." }
+      - { text: "Prvá známa obchodná transakcia s bitcoinom bola 22. mája 2010", why: "Kúpa za bitcoiny, ktorá sa dnes oslavuje ako Bitcoin Pizza Day." }
       - { text: "Hanyecz ponúkol 10 000 bitcoinov za dve veľké pizze", why: "Vtedy mali tie bitcoiny hodnotu okolo 41 dolárov." }
       - { text: "Pizze pre Hanyecza objednal iný používateľ fóra Bitcointalk a zaplatil 25 dolárov", why: "Hanyecz mu poslal bitcoiny." }
     wrong:
@@ -241,7 +241,7 @@ questions:
       - { text: "Diamant Cullinan mal v surovom stave 3 106 karátov", why: "Je to najväčší nájdený surový diamant kvality drahokamu." }
       - { text: "Cullinan našli v roku 1905 v bani pri Pretórii v Južnej Afrike", why: "Šlo o baňu Premier." }
       - { text: "Koh-i-Noor sa našiel v Indii", why: "V bani Kollur v Ándhrapradéši." }
-      - { text: "Cullinan je pomenovaný po majiteľovi bane, Thomasovi Cullinanovi", why: "Našli ho v januári 1905." }
+      - { text: "Cullinan je pomenovaný po majiteľovi bane, Thomasovi Cullinanovi", why: "Meno nesie po človeku, ktorý baňu viedol." }
     wrong:
       - { text: "Jeden metrický karát váži jeden gram", why: "Karát má len 0,2 gramu." }
       - { text: "Cullinan mal v surovom stave 310 karátov", why: "Mal desaťkrát viac: 3 106 karátov." }
@@ -259,7 +259,7 @@ questions:
       - { text: "Karta Mickeyho Mantlea z roku 1952 sa v roku 2022 predala za 12,6 milióna dolárov", why: "Predaj sa uskutočnil v Heritage Auctions; karta mala známku SGC 9,5." }
       - { text: "Rekordných 7,25 milióna dolárov za kartu Honusa Wagnera T206 bol súkromný predaj", why: "Oznámila ho spoločnosť Goldin v auguste 2022." }
       - { text: "Známka Britská Guyana 1c magenta sa v roku 2021 predala lacnejšie než v roku 2014", why: "Za 8,3 milióna dolárov, v roku 2014 išla za 9,5 milióna." }
-      - { text: "Mincu Double Eagle z roku 1933 vydražili v ten istý deň ako známku 1c magenta", why: "Obe išli v Sotheby's 8. júna 2021; minca za 18,9 milióna dolárov." }
+      - { text: "Mincu Double Eagle z roku 1933 vydražili v ten istý deň ako známku 1c magenta", why: "Obe išli v Sotheby's 8. júna 2021." }
       - { text: "Za Cattelanov banán kupec dostal najmä certifikát pravosti", why: "Banán sa dá vymeniť; platí sa za právo vystaviť dielo." }
     wrong:
       - { text: "Kartu Honusa Wagnera predali na verejnej aukcii za 25 miliónov dolárov", why: "Rekord bol 7,25 milióna dolárov a išlo o súkromný predaj." }
@@ -294,7 +294,7 @@ questions:
     tags: [aukcie]
     source: "https://www.npr.org/sections/thetwo-way/2017/11/16/564527819/da-vinci-portrait-of-christ-sells-for-record-shattering-450-million https://www.npr.org/2022/05/09/1096617152/a-warhol-marilyn-brings-a-record-auction-price-195-million https://rmsothebys.com/media-center/press-releases/rm-sotheby-s-announces-the-sale-of-the-most-valuable-car-in-the-world-the-1955-mercedes-benz-300-slr-uhlenhaut-coupé-is-sold-for-135-000-000 https://www.sothebys.com/en/articles/the-new-york-sales-november-2025-breuer-results"
     correct:
-      - { text: "Salvator Mundi prekonal rekord Picassových Les Femmes d'Alger z roku 2015", why: "Picasso mal 179 miliónov, Leonardo 450,3 milióna dolárov." }
+      - { text: "Salvator Mundi prekonal rekord Picassových Les Femmes d'Alger z roku 2015", why: "Predošlý rekord z roku 2015 bol okolo 179 miliónov dolárov." }
       - { text: "Salvator Mundi predal v roku 2017 ruský miliardár Dmitrij Rybolovlev, ktorý ho v roku 2013 kúpil za 127,5 milióna dolárov", why: "Išlo o súkromný predaj z roku 2013." }
       - { text: "Uhlenhaut Coupé je jedno z dvoch postavených áut a predalo sa 5. mája 2022 v Stuttgarte", why: "Aukcia sa konala v múzeu Mercedes-Benz." }
       - { text: "Podľa RM Sotheby's cena Uhlenhaut Coupé prekonala predošlý rekord pre auto o viac ako 90 miliónov eur", why: "Tak to uvádza aukčný dom v tlačovej správe." }
