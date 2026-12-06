@@ -13,10 +13,10 @@ questions:
     prompt: Ktoré z týchto rýb patria medzi pôvodné druhy našich riek a jazier?
     difficulty: 2
     tags: [ryby]
-    source: https://sk.wikipedia.org/wiki/Kategória:Mihule_a_ryby_na_Slovensku
+    source: https://chkokysuce.sopsr.sk/priroda/fauna/; https://chkodunajskeluhy.sopsr.sk/jeseter-maly-posledny-divozijuci-druh-jesetera-u-nas/; https://www.teraz.sk/slovensko/pre-rybarov-je-lov-hlavatky-pomyselny/565820-clanok.html; https://sk.wikipedia.org/wiki/Kategória:Mihule_a_ryby_na_Slovensku
     correct:
       - text: hlavátka podunajská
-        why: Najväčšia lososovitá ryba Európy; žije v Dunaji a jeho prítokoch.
+        why: Náš najväčší zástupca lososovitých rýb a endemit povodia Dunaja.
       - text: pstruh potočný
         why: Typická ryba horských potokov, zlatá s červenými bodkami.
       - text: lipeň tymiánový
@@ -25,12 +25,12 @@ questions:
         why: Náš najväčší sladkovodný dravec; môže mať vyše dvoch metrov.
       - text: šťuka obyčajná
         why: Číha v trstine a vie sa v okamihu vymrštiť za korisťou.
-      - text: mrena obyčajná
+      - text: mrena severná
         why: Rybári ju poznajú podľa fúzov, žije v prúdivých úsekoch riek.
       - text: lieň sliznatý
         why: Má jemné šupiny pokryté hlienom; kedysi sa verilo, že lieči iné ryby.
       - text: jeseter malý
-        why: Sterlet, nenápadný príbuzný jesetera; v Dunaji prežíva, no je kriticky ohrozený.
+        why: Sterlet, posledný z piatich druhov jesetera, ktorý u nás ešte žije voľne; je ohrozený.
     wrong:
       - text: pstruh dúhový
         why: Zo Severnej Ameriky, k nám ho priniesli na chov a športový rybolov.
@@ -48,7 +48,7 @@ questions:
     prompt: Ktoré z týchto húb sú jedlé?
     difficulty: 1
     tags: [huby]
-    source: https://sk.wikipedia.org/wiki/Kategória:Jedlé_huby
+    source: https://www.noviny.sk/slovensko/1218650-ako-rozoznat-jedle-huby-od-jedovatych-tito-dvojnici-mozu-byt-nebezpecni; https://www.teraz.sk/zdravie/minuly-tyzden-konzultovali-desat-ot/829204-clanok.html; https://sk.wikipedia.org/wiki/Kategória:Jedlé_huby
     correct:
       - text: hríb smrekový
         why: Kráľ húb, v kuchyni aj v hubárskych príbehoch.
@@ -69,12 +69,10 @@ questions:
         why: Jedovatá, často ju hubári mýlia s jedlou muchotrávkou šedivkou.
       - text: muchotrávka červená
         why: Ikonická huba z rozprávok a jedovatá.
-      - text: hríb satanský
-        why: Pekne vyzerá, ale je jedovatý; po rozrezaní modrie.
       - text: pečiarka páchnuca
         why: Podobá sa na jedlé šampiňóny, no žltne a spôsobuje tráviace ťažkosti.
       - text: hodvábnica veľká
-        why: Vábivo vonia po múke, ale patrí medzi najčastejšie príčiny otráv.
+        why: Vábivo vonia po múke, no toxikológovia po nej riešia otravy.
       - text: hríb žlčový
         why: Nie je jedovatý, ale je neznesiteľne horký a jedno jedlo skazí.
 
@@ -83,7 +81,7 @@ questions:
     prompt: Ktoré z týchto cicavcov žijú voľne na Slovensku?
     difficulty: 1
     tags: [zvieratá]
-    source: https://sk.wikipedia.org/wiki/Kategória:Cicavce_na_Slovensku
+    source: https://static.slov-lex.sk/pdf/prilohy/SK/ZZ/2003/24/20060901_2877272-2.pdf; https://www.sopsr.sk/web/?cl=251; https://www.tanap.sk/fauna/; https://sk.wikipedia.org/wiki/Kategória:Cicavce_na_Slovensku
     correct:
       - text: medveď hnedý
         why: Karpaty sú jeho veľké útočisko v strednej Európe.
@@ -100,12 +98,12 @@ questions:
       - text: svišť vrchovský
         why: Hvizdom varuje celú kolóniu a prespí celú zimu.
       - text: syseľ obyčajný
-        why: Malý hlodavec otvorených lúk a pasienkov, na Slovensku je veľmi ohrozený.
+        why: Malý hlodavec otvorených lúk a pasienkov, na Slovensku zákonom chránený.
     wrong:
       - text: sob polárny
         why: Žije v tundre severnej Európy a Ruska.
       - text: rys iberský
-        why: Najohrozenejšia mačka sveta, žije na Pyrenejskom polostrove.
+        why: Vzácna mačka Pyrenejského polostrova.
       - text: kamzík pyrenejský
         why: Tak ako názov hovorí, patrí Pyrenejom.
       - text: medveď čierny
@@ -113,7 +111,7 @@ questions:
       - text: bizón americký
         why: Symbol prérií, nie karpatských lesov.
       - text: vlk hrivnatý
-        why: Dlhonohý lesný vlk z Južnej Ameriky.
+        why: Dlhonohý vlk juhoamerických saván.
 
   - id: nepovodne-zivocichy
     type: pick
@@ -153,18 +151,18 @@ questions:
     prompt: Ktoré z týchto vtákov hniezdia na Slovensku?
     difficulty: 1
     tags: [vtáky]
-    source: https://sk.wikipedia.org/wiki/Zoznam_vtákov_na_Slovensku
+    source: https://chkoponitrie.sopsr.sk/vyr-skalny-v-chko-ponitrie/; https://www.minzp.sk/files/sekcia-ochranyprirodyakrajiny/uzemna-ochrana-prirody/natura-2000/ps-chvu-strazovske-vrchy-15-10-2018_clean.pdf; https://www.teraz.sk/slovensko/ohrozeny-dravec-sokol-kobcovity-je-sym/784966-clanok.html; https://sk.wikipedia.org/wiki/Zoznam_vtákov_na_Slovensku
     correct:
       - text: orol skalný
-        why: Hniezdi v horách, napríklad v Tatrách a na Muránskej planine.
+        why: Hniezdi vysoko na skalách a v horských lesoch.
       - text: bocian čierny
         why: Opak bociana bieleho; plachý, hniezdi v hlbokých lesoch.
       - text: výr skalný
-        why: Najväčšia sova Európy s rozpätím krídel 160 až 188 cm.
+        why: Naša najväčšia sova; na Slovensku hniezdi len asi 300 až 400 párov.
       - text: tetrov hlucháň
         why: V období toku nepočuje, čo sa deje okolo, odtiaľ jeho meno.
       - text: dudok chochlatý
-        why: Exotický vtáčik s chocholom hniezdi aj v našich južných sadoch.
+        why: Vtáčik s chocholom, ktorý sa k nám vracia každú jar.
       - text: rybárik riečny
         why: Modrozelený drahokam brehov riek.
       - text: včelárik zlatý
@@ -190,7 +188,7 @@ questions:
     prompt: Ktoré z týchto drevín rastú na Slovensku odpradávna a sú pôvodné?
     difficulty: 2
     tags: [stromy]
-    source: https://sk.wikipedia.org/wiki/Kategória:Stromy_na_Slovensku
+    source: https://www.sopsr.sk/karpatske-bukove-pralesy/; https://invaznedruhy.sopsr.sk/wp-content/uploads/2021/07/Ailanthus_text.pdf; https://sk.wikipedia.org/wiki/Kategória:Stromy_na_Slovensku
     correct:
       - text: buk lesný
         why: Najrozšírenejší listnatý strom našich lesov.
@@ -203,7 +201,7 @@ questions:
       - text: lipa malolistá
         why: Strom slovenských dedín, z jej kvetov sa robí čaj.
       - text: javor horský
-        why: Nazýva sa aj klen; v horách rastie vysoko, miestami až okolo 1 500 m n. m.
+        why: Nazýva sa aj klen; patrí k cenným listnáčom horských lesov.
       - text: jaseň štíhly
         why: Pôvodný strom lužných lesov a rokliniek.
       - text: hrab obyčajný
@@ -264,7 +262,7 @@ questions:
     prompt: Ktoré z týchto chránených území na Slovensku majú štatút národného parku?
     difficulty: 1
     tags: [chránené územia]
-    source: https://en.wikipedia.org/wiki/National_parks_of_Slovakia
+    source: https://www.teraz.sk/slovensko/narodne-parky-su-najcennejsie-prirodne-u/303830-clanok.html; https://en.wikipedia.org/wiki/National_parks_of_Slovakia
     correct:
       - text: Tatranský národný park
         why: Najstarší, vznikol v roku 1949.
@@ -275,11 +273,11 @@ questions:
       - text: Malá Fatra
         why: Jánošíkove diery a Rozsutec nájdete práve tu.
       - text: Veľká Fatra
-        why: Najmladší národný park spolu so Slovenským krasom (2002).
+        why: Národným parkom je od roku 2002, predtým išlo o chránenú krajinnú oblasť.
       - text: Slovenský raj
         why: Rokliny s rebríkmi a lávkami.
       - text: Muránska planina
-        why: Krasová planina s najvyšším bodom Kľak (1 409 m n. m.), národným parkom je od roku 1997.
+        why: Krasová planina, národným parkom je od roku 1997.
       - text: Poloniny
         why: Východné Slovensko, s pralesmi pri ukrajinských hraniciach.
       - text: Slovenský kras
@@ -336,14 +334,14 @@ questions:
     prompt: Ktoré z týchto vodných plôch ležia vo Vysokých Tatrách?
     difficulty: 1
     tags: [vody, plesá]
-    source: https://sk.wikipedia.org/wiki/Veľké_Hincovo_pleso
+    source: https://www.vysoketatry.com/ciele/vhpleso/vhpleso.html; https://www.vysoketatry.com/ciele/jspleso/jspleso.html; https://www.tanap.sk/neziva-priroda/; https://sk.wikipedia.org/wiki/Veľké_Hincovo_pleso
     correct:
       - text: Štrbské pleso
         why: Morénové jazero, okolo ktorého vyrástlo celé stredisko.
       - text: Popradské pleso
         why: Východisko turistov na Rysy a do Mengusovskej doliny.
       - text: Skalnaté pleso
-        why: V dlhom suchu aj vyschne.
+        why: Jeho brehy narušili stavby a pleso postupne zaniká.
       - text: Veľké Hincovo pleso
         why: Najväčšie a najhlbšie pleso na slovenskej strane Tatier.
       - text: Zelené pleso
@@ -351,7 +349,7 @@ questions:
       - text: Batizovské pleso
         why: Leží v Batizovskej doline.
     wrong:
-      - text: Morské oko
+      - text: Morské oko pri Remetských Hámroch
         why: Je vo Vihorlatských vrchoch, pri hraniciach s Ukrajinou.
       - text: Počúvadlianske jazero
         why: Umelé jazero pri Banskej Štiavnici.
@@ -369,7 +367,7 @@ questions:
     prompt: Ktoré z týchto riek sú prítokmi Váhu?
     difficulty: 2
     tags: [rieky]
-    source: https://sk.wikipedia.org/wiki/Váh
+    source: https://www.minzp.sk/files/sekcia-vod/hodnotenie-rizika-2018/vah/phpr-vah.pdf; https://sk.wikipedia.org/wiki/Váh
     correct:
       - text: Orava
         why: Spája sa s Váhom pri Kraľovanoch.
@@ -437,7 +435,7 @@ questions:
     prompt: Ktoré z týchto pohorí ležia aspoň sčasti na území Slovenska?
     difficulty: 1
     tags: [hory]
-    source: https://sk.wikipedia.org/wiki/Geomorfologické_členenie_Slovenska
+    source: https://www.minzp.sk/files/sekcia-vod/ochrana-pred-povodnami/2025/predbezne-hodnotenie-povodnoveho-rizika-sr-2024/vah/phpr_vah_2024_text.pdf; https://www.minzp.sk/files/sekcia-vod/ochrana-pred-povodnami/2025/predbezne-hodnotenie-povodnoveho-rizika-sr-2024/hron/phpr_hron_2024_text.pdf; https://www.minzp.sk/files/sekcia-vod/ochrana-pred-povodnami/2025/predbezne-hodnotenie-povodnoveho-rizika-sr-2024/hornad/phpr_hornad_2024_text.pdf; https://sk.wikipedia.org/wiki/Geomorfologické_členenie_Slovenska
     correct:
       - text: Vtáčnik
         why: Sopečné pohorie nad Hornonitrianskou kotlinou.
@@ -472,14 +470,14 @@ questions:
     prompt: Ktoré z týchto vrcholov ležia vo Vysokých Tatrách?
     difficulty: 2
     tags: [hory]
-    source: https://sk.wikipedia.org/wiki/Vysoké_Tatry
+    source: https://slovakia.travel/gerlachovsky-stit-vysoke-tatry; https://slovakia.travel/lomnicky-stit-vysoke-tatry; https://hiking.dennikn.sk/ar/7046/vystup_na_rysy.html; https://sk.wikipedia.org/wiki/Vysoké_Tatry
     correct:
       - text: Gerlachovský štít
         why: Najvyšší vrchol Slovenska, 2 655 m n. m.
       - text: Lomnický štít
         why: Dá sa naň vyviezť lanovkou.
       - text: Ľadový štít
-        why: Stojí blízko Lomnického štítu.
+        why: Majestátny štít, ktorý patrí k najvyšším v Tatrách.
       - text: Slavkovský štít
         why: Dominanta nad Starým Smokovcom.
       - text: Kriváň
@@ -507,12 +505,12 @@ questions:
     prompt: Ktoré z týchto vodných nádrží ležia priamo na toku Váhu?
     difficulty: 3
     tags: [vody]
-    source: https://sk.wikipedia.org/wiki/Váh
+    source: https://www.teraz.sk/slovensko/vystava-mzp-vodne-diela/96557-clanok.html; https://www.seas.sk/en/elektraren/ve-hricov/; https://sk.wikipedia.org/wiki/Váh
     correct:
       - text: Liptovská Mara
-        why: Druhá najväčšia slovenská priehrada podľa objemu.
+        why: Vrcholová priehrada vážskej kaskády, slúži od roku 1975.
       - text: Hričov
-        why: Pri Žiline.
+        why: Prvý stupeň druhej vážskej kaskády pri Žiline.
       - text: Sĺňava
         why: Pri Piešťanoch, kde Váh tvorí obľúbenú vodnú plochu.
       - text: Kráľová
@@ -539,29 +537,28 @@ questions:
     unit: m n. m.
     difficulty: 2
     tags: [hory]
-    source: https://sk.wikipedia.org/wiki/Zoznam_dvojtisícoviek_na_Slovensku
+    source: https://slovakia.travel/gerlachovsky-stit-vysoke-tatry; https://slovakia.travel/lomnicky-stit-vysoke-tatry; https://hiking.dennikn.sk/ar/7046/vystup_na_rysy.html; https://slovakia.travel/kam-ist/na-potulkach-slovenskom/dumbier; https://sk.wikipedia.org/wiki/Zoznam_dvojtisícoviek_na_Slovensku
     items:
       - { text: Gerlachovský štít, value: 2655 }
       - { text: Lomnický štít, value: 2634 }
       - { text: Rysy, value: 2503 }
       - { text: Kriváň, value: 2495 }
       - { text: Ďumbier, value: 2043 }
-      - { text: Chopok, value: 2024 }
 
   - id: rieky-dlzka
     type: order
-    prompt: Zoraď rieky od najdlhšej (celková dĺžka toku).
+    prompt: Zoraď rieky od najdlhšej (dĺžka toku na území Slovenska).
     direction: desc
     unit: km
     difficulty: 2
     tags: [rieky]
-    source: https://en.wikipedia.org/wiki/List_of_rivers_of_Slovakia
+    source: https://www.minzp.sk/files/sekcia-vod/ochrana-pred-povodnami/2025/predbezne-hodnotenie-povodnoveho-rizika-sr-2024/vah/phpr_vah_2024_text.pdf; https://www.minzp.sk/files/sekcia-vod/ochrana-pred-povodnami/2025/predbezne-hodnotenie-povodnoveho-rizika-sr-2024/hron/phpr_hron_2024_text.pdf; https://www.minzp.sk/files/sekcia-vod/ochrana-pred-povodnami/2025/predbezne-hodnotenie-povodnoveho-rizika-sr-2024/ipel/phpr_ipel_2024_text.pdf; https://www.minzp.sk/files/sekcia-vod/hodnotenie-rizika-2018/vah/phpr-vah.pdf; https://www.minzp.sk/files/sekcia-vod/hodnotenie-rizika-2018/dunajec-a-poprad/phpr-dunajec_a_poprad.pdf; https://en.wikipedia.org/wiki/List_of_rivers_of_Slovakia
     items:
-      - { text: Váh, value: 403 }
-      - { text: Hron, value: 298 }
-      - { text: Ipeľ, value: 232.5 }
-      - { text: Nitra, value: 197 }
-      - { text: Poprad, value: 169 }
+      - { text: Váh, value: 367.2 }
+      - { text: Hron, value: 279 }
+      - { text: Ipeľ, value: 212.5 }
+      - { text: Nitra, value: 165.9 }
+      - { text: Poprad, value: 142.5 }
 
   - id: plesa-vyska
     type: order
@@ -570,11 +567,11 @@ questions:
     unit: m n. m.
     difficulty: 3
     tags: [vody, plesá]
-    source: https://sk.wikipedia.org/wiki/Skalnaté_pleso
+    source: https://www.vysoketatry.com/ciele/jspleso/jspleso.html; https://www.vysoketatry.com/ciele/ppleso/ppleso.html; https://www.tanap.sk/neziva-priroda/; https://sk.wikipedia.org/wiki/Skalnaté_pleso
     items:
       - { text: Štrbské pleso, value: 1346 }
       - { text: Popradské pleso, value: 1494 }
-      - { text: Skalnaté pleso, value: 1754 }
+      - { text: Skalnaté pleso, value: 1751 }
       - { text: Veľké Hincovo pleso, value: 1946 }
 
   # ---------------------------------------------------------------- number
@@ -588,29 +585,29 @@ questions:
     asOf: "2026-11"
     why: Od roku 1949 (Tatry) do 2002 (Veľká Fatra a Slovenský kras).
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/National_parks_of_Slovakia
+    source: https://www.teraz.sk/slovensko/narodne-parky-su-najcennejsie-prirodne-u/303830-clanok.html; https://en.wikipedia.org/wiki/National_parks_of_Slovakia
 
   - id: hincovo-hlbka
     type: number
-    prompt: Aké hlboké je najhlbšie tatranské pleso Veľké Hincovo?
+    prompt: Aké hlboké je Veľké Hincovo pleso, najhlbšie pleso na slovenskej strane Tatier?
     answer: 53.7
     unit: m
     scale: linear
     tolerance: 5
     why: Najhlbšie a zároveň najväčšie pleso na slovenskej strane Tatier.
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Veľké_Hincovo_pleso
+    source: https://www.vysoketatry.com/ciele/vhpleso/vhpleso.html; https://sk.wikipedia.org/wiki/Veľké_Hincovo_pleso
 
   - id: vah-dlzka
     type: number
-    prompt: Aký dlhý je Váh, najdlhšia slovenská rieka?
-    answer: 403
+    prompt: Aký dlhý je tok Váhu od sútoku Čierneho a Bieleho Váhu po ústie do Dunaja?
+    answer: 367.2
     unit: km
     scale: log
     tolerance: 0.1
     why: Vzniká spojením Čierneho a Bieleho Váhu a pri Komárne ústi do Dunaja.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Váh
+    source: https://www.minzp.sk/files/sekcia-vod/ochrana-pred-povodnami/2025/predbezne-hodnotenie-povodnoveho-rizika-sr-2024/vah/phpr_vah_2024_text.pdf; https://sk.wikipedia.org/wiki/Váh
 
   - id: tanap-rok
     type: number
@@ -621,7 +618,7 @@ questions:
     tolerance: 2
     why: Účinnosť získal 1. januára 1949.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/National_parks_of_Slovakia
+    source: https://www.teraz.sk/slovensko/narodne-parky-su-najcennejsie-prirodne-u/303830-clanok.html; https://en.wikipedia.org/wiki/National_parks_of_Slovakia
 
   # ---------------------------------------------------------------- choice
   - id: najdlhsia-jaskyna
@@ -632,7 +629,7 @@ questions:
     source: https://www.ssj.sk/en/clanok/197-demanovske-caves
     correct:
       text: Demänovský jaskynný systém
-      why: V Nízkych Tatrách, jeho zmapované chodby majú viac ako 40 km.
+      why: V Nízkych Tatrách, jeho zmapované chodby presahujú 35 km.
     wrong:
       - text: Belianska jaskyňa
         why: Jej turistická trasa je len okolo kilometra.
@@ -646,7 +643,7 @@ questions:
     prompt: Ktorá huba má na svedomí najviac smrteľných otráv hubami?
     difficulty: 1
     tags: [huby]
-    source: https://en.wikipedia.org/wiki/Amanita_phalloides
+    source: https://www.noviny.sk/slovensko/165292-lekarka-z-toxikologickeho-centra-zbierajte-len-huby-s-rurkami-pod-klobukom; https://en.wikipedia.org/wiki/Amanita_phalloides
     correct:
       text: muchotrávka zelená
       why: Jej jedy ničia pečeň a prvé príznaky prídu až po hodinách.
@@ -654,6 +651,6 @@ questions:
       - text: muchotrávka červená
         why: Jedovatá, no smrteľná otrava je veľmi vzácna.
       - text: hríb satanský
-        why: Jedovatý, no smrteľná otrava je veľmi vzácna.
+        why: Jedovatý hlavne za surova; za častú príčinu smrteľných otráv sa nepovažuje.
       - text: hríb žlčový
         why: Je nejedlý pre horkosť, nie jedovatý.
