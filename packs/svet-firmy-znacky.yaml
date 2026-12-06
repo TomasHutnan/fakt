@@ -268,7 +268,7 @@ questions:
       - { text: "Leffe", why: "Belgické pivo z portfólia AB InBev." }
     wrong:
       - { text: "Budějovický Budvar", why: "Český pivovar je štátny podnik, nie súčasť AB InBev." }
-      - { text: "Staropramen", why: "Pražský pivovar patrí americkému Molson Coors." }
+      - { text: "Staropramen", why: "Pražský pivovar je súčasťou skupiny Molson Coors Beverage Company." }
       - { text: "Guinness", why: "Írsky stout patrí britskému Diageu." }
       - { text: "Tuborg", why: "Patrí dánskemu Carlsbergu." }
       - { text: "Heineken", why: "Samostatná holandská firma, vlastní aj Zlatý Bažant." }
@@ -419,7 +419,7 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [slovensko, česko, vlastníci]
-    source: "https://www.prazdroj.cz/en/succesful-period-of-plzensky-prazdroj-a-record-breaking-amount-paid-to-the-czech-state-in-taxes; https://www.pernod-ricard.com/en/media/pernod-ricard-sell-becherovka-iconic-czech-bitter-maspex-group; https://heinekenslovensko.sk/zlaty-bazant/; https://www.volkswagen-group.com/en/brands-and-models-15811; https://en.wikipedia.org/wiki/Matador_(company)"
+    source: "https://www.prazdroj.cz/en/succesful-period-of-plzensky-prazdroj-a-record-breaking-amount-paid-to-the-czech-state-in-taxes; https://www.pernod-ricard.com/en/media/pernod-ricard-sell-becherovka-iconic-czech-bitter-maspex-group; https://heinekenslovensko.sk/zlaty-bazant/; https://www.volkswagen-group.com/en/brands-and-models-15811; https://www.tatra.cz/o-spolecnosti/; https://www.molsoncoors.com/brands/our-brands/staropramen; https://www.kudyznudy.cz/aktivity/poznejte-historii-a-soucasnost-smichovskeho-pivova; https://en.wikipedia.org/wiki/Matador_(company)"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Pilsner_Urquell, sk.wikipedia.org/wiki/Pivovar_Šariš, sk.wikipedia.org/wiki/Zlatý_Bažant, cs.wikipedia.org/wiki/Orion_(čokoládovna), cs.wikipedia.org/wiki/Becherovka, en.wikipedia.org/wiki/Staropramen_Brewery, /Volkswagen_Group, /Budweiser_Budvar_Brewery, /Tatra_(company), /Zetor"
     correct:
       - { text: "Matador (pneumatiky)", why: "Firma vznikla v roku 1905 v Bratislave, pneumatiky dnes patria nemeckému Continentalu." }
@@ -428,11 +428,11 @@ questions:
       - { text: "Zlatý Bažant", why: "Pivovar v Hurbanove patrí Heinekenu." }
       - { text: "Orion", why: "Pražskú čokoládovňu vlastní švajčiarske Nestlé." }
       - { text: "Becherovka", why: "Od roku 2024 ju vlastní poľský koncern Maspex." }
-      - { text: "Staropramen", why: "Pražský pivovar patrí americkému Molson Coors." }
+      - { text: "Staropramen", why: "Pražský pivovar je súčasťou skupiny Molson Coors Beverage Company." }
       - { text: "Škoda Auto", why: "Súčasť nemeckého koncernu Volkswagen." }
     wrong:
       - { text: "Budějovický Budvar", why: "Štátny podnik, vlastní ho česká vláda." }
-      - { text: "Tatra", why: "Kopřivnické nákladiaky patria českým skupinám Czechoslovak Group a Promet." }
+      - { text: "Tatra", why: "Tatra Trucks je členom skupín Czechoslovak Group (CSG) a Promet Group, ktorej sídlo je v Ostrave." }
       - { text: "Zetor", why: "Brnenské traktory vlastní od roku 2002 slovenská skupina HTC." }
 
   # ================================================================ ORDER

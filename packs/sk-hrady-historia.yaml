@@ -300,7 +300,7 @@ questions:
     type: pick
     prompt: Čo platí o Milanovi Rastislavovi Štefánikovi?
     difficulty: 1
-    source: "https://www.teraz.sk/slovensko/a/546155-clanok.html; https://www.teraz.sk/kultura/pred-135-rokmi-sa-narodil-m-r-stefanik/146520-clanok.html; https://en.wikipedia.org/wiki/Milan_Rastislav_%C5%A0tef%C3%A1nik"
+    source: "https://www.teraz.sk/slovensko/a/546155-clanok.html; https://vlada.gov.cz/cz/clenove-vlady/historie-minulych-vlad/prehled-vlad-cr/1918-1938-csr/karel-kramar/phdr--milan-rastislav-stefanik-42874/; https://www.orsr.sk/vypis.asp?ID=41434&SID=2&P=1; https://www.teraz.sk/kultura/pred-135-rokmi-sa-narodil-m-r-stefanik/146520-clanok.html; https://en.wikipedia.org/wiki/Milan_Rastislav_%C5%A0tef%C3%A1nik"
     tags: [stefanik]
     correct:
       - text: bol astronóm
@@ -317,6 +317,10 @@ questions:
         why: Narodil sa 21. júla 1880 ako šieste dieťa evanjelického farára.
       - text: pozoroval na Mont Blancu
         why: Vystúpil na ňu viackrát a pracoval tam v malom observatóriu.
+      - text: bol ministrom vojny Česko-Slovenska
+        why: Funkciu zastával od novembra 1918 až do svojej smrti v máji 1919.
+      - text: bratislavské letisko nesie jeho meno
+        why: Oficiálny názov letiska je Letisko M. R. Štefánika.
       - text: od roku 1912 bol francúzskym občanom
         why: O dva roky neskôr ho vymenovali za rytiera Čestnej légie.
     wrong:
@@ -337,7 +341,7 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o slovenských vynálezcoch sú pravdivé?
     difficulty: 3
-    source: "https://www.teraz.sk/magazin/padak-stefan-banic-patent/95612-clanok.html; https://www.cvtisr.sk/buxus/docs//cvti/Tlacove_spravy/2016/Pozvanka_vystava_Bahyl_CVTISR_FINAL.pdf; https://www.startitup.sk/jozef-murgas-slovensky-vynalezca-knaz-ktory-prispek-vzniku-wifi/; https://en.wikipedia.org/wiki/%C5%A0tefan_Bani%C4%8D"
+    source: "https://www.teraz.sk/magazin/padak-stefan-banic-patent/95612-clanok.html; https://vedanadosah.cvtisr.sk/ine/jan-bahyl-vynalez-vrtulnika/; https://www.cvtisr.sk/buxus/docs//cvti/Tlacove_spravy/2016/Pozvanka_vystava_Bahyl_CVTISR_FINAL.pdf; https://www.startitup.sk/jozef-murgas-slovensky-vynalezca-knaz-ktory-prispek-vzniku-wifi/; https://en.wikipedia.org/wiki/%C5%A0tefan_Bani%C4%8D"
     note: Ďalšie zdroje - en.wikipedia.org/wiki/J%C3%A1n_Bah%C3%BD%C4%BE, Jozef_Murga%C5%A1.
     tags: [vynalezcovia]
     correct:
@@ -349,8 +353,8 @@ questions:
         why: Uvádza sa tam ako usadený v meste Greenville.
       - text: Banič sa narodil pri Smoleniciach
         why: Po návrate na Slovensko žil v ústraní ako murársky majster.
-      - text: Ján Bahýľ navrhol vrtuľník
-        why: Konštrukcia vrtule a vrtuľníka je jeho najznámejšie dielo.
+      - text: Ján Bahýľ dostal patent na vrtuľník
+        why: Patentovú listinu mu 13. augusta 1895 podpísal cisár František Jozef I.
       - text: Bahýľ mal počas života 17 patentov
         why: Medzi jeho návrhmi je aj výťah na Bratislavský hrad a parný tank.
       - text: Jozef Murgaš bol katolícky kňaz a maliar
@@ -505,7 +509,7 @@ questions:
     type: pick
     prompt: Čo platí o Trenčianskom hrade?
     difficulty: 2
-    source: "https://slovakia.travel/trenciansky-hrad; https://www.trencinregion.sk/46645/trenciansky-hrad; https://visit.trencin.sk/en/trencin-castle/; https://www.pravda.sk/spravy/neznama-historia/clanok/2078237-polsky-kral-neprisiel-zo-strachu-z-atentatu-cesky-chcel-peniaze-cesta-k-mieru-v-strednej-europe-viedla-cez-trencin; https://en.wikipedia.org/wiki/Tren%C4%8D%C3%ADn_Castle"
+    source: "https://www.muzeumtn.sk/hlavna-stranka/trenciansky-hrad/navstevny-poriadok.html?page_id=21614; https://slovakia.travel/trenciansky-hrad; https://www.trencinregion.sk/46645/trenciansky-hrad; https://visit.trencin.sk/en/trencin-castle/; https://www.pravda.sk/spravy/neznama-historia/clanok/2078237-polsky-kral-neprisiel-zo-strachu-z-atentatu-cesky-chcel-peniaze-cesta-k-mieru-v-strednej-europe-viedla-cez-trencin; https://en.wikipedia.org/wiki/Tren%C4%8D%C3%ADn_Castle"
     tags: [hrady, trencin]
     correct:
       - text: je na ňom rímsky nápis z roku 179
@@ -514,6 +518,8 @@ questions:
         why: Z hradu urobil centrum svojich rozsiahlych dŕžav.
       - text: v hornom nádvorí sú zvyšky rotundy z 11. storočia
         why: Hrad vtedy tvorili obytná veža a rotunda.
+      - text: je to národná kultúrna pamiatka
+        why: Hrad patrí Trenčianskemu samosprávnemu kraju a spravuje ho Trenčianske múzeum.
       - text: v hrade je hlboká studňa lásky
         why: Podľa povesti ju kopal Omar, aby oslobodil svoju milú Fatimu.
       - text: v roku 1790 ho poškodil veľký požiar mesta

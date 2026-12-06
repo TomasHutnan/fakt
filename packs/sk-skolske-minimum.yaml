@@ -12,12 +12,13 @@ questions:
     type: pick
     prompt: "Ktoré dvojice pseudonymu a skutočného mena spisovateľa sú správne?"
     difficulty: 2
-    source: "https://www.litcentrum.sk/autor/ivan-krasko; https://nbs.sk/_img/Documents/_BankovkyMince/Zberatelske/Sladkovic_200vyrocie/Sladkovic-a.pdf; https://studovnaliteratury.sav.sk/dom-v-strani/; https://studovnaliteratury.sav.sk/tapakovci/; https://studovnaliteratury.sav.sk/adam-sangala/; https://sk.wikipedia.org/wiki/Ivan_Krasko"
+    source: "https://www.litcentrum.sk/autor/ivan-krasko; https://www.litcentrum.sk/autor/jozef-gregor-tajovsky; https://www.stvr.sk/novinky/osobnosti/465046/chudobni-su-v-skutocnosti-tajni-bohaci-co-ste-nevedeli-o-jozefovi-gregorovi-tajovskom; https://nbs.sk/_img/Documents/_BankovkyMince/Zberatelske/Sladkovic_200vyrocie/Sladkovic-a.pdf; https://studovnaliteratury.sav.sk/dom-v-strani/; https://studovnaliteratury.sav.sk/tapakovci/; https://studovnaliteratury.sav.sk/adam-sangala/; https://sk.wikipedia.org/wiki/Ivan_Krasko"
     note: "Ďalšie zdroje - sk.wikipedia.org/wiki/Andrej_Sládkovič, Jozef_Gregor_Tajovský, Ladislav_Nádaši-Jégé, Svetozár_Hurban-Vajanský, Pavol_Országh_Hviezdoslav, Martin_Kukučín, Timrava."
     tags: [literatúra, pseudonymy]
     correct:
       - { text: "Ivan Krasko – Ján Botto", why: "Skutočné meno má rovnaké ako básnik Smrti Jánošíkovej; Krasko bol povolaním chemický inžinier." }
       - { text: "Andrej Sládkovič – Andrej Braxatoris", why: "Autor Maríny sa narodil ako Andrej Braxatoris." }
+      - { text: "Jozef Gregor Tajovský – Jozef Gregor", why: "Rodným menom Jozef (Alojz) Gregor; prídomok Tajovský si zvolil podľa rodného Tajova." }
       - { text: "Jégé – Ladislav Nádaši", why: "Autor historického románu Adam Šangala z roku 1923." }
       - { text: "Vajanský – Svetozár Hurban", why: "Rodák z Hlbokého, zomrel v Martine." }
       - { text: "Hviezdoslav – Pavol Országh", why: "Rodák z Vyšného Kubína, narodil sa v zemianskej rodine." }
@@ -429,13 +430,15 @@ questions:
     direction: asc
     unit: rok
     difficulty: 3
-    source: "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html; https://sk.wikipedia.org/wiki/Veľká_Morava"
+    source: "https://www.nbs.sk/_img/documents/_bankovkymince/zberatelske/pribina/pribina-en.pdf; https://dennikn.sk/minuta/3456748/; https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html; https://sk.wikipedia.org/wiki/Veľká_Morava"
     tags: [veľká morava, dejepis]
     items:
+      - { text: "Mojmír I. vyhnal Pribinu z Nitry", value: 833 }
       - { text: "Konštantín a Metod prišli na Veľkú Moravu", value: 863 }
       - { text: "Konštantín (Cyril) zomrel v Ríme", value: 869 }
       - { text: "Pápež Ján VIII. schválil staroslovienčinu v liturgii", value: 880 }
       - { text: "Metod zomrel", value: 885 }
+      - { text: "Maďari zničili bavorské vojsko pri Brezalauspurcu (podľa tradície pri Bratislave)", value: 907 }
 
   - id: protonove-cisla
     type: order

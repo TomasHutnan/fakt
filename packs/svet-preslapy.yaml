@@ -377,9 +377,8 @@ questions:
     unit: mil. €
     difficulty: 2
     tags: [peniaze, eurofondy]
-    source: "https://en.wikipedia.org/wiki/Ciudad_Real_Central_Airport https://en.wikipedia.org/wiki/Elbphilharmonie https://en.wikipedia.org/wiki/Castell%C3%B3n%E2%80%93Costa_Azahar_Airport https://eca.europa.eu/lists/ecadocuments/sr14_21/qjab14021enc.pdf https://telex.hu/english/2023/05/08/the-canopy-walkway-without-a-canopy-built-from-eu-funds"
+    source: "https://en.wikipedia.org/wiki/Elbphilharmonie https://en.wikipedia.org/wiki/Castell%C3%B3n%E2%80%93Costa_Azahar_Airport https://eca.europa.eu/lists/ecadocuments/sr14_21/qjab14021enc.pdf https://telex.hu/english/2023/05/08/the-canopy-walkway-without-a-canopy-built-from-eu-funds"
     items:
-      - { text: "Letisko Ciudad Real v Španielsku", value: 1100, why: "Asi 1,1 miliardy eur; po troch rokoch prevádzky ho zatvorili." }
       - { text: "Koncertná sieň Elbphilharmonie v Hamburgu", value: 866, why: "866 miliónov eur; v roku 2007 počítali s 241 miliónmi." }
       - { text: "Letisko Castellón v Španielsku", value: 150, why: "Asi 150 miliónov eur, keď ho v roku 2011 otvorili bez lietadiel." }
       - { text: "Predĺženie dráhy letiska v Córdobe", value: 70, why: "Vyše 70 miliónov eur; podľa európskych audítorov bez analýzy potreby." }

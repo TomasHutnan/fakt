@@ -227,6 +227,7 @@ questions:
       - { text: Vychádza z predlohy Ladislava Grosmana, why: "Grosman sa podieľal aj na scenári." }
       - { text: Natáčalo sa v Sabinove, why: "Mesto sa v roku 1964 premenilo na filmový ateliér." }
       - { text: Ida Kamińska bola nominovaná na Oscara za hlavnú rolu, why: "Cenu však získala Elizabeth Taylor." }
+      - { text: Po invázii v roku 1968 ho dali do trezora a zakázali až do roku 1989, why: "Jeden z režisérov po invázii emigroval do USA, čo vtedajšia moc považovala za zradu." }
       - { text: V Cannes dostali Kamińska aj Kroner zvláštne uznanie za herecké výkony, why: "Obaja hlavní herci tak získali spoločné ocenenie." }
     wrong:
       - { text: Ida Kamińska získala Oscara, why: "Bola len nominovaná." }

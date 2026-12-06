@@ -255,12 +255,12 @@ questions:
     prompt: Ktoré z týchto technických vynálezov alebo strojov vytvorili vynálezcovia zo Slovenska (alebo pôsobiaci na dnešnom Slovensku)?
     difficulty: 2
     tags: [vynálezy, história]
-    source: "https://www.startitup.sk/pozna-nas-vdaka-nim-cely-svet-toto-je-sedem-najznamejsich-vynalezov-slovakov-ktore-nas-preslavili/; https://www.startitup.sk/6-vynalezov-objavov-zo-slovenska-ktore-ulahcili-zivot-celemu-svetu/; https://vedanadosah.cvtisr.sk/wp-content/uploads/2020/12/Svetove-objavy-slovenskych-vedcov.pdf; https://www.euronews.com/2022/01/26/slovak-flying-car-gets-approval-from-civil-aviation-regulators; https://www.hnf.de/en/permanent-exhibition/exhibition-areas/the-mechanization-of-information-technology/early-automatons-miracles-of-technology/wolfgang-von-kempelens-chess-turk.html; https://sk.wikipedia.org/wiki/Štefan_Banič"
+    source: "https://vedanadosah.cvtisr.sk/ine/jan-bahyl-vynalez-vrtulnika/; https://www.startitup.sk/pozna-nas-vdaka-nim-cely-svet-toto-je-sedem-najznamejsich-vynalezov-slovakov-ktore-nas-preslavili/; https://www.startitup.sk/6-vynalezov-objavov-zo-slovenska-ktore-ulahcili-zivot-celemu-svetu/; https://vedanadosah.cvtisr.sk/wp-content/uploads/2020/12/Svetove-objavy-slovenskych-vedcov.pdf; https://www.euronews.com/2022/01/26/slovak-flying-car-gets-approval-from-civil-aviation-regulators; https://www.hnf.de/en/permanent-exhibition/exhibition-areas/the-mechanization-of-information-technology/early-automatons-miracles-of-technology/wolfgang-von-kempelens-chess-turk.html; https://sk.wikipedia.org/wiki/Štefan_Banič"
     correct:
       - text: letecký padák
         why: Rodák zo Smoleníc Štefan Banič získal na padák americký patent 25. augusta 1914.
       - text: vrtuľník (helikoptéra)
-        why: Ján Bahýľ zo Zvolenskej Slatiny predstavil koncept vrtuľníka verejne už v roku 1901.
+        why: Ján Bahýľ zo Zvolenskej Slatiny získal 13. augusta 1895 patentovú listinu na rotorovú sústavu vrtuľníka.
       - text: bezdrôtová telegrafia
         why: Kňaz a maliar Jozef Murgaš, ktorý pôsobil v USA, získal na začiatku 20. storočia dva patenty na bezdrôtovú telegrafiu.
       - text: teória parných a plynových turbín
@@ -571,7 +571,7 @@ questions:
     prompt: Ktorý slovenský vynálezca získal v USA na začiatku 20. storočia patenty na bezdrôtovú telegrafiu (predchodca rádia)?
     difficulty: 1
     tags: [vynálezy, história]
-    source: "https://www.startitup.sk/6-vynalezov-objavov-zo-slovenska-ktore-ulahcili-zivot-celemu-svetu/; https://vedanadosah.cvtisr.sk/wp-content/uploads/2020/12/Svetove-objavy-slovenskych-vedcov.pdf; https://sk.wikipedia.org/wiki/Jozef_Murgaš"
+    source: "https://www.startitup.sk/6-vynalezov-objavov-zo-slovenska-ktore-ulahcili-zivot-celemu-svetu/; https://vedanadosah.cvtisr.sk/wp-content/uploads/2020/12/Svetove-objavy-slovenskych-vedcov.pdf; https://vedanadosah.cvtisr.sk/ine/jan-bahyl-vynalez-vrtulnika/; https://sk.wikipedia.org/wiki/Jozef_Murgaš"
     correct:
       text: Jozef Murgaš
       why: Kňaz, maliar a vynálezca, ktorý pôsobil v USA.
@@ -579,7 +579,7 @@ questions:
       - text: Štefan Banič
         why: Zostrojil a v USA si dal patentovať letecký padák.
       - text: Ján Bahýľ
-        why: Konštruktér zo Zvolenskej Slatiny, ktorý navrhol vrtuľník.
+        why: Konštruktér zo Zvolenskej Slatiny, ktorý získal patent na vrtuľník (1895).
       - text: Aurel Stodola
         why: Svetoznámy profesor v Zürichu, priekopník parných a plynových turbín.
 

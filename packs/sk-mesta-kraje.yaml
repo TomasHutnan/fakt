@@ -432,14 +432,14 @@ questions:
   - id: pocet-obci
     type: number
     prompt: Koľko obcí (vrátane miest) je na Slovensku?
-    answer: 2891
+    answer: 2890
     unit: obcí
     scale: log
     tolerance: 0.05
-    asOf: "2013"
-    why: Priemerná obec má asi 1 900 obyvateľov.
+    asOf: "2025"
+    why: Na Slovensku je 2 890 obcí vrátane miest.
     difficulty: 3
-    source: "https://slovakia.travel/o-slovensku/fakty-o-slovensku; https://sk.wikipedia.org/wiki/Zoznam_obcí_na_Slovensku"
+    source: "https://statdata.statistics.sk/public/ui/dc/domov/data-view/view/601ffce3-6487-4c0b-9734-e9b2d9699766/om3002rr?lang=sk; https://slovakia.travel/o-slovensku/fakty-o-slovensku; https://sk.wikipedia.org/wiki/Zoznam_obcí_na_Slovensku"
 
   - id: rieka-banska-bystrica
     type: choice
