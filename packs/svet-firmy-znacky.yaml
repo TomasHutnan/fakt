@@ -38,16 +38,14 @@ questions:
     difficulty: 1
     asOf: "2026-11"
     tags: [vlastníci, sladkosti]
-    source: https://en.wikipedia.org/wiki/Nestl%C3%A9
+    source: "https://www.nestle.com/brands; https://en.wikipedia.org/wiki/Nestl%C3%A9"
     note: "Ďalšie zdroje: cs.wikipedia.org/wiki/Orion_(čokoládovna), en.wikipedia.org/wiki/Mars_Inc., /Mondelez_International, /Ferrero_SpA, /Haribo, /Lindt_%26_Sprüngli"
     correct:
-      - { text: "Nescafé", why: "Instantná káva, s ktorou Nestlé prišlo v roku 1938." }
+      - { text: "Nescafé", why: "Instantná káva, jedna z najznámejších značiek Nestlé." }
       - { text: "Nespresso", why: "Kapsulová káva je samostatná dcérska firma Nestlé." }
-      - { text: "Nesquik", why: "Kakao Nesquik; predpona Nes- prezrádza majiteľa." }
-      - { text: "KitKat", why: "Okrem USA, kde ho na základe licencie vyrába Hershey, patrí Nestlé." }
-      - { text: "Maggi", why: "Nestlé značku vlastní od roku 1947." }
-      - { text: "Purina", why: "Krmivo pre psy a mačky Nestlé kúpilo v decembri 2001." }
-      - { text: "Orion", why: "Pražská čokoládovňa Študentskej pečate a Margot patrí pod Nestlé Česko." }
+      - { text: "KitKat", why: "Chrumkavé oblátky v čokoláde, značka Nestlé." }
+      - { text: "Maggi", why: "Polievky, bujóny a dochucovadlá, značka Nestlé." }
+      - { text: "Purina", why: "Krmivo pre psy a mačky, značka Nestlé." }
       - { text: "Perrier", why: "Francúzska perlivá minerálka je tiež značka Nestlé." }
     wrong:
       - { text: "Milka", why: "Fialová krava patrí americkému koncernu Mondelez." }
@@ -63,18 +61,18 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [vlastníci, drogéria]
-    source: https://en.wikipedia.org/wiki/Procter_%26_Gamble
+    source: "https://us.pg.com/brands/; https://de.pg.com/marken-und-produkte/; https://en.wikipedia.org/wiki/Procter_%26_Gamble"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Fairy_(brand), /Downy, /Duracell, /Pringles, /Nivea, /Fa_(brand)"
     correct:
-      - { text: "Gillette", why: "P&G kúpil Gillette v roku 2005 a stal sa tak väčším než Unilever." }
+      - { text: "Gillette", why: "Žiletky a holiace potreby, jedna z najväčších značiek P&G." }
       - { text: "Pampers", why: "Plienky sú jednou z najväčších značiek P&G." }
       - { text: "Ariel", why: "Prací prášok P&G." }
       - { text: "Oral-B", why: "Zubné kefky a elektrické kefky P&G." }
       - { text: "Old Spice", why: "Pánska kozmetika P&G." }
       - { text: "Pantene", why: "Šampóny a kondicionéry P&G." }
-      - { text: "Jar", why: "Na Západe sa ten istý prostriedok na riad volá Fairy." }
-      - { text: "Lenor", why: "Aviváž, ktorá sa v USA predáva pod menom Downy." }
-      - { text: "Braun", why: "Nemecké holiace strojčeky patria do divízie Grooming spolu s Gillette." }
+      - { text: "Fairy", why: "Prostriedok na riad, ktorý P&G predáva v Európe." }
+      - { text: "Lenor", why: "Aviváž, ktorú P&G predáva v Európe; v USA má podobnú pod iným menom." }
+      - { text: "Braun", why: "Nemecké holiace strojčeky a elektrické spotrebiče na osobnú starostlivosť." }
     wrong:
       - { text: "Duracell", why: "Batérie P&G v roku 2016 vymenil s Berkshire Hathaway Warrena Buffetta." }
       - { text: "Pringles", why: "P&G ich v roku 2012 predal Kelloggu, dnes patria firme Mars." }
@@ -88,20 +86,20 @@ questions:
     difficulty: 1
     asOf: "2026-11"
     tags: [vlastníci, autá]
-    source: https://en.wikipedia.org/wiki/Volkswagen_Group
+    source: "https://www.volkswagen-group.com/en/brands-and-models-15811; https://annualreport2022.volkswagenag.com/group-management-report/structure-and-business-activities.html; https://en.wikipedia.org/wiki/Volkswagen_Group"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Rolls-Royce_Motor_Cars, /Mini_(marque), /Volvo_Cars, /Jaguar_Land_Rover, /Ferrari, /Stellantis"
     correct:
-      - { text: "Škoda", why: "Mladoboleslavská automobilka je dnes jedna z hlavných značiek koncernu." }
-      - { text: "Audi", why: "Ingolstadtská značka so štyrmi kruhmi patrí pod VW." }
-      - { text: "SEAT", why: "Španielska automobilka z Martorellu." }
-      - { text: "Cupra", why: "Pôvodne športová verzia SEAT-ov, dnes samostatná značka." }
-      - { text: "Porsche", why: "Porsche patrí do koncernu od roku 2012; Cayenne sa vyrába v Bratislave." }
-      - { text: "Lamborghini", why: "Talianske superautá zo Sant'Agata Bolognese." }
-      - { text: "Bentley", why: "Britské luxusné autá, na rozdiel od Rolls-Royce." }
-      - { text: "Ducati", why: "Talianske motorky koncern kúpil v roku 2012." }
-      - { text: "Scania", why: "Švédske nákladiaky, súčasť koncernu od roku 2008." }
+      - { text: "Škoda", why: "Česká automobilka je jedna z hlavných značiek koncernu." }
+      - { text: "Audi", why: "Značka so štyrmi kruhmi patrí do koncernu." }
+      - { text: "SEAT", why: "Španielska automobilka." }
+      - { text: "Cupra", why: "Pôvodne športová verzia modelov inej španielskej značky, dnes samostatná značka." }
+      - { text: "Porsche", why: "Športové autá zo Stuttgartu patria do koncernu." }
+      - { text: "Lamborghini", why: "Talianske superautá patria do koncernu." }
+      - { text: "Bentley", why: "Britské luxusné autá patria do koncernu." }
+      - { text: "Ducati", why: "Talianske motorky patria do koncernu." }
+      - { text: "Scania", why: "Švédske nákladiaky patria pod skupinu Traton, ktorú VW vlastní." }
     wrong:
-      - { text: "Rolls-Royce", why: "Bentley patrí VW, ale Rolls-Royce Motor Cars vlastní BMW." }
+      - { text: "Rolls-Royce", why: "Rolls-Royce Motor Cars vlastní BMW." }
       - { text: "Mini", why: "Britská značka patrí BMW, ktoré nové Mini predáva od roku 2001." }
       - { text: "Volvo", why: "Švédske osobné autá väčšinovo vlastní čínsky Geely." }
       - { text: "Jaguar", why: "Spolu s Land Roverom patrí indickej skupine Tata." }
@@ -114,18 +112,18 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [vlastníci, autá]
-    source: https://en.wikipedia.org/wiki/Stellantis
+    source: "https://whatcar.com/news/what-is-stellantis/n26975; https://en.wikipedia.org/wiki/Stellantis"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Automobile_Dacia, /Lada, /Kia, /Volkswagen_Group, /Smart_(marque)"
     correct:
-      - { text: "Peugeot", why: "Trnavský závod, kde sa kedysi robili Peugeoty, dnes patrí Stellantisu." }
-      - { text: "Citroën", why: "Spolu s Peugeotom tvoril skupinu PSA, ktorá sa v januári 2021 spojila s Fiat Chrysler." }
-      - { text: "Fiat", why: "Taliansky základ druhej polovice Stellantisu." }
-      - { text: "Opel", why: "Opel patril General Motors až do roku 2017, potom ho kúpila PSA." }
-      - { text: "Jeep", why: "Americké terénne autá prišli cez Chrysler." }
-      - { text: "Maserati", why: "Luxusná talianska značka z Modeny." }
-      - { text: "Lancia", why: "Historická talianska značka, dnes súčasť Stellantisu." }
-      - { text: "Dodge", why: "Americké svalnaté autá, tiež dedičstvo Chrysleru." }
-      - { text: "Abarth", why: "Škorpión na rýchlych Fiatoch je samostatná značka koncernu." }
+      - { text: "Peugeot", why: "Francúzska značka so lvom v logu patrí do Stellantisu." }
+      - { text: "Citroën", why: "Francúzska značka zameraná na pohodlie, v rámci Stellantisu patrí k pôvodnej skupine PSA." }
+      - { text: "Fiat", why: "Talianska značka je jedným zo základov Stellantisu." }
+      - { text: "Opel", why: "Nemecká značka, ktorej britským dvojčaťom je Vauxhall." }
+      - { text: "Jeep", why: "Americké terénne autá, vrátane modelu Wrangler." }
+      - { text: "Maserati", why: "Luxusná talianska značka, v ponuke má SUV Grecale." }
+      - { text: "Lancia", why: "Talianska značka, ktorá sa v Británii predávala do roku 1994." }
+      - { text: "Dodge", why: "Americká značka, v Stellantise spolu s Chryslerom a Ramom." }
+      - { text: "Abarth", why: "Škorpión v logu, špecializuje sa na rýchle malé autá." }
     wrong:
       - { text: "Renault", why: "Francúzsky, ale samostatný konkurent Peugeotu." }
       - { text: "Dacia", why: "Rumunská značka patrí Renaultu." }
@@ -139,16 +137,16 @@ questions:
     difficulty: 3
     asOf: "2026-11"
     tags: [vlastníci, móda]
-    source: https://en.wikipedia.org/wiki/LVMH
+    source: "https://www.lvmh.com/en/our-maisons; https://en.wikipedia.org/wiki/LVMH"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Kering, /Chanel, /Hermès, /Rolex, /Cartier_(jeweler)"
     correct:
-      - { text: "Louis Vuitton", why: "Je priamo v názve: LVMH znamená Louis Vuitton Moët Hennessy." }
+      - { text: "Louis Vuitton", why: "Značka s monogramom je priamo v názve koncernu." }
       - { text: "Moët & Chandon", why: "Šampanské je M v skratke LVMH." }
       - { text: "Hennessy", why: "Koňak je H v skratke LVMH." }
-      - { text: "Dior", why: "Dior patrí pod LVMH, ktorý vedie Bernard Arnault." }
+      - { text: "Dior", why: "Parížsky módny dom." }
       - { text: "Sephora", why: "Reťazec parfumérií je tiež súčasť LVMH." }
-      - { text: "Bulgari", why: "Rímskeho klenotníka LVMH kúpil v roku 2011 za 5,2 miliardy dolárov." }
-      - { text: "Tiffany & Co.", why: "Newyorského klenotníka LVMH kúpil po dohode z roku 2019." }
+      - { text: "Bulgari", why: "Rímsky klenotník, v zozname LVMH ako Bvlgari." }
+      - { text: "Tiffany & Co.", why: "Newyorský klenotník patrí medzi domy koncernu." }
       - { text: "Fendi", why: "Taliansky módny dom z Ríma." }
       - { text: "Rimowa", why: "Aj nemecké hliníkové kufre patria luxusnému koncernu." }
     wrong:
@@ -166,14 +164,14 @@ questions:
     difficulty: 1
     asOf: "2026-11"
     tags: [vlastníci, internet]
-    source: https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Meta_Platforms
+    source: "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/; https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/; https://about.fb.com/news/2014/03/facebook-to-acquire-oculus/; https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Meta_Platforms"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Meta_Platforms, /Telegram_(software), /Viber, /Snap_Inc., /Signal_(software), /List_of_mergers_and_acquisitions_by_Amazon"
     correct:
-      - { text: "Instagram", why: "Facebook ho kúpil v apríli 2012 za 1 miliardu dolárov." }
-      - { text: "WhatsApp", why: "Kúpa za ohlásených 19 miliárd dolárov z roku 2014 je najväčšia v histórii Mety." }
+      - { text: "Instagram", why: "Facebook ho v apríli 2012 ohlásil za približne 1 miliardu dolárov v hotovosti a akciách." }
+      - { text: "WhatsApp", why: "Facebook v roku 2014 ohlásil približne 16 miliárd dolárov a ďalšie 3 miliardy v akciách pre zakladateľov a zamestnancov." }
       - { text: "Messenger", why: "Chat sa z Facebooku oddelil do samostatnej aplikácie." }
       - { text: "Threads", why: "Textová sociálna sieť Mety, konkurent X." }
-      - { text: "Oculus", why: "Okuliare na virtuálnu realitu Facebook kúpil v roku 2014 za 2 miliardy dolárov." }
+      - { text: "Oculus", why: "Okuliare na virtuálnu realitu Facebook v marci 2014 ohlásil za približne 2 miliardy dolárov." }
     wrong:
       - { text: "Telegram", why: "Založili ho bratia Pavel a Nikolaj Durovovci." }
       - { text: "Viber", why: "Patrí japonskému Rakutenu." }
@@ -187,15 +185,15 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [vlastníci, internet]
-    source: https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Alphabet
+    source: "https://googlepress.blogspot.com/2006/10/google-to-acquire-youtube-for-165_09.html; https://about.google/products/; https://blog.google/products/devices-services/fitbit-acquisition/; https://waymo.com/about/; https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Alphabet"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Waymo, /List_of_mergers_and_acquisitions_by_Amazon, /List_of_mergers_and_acquisitions_by_Microsoft"
     correct:
-      - { text: "YouTube", why: "Google ho kúpil v roku 2006 za 1,65 miliardy dolárov v akciách." }
-      - { text: "Android", why: "Systém Google kúpil v roku 2005 ako malý startup za zhruba 50 miliónov dolárov." }
-      - { text: "Waze", why: "Izraelskú navigáciu Google kúpil v roku 2013." }
-      - { text: "Fitbit", why: "Fitness náramky kúpil Google za 2,1 miliardy dolárov, obchod dokončil v roku 2021." }
-      - { text: "DeepMind", why: "Londýnske AI laboratórium Google kúpil v roku 2014." }
-      - { text: "Nest", why: "Inteligentné termostaty za 3,2 miliardy dolárov z roku 2014." }
+      - { text: "YouTube", why: "Google ho v roku 2006 ohlásil za 1,65 miliardy dolárov v akciách." }
+      - { text: "Android", why: "Mobilný systém patrí medzi produkty Googlu." }
+      - { text: "Waze", why: "Navigačná aplikácia s hlásením nehôd a policajných kontrol od ostatných vodičov." }
+      - { text: "Fitbit", why: "Fitness náramky, obchod Google dokončil v januári 2021." }
+      - { text: "DeepMind", why: "Londýnske laboratórium umelej inteligencie je súčasťou Googlu." }
+      - { text: "Nest", why: "Inteligentné termostaty a ďalšie zariadenia do domácnosti." }
       - { text: "Waymo", why: "Robotaxíky vznikli ako projekt Googlu, dnes samostatná firma pod Alphabetom." }
     wrong:
       - { text: "IMDb", why: "Filmovú databázu kúpil Amazon už v roku 1998." }
@@ -206,14 +204,14 @@ questions:
 
   - id: inditex-znacky
     type: pick
-    prompt: Ktoré z týchto módnych reťazcov patria španielskej skupine Inditex, majiteľovi Zary?
+    prompt: Ktoré z týchto módnych reťazcov patria španielskej skupine Inditex?
     difficulty: 1
     asOf: "2026-11"
     tags: [vlastníci, móda]
-    source: https://en.wikipedia.org/wiki/Inditex
+    source: "https://www.inditex.com/itxcomweb/en/brands; https://en.wikipedia.org/wiki/Inditex"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Mango_(retailer), /H%26M, /Primark, /LPP_(company), /Uniqlo"
     correct:
-      - { text: "Zara", why: "Vlajková loď Amancia Ortegu z Galície." }
+      - { text: "Zara", why: "Vlajková značka skupiny, podľa ktorej sa skupina neformálne označuje." }
       - { text: "Bershka", why: "Lacnejšia značka Inditexu pre mladých." }
       - { text: "Pull&Bear", why: "Tiež značka Inditexu, hoci znie skôr americky." }
       - { text: "Massimo Dutti", why: "Znie taliansky, ale je to španielska značka Inditexu." }
@@ -234,13 +232,13 @@ questions:
     difficulty: 1
     asOf: "2026-11"
     tags: [vlastníci, sladkosti]
-    source: https://en.wikipedia.org/wiki/Ferrero_SpA
+    source: "https://www.ferrero.com/int/en/our-brands/all-ferrero-brands; https://en.wikipedia.org/wiki/Ferrero_SpA"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Mars_Inc., /Mondelez_International, /Nestl%C3%A9"
     correct:
-      - { text: "Nutella", why: "Prvýkrát sa predávala v roku 1964." }
+      - { text: "Nutella", why: "Orieškovo-čokoládová nátierka." }
       - { text: "Kinder vajíčko", why: "Kinder je celá rodina sladkostí Ferrera." }
       - { text: "Ferrero Rocher", why: "Guľky v zlatom papieri nesú meno firmy." }
-      - { text: "Raffaello", why: "Kokosové guľky, súrodenec Ferrero Rocher." }
+      - { text: "Raffaello", why: "Kokosové guľky v bielom obale." }
       - { text: "Tic Tac", why: "Mätové cukríky v priehľadnej krabičke sú od Ferrera." }
       - { text: "Mon Chéri", why: "Bonbóny s višňou v likéri." }
       - { text: "Hanuta", why: "Lieskovoorieškové oblátky, tiež od Ferrera." }
@@ -259,10 +257,10 @@ questions:
     difficulty: 3
     asOf: "2026-11"
     tags: [vlastníci, pivo]
-    source: https://en.wikipedia.org/wiki/AB_InBev
+    source: "https://www.ab-inbev.com/our-brands; https://en.wikipedia.org/wiki/AB_InBev"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Stella_Artois, /Corona_(beer), /Beck%27s_Brewery, /Hoegaarden_Brewery, /Leffe, /Budweiser, /Staropramen_Brewery, /Guinness_(beer), /Tuborg, /Budweiser_Budvar_Brewery"
     correct:
-      - { text: "Budweiser (americký)", why: "Americký Budweiser od Anheuser-Busch sa o meno roky súdi s českým Budvarom." }
+      - { text: "Budweiser (americký)", why: "Americký Budweiser od Anheuser-Busch sa o meno roky súdi s európskym pivovarom." }
       - { text: "Stella Artois", why: "Belgický ležiak z Lovane." }
       - { text: "Corona", why: "Mexické pivo; v USA ho na základe licencie predáva Constellation Brands." }
       - { text: "Beck's", why: "Nemecké pivo z Brém." }
@@ -281,17 +279,17 @@ questions:
     prompt: Ktoré z týchto značiek pochádzajú zo Švédska?
     difficulty: 1
     tags: [krajiny]
-    source: https://en.wikipedia.org/wiki/Spotify
+    source: "https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://hmgroup.com/about-us/history/; https://www.tetrapak.com/en-us/about/history; https://www.husqvarnagroup.com/en/press/husqvarna-group-celebrating-325-years-1314447; https://en.wikipedia.org/wiki/Spotify"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/IKEA, /H%26M, /Ericsson, /Electrolux, /Absolut_Vodka, /Tetra_Pak, /Husqvarna_Group, /Nokia, /Carlsberg_Group, /Pandora_(jewelry), /Rovio_Entertainment, /Bang_%26_Olufsen, /Fazer, /Marimekko"
     correct:
       - { text: "Spotify", why: "Hudobná služba zo Štokholmu, založená v roku 2006." }
-      - { text: "IKEA", why: "Kamprad ju založil v roku 1943 v Agunnaryde; prvý obchodný dom otvorila v Älmhulte." }
+      - { text: "IKEA", why: "Ingvar Kamprad ju ako 17-ročný zaregistroval v roku 1943; meno vzniklo z jeho iniciál a názvov farmy a dediny." }
       - { text: "H&M", why: "Prvý obchod otvorili v roku 1947 v meste Västerås, vtedy pod menom Hennes." }
       - { text: "Ericsson", why: "Telekomunikačná firma zo Štokholmu, založená v roku 1876." }
-      - { text: "Electrolux", why: "Výrobca spotrebičov, pod menom Electrolux od roku 1919." }
+      - { text: "Electrolux", why: "Výrobca spotrebičov zo Štokholmu, založený v roku 1919." }
       - { text: "Absolut", why: "Vodka z mestečka Åhus." }
-      - { text: "Tetra Pak", why: "Výrobca nápojových krabíc vznikol v roku 1951 v Lunde." }
-      - { text: "Husqvarna", why: "Firma vznikla v roku 1689 ako štátna továreň na pušky." }
+      - { text: "Tetra Pak", why: "Výrobca nápojových krabíc vznikol v roku 1951 vo švédskom Lunde." }
+      - { text: "Husqvarna", why: "Firma vznikla v roku 1689 ako zbrojovka na pušky." }
     wrong:
       - { text: "Nokia", why: "Fínska firma, založená v roku 1865 v Tampere." }
       - { text: "Carlsberg", why: "Dánsky pivovar z Kodane." }
@@ -331,12 +329,12 @@ questions:
     prompt: Ktoré z týchto tvrdení o pôvode názvov značiek sú pravdivé?
     difficulty: 1
     tags: [názvy]
-    source: https://en.wikipedia.org/wiki/The_Lego_Group
+    source: "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history/; https://about.google/our-story/; https://www.haribo.com/en-us/about-us/history; https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://en.wikipedia.org/wiki/The_Lego_Group"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/H%C3%A4agen-Dazs, /Nike,_Inc., /Audi, /Volvo, /Haribo, /IKEA, /Samsung, /Google, /Backronym, /Nokia"
     correct:
-      - { text: "Lego pochádza z dánskeho „leg godt“ – hraj sa dobre", why: "Firmu založil v roku 1932 Ole Kirk Christiansen." }
-      - { text: "Häagen-Dazs je vymyslené slovo, ktoré malo znieť po dánsky", why: "Písmeno ä ani dvojica zs v dánčine vôbec nie sú; zmrzlina je z newyorského Bronxu." }
-      - { text: "Nike je pomenovaná po gréckej bohyni víťazstva", why: "Do roku 1971 sa firma volala Blue Ribbon Sports." }
+      - { text: "Lego pochádza z dánskeho „leg godt“ – hraj sa dobre", why: "Firmu založil v roku 1932 Ole Kirk Kristiansen." }
+      - { text: "Häagen-Dazs je vymyslené slovo, ktoré malo znieť po dánsky", why: "Písmeno ä ani dvojica zs v dánčine vôbec nie sú." }
+      - { text: "Nike je pomenovaná po gréckej bohyni víťazstva", why: "Nike je v gréckej mytológii okrídlená bohyňa víťazstva." }
       - { text: "Audi je latinský preklad priezviska zakladateľa", why: "Zakladateľ sa volal August Horch; nemecké „horch“ aj latinské „audi“ znamenajú počúvaj." }
       - { text: "Volvo znamená po latinsky „valím sa“", why: "Meno si pôvodne zaregistroval výrobca ložísk SKF." }
       - { text: "Haribo je skratka z mena Hans Riegel, Bonn", why: "HA-RI-BO: meno zakladateľa a mesto, kde firma vznikla." }
@@ -344,7 +342,7 @@ questions:
       - { text: "Google je skomolené slovo googol", why: "Googol je jednotka so sto nulami." }
     wrong:
       - { text: "Adidas je skratka „All Day I Dream About Sport“", why: "Túto skratku si ľudia vymysleli dodatočne; meno je z Adi Dassler." }
-      - { text: "IKEA znamená po švédsky „pre domov“", why: "Je to skratka: Ingvar Kamprad, statok Elmtaryd a dedina Agunnaryd." }
+      - { text: "IKEA znamená po švédsky „pre domov“", why: "Je to skratka z iniciál Ingvara Kamprada a názvov farmy Elmtaryd a dediny Agunnaryd." }
       - { text: "Häagen-Dazs založili dvaja Dáni", why: "Založili ju poľskí prisťahovalci Reuben a Rose Mattusovci." }
       - { text: "Nike bola od začiatku Nike", why: "Prvých sedem rokov sa volala Blue Ribbon Sports." }
 
@@ -364,7 +362,7 @@ questions:
       - { text: "Honda", why: "Založil ju Soičiró Honda." }
       - { text: "Bosch", why: "Založil ju Robert Bosch." }
       - { text: "Lamborghini", why: "Ferruccio Lamborghini vyrábal najprv traktory." }
-      - { text: "Michelin", why: "Bratia André a Édouard Michelinovci z Clermont-Ferrandu." }
+      - { text: "Michelin", why: "Firmu založili bratia André a Édouard Michelinovci." }
     wrong:
       - { text: "Tesla", why: "Pomenovaná po vynálezcovi Nikolovi Teslovi, ktorý zomrel desaťročia pred vznikom firmy." }
       - { text: "Mercedes", why: "Meno dostala podľa dcéry obchodníka Emila Jellinka." }
@@ -376,17 +374,17 @@ questions:
     prompt: Ktoré z týchto tvrdení o tom, čím firmy začínali, sú pravdivé?
     difficulty: 2
     tags: [história]
-    source: https://en.wikipedia.org/wiki/Nokia
+    source: "https://www.nokia.com/fi_fi/about-us/company/historiamme/; https://www.nintendo.co.jp/corporate/en/history/index.html; https://www.lamborghini-tractors.com/en-eu/history; https://www.husqvarnagroup.com/en/press/husqvarna-group-celebrating-325-years-1314447; https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://en.wikipedia.org/wiki/Nokia"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Nintendo, /Peugeot, /Lamborghini, /Toyota, /Husqvarna_Group, /Amazon_(company), /The_Lego_Group, /IKEA, /Samsung"
     correct:
-      - { text: "Nokia začínala ako továreň na drevovinu na výrobu papiera", why: "Banský inžinier Fredrik Idestam ju založil v roku 1865." }
-      - { text: "Nintendo vyrábalo hracie karty", why: "Ručne maľované karty hanafuda od roku 1889, hračky až v 60. rokoch." }
+      - { text: "Nokia začínala ako továreň na drevovinu na výrobu papiera", why: "Banský inžinier Fredrik Idestam založil v roku 1865 v južnom Fínsku prvú továreň na drevovinu." }
+      - { text: "Nintendo vyrábalo hracie karty", why: "Karty hanafuda vyrába od roku 1889 v Kjóte." }
       - { text: "Peugeot vyrábal mlynčeky na kávu a korenie", why: "Mlynčeky na kávu okolo roku 1840, na korenie od roku 1874." }
-      - { text: "Lamborghini vyrábal traktory", why: "Traktory Lamborghini Trattori sa vyrábajú dodnes, od roku 1973 ako samostatná firma." }
+      - { text: "Lamborghini vyrábal traktory", why: "Traktory značky Lamborghini Trattori sa vyrábajú od roku 1948." }
       - { text: "Toyota začínala pri tkáčskych stavoch", why: "Sakiči Tojoda vynašiel automatický tkáčsky stav." }
-      - { text: "Husqvarna vyrábala pušky", why: "Štátna zbrojovka mala začiatkom 18. storočia okolo 1 000 zamestnancov." }
+      - { text: "Husqvarna vyrábala pušky", why: "Zbrojovka pri vodopádoch v Huskvarne vznikla v roku 1689." }
     wrong:
-      - { text: "IKEA od prvého dňa predávala nábytok", why: "Začínala ako zásielkový obchod, nábytok pribudol až o päť rokov neskôr." }
+      - { text: "IKEA od prvého dňa predávala nábytok", why: "Začínala s perami, hodinkami a nylonkami, nábytok pribudol až v roku 1948." }
       - { text: "Lego vyrábalo od začiatku plastové kocky", why: "Prvé roky vyrábalo drevené hračky, plastové kocky až od roku 1949." }
       - { text: "Peugeot začínal výrobou bicyklov", why: "Bicykle prišli až okolo roku 1880, po pílach, mlynčekoch a korzetoch." }
       - { text: "Samsung začínal ako výrobca rádií", why: "Začínal v roku 1938 ako obchodná firma, elektroniku robí až od konca 60. rokov." }
@@ -397,21 +395,20 @@ questions:
     prompt: Ktoré z týchto akvizícií stáli viac ako 10 miliárd dolárov?
     difficulty: 2
     tags: [akvizície]
-    source: https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Microsoft
+    source: "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/; https://news.microsoft.com/2016/06/13/microsoft-to-acquire-linkedin/; https://news.microsoft.com/2022/01/18/microsoft-to-acquire-activision-blizzard-to-bring-the-joy-and-community-of-gaming-to-everyone-across-every-device/; https://www.nasdaq.com/press-release/elon-musk-to-acquire-twitter-2022-04-25; https://press.aboutamazon.com/2017/6/amazon-to-acquire-whole-foods-market; https://www.thewaltdisneycompany.com/disney-and-21st-century-fox-announce-per-share-value-in-connection-with-71-billion-acquisition/; https://news.microsoft.com/2011/05/10/microsoft-to-acquire-skype/; https://thewaltdisneycompany.com/disney-to-acquire-pixar/; https://thewaltdisneycompany.com/press-releases/disney-to-acquire-marvel-entertainment/; https://www.apple.com/newsroom/2014/05/28Apple-to-Acquire-Beats-Music-Beats-Electronics/; https://press.aboutamazon.com/news-releases/news-release-details/amazon-and-mgm-have-signed-agreement-amazon-acquire-mgm; https://googlepress.blogspot.com/2006/10/google-to-acquire-youtube-for-165_09.html; https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Microsoft"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Meta_Platforms, /List_of_mergers_and_acquisitions_by_Alphabet, /List_of_mergers_and_acquisitions_by_Amazon, /Acquisition_of_Twitter_by_Elon_Musk, /Acquisition_of_21st_Century_Fox_by_Disney, /Pixar, /Marvel_Entertainment, /Lucasfilm, /Beats_Electronics"
     correct:
-      - { text: "Facebook kupuje WhatsApp (2014)", why: "Ohlásená cena 19 miliárd dolárov." }
+      - { text: "Facebook kupuje WhatsApp (2014)", why: "Približne 16 miliárd dolárov a ďalšie 3 miliardy v akciách pre zakladateľov a zamestnancov, spolu teda 19." }
       - { text: "Microsoft kupuje LinkedIn (2016)", why: "26,2 miliardy dolárov za sociálnu sieť pre kariéru." }
       - { text: "Microsoft kupuje Activision Blizzard (2022)", why: "Tvorcov Call of Duty a World of Warcraft kúpil za vyše 68 miliárd dolárov." }
       - { text: "Elon Musk kupuje Twitter (2022)", why: "44 miliárd dolárov; firma sa potom premenovala na X." }
       - { text: "Amazon kupuje Whole Foods (2017)", why: "13,7 miliardy dolárov za americký reťazec biopotravín." }
-      - { text: "Google kupuje Motorola Mobility (2011)", why: "12,5 miliardy dolárov za výrobcu mobilov." }
-      - { text: "Disney kupuje 21st Century Fox (2019)", why: "71,3 miliardy dolárov po prebíjaní s Comcastom." }
+      - { text: "Disney kupuje 21st Century Fox (2019)", why: "Približne 71 miliárd dolárov za filmové a televízne aktíva." }
     wrong:
       - { text: "Google kupuje YouTube (2006)", why: "1,65 miliardy dolárov v akciách." }
       - { text: "Microsoft kupuje Skype (2011)", why: "8,5 miliardy dolárov." }
       - { text: "Disney kupuje Pixar (2006)", why: "7,4 miliardy dolárov." }
-      - { text: "Disney kupuje Marvel (2009)", why: "Zhruba 4 miliardy dolárov." }
+      - { text: "Disney kupuje Marvel (2009)", why: "Približne 4 miliardy dolárov." }
       - { text: "Apple kupuje Beats (2014)", why: "3 miliardy dolárov za slúchadlá a hudobnú službu." }
       - { text: "Amazon kupuje MGM (2021)", why: "8,45 miliardy dolárov za filmové štúdio." }
 
@@ -422,7 +419,7 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [slovensko, česko, vlastníci]
-    source: https://en.wikipedia.org/wiki/Matador_(company)
+    source: "https://www.prazdroj.cz/en/succesful-period-of-plzensky-prazdroj-a-record-breaking-amount-paid-to-the-czech-state-in-taxes; https://www.pernod-ricard.com/en/media/pernod-ricard-sell-becherovka-iconic-czech-bitter-maspex-group; https://heinekenslovensko.sk/zlaty-bazant/; https://www.volkswagen-group.com/en/brands-and-models-15811; https://en.wikipedia.org/wiki/Matador_(company)"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Pilsner_Urquell, sk.wikipedia.org/wiki/Pivovar_Šariš, sk.wikipedia.org/wiki/Zlatý_Bažant, cs.wikipedia.org/wiki/Orion_(čokoládovna), cs.wikipedia.org/wiki/Becherovka, en.wikipedia.org/wiki/Staropramen_Brewery, /Volkswagen_Group, /Budweiser_Budvar_Brewery, /Tatra_(company), /Zetor"
     correct:
       - { text: "Matador (pneumatiky)", why: "Firma vznikla v roku 1905 v Bratislave, pneumatiky dnes patria nemeckému Continentalu." }
@@ -446,16 +443,16 @@ questions:
     unit: rok
     difficulty: 2
     tags: [história]
-    source: https://en.wikipedia.org/wiki/Nokia
+    source: "https://www.nokia.com/fi_fi/about-us/company/historiamme/; https://www.coca-colacompany.com/about-us/history; https://www.nintendo.co.jp/corporate/en/history/index.html; https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history/; https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://www.adidas-group.com/en/about/history; https://en.wikipedia.org/wiki/Nokia"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Coca-Cola, /Nintendo, /The_Lego_Group, /Samsung, /IKEA, /Adidas"
     items:
-      - { text: "Nokia", value: 1865, why: "Továreň na drevovinu pri Tampere." }
+      - { text: "Nokia", value: 1865, why: "Továreň na drevovinu v južnom Fínsku." }
       - { text: "Coca-Cola", value: 1886, why: "Nápoj prvýkrát predali v máji 1886 v Atlante." }
       - { text: "Nintendo", value: 1889, why: "Hracie karty hanafuda z Kjóta." }
-      - { text: "Lego", value: 1932, why: "Firma začínala v dánskom Billunde, kde má sídlo dodnes." }
+      - { text: "Lego", value: 1932, why: "Dánska firma, ktorú dodnes vlastní rodina zakladateľa." }
       - { text: "Samsung", value: 1938, why: "Obchodná firma v kórejskom Tegu." }
-      - { text: "IKEA", value: 1943, why: "Zásielkový obchod 17-ročného Ingvara Kamprada." }
-      - { text: "Adidas", value: 1949, why: "Vznikla po rozchode bratov Dasslerovcov." }
+      - { text: "IKEA", value: 1943, why: "Obchodná firma 17-ročného Ingvara Kamprada." }
+      - { text: "Adidas", value: 1949, why: "Firmu v Herzogenaurachu založil Adi Dassler." }
 
   - id: rok-zalozenia-tech
     type: order
@@ -480,11 +477,11 @@ questions:
     unit: mld. USD
     difficulty: 2
     tags: [akvizície]
-    source: https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Microsoft
+    source: "https://news.microsoft.com/2016/06/13/microsoft-to-acquire-linkedin/; https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/; https://news.microsoft.com/2011/05/10/microsoft-to-acquire-skype/; https://news.microsoft.com/2018/06/04/microsoft-to-acquire-github-for-7-5-billion/; https://news.microsoft.com/source/2014/09/15/minecraft-to-join-microsoft/; https://about.fb.com/news/2014/03/facebook-to-acquire-oculus/; https://googlepress.blogspot.com/2006/10/google-to-acquire-youtube-for-165_09.html; https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Microsoft"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Meta_Platforms, /List_of_mergers_and_acquisitions_by_Alphabet"
     items:
       - { text: "LinkedIn (Microsoft, 2016)", value: 26.2, why: "26,2 miliardy dolárov." }
-      - { text: "WhatsApp (Facebook, 2014)", value: 19, why: "Ohlásená cena 19 miliárd dolárov." }
+      - { text: "WhatsApp (Facebook, 2014)", value: 19, why: "Približne 16 miliárd dolárov a ďalšie 3 miliardy v akciách pre zakladateľov a zamestnancov, spolu teda 19." }
       - { text: "Skype (Microsoft, 2011)", value: 8.5, why: "8,5 miliardy dolárov." }
       - { text: "GitHub (Microsoft, 2018)", value: 7.5, why: "7,5 miliardy dolárov." }
       - { text: "Minecraft – Mojang (Microsoft, 2014)", value: 2.5, why: "2,5 miliardy dolárov za švédske štúdio." }
@@ -535,10 +532,10 @@ questions:
     unit: mil. USD
     scale: log
     tolerance: 0.1
-    why: "Ohlásená cena bola 1 miliarda dolárov za aplikáciu, ktorá mala necelé dva roky. Akcie Facebooku potom klesli, takže pri uzavretí mal obchod hodnotu asi 715 miliónov."
+    why: "Ohlásená cena bola približne 1 miliarda dolárov v hotovosti a akciách."
     difficulty: 1
     tags: [akvizície]
-    source: https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Meta_Platforms
+    source: https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/
 
   - id: instagram-zamestnanci
     type: number
@@ -559,10 +556,10 @@ questions:
     unit: rokov
     scale: linear
     tolerance: 1
-    why: "Ako 17-ročný začal so zásielkovým obchodom, nábytok predával až o päť rokov neskôr."
+    why: "Ako 17-ročný začal s perami, hodinkami a nylonkami, nábytok pridal až v roku 1948."
     difficulty: 2
     tags: [história]
-    source: https://en.wikipedia.org/wiki/IKEA
+    source: "https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://en.wikipedia.org/wiki/IKEA"
 
   - id: adidas-pruhy
     type: number
@@ -595,24 +592,24 @@ questions:
     prompt: Ako sa volal výskumný projekt, z ktorého vznikol Google?
     difficulty: 2
     tags: [názvy, internet]
-    source: https://en.wikipedia.org/wiki/History_of_Google
-    correct: { text: "BackRub", why: "Projekt Larryho Pagea a Sergeja Brina na Stanforde z roku 1996." }
+    source: "https://about.google/our-story/; https://en.wikipedia.org/wiki/History_of_Google"
+    correct: { text: "BackRub", why: "Vyhľadávač, ktorý Larry Page a Sergey Brin postavili ako študenti na Stanforde." }
     wrong:
-      - { text: "Cadabra", why: "Tak sa v roku 1994 krátko volal Amazon." }
-      - { text: "Googol", why: "Z neho sa vzalo meno Google, ale projekt sa volal BackRub." }
-      - { text: "PageSearch", why: "Projekt sa volal BackRub." }
+      - { text: "Cadabra", why: "Tak sa na začiatku volal Amazon." }
+      - { text: "Googol", why: "Z tohto slova sa odvodilo meno Google, ale projekt sa volal inak." }
+      - { text: "PageSearch", why: "Projekt mal iné meno." }
 
   - id: amazon-povodny-nazov
     type: choice
     prompt: Ako sa volal Amazon, keď ho Jeff Bezos v roku 1994 založil?
     difficulty: 2
     tags: [názvy, internet]
-    source: https://en.wikipedia.org/wiki/Amazon_(company)
-    correct: { text: "Cadabra", why: "V novembri 1994 ho Bezos premenoval podľa najväčšej rieky sveta." }
+    source: "https://www.achievement.org/achiever/jeffrey-p-bezos/; https://en.wikipedia.org/wiki/Amazon_(company)"
+    correct: { text: "Cadabra", why: "Bezos firmu založil pod menom Cadabra, ako v abrakadabra." }
     wrong:
       - { text: "BackRub", why: "Tak sa volal výskumný projekt, z ktorého vznikol Google." }
       - { text: "Blue Ribbon", why: "Blue Ribbon Sports bol pôvodný názov firmy Nike." }
-      - { text: "Bookworm", why: "Amazon sa najprv volal Cadabra." }
+      - { text: "Bookworm", why: "Amazon sa najprv volal inak." }
 
   - id: puma-povodny-nazov
     type: choice
