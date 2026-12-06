@@ -11,7 +11,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto udalostí alebo hnutí priamo patria k Nežnej revolúcii v novembri a decembri 1989?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Nežná_revolúcia
+    source: "https://www.ustrcr.cz/data/cesta_k_listopadu_1989/docs/kalendarium_1985_1989.pdf; https://www.teraz.sk/slovensko/vpn-profil-nezna-revolucia-november/106135-clanok.html; https://sk.wikipedia.org/wiki/Nežná_revolúcia"
     correct:
       - text: Verejnosť proti násiliu (VPN)
         why: Navrhli ju 19. novembra 1989 a formálne vznikla 20. novembra v Bratislave ako hlavné občianske hnutie na Slovensku.
@@ -22,7 +22,7 @@ questions:
       - text: zásah na Národnej triede v Prahe
         why: Tvrdé potlačenie študentského pochodu 17. novembra odštartovalo celú revolúciu.
       - text: zrušenie vedúcej úlohy KSČ v ústave
-        why: Federálne zhromaždenie vypustilo článok 4 ústavy 29. novembra 1989.
+        why: Federálne zhromaždenie vypustilo z ústavy články o vedúcej úlohe KSČ 29. novembra 1989.
       - text: zvolenie Václava Havla za prezidenta
         why: Poslanci ho zvolili 29. decembra 1989, deň po zvolení Alexandra Dubčeka za predsedu parlamentu.
     wrong:
@@ -43,7 +43,7 @@ questions:
     type: pick
     prompt: Čo platilo pri rozdelení Česko-Slovenska k 1. januáru 1993 a v prvých mesiacoch samostatnosti?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Rozdelenie_Česko-Slovenska
+    source: "https://www.nbs.sk/_img/documents/_publikacie/ostatnepublik/nbs_spomienka_na_korunu.pdf; https://www.e15.cz/domaci/rozpad-spolecneho-statu-zpecetila-menova-odluka-1341680; https://static.slov-lex.sk/static/SK/ZZ/1992/541/vyhlasene_znenie.html; https://www.teraz.sk/import/slovensko-osn-clen/34914-clanok.html; https://www.teraz.sk/michal-kovac/profil-prveho-prezidenta-samostatnej-sl/222480-clanok.html; https://sk.wikipedia.org/wiki/Rozdelenie_Česko-Slovenska"
     correct:
       - text: "federálny majetok sa delil najmä v pomere 2 : 1"
         why: Hnuteľný a finančný majetok sa delil približne podľa počtu obyvateľov v prospech Česka.
@@ -54,7 +54,7 @@ questions:
       - text: Slovensko prijali do OSN ešte v januári 1993
         why: Členským štátom Organizácie Spojených národov sa stalo 19. januára 1993.
       - text: prvým prezidentom SR sa stal Michal Kováč
-        why: Zvolil ho parlament vo februári 1993 a do úradu nastúpil 2. marca 1993.
+        why: Zvolený bol 15. februára 1993 a do úradu nastúpil 2. marca 1993.
     wrong:
       - text: o rozdelení štátu rozhodli občania v referende
         why: Žiadne referendum sa nekonalo, zánik federácie odhlasovalo Federálne zhromaždenie.
@@ -73,7 +73,7 @@ questions:
     type: pick
     prompt: Ktorí z týchto politikov pôsobili v 90. rokoch (1990 – 1999) ako prezidenti alebo premiéri Česko-Slovenska či Slovenska?
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Zoznam_predsedov_vlády_Slovenska
+    source: "https://www.teraz.sk/slovensko/jan-carnogursky-niekdajsi-disident/764461-clanok.html; https://sita.sk/chronologia-politikov-ktori-zostavovali-vladu-od-roku-1992/; https://www.teraz.sk/michal-kovac/profil-prveho-prezidenta-samostatnej-sl/222480-clanok.html; https://ct24.ceskatelevize.cz/domaci/3524728-svedkem-byl-jen-velky-platan-pred-triceti-lety-klaus-a-meciar-dohodli-rozdeleni; https://sk.wikipedia.org/wiki/Zoznam_predsedov_vlády_Slovenska"
     correct:
       - text: Václav Havel
         why: Bol prezidentom ČSFR až do svojej abdikácie v júli 1992.
@@ -88,7 +88,7 @@ questions:
       - text: Jozef Moravčík
         why: Viedol dočasnú vládu od marca do decembra 1994.
       - text: Mikuláš Dzurinda
-        why: Predsedom vlády SR sa stal po voľbách v októbri 1998.
+        why: Vládu viedol od 30. októbra 1998, po septembrových voľbách.
     wrong:
       - text: Alexander Dubček
         why: Po roku 1989 bol predsedom Federálneho zhromaždenia, nie prezidentom ani premiérom.
@@ -107,7 +107,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto animovaných postavičiek alebo seriálov vznikli pôvodne v Československu?
     difficulty: 1
-    source: https://cs.wikipedia.org/wiki/Seznam_večerníčků
+    source: "https://www.novinky.cz/clanek/kultura-vecernicek-fenomen-ktery-nema-obdoby-40430739; https://english.radio.cz/node/8712991; https://www.stvr.sk/novinky/osobnosti/456142/jej-rozpravky-poznali-cele-generacie-deti-osud-marianny-grznarovej-vsak-vobec-nebol-rozpravkovy; https://cs.wikipedia.org/wiki/Seznam_večerníčků"
     correct:
       - text: Rumcajs
         why: Zbojníka z lesa Řáholec vymyslel Václav Čtvrtek a nakreslil Radek Pilař.
@@ -141,7 +141,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto filmov vznikli ešte pred rozdelením Československa (do konca roka 1992)?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Kategória:Československé_filmy
+    source: "https://nfa.cz/en/26273-what-a-wonderful-world-with-you; https://www.teraz.sk/kultura/m-zimkova-zviditelnila-fintice-zanec/718123-clanok.html; https://kviff.tv/catalog/the-millennial-bee; https://nfa.cz/en/26375-my-sweet-little-village; https://sfu.sk/eshop/fontana-pre-zuzanu-akcia/; https://www.novinky.cz/clanek/kultura-cesti-filmari-na-americkych-oscarech-283467; https://ct24.ceskatelevize.cz/specialy/30-let-zpet/3316687-30-let-zpet-svetova-premiera-prvniho-soukromeho-porevolucniho-filmu; https://kviff.tv/catalog/the-garden; https://www.ceskatelevize.cz/porady/1003204835-pelisky/; https://www.ceskatelevize.cz/porady/1018780764-samotari/; https://www.ceskatelevize.cz/porady/1065818155-pupendo/; https://sk.wikipedia.org/wiki/Kategória:Československé_filmy"
     correct:
       - text: S tebou mě baví svět
         why: Komédia Marie Poledňákovej vznikla v roku 1982.
@@ -152,14 +152,14 @@ questions:
       - text: Vesničko má středisková
         why: Komédia Jiřího Menzela z roku 1985 získala nomináciu na Oscara.
       - text: Fontána pre Zuzanu
-        why: Prvý diel hudobného filmu Dušana Rapoša vznikol v polovici 80. rokov.
+        why: Prvý diel hudobného filmu Dušana Rapoša vznikol v roku 1985.
       - text: Obecná škola
         why: Snímka Jana a Zdeňka Svěrákovcov z roku 1991 bola nominovaná na Oscara.
       - text: Tankový prapor
         why: Filmová adaptácia knihy Josefa Škvoreckého vznikla v roku 1991.
     wrong:
       - text: Fontána pre Zuzanu 2
-        why: Pokračovanie s Paľom Haberom prišlo do kín až v roku 1993.
+        why: Pokračovanie od Dušana Rapoša prišlo až v roku 1993.
       - text: Záhrada
         why: Poetický slovenský film Martina Šulíka vznikol v roku 1995.
       - text: Kolja
@@ -175,10 +175,10 @@ questions:
     type: pick
     prompt: Ktoré z týchto televíznych seriálov vznikli v Československu pred rokom 1993?
     difficulty: 1
-    source: https://cs.wikipedia.org/wiki/Kategorie:Československé_televizní_seriály
+    source: "https://www.stvr.sk/novinky/filmy-a-serialy/263173/detsky-program-plny-dobrodruznych-serialov-z-obdobia-cssr; https://ct24.ceskatelevize.cz/clanek/kultura/arabela-aneb-cesta-do-rise-pohadek-v-dobe-normalizace-244696; https://ct24.ceskatelevize.cz/clanek/kultura/kdyz-mas-v-chalupe-sovaka-a-kemra-218761; https://www.echo24.cz/a/SmE5M/zacala-nemocnice-pak-uz-se-cesi-od-obrazovek-se-serialy-o-lekarich-neodlepili; https://ct24.ceskatelevize.cz/clanek/kultura/priteli-chvatej-sos-193952; https://www.ceskatelevize.cz/porady/898320-navstevnici/283350950590001/; https://cs.wikipedia.org/wiki/Kategorie:Československé_televizní_seriály"
     correct:
       - text: Arabela
-        why: Rozprávkový seriál Václava Vorlíčka s čarovným prsteňom vznikol na prelome 70. a 80. rokov.
+        why: Rozprávkový seriál Václava Vorlíčka s čarovným prsteňom sa začal vysielať na Vianoce 1980.
       - text: Nemocnica na kraji mesta
         why: Seriál Jaroslava Dietla s primárom Sovou vysielali od roku 1978.
       - text: Spadla z oblakov
@@ -209,16 +209,16 @@ questions:
     type: pick
     prompt: Ktoré z týchto modelov áut vyrábali značky Škoda alebo Tatra ešte pred rokom 2000?
     difficulty: 2
-    source: https://cs.wikipedia.org/wiki/Škoda_Auto
+    source: "https://www.skoda-auto.com/world/history-1986-1995; https://www.skoda-auto.com/world/history-1996-2005; https://www.skoda-auto.com/world/history-2006-2015; https://automobilrevue.cz/rubriky/clanky/historie/technicke-muzeum-tatra-vzpominky-na-prvenstvi_41768.html; https://www.denik.cz/ekonomika/tatra-predstavila-novy-mod20110808/; https://www.autobild.de/klassik/artikel/tatra-t-613-1165176.html; https://cs.wikipedia.org/wiki/Škoda_Auto"
     correct:
       - text: Škoda 120
         why: Legendárny model s motorom vzadu schádzal z liniek v rokoch 1976 až 1990.
       - text: Škoda Favorit
         why: Prvý moderný hatchback značky s predným pohonom sa vyrábal od konca 80. rokov.
       - text: Škoda Forman
-        why: Verzia kombi odvodená od Favoritu vznikala v rokoch 1990 až 1995.
+        why: Verzia kombi s predným pohonom vznikala v rokoch 1990 až 1995.
       - text: Škoda Felicia
-        why: Priamy nástupca Favoritu už pod taktovkou Volkswagenu sa vyrábal od roku 1994.
+        why: Prvý model vyvinutý už pod taktovkou Volkswagenu sa vyrábal od roku 1994.
       - text: Škoda Octavia (novodobá)
         why: Prvá novodobá generácia prišla na trh v roku 1996.
       - text: Tatra 603
@@ -243,7 +243,7 @@ questions:
     type: pick
     prompt: Ktoré historické osobnosti alebo diela boli vyobrazené na obehových bankovkách slovenskej koruny (1993 – 2008)?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Slovenská_koruna
+    source: "https://www.nbs.sk/_img/documents/_publikacie/ostatnepublik/nbs_spomienka_na_korunu.pdf; https://www.cnb.cz/export/sites/cnb/.galleries/soubory_ke_stazeni/publikace/bankovky_mince_ls.pdf; https://www.cnb.cz/en/banknotes-and-coins/banknotes/5000-czk-uv/; https://sk.wikipedia.org/wiki/Slovenská_koruna"
     correct:
       - text: knieža Pribina
         why: Zdobilo najmenšiu 20-korunovú bankovku spolu s Nitrianskym hradom.
@@ -277,14 +277,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto slovenských kapiel alebo interpretov vydali svoj debutový štúdiový album v 90. rokoch (1990 – 1999)?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/IMT_Smile
+    source: "https://mojamuzika.dennikn.sk/novinky/inekafe-oslavia-20-te-vyrocie-prveho-albumu-vitaj-unikatnym-turne-v-bratislave-pridavaju-dalsi-koncert; https://mojamuzika.dennikn.sk/novinky/prve-dva-albumy-skupiny-hex-vychadzaju-na-vinyle-jezis-kristus-nosi-kratke-nohavice-a-abrakadabra; https://www.teraz.sk/kaleidoskop/igor-timko-lider-skupiny-no-name-oslavuj/346789-clanok.html; https://www.teraz.sk/historicky-kalendar/14-marec; https://divebombrecords.com/bands/gladiator; https://blog.sme.sk/jozefvarga1/zabava/horkyze-slize-boli-v-mojom-hladaciku-ked-este-vydali-prve-kazety; https://www.pravda.sk/koktail/hviezdne-kauzy/clanok/303546-zienka-domaca-jana-kirschner-jubiluje-a-rokmi-sa-meni; https://sk.wikipedia.org/wiki/IMT_Smile"
     correct:
       - text: IMT Smile
-        why: Debut Klik-klak s hitom Nepoznám vyšiel v roku 1997 (hit nahrali v roku 1996).
+        why: Debut Klik-klak s hitom Nepoznám vyšiel v roku 1997 (hit nahrali už v roku 1996).
       - text: Iné Kafe
         why: Punkrocková kapela odštartovala prvým štúdiovým albumom Vitaj! v roku 1998.
       - text: Jana Kirschner
-        why: Rovnomenný debut vydala v polovici 90. rokov, album V cudzom meste prišlo až v roku 1999.
+        why: Rovnomenný debut vznikol v roku 1996, hit V cudzom meste prišiel až o tri roky neskôr.
       - text: Hex
         why: Debut Ježiš Kristus nosí krátke nohavice vyšiel v roku 1992.
       - text: No Name
@@ -292,7 +292,7 @@ questions:
       - text: Gladiator
         why: Metalový debut Designation im vyšiel v roku 1992.
       - text: Horkýže Slíže
-        why: Prvý oficiálny album V rámci oného vydali v roku 1997.
+        why: Prvý album pre veľké vydavateľstvo, V rámci oného, vyšiel v roku 1997.
       - text: Peha
         why: Prešovská kapela debutovala albumom Niečo sa chystá v roku 1999.
     wrong:
@@ -307,7 +307,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto hračiek alebo sladkostí sa v Československu vyrábali či predávali už pred rokom 1989?
     difficulty: 1
-    source: https://cs.wikipedia.org/wiki/Igráček
+    source: "https://www.denik.cz/hobby/legendarni-ceske-hracky/; https://www.novinky.cz/clanek/zena-styl-popularni-stavebnice-slavi-sto-let-a-stale-ma-co-nabidnout-40339119; https://www.ceskenoviny.cz/zpravy/zamek-v-holesove-na-kromerizsku-vystavuje-modely-ze-stavebnice-seva/2493095; https://www.kudyznudy.cz/ceska-nej/prumysl/cecka-barevny-fenomen-80-let; https://www.mediaguru.cz/znacka-pedro-je-opet-videt-rozsiruje-portfolio; https://forbes.cz/navrat-ztraceneho-moncicaka-za-vynosny-comeback-plysove-ikony-muze-era-labubu/; https://cs.wikipedia.org/wiki/Igráček"
     correct:
       - text: Igráček
         why: Prvá postavička murára z družstva IGRA vznikla už v roku 1976.
@@ -316,7 +316,7 @@ questions:
       - text: stavebnica Seva
         why: Plastová polytechnická stavebnica zo Semíl vznikla koncom 70. rokov.
       - text: céčka
-        why: Plastové písmená C spôsobili v Československu zberateľský ošiaľ v 80. rokoch.
+        why: Plastové céčka z Jablonca spôsobili v Československu zberateľský ošiaľ v 80. rokoch.
       - text: žuvačka Pedro
         why: Žuvačku s chlapcom v sombrére začali vyrábať v roku 1968.
       - text: plyšový Mončiči
@@ -339,7 +339,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto počítačov, konzol alebo hier vyšli ešte pred koncom 90. rokov (do roku 1999 vrátane)?
     difficulty: 3
-    source: https://cs.wikipedia.org/wiki/Didaktik
+    source: "https://oldcomputer.info/8bit/didaktik/index.htm; https://spectrum.ieee.org/commodore-64/particle-19; https://computinghistory.org.uk/det/3959/Atari-800XL; https://cs.wikipedia.org/wiki/Didaktik"
     correct:
       - text: Didaktik Gama
         why: Klon ZX Spectra zo Skalice uviedli na trh v roku 1987.
@@ -375,7 +375,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Dejiny_Slovenska
+    source: "https://www.ustrcr.cz/data/cesta_k_listopadu_1989/docs/kalendarium_1985_1989.pdf; https://www.teraz.sk/michal-kovac/profil-prveho-prezidenta-samostatnej-sl/222480-clanok.html; https://dennikn.sk/547218/markiza-ma-20-rokov-politici-stali-o-jej-vplyv-nakoniec-ona-ovplyvnila-politiku/; https://www.teraz.sk/slovensko/schuster-priamo-zvoleny-prezident-ma/797920-clanok.html; https://sk.wikipedia.org/wiki/Dejiny_Slovenska"
     items:
       - { text: Nežná revolúcia, value: 1989 }
       - { text: prvé slobodné parlamentné voľby po páde režimu, value: 1990 }
@@ -389,7 +389,7 @@ questions:
     direction: asc
     unit: Sk
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Slovenská_koruna
+    source: "https://www.nbs.sk/_img/documents/_publikacie/ostatnepublik/nbs_spomienka_na_korunu.pdf; https://sk.wikipedia.org/wiki/Slovenská_koruna"
     items:
       - { text: knieža Pribina, value: 20 }
       - { text: svätí Cyril a Metod, value: 50 }
@@ -403,7 +403,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://cs.wikipedia.org/wiki/Škoda_Favorit
+    source: "https://www.skoda-auto.com/world/history-1986-1995; https://www.skoda-auto.com/world/history-1996-2005; https://automobilrevue.cz/rubriky/clanky/historie/technicke-muzeum-tatra-vzpominky-na-prvenstvi_41768.html; https://cs.wikipedia.org/wiki/Škoda_Favorit"
     items:
       - { text: Tatra 603, value: 1956 }
       - { text: Škoda 120, value: 1976 }
@@ -413,11 +413,11 @@ questions:
 
   - id: poradie-filmy-roky
     type: order
-    prompt: Zoraď tieto známe československé, slovenské a české filmy podľa roku uvedenia v kinách od najstaršieho.
+    prompt: Zoraď tieto známe československé, slovenské a české filmy podľa roku vzniku od najstaršieho.
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://cs.wikipedia.org/wiki/Obecná_škola
+    source: "https://www.teraz.sk/kultura/m-zimkova-zviditelnila-fintice-zanec/718123-clanok.html; https://nfa.cz/en/26375-my-sweet-little-village; https://www.novinky.cz/clanek/kultura-cesti-filmari-na-americkych-oscarech-283467; https://kviff.tv/catalog/the-garden; https://www.ceskatelevize.cz/porady/1003204835-pelisky/; https://cs.wikipedia.org/wiki/Obecná_škola"
     items:
       - { text: Pásla kone na betóne, value: 1982 }
       - { text: Vesničko má středisková, value: 1985 }
@@ -432,9 +432,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 1
-    why: Vysielanie odštartovala 31. augusta 1996 zo Záhorskej Bystrice.
+    why: Vysielanie odštartovala 31. augusta 1996 o siedmej večer prvou šou A sme tu!
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/TV_Markíza
+    source: "https://dennikn.sk/547218/markiza-ma-20-rokov-politici-stali-o-jej-vplyv-nakoniec-ona-ovplyvnila-politiku/; https://sk.wikipedia.org/wiki/TV_Markíza"
 
   - id: martikan-vek-atlanta
     type: number
@@ -445,7 +445,7 @@ questions:
     tolerance: 1
     why: Zlato v disciplíne C1 vyhral len dva mesiace po svojich 17. narodeninách.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Michal_Martikán
+    source: "https://www.olympedia.org/results/256163; https://www.olympedia.org/athletes/10719; https://sk.wikipedia.org/wiki/Michal_Martikán"
 
   - id: cena-skoda-favorit-1988
     type: number
@@ -468,13 +468,13 @@ questions:
     asOf: "2026-11"
     why: Slovensko malo v roku 1993 približne 5,3 milióna obyvateľov.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Demografia_Slovenska
+    source: "https://www.enviroportal.sk/uploads/report/1992-3-05-priciny-dosledky.pdf; https://sk.wikipedia.org/wiki/Demografia_Slovenska"
 
   - id: oscar-film-90
     type: choice
     prompt: Ktorý z týchto českých alebo slovenských filmov 90. rokov získal Oscara za najlepší cudzojazyčný film?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Kolja
+    source: "https://www.novinky.cz/clanek/kultura-cesti-filmari-na-americkych-oscarech-283467; https://nfa.cz/en/26375-my-sweet-little-village; https://sk.wikipedia.org/wiki/Kolja"
     correct:
       text: Kolja
       why: Snímka Jana Svěráka so Zdeňkom Svěrákom v hlavnej úlohe vyhrala Oscara v marci 1997.
@@ -490,10 +490,10 @@ questions:
     type: choice
     prompt: Na čo sa pôvodne vyrábali legendárne plastové „céčka“, ktoré deti v 80. rokoch zbierali a spájali do retiazok?
     difficulty: 2
-    source: https://cs.wikipedia.org/wiki/Céčka
+    source: "https://www.kudyznudy.cz/ceska-nej/prumysl/cecka-barevny-fenomen-80-let; https://cs.wikipedia.org/wiki/Céčka"
     correct:
       text: ako súčasti závesov do okien a dverí
-      why: Boli to súčiastky plastových závesov, z ktorých sa stal detský fenomén.
+      why: Pôvodne mali byť ozdobou alebo závesmi do dverí a okien, no nikto ich nechcel, kým si ich nevšimli deti.
     wrong:
       - text: ako zberateľské žetóny k žuvačkám Pedro
         why: Pedro bola len žuvačka, céčka k nej nepatrili.
