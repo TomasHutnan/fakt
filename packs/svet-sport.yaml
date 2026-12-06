@@ -10,26 +10,22 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o triatlone sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Triathlon
+    source: https://www.olympedia.org/sports/TRI; https://www.ironman.com/history; https://en.wikipedia.org/wiki/Triathlon
     note: "Ďalší zdroj: en.wikipedia.org/wiki/Ironman_Triathlon"
     tags: [triatlon, pravidlá]
     correct:
       - text: Olympijský triatlon tvorí 1,5 km plávania, 40 km na bicykli a 10 km behu
         why: Tejto vzdialenosti sa hovorí olympijská alebo štandardná.
       - text: Na olympiáde je triatlon od Sydney 2000
-        why: Do programu ho zaradili v septembri 1994, šesť rokov pred debutom.
+        why: MOV šport uznal v septembri 1994, šesť rokov pred olympijským debutom.
       - text: V Ironmane sa pláva 3,86 km
-        why: Pôvodne 2,4 míle; „Swim 2.4 miles!“ stálo v prvých pravidlách z Havaja.
+        why: Pôvodne 2,4 míle; „Swim 2.4 miles!“ stálo v pôvodných pravidlách.
       - text: V Ironmane sa na bicykli jazdí vyše 180 km
         why: Presne 180,2 km, teda 112 míľ.
       - text: Ironman končí celým maratónom
-        why: 42,195 km behu po plávaní a 180 km na bicykli.
+        why: Celý maratón má 42,195 km.
       - text: Prvý Ironman sa konal v roku 1978 na Havaji
-        why: Na štart sa postavilo 15 mužov, do cieľa ich došlo 12.
-      - text: Šprintový triatlon má polovičné vzdialenosti olympijského
-        why: 750 m plávania, 20 km na bicykli a 5 km behu.
-      - text: Na väčšinu Ironmanov má pretekár limit 16 až 17 hodín
-        why: Štart býva o 7:00, takže posledným pretekárom tlieskajú okolo polnoci.
+        why: Na štart sa postavilo 15 pretekárov; názov vznikol z vety „whoever finishes we'll call the Iron Man“.
     wrong:
       - text: Triatlon sa začína behom a končí plávaním
         why: Poradie je plávanie, bicykel a beh.
@@ -38,7 +34,7 @@ questions:
       - text: Na olympiáde je triatlon od Atlanty 1996
         why: Debutoval až o štyri roky neskôr v Sydney.
       - text: Ironman končí polmaratónom
-        why: Polmaratón je v polovičnom Ironmane 70.3, plný Ironman končí maratónom.
+        why: Plný Ironman končí celým maratónom, teda 26,2 míle.
       - text: V olympijskom triatlone sa na bicykli jazdí 90 km
         why: Jazdí sa 40 km; 90 km má polovičný Ironman.
 
@@ -46,7 +42,7 @@ questions:
     type: pick
     prompt: Z ktorých piatich disciplín sa skladal moderný päťboj až po olympiádu v Paríži 2024?
     difficulty: 2
-    source: https://www.uipmworld.org/sport/uipm-modern-pentathlon
+    source: https://www.uipmworld.org/sport/uipm-modern-pentathlon; https://www.olympedia.org/sports/MPN; https://www.uipmworld.org/sport/uipm-obstacle
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Modern_pentathlon, en.wikipedia.org/wiki/Modern_pentathlon_at_the_2024_Summer_Olympics"
     tags: [päťboj, olympiáda]
     correct:
@@ -55,9 +51,9 @@ questions:
       - text: plávanie voľným spôsobom
         why: V Paríži 2024 sa plávalo 200 m.
       - text: jazda na vylosovanom koni
-        why: Jazdec dostal neznámeho koňa; od roku 2025 jazdu nahradila prekážková dráha.
+        why: Skákanie cez prekážky na koni; Paríž 2024 bol poslednou olympiádou, na ktorej sa jazdilo.
       - text: streľba z pištole
-        why: Od roku 2011 sa strieľa laserovou pištoľou, spolu s behom tvorí záverečný laser-run.
+        why: Strieľa sa laserovou pištoľou z desiatich metrov.
       - text: beh
         why: Kto dobehne v laser-rune prvý, vyhral celý päťboj.
     wrong:
@@ -77,13 +73,13 @@ questions:
     prompt: Ktoré mestá usporiadali letnú olympiádu aspoň dvakrát?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Summer_Olympic_Games
+    source: https://www.olympedia.org/editions; https://la28.org/en/newsroom/LA28_Olympic_Sport_Program.html; https://en.wikipedia.org/wiki/Summer_Olympic_Games
     tags: [olympiáda, hostitelia]
     correct:
       - text: Londýn
         why: Trikrát – 1908, 1948 a 2012; ako prvé mesto v histórii.
       - text: Paríž
-        why: V rokoch 1900, 1924 a 2024; storočnica tých druhých hier.
+        why: V rokoch 1900, 1924 a 2024; teda presne sto rokov po hrách z roku 1924.
       - text: Los Angeles
         why: V rokoch 1932 a 1984, v roku 2028 bude hostiť tretíkrát.
       - text: Atény
@@ -111,7 +107,7 @@ questions:
     prompt: Ktoré krajiny usporiadali zimnú olympiádu aspoň dvakrát?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Winter_Olympic_Games
+    source: https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/Winter_Olympic_Games
     tags: [olympiáda, hostitelia, zimné]
     correct:
       - text: USA
@@ -134,7 +130,7 @@ questions:
       - text: Nemecko
         why: Len raz, Garmisch-Partenkirchen 1936.
       - text: Švédsko
-        why: Zimnú olympiádu nemalo nikdy, hoci na zimných hrách získalo 73 zlatých.
+        why: Zimnú olympiádu nemalo nikdy, hoci na zimných hrách získalo desiatky zlatých medailí.
       - text: Rusko
         why: Len raz, Soči 2014.
       - text: Čína
@@ -146,7 +142,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto športov boli v programe zimnej olympiády Miláno – Cortina 2026?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/2026_Winter_Olympics
+    source: https://www.olympedia.org/editions/72; https://www.olympedia.org/sports/CUR; https://en.wikipedia.org/wiki/2026_Winter_Olympics
     note: "Ukážkové športy: en.wikipedia.org/wiki/Winter_Olympic_Games"
     tags: [olympiáda, zimné, 2026]
     correct:
@@ -163,7 +159,7 @@ questions:
       - text: biatlon
         why: Jeho predchodca, vojenská hliadka, bol na hrách už v roku 1924.
       - text: sánkovanie
-        why: Päť disciplín vrátane ženských dvojíc.
+        why: Päť medailových súťaží.
     wrong:
       - text: bandy
         why: Hokej s loptičkou na veľkom ľade bol len ukážkovým športom v Osle 1952.
@@ -182,7 +178,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto športov boli v programe letnej olympiády v Paríži 2024?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/2024_Summer_Olympics
+    source: https://www.olympedia.org/editions/63; https://la28.org/en/newsroom/LA28_Olympic_Sport_Program.html; https://en.wikipedia.org/wiki/2024_Summer_Olympics
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/2028_Summer_Olympics, /Karate_at_the_2020_Summer_Olympics, /Golf"
     tags: [olympiáda, Paríž 2024]
     correct:
@@ -219,12 +215,12 @@ questions:
     prompt: Ktoré výpravy aspoň raz vyhrali hodnotenie národov podľa počtu zlatých medailí na letnej olympiáde?
     difficulty: 3
     asOf: "2024"
-    source: https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table
-    note: "Podľa počtu zlatých medailí; časť Medal leaders by year."
+    source: https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table
+    note: "Podľa počtu zlatých medailí v tabuľke každých hier na Olympedii; časť Medal leaders by year na Wikipédii."
     tags: [olympiáda, medaily]
     correct:
       - text: USA
-        why: Vyhrali 19 z 30 letných olympiád vrátane Paríža 2024.
+        why: Vyhrali 19 z 30 letných olympiád; v Paríži 2024 o poradí rozhodli až strieborné medaily.
       - text: Sovietsky zväz
         why: Šesťkrát, prvýkrát v Melbourne 1956.
       - text: Čína
@@ -247,7 +243,7 @@ questions:
       - text: Austrália
         why: Nevyhrala ani doma v Sydney 2000.
       - text: Maďarsko
-        why: Má 187 zlatých, ale hodnotenie žiadnej olympiády nevyhralo.
+        why: Má vyše 180 zlatých, ale hodnotenie žiadnej olympiády nevyhralo.
       - text: Taliansko
         why: Nevyhralo ani na domácej olympiáde v Ríme 1960.
 
@@ -256,8 +252,8 @@ questions:
     prompt: Ktoré krajiny aspoň raz vyhrali hodnotenie národov podľa počtu zlatých medailí na zimnej olympiáde?
     difficulty: 3
     asOf: "2026-02"
-    source: https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table
-    note: "Podľa počtu zlatých medailí; časť Medal leaders by year."
+    source: https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table
+    note: "Podľa počtu zlatých medailí v tabuľke každých hier na Olympedii; časť Medal leaders by year na Wikipédii."
     tags: [olympiáda, medaily, zimné]
     correct:
       - text: Nórsko
@@ -275,14 +271,14 @@ questions:
       - text: Rusko
         why: V Lillehammeri 1994, na prvých zimných hrách ako samostatná krajina.
       - text: Švédsko
-        why: V roku 1948 sa o prvé miesto delilo s Nórskom.
+        why: V roku 1948 sa o prvé miesto delilo so severským susedom.
     wrong:
       - text: Rakúsko
-        why: Má 76 zlatých, no hodnotenie zimnej olympiády nevyhralo nikdy.
+        why: Má vyše 70 zlatých, no hodnotenie zimnej olympiády nevyhralo nikdy.
       - text: Švajčiarsko
         why: Nevyhralo ani na dvoch domácich hrách v St. Moritzi.
       - text: Holandsko
-        why: Má 63 zlatých, ale na celkové víťazstvo to nikdy nestačilo.
+        why: Má vyše 50 zlatých, ale na celkové víťazstvo to nikdy nestačilo.
       - text: Taliansko
         why: Nevyhralo ani na troch domácich zimných olympiádach.
       - text: Japonsko
@@ -293,7 +289,7 @@ questions:
     prompt: Ktoré krajiny vyhrali majstrovstvá sveta vo futbale mužov?
     difficulty: 1
     asOf: "2026-07"
-    source: https://en.wikipedia.org/wiki/FIFA_World_Cup
+    source: https://www.espn.com/soccer/story/_/id/48913452/who-won-men-world-cup-all-winners-list-stats; https://www.espn.com/soccer/story/_/id/49403084/2026-world-cup-final-spain-argentina-score-ferran-torres-champions-title; https://en.wikipedia.org/wiki/FIFA_World_Cup
     tags: [futbal, MS]
     correct:
       - text: Brazília
@@ -303,7 +299,7 @@ questions:
       - text: Taliansko
         why: Štyri tituly, prvé dva v rokoch 1934 a 1938.
       - text: Argentína
-        why: Tri tituly; v roku 2026 prehrala finále so Španielskom.
+        why: Tri tituly; v roku 2026 prehrala finále po predĺžení 0:1.
       - text: Francúzsko
         why: Vyhralo v rokoch 1998 a 2018.
       - text: Uruguaj
@@ -329,11 +325,11 @@ questions:
     prompt: Ktoré krajiny usporiadali (aj spoločne s inými) majstrovstvá sveta vo futbale mužov aspoň dvakrát?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/FIFA_World_Cup
+    source: https://www.espn.com/soccer/story/_/id/48913452/who-won-men-world-cup-all-winners-list-stats; https://www.archives.fifa.com/fifa_world_cup; https://en.wikipedia.org/wiki/FIFA_World_Cup
     tags: [futbal, MS, hostitelia]
     correct:
       - text: Mexiko
-        why: Trikrát – 1970, 1986 a spolu s USA a Kanadou 2026.
+        why: Trikrát – 1970, 1986 a v roku 2026 spolu s dvoma susedmi; ako prvá krajina.
       - text: USA
         why: V roku 1994 a spoločne v roku 2026.
       - text: Taliansko
@@ -365,24 +361,24 @@ questions:
     prompt: Ktoré tvrdenia o tenise a grandslamoch sú pravdivé?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Tennis_scoring_system
+    source: https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html; https://www.espn.com/sports/tennis/wimbledon10/news/story?id=5322284; https://africa.espn.com/tennis/story/_/id/33516267/grand-slams-test-10-point-tiebreak-final-set-all-four-majors; https://ausopen.com/articles/news/10-grass-court-tournaments-you-may-never-have-known-existed; https://en.wikipedia.org/wiki/Tennis_scoring_system
     note: "Ďalší zdroj: en.wikipedia.org/wiki/Grand_Slam_(tennis)"
     tags: [tenis, pravidlá]
     correct:
       - text: Body v geme sa počítajú 15, 30, 40
-        why: Pôvod tejto stupnice nie je jasný, teórie o nej sa písali už v 16. storočí.
+        why: Štvrtý bod znamená gem, pri 40:40 je „deuce“.
       - text: Nula sa po anglicky hlási „love“
-        why: Pravidlá americkej federácie USTA dovoľujú aj obyčajné „zero, one, two, three“.
+        why: V tajbrejku sa body počítajú „zero, one, two, three“.
       - text: Wimbledon sa hrá na tráve
-        why: Je to najstarší grandslam, od roku 1877.
+        why: Hrá sa na ňom od roku 1877.
       - text: Roland Garros sa hrá na antuke
         why: Ako jediný z grandslamov.
       - text: Australian Open sa do roku 1987 hral na tráve
-        why: Od roku 1988 sa hrá na tvrdom povrchu v Melbourne Parku.
+        why: Od roku 1988 sa hrá na tvrdom povrchu.
       - text: Na všetkých grandslamoch sa v rozhodujúcom sete pri 6:6 hrá tajbrejk do 10 bodov
         why: Jednotné pravidlo platí od roku 2022.
       - text: Zápas môže vyhrať aj hráč, ktorý uhral menej bodov
-        why: Vo Wimbledone 2010 vyhral Isner nad Mahutom, hoci Mahut uhral o 24 bodov viac.
+        why: V päťsetovom zápase v roku 2010 vyhral Isner nad Mahutom, hoci Mahut uhral o 24 bodov viac.
     wrong:
       - text: US Open sa hrá na antuke
         why: Na antuke sa hral len v rokoch 1975 až 1977, dnes je na tvrdom povrchu.
@@ -399,24 +395,24 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o paralympiáde sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Paralympic_Games
+    source: https://www.paralympic.org/ipc/history; https://www.paralympic.org/news/sport-week-history-sitting-volleyball; https://www.paralympic.org/news/sport-week-history-wheelchair-rugby; https://paralympic.org/news/sport-week-10-things-know-about-goalball; https://en.wikipedia.org/wiki/Paralympic_Games
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/1960_Summer_Paralympics, /Goalball, /Sitting_volleyball, /Wheelchair_rugby, /Paralympic_sports"
     tags: [paralympiáda, história]
     correct:
       - text: Prvé paralympijské hry boli v Ríme v roku 1960
         why: Konali sa v tom istom meste ako olympiáda, prišlo 400 športovcov z 23 krajín.
       - text: Paralympiáda vyrástla z hier v anglickom Stoke Mandeville
-        why: V roku 1948 tam súťažili britskí vojnoví veteráni.
+        why: Dr. Ludwig Guttmann tam 29. júla 1948 zorganizoval prvé súťaže pre vozičkárov.
       - text: V goalballe hrajú tri proti trom loptou so zvončekmi
-        why: Lopta váži 1,25 kg a hráči ju počujú; všetci majú zakryté oči.
+        why: Lopta váži 1,25 kg a má v sebe zvončeky; hráči nosia očné clony.
       - text: Sedací volejbal vymysleli v Holandsku
-        why: V roku 1956 ako rehabilitáciu pre zranených vojakov.
+        why: V roku 1956 spojením volejbalu a nemeckého sitzballu.
       - text: Ragby na vozíku vzniklo v Kanade
-        why: Vymysleli ho v roku 1976 vo Winnipegu.
+        why: Vymysleli ho vo Winnipegu koncom 70. rokov (paralympic.org uvádza 1977, iné zdroje 1976).
       - text: Prvá zimná paralympiáda bola vo Švédsku
         why: V Örnsköldsviku v roku 1976.
       - text: Predpona „para“ dnes znamená „vedľa“, teda hry popri olympiáde
-        why: Pôvodne vznikol názov spojením slov paraplegik a olympiáda.
+        why: Pôvodne zrejme slovná hračka paraplegikov, spojenie slov paraplegik a olympiáda.
     wrong:
       - text: Prvé paralympijské hry boli v Tokiu v roku 1964
         why: Tokio malo druhé hry, prvé boli o štyri roky skôr v Ríme.
@@ -434,31 +430,31 @@ questions:
     prompt: Ktoré tvrdenia o Tour de France sú pravdivé?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Tour_de_France
+    source: https://www.procyclingstats.com/race/tour-de-france/history; https://www.nbcsports.com/cycling/news/2026-tour-de-france-jerseys-what-do-the-yellow-green-white-and-polka-dot-jerseys-mean; https://www.cyclingweekly.com/news/racing/tour-de-france/tour-de-france-the-jerseys-59552; https://en.wikipedia.org/wiki/Tour_de_France
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Giro_d%27Italia, /Vuelta_a_España"
     tags: [cyklistika, Tour de France]
     correct:
       - text: Prvá Tour sa išla v roku 1903
         why: V roku 2026 bol 113. ročník.
-      - text: Vznikla, aby sa lepšie predávali noviny
-        why: Vymysleli ju v denníku L'Auto, predchodcovi dnešného L'Équipe.
+      - text: Pôvodne ju organizoval denník L'Auto
+        why: Noviny tlačil na žltom papieri.
       - text: Zelený dres nosí najlepší v bodovacej súťaži
-        why: Je to dres pre špurtérov.
+        why: Body dostávajú za poradie v etapách aj na priebežných špurtoch.
       - text: Bodkovaný dres nosí najlepší vrchár
-        why: Biely dres s červenými bodkami.
+        why: Biely podklad s červenými bodkami.
       - text: Biely dres patrí najlepšiemu jazdcovi do 26 rokov
         why: Súťaž mladých jazdcov.
       - text: Bežne má 21 etáp
-        why: Jazdí sa počas 23 až 24 dní, spolu okolo 3 500 km.
+        why: Jazdí sa tri týždne; ročník 2026 mal 21 etáp a začal v Barcelone.
       - text: V roku 2024 nekončila v Paríži
-        why: Pre olympiádu skončila časovkou v Nice, prvýkrát mimo Paríža.
+        why: Pre olympiádu skončila časovkou Monako – Nice.
       - text: Poslednému jazdcovi v celkovom poradí sa hovorí „červená lampa“
-        why: Lanterne rouge, podľa červeného svetla na konci vozidla.
+        why: Lanterne rouge, podľa červeného svetla na poslednom vozni vlaku.
     wrong:
       - text: Lídra pretekov spoznáte podľa ružového dresu
         why: Ružový dres nosí líder Giro d'Italia, na Tour je to žltý.
       - text: Červený dres nosí líder celkového poradia
-        why: To je Vuelta; na Tour bol červený dres za priebežné šprinty v rokoch 1984 – 1989.
+        why: Červený dres je z Vuelty; na Tour nosí líder žltý.
       - text: Jazdí sa každý rok bez prestávky od roku 1903
         why: Počas oboch svetových vojen sa nejazdila.
       - text: Bodkovaný dres nosí najlepší špurtér
@@ -471,7 +467,7 @@ questions:
     prompt: Ktoré tvrdenia o Stanleyho pohári sú pravdivé?
     difficulty: 2
     asOf: "2026-06"
-    source: https://en.wikipedia.org/wiki/Stanley_Cup
+    source: https://www.hhof.com/thecollection/stanleycup_history.html; https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf; https://www.nhl.com/news/stanley-cup-has-incredible-125-years-of-history-287633638; https://en.wikipedia.org/wiki/Stanley_Cup
     tags: [hokej, NHL]
     correct:
       - text: Pomenovali ho po generálnom guvernérovi Kanady
@@ -479,7 +475,7 @@ questions:
       - text: Je to najstaršia trofej pre profesionálne kluby v Severnej Amerike
         why: Objednali ho v roku 1892 a prvýkrát udelili v roku 1893.
       - text: Na pohár sa gravírujú mená víťazných hráčov
-        why: Robí sa to každý rok od roku 1924, čo je pri trofejach nezvyčajné.
+        why: Robí sa to od roku 1924, čo je pri trofejach nezvyčajné.
       - text: V roku 1919 ho neudelili pre epidémiu španielskej chrípky
         why: Je to jeden z len dvoch rokov bez víťaza.
       - text: V roku 2005 ho neudelili pre výluku v NHL
@@ -505,23 +501,23 @@ questions:
     prompt: Ktoré tvrdenia o Super Bowle sú pravdivé?
     difficulty: 2
     asOf: "2026-02"
-    source: https://en.wikipedia.org/wiki/Super_Bowl
+    source: https://www.espn.com/nfl/superbowl/history/winners; https://www.nfl.com/news/seahawks-patriots-in-super-bowl-lx-what-we-learned-from-seattle-s-29-13-win; https://www.nfl.com/news/super-bowl-50-marks-landmark-occasion-for-nfl-s-biggest-stage-0ap3000000465802; https://www.profootballhof.com/news/moments-in-nfl-history-championship-trophy-gets-new-iconic-name; https://www.nfl.com/news/nfl-season-to-feature-17-regular-season-games-per-team; https://en.wikipedia.org/wiki/Super_Bowl
     tags: [americký futbal, NFL]
     correct:
       - text: Prvý Super Bowl sa hral v januári 1967
-        why: Spočiatku sa ani nevolal Super Bowl, oficiálny názov má od tretieho ročníka.
+        why: Spočiatku sa volal AFL–NFL World Championship Game, meno Super Bowl dostal spätne.
       - text: Ročníky sa označujú rímskymi číslicami
-        why: Od piateho ročníka v januári 1971.
+        why: Napríklad ročník v roku 2022 mal číslo LVI.
       - text: Super Bowl v roku 2016 nemal rímsku číslicu
         why: Namiesto „L“ sa volal Super Bowl 50.
       - text: Víťaz dostane trofej Vinca Lombardiho
-        why: Trofej nesie meno Vinca Lombardiho, nie názov ligy.
+        why: Meno nesie oficiálne od roku 1970; je zo striebra od Tiffany & Co.
       - text: Najviac titulov, šesť, majú Pittsburgh a New England
-        why: Patriots majú aj najviac účastí vo finále – 12.
+        why: Jeden z nich má aj najviac účastí vo finále – 12.
       - text: Super Bowl LX vyhrali Seattle Seahawks
-        why: Seahawks porazili Patriots 29:13 a oplatili im prehru z roku 2015.
+        why: Vyhrali 29:13 a oplatili súperovi prehru z roku 2015.
       - text: Od roku 2022 sa hrá druhú nedeľu vo februári
-        why: Predtým sa hrával v januári a neskôr začiatkom februára.
+        why: Sezóna 2021 mala prvýkrát 17 zápasov; Super Bowl LVI bol 13. februára 2022.
     wrong:
       - text: Super Bowl LX vyhrali New England Patriots
         why: Patriots prehrali so Seattlom 13:29.
@@ -532,13 +528,13 @@ questions:
       - text: Víťaz dostane Stanleyho pohár
         why: Stanleyho pohár je hokejový, v NFL je trofej Vinca Lombardiho.
       - text: Super Bowl sa vždy hrá v januári
-        why: Od roku 2022 sa hrá druhú nedeľu vo februári.
+        why: Super Bowl LVI bol 13. februára 2022, teda vo februári.
 
   - id: curling-fakty
     type: pick
     prompt: Ktoré tvrdenia o curlingu sú pravdivé?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Curling
+    source: https://worldcurling.org/about/curling/; https://worldcurling.org/about/history/; https://en.wikipedia.org/wiki/Curling
     note: "Ďalší zdroj: en.wikipedia.org/wiki/Curling_at_the_Winter_Olympics"
     tags: [curling, zimné, pravidlá]
     correct:
@@ -547,15 +543,15 @@ questions:
       - text: Každý hráč hodí v jednom ende dva kamene
         why: Tím má osem kameňov, v jednom ende sa ich teda hodí šestnásť.
       - text: Kamene sú zo žuly
-        why: Žula pochádza zo škótskeho ostrova Ailsa Craig a z lomu Trefor vo Walese.
+        why: Používa sa osobitný druh hustej žuly.
       - text: Zametanie znižuje trenie, takže kameň dôjde ďalej
-        why: Dvaja zametači idú vedľa kameňa a upravujú mu dráhu.
+        why: Zametanie ľad zohrieva, kameň môže dôjsť o dva-tri metre ďalej a menej zatáča.
       - text: Zápas má zvyčajne osem alebo desať endov
-        why: Pri remíze sa hrajú ďalšie endy.
+        why: V tradičnej hre desať endov, v niektorých formátoch osem.
       - text: Curling pochádza zo Škótska
-        why: Hral sa tam už v neskorom stredoveku.
-      - text: Prezýva sa „šach na ľade“
-        why: Po anglicky aj „The Roaring Game“, hučiaca hra.
+        why: Prvý písomný záznam o hre je z roku 1540 z mesta Paisley.
+      - text: Prezýva sa „hučiaca hra“
+        why: Po anglicky „The Roaring Game“ – hučí kameň, ktorý sa kĺže po ľade.
       - text: Bol už na prvej zimnej olympiáde v Chamonix 1924
         why: Výsledky z roku 1924 však MOV uznal za oficiálne až v roku 2006.
     wrong:
@@ -576,22 +572,22 @@ questions:
     type: pick
     prompt: Ktoré bodové hodnoty sú správne?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Rugby_union
+    source: https://passport.world.rugby/media/jxrnmptk/2026en-laws-of-the-game-compressed.pdf; https://media.nfl.com/content/dam/communications/Official%20Playing%20Rules/2025%20Official%20Playing%20Rules.pdf; https://apps.lords.org/assets/Uploads/MCC-Laws-of-Cricket-2017-Code-Final-18-Apr.pdf; https://dartswdf.com/storage/uploads/fb05b306-c92c-4f08-b512-affb092a1b3d/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf; https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-v1-1.pdf; https://snookerhq.com/records/147-breaks/; https://en.wikipedia.org/wiki/Rugby_union
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/American_football, /Basketball, /Cricket, /Darts, /Maximum_break"
     tags: [pravidlá, body]
     correct:
       - text: "Ragby: položenie lopty (try) za 5 bodov"
-        why: Nasledujúci výkop (konverzia) pridá ešte 2 body.
+        why: Tím po ňom dostane šancu na ďalšie body kopom na tyče.
       - text: "Ragby: trestný kop za 3 body"
         why: Rovnako ako kop z hry (drop goal).
       - text: "Americký futbal: touchdown za 6 bodov"
-        why: Šesť bodov platí od roku 1912.
+        why: Po ňom nasleduje kop za 1 bod alebo rozohra za 2 body.
       - text: "Americký futbal: field goal za 3 body"
-        why: Od roku 1909, predtým mal vyššiu hodnotu.
+        why: Kop z hry cez tyče počas útoku.
       - text: "Kriket: odpal cez hranicu ihriska bez dopadu za 6 behov"
         why: Ak sa lopta po ceste dotkne zeme, sú to štyri behy.
       - text: "Šípky: vnútorný stred terča za 50 bodov"
-        why: Zelený prstenec okolo neho je za 25.
+        why: Vonkajší prstenec okolo neho je za 25.
       - text: "Šípky: najviac 180 bodov tromi šípkami"
         why: Tri šípky v trojitej dvadsiatke.
       - text: "Snooker: maximálny brejk za 147 bodov"
@@ -614,20 +610,20 @@ questions:
     type: pick
     prompt: Ktoré z týchto bojových umení a športov pochádzajú z Japonska?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Judo
+    source: https://www.olympedia.org/sports/JUD; https://www.olympedia.org/sports/SUM; https://www.olympedia.org/sports/KEN; https://aikikai.or.jp/eng/aikido/history/; https://www.olympedia.org/sports/TKW; https://en.wikipedia.org/wiki/Judo
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Sumo, /Kendo, /Aikido, /Jujutsu, /Taekwondo, /Capoeira, /Muay_Thai, /Sambo_(martial_art), /Savate, /Wushu_(sport), /Brazilian_jiu-jitsu"
     tags: [bojové športy, pôvod]
     correct:
       - text: džudo
-        why: Názov znamená „jemná cesta“, na olympiáde je od Tokia 1964.
+        why: Vytvoril ho Džigoro Kano, ktorý v roku 1882 otvoril prvú školu Kódókan.
       - text: sumo
-        why: Zápasí sa v kruhovom ringu dohjó.
+        why: Na olympiáde ho predviedli v Tokiu 1964 ako ukážkový šport.
       - text: kendó
-        why: Šerm bambusovými mečmi šinai, vychádza zo šermu samurajov.
+        why: Japonský šerm; v Tokiu 1964 bol ukážkovým športom spolu s dvoma ďalšími japonskými disciplínami.
       - text: aikido
-        why: Súťaže v aikide sú sporné, mnohí ich považujú za proti duchu umenia.
+        why: Zakladateľ Morihei Ueshiba začal názov aikido používať v roku 1942.
       - text: džiu-džicu
-        why: Staré japonské umenie, z ktorého vychádza aj džudo.
+        why: Staré japonské umenie, z ktorého Kano vytvoril svoj nový štýl.
     wrong:
       - text: taekwondo
         why: Pochádza z Kórey, na olympiáde je od roku 2000.
@@ -648,20 +644,20 @@ questions:
     type: pick
     prompt: Ktoré z týchto športov vznikli v USA?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Basketball
+    source: https://springfield.edu/about/birthplace-of-basketball; https://www.fivb.com/volleyball/the-game/history/; https://www.ncaa.com/news/football/article/2017-11-06/college-football-history-heres-when-1st-game-was-played; https://www.olympedia.org/sports/SBL; https://www.olympedia.org/sports/SKB; https://en.wikipedia.org/wiki/Basketball
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Volleyball, /Softball, /Skateboarding, /American_football, /Golf, /Ice_hockey, /Handball, /Rugby_union, /Cricket, /Table_tennis"
     tags: [pôvod]
     correct:
       - text: basketbal
-        why: Vymyslel ho James Naismith v roku 1891 v Springfielde; prvé koše boli košíky na broskyne.
+        why: Vymyslel ho James Naismith v roku 1891 na dnešnej Springfield College.
       - text: volejbal
         why: Vymyslel ho William Morgan v roku 1895 v Holyoke a nazval ho „mintonette“.
       - text: americký futbal
-        why: Prvý zápas hrali Princeton a Rutgers v roku 1869.
+        why: Prvý univerzitný zápas hrali Rutgers a Princeton v roku 1869.
       - text: softbal
-        why: Vznikol v roku 1887.
+        why: Vznikol v 90. rokoch 19. storočia ako variant baseballu; volal sa aj mushball či kittenball.
       - text: skateboarding
-        why: Kalifornskí surfisti si chceli zajazdiť, aj keď neboli vlny.
+        why: Prvé skateboardy vznikli v USA už v 40. rokoch 20. storočia; olympijský je od Tokia 2020.
     wrong:
       - text: golf
         why: Pochádza zo Škótska z 15. storočia.
@@ -768,7 +764,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Grand_Slam_(tennis)
+    source: https://ausopen.com/articles/news/10-grass-court-tournaments-you-may-never-have-known-existed; https://www.itftennis.com/media/2101/surfaces-history-of-tennis-courts.pdf; https://en.wikipedia.org/wiki/Grand_Slam_(tennis)
     tags: [tenis, história]
     items:
       - { text: Wimbledon, value: 1877, why: "Najstarší tenisový turnaj na svete." }
@@ -782,17 +778,17 @@ questions:
     direction: desc
     unit: g
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Basketball
+    source: https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-v1-1.pdf; https://www.theifab.com/laws/latest/the-ball/; https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf; https://content.mlb.com/documents/2/2/4/305750224/2019_Official_Baseball_Rules_FINAL_.pdf; https://www.itftennis.com/media/14104/2025-technical-booklet.pdf; https://www.randa.org/en/roe/the-rules-of-equipment/part-4-conformance-of-balls; https://db.ittf.com/sites/default/files/public/2020-02/2019ITTFHandbook_v2.pdf; https://en.wikipedia.org/wiki/Basketball
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Ball_(association_football), /Hockey_puck, /Baseball_(ball), /Tennis_ball, /Golf_ball, /Table_tennis"
     tags: [náčinie]
     items:
-      - { text: basketbalová lopta mužov, value: 624, label: "asi 624 g", why: "22 uncí, veľkosť 7." }
+      - { text: basketbalová lopta mužov, value: 600, label: "580 – 620 g", why: "Veľkosť 7 podľa pravidiel FIBA." }
       - { text: futbalová lopta, value: 430, label: "410 – 450 g", why: "Obvod 68 až 70 cm." }
       - { text: hokejový puk, value: 163, label: "156 – 170 g", why: "Tvrdá vulkanizovaná guma." }
-      - { text: baseballová loptička, value: 145, label: "142 – 149 g", why: "Kožený obal je zošitý červenou niťou." }
+      - { text: baseballová loptička, value: 145, label: "142 – 149 g", why: "Pravidlá určujú 5 až 5¼ unce." }
       - { text: tenisová loptička, value: 58, label: "56 – 59,4 g", why: "Priemer 6,54 až 6,86 cm." }
       - { text: golfová loptička, value: 46, label: "najviac 45,93 g", why: "Pravidlá určujú len hornú hranicu." }
-      - { text: pingpongová loptička, value: 2.7, label: "2,7 g", why: "Priemer 40 mm, od roku 2000." }
+      - { text: pingpongová loptička, value: 2.7, label: "2,7 g", why: "Priemer 40 mm." }
 
   - id: dlzka-zapasu
     type: order
@@ -800,7 +796,7 @@ questions:
     direction: desc
     unit: min
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Association_football
+    source: https://www.theifab.com/laws/latest/the-duration-of-the-match/; https://passport.world.rugby/laws-of-the-game/laws-by-number/5-time/; https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf; https://official.nba.com/rule-no-5-scoring-and-timing/; https://digitalhub.fifa.com/m/20d52e6779b53321/original/FUTSAL-Laws-of-the-Game-2025-2026.pdf; https://en.wikipedia.org/wiki/Association_football
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Rugby_union, /Ice_hockey, /Basketball, /Futsal"
     tags: [pravidlá, čas]
     items:
@@ -816,16 +812,16 @@ questions:
     direction: desc
     unit: hráčov
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Australian_rules_football
+    source: https://resources.afl.com.au/afl/document/2025/03/21/19a8bff6-8f49-45b9-b686-83a64db02fe0/LEGAL_2025_150532_Laws-of-the-Game_Booklet_Digital_FA.pdf; https://passport.world.rugby/media/jxrnmptk/2026en-laws-of-the-game-compressed.pdf; https://www.theifab.com/laws/latest/the-players/; https://content.mlb.com/documents/2/2/4/305750224/2019_Official_Baseball_Rules_FINAL_.pdf; https://www.ihf.info/media-center/news/handball-101-understand-essentials-olympic-handball-tournament-begins; https://www.fivb.com/volleyball/the-game/basic-rules/; https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-v1-1.pdf; https://en.wikipedia.org/wiki/Australian_rules_football
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Rugby_union, /Association_football, /Baseball, /Handball, /Volleyball, /Basketball"
     tags: [pravidlá, tímy]
     items:
-      - { text: austrálsky futbal, value: 18, why: "Hrá sa na oválnom ihrisku, často na kriketovom štadióne." }
-      - { text: ragby, value: 15, why: "Ragbyová liga má len 13 hráčov." }
-      - { text: futbal, value: 11, why: "Rovnako ako kriket, pozemný hokej či americký futbal." }
+      - { text: austrálsky futbal, value: 18, why: "Na ihrisku môže byť najviac 18 hráčov na tím." }
+      - { text: ragby, value: 15, why: "Pri mlyne sa spojí osem hráčov z každého tímu." }
+      - { text: futbal, value: 11, why: "Najviac jedenásť hráčov na tím, jeden z nich brankár." }
       - { text: baseball, value: 9, why: "Tímy sa striedajú v odpale a v poli." }
       - { text: hádzaná, value: 7, why: "Šesť hráčov v poli a brankár." }
-      - { text: volejbal, value: 6, why: "Rovnako ako v ľadovom hokeji vrátane brankára." }
+      - { text: volejbal, value: 6, why: "Šesť hráčov na dvorci; po získaní podania sa otáčajú o jedno miesto." }
       - { text: basketbal, value: 5, why: "Rovnako ako vo futsale." }
 
   - id: loh-zlate-medaily
@@ -835,8 +831,8 @@ questions:
     unit: zlatých
     difficulty: 2
     asOf: "2024"
-    source: https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table
-    note: "Tabuľka bez predchodcov (Summer Olympics excluding precursors)."
+    source: https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table
+    note: "Tabuľka bez predchodcov (Summer Olympics excluding precursors); poradie potvrdzuje súčet tabuliek jednotlivých hier na Olympedii (USA 1110, SSSR 395, Francúzsko 247, Taliansko 234, Maďarsko 188), čísla sa o pár zlatých líšia."
     tags: [olympiáda, medaily]
     items:
       - { text: USA, value: 1106, why: "Ako jediná krajina majú vyše tisíc zlatých." }
@@ -852,8 +848,8 @@ questions:
     unit: zlatých
     difficulty: 2
     asOf: "2026-02"
-    source: https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table
-    note: "Tabuľka bez predchodcov (Winter Olympics excluding precursors), po hrách 2026."
+    source: https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table
+    note: "Tabuľka bez predchodcov (Winter Olympics excluding precursors), po hrách 2026. Poradie potvrdzuje súčet tabuliek jednotlivých zimných hier na Olympedii (Nórsko 157, USA 117, Kanada 68, Švajčiarsko 63, Taliansko 51); presné čísla sa od Wikipédie líšia."
     tags: [olympiáda, medaily, zimné]
     items:
       - { text: Nórsko, value: 166, why: "Vedie historickú tabuľku zimných hier, kde sa jednotlivé nemecké tímy rátajú osobitne." }
@@ -891,7 +887,7 @@ questions:
     tolerance: 0.05
     why: Presne 180,2 km (112 míľ); predtým 3,86 km plávania a potom celý maratón.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Ironman_Triathlon
+    source: https://www.ironman.com/history; https://en.wikipedia.org/wiki/Ironman_Triathlon
     tags: [triatlon]
 
   - id: snooker-maximum
@@ -901,9 +897,10 @@ questions:
     unit: bodov
     scale: linear
     tolerance: 5
-    why: Všetkých 15 červených s 15 čiernymi dá 120 bodov a šesť farieb ďalších 27; do novembra 2026 ich v profesionálnych zápasoch padlo 247.
+    why: Všetkých 15 červených s 15 čiernymi dá 120 bodov a šesť farieb ďalších 27; do novembra 2026 ich v oficiálnych profesionálnych zápasoch padlo 248.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Maximum_break
+    asOf: "2026-11"
+    source: https://snookerhq.com/records/147-breaks/; https://en.wikipedia.org/wiki/Maximum_break
     tags: [snooker, body]
 
   - id: curling-kamen
@@ -913,9 +910,9 @@ questions:
     unit: kg
     scale: log
     tolerance: 0.15
-    why: Pravidlá dovoľujú 38 až 44 libier, teda 17,24 až 19,96 kg žuly.
+    why: Kameň z osobitnej žuly váži takmer 20 kg; pravidlá dovoľujú najviac 19,96 kg (44 libier).
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Curling
+    source: https://worldcurling.org/about/curling/; https://en.wikipedia.org/wiki/Curling
     tags: [curling, náčinie]
 
   - id: stanley-cup-hmotnost
@@ -927,7 +924,7 @@ questions:
     tolerance: 0.15
     why: 34,5 libry, teda asi 15,6 kg pri výške takmer 90 cm – a hráči ho aj tak dvíhajú nad hlavu.
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Stanley_Cup
+    source: https://www.hhof.com/thecollection/stanleycup_history.html; https://en.wikipedia.org/wiki/Stanley_Cup
     tags: [hokej, NHL]
 
   - id: tour-prvy-rocnik
@@ -937,9 +934,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 5
-    why: Vymyslel ju denník L'Auto, aby predal viac novín; zrušili ju len počas dvoch svetových vojen.
+    why: Organizoval ju denník L'Auto; nekonala sa len počas oboch svetových vojen.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Tour_de_France
+    source: https://www.procyclingstats.com/race/tour-de-france/history; https://en.wikipedia.org/wiki/Tour_de_France
     tags: [cyklistika, história]
 
   - id: lasker-roky
@@ -976,48 +973,48 @@ questions:
     wrong:
       - { text: St. Moritz, why: "Druhé zimné hry v roku 1928 a znova v roku 1948." }
       - { text: Lake Placid, why: "Tretie hry v roku 1932, prvé mimo Európy." }
-      - { text: Oslo, why: "Hry v roku 1952, pred ktorými sa prvýkrát konala štafeta so zimnou olympijskou pochodňou." }
+      - { text: Oslo, why: "Hry v roku 1952; olympijský oheň sa zapálil v Morgedale." }
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Winter_Olympic_Games
+    source: https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/Winter_Olympic_Games
     tags: [olympiáda, zimné, história]
 
   - id: giro-dres
     type: choice
     prompt: Akej farby je dres lídra cyklistických pretekov Giro d'Italia?
-    correct: { text: ružový, why: "Maglia rosa, podľa ružového papiera denníka La Gazzetta dello Sport, ktorý Giro v roku 1909 založil." }
+    correct: { text: ružový, why: "Maglia rosa; zaviedol ju v roku 1931 novinár denníka La Gazzetta dello Sport, ktorý Giro organizoval od roku 1909." }
     wrong:
       - { text: žltý, why: "Žltý nosí líder Tour de France." }
       - { text: červený, why: "Červený nosí líder Vuelty." }
       - { text: zelený, why: "Zelený patrí na Tour najlepšiemu v bodovacej súťaži." }
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Giro_d%27Italia
+    source: https://www.giroditalia.it/en/magliarosa/; https://www.procyclingstats.com/race/giro-d-italia/history; https://en.wikipedia.org/wiki/Giro_d%27Italia
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Tour_de_France, /Vuelta_a_España"
     tags: [cyklistika]
 
   - id: ms-2026-vitaz
     type: choice
     prompt: Kto vyhral majstrovstvá sveta vo futbale 2026 v USA, Mexiku a Kanade?
-    correct: { text: Španielsko, why: "Druhý titul po roku 2010 a druhý európsky titul vybojovaný v Amerike." }
+    correct: { text: Španielsko, why: "Druhý titul po roku 2010; gól v 106. minúte strelil Ferran Torres." }
     wrong:
       - { text: Argentína, why: "Prehrala finále, už štvrté vo svojej histórii." }
       - { text: Anglicko, why: "Skončilo tretie." }
       - { text: Francúzsko, why: "Skončilo štvrté." }
     difficulty: 1
     asOf: "2026-07"
-    source: https://en.wikipedia.org/wiki/2026_FIFA_World_Cup
+    source: https://www.espn.com/soccer/story/_/id/49403084/2026-world-cup-final-spain-argentina-score-ferran-torres-champions-title; https://www.espn.com/soccer/story/_/id/49395836/england-deliver-world-cup-third-place-match-ages-win-france; https://en.wikipedia.org/wiki/2026_FIFA_World_Cup
     tags: [futbal, MS]
 
   - id: stanley-cup-najviac
     type: choice
     prompt: Ktorý klub vyhral Stanleyho pohár najviackrát?
-    correct: { text: Montreal Canadiens, why: "24 titulov, viac ako ktokoľvek iný." }
+    correct: { text: Montreal Canadiens, why: "23 titulov od vzniku NHL a jeden z roku 1916, spolu 24 – viac než ktokoľvek iný." }
     wrong:
       - { text: Toronto Maple Leafs, why: "13 titulov, posledný v roku 1967." }
       - { text: Detroit Red Wings, why: "11 titulov." }
       - { text: Boston Bruins, why: "6 titulov a až 14 prehratých finále." }
     difficulty: 2
     asOf: "2026-06"
-    source: https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions
+    source: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf; https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions
     tags: [hokej, NHL]
 
   - id: sach-prve-ms
