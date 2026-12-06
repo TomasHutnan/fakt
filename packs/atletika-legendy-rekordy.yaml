@@ -11,19 +11,20 @@ questions:
     type: pick
     prompt: Kto vyhral v Paríži 2024 olympijské zlato v individuálnej atletickej disciplíne?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics
+    asOf: "2026-11"
+    source: https://www.olympedia.org/editions/63/sports/ATH; https://www.nbcsports.com/olympics/news/josh-kerr-mile-world-record; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics
     tags: [olympiada]
     correct:
       - text: Noah Lyles
-        why: "Stovku vyhral o päť tisícin sekundy pred Kishanom Thompsonom, obaja mali na tabuli 9,79."
+        why: "Stovku vyhral o päť tisícin sekundy, 9,784 s proti 9,789 s."
       - text: Letsile Tebogo
-        why: "Dvestovku vyhral za 19,46 v africkom rekorde, Lyles bol až tretí."
+        why: "Dvestovku vyhral za 19,46 s a Botswane priniesol vôbec prvé olympijské zlato."
       - text: Jakob Ingebrigtsen
         why: "Na 1500 m ostal bez medaily, no o pár dní vyhral päťku."
       - text: Cole Hocker
-        why: "Prekvapivo vyhral 1500 m v olympijskom rekorde 3:27,65, Ingebrigtsen ostal bez medaily."
+        why: "Prekvapivo vyhral 1500 m v olympijskom rekorde 3:27,65, trojica medailistov sa zmestila do 0,15 s."
       - text: Arshad Nadeem
-        why: "Pakistanský oštepár porazil obhajcu z Tokia Neeraja Chopru."
+        why: "Pakistanský oštepár hodil 92,97 m, čo bol nový olympijský rekord."
       - text: Julien Alfredová
         why: "Vyhrala 100 m a priniesla Svätej Lucii vôbec prvé olympijské zlato."
       - text: Sifan Hassanová
@@ -33,12 +34,12 @@ questions:
       - text: Jaroslava Mahučichová
         why: "Ukrajinská výškarka, mesiac predtým skočila svetový rekord 2,10 m."
       - text: Tamirat Tola
-        why: "Etiópčan vyhral olympijský maratón, Kipchoge ho nedobehol."
+        why: "Etiópčan vyhral olympijský maratón v olympijskom rekorde 2:06:26."
     wrong:
       - text: Kishane Thompson
         why: "Jamajčan prehral stovku o 0,005 s, rovnaký čas 9,79, striebro."
       - text: Josh Kerr
-        why: "Na 1500 m striebro; svoje si vzal v roku 2026 svetovým rekordom na míľu."
+        why: "Na 1500 m striebro; svoje si vzal v roku 2026 svetovým rekordom na míľu (3:42,66)."
       - text: Neeraj Chopra
         why: "Indický obhajca zlata z Tokia, v Paríži striebro za Nadeemom."
       - text: Sha'Carri Richardsonová
@@ -56,11 +57,11 @@ questions:
     type: pick
     prompt: Kto sa stal individuálnym majstrom sveta na MS v atletike v Tokiu 2025?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/2025_World_Athletics_Championships
+    source: https://worldathletics.org/competitions/world-athletics-championships/world-athletics-championships-tokyo-2025-7190593/news/report/day-nine-round-up-wch-tokyo-25; https://en.wikipedia.org/wiki/2025_World_Athletics_Championships
     tags: [majstrovstva-sveta]
     correct:
       - text: Oblique Seville
-        why: "Jamajčan vyhral stovku, krajan Kishane Thompson bol druhý."
+        why: "Jamajčan vyhral stovku v osobnom rekorde 9,77."
       - text: Noah Lyles
         why: "Na 100 m len bronz, ale dvestovku vyhral."
       - text: Melissa Jeffersonová-Woodenová
@@ -68,7 +69,7 @@ questions:
       - text: Sydney McLaughlinová-Levroneová
         why: "Majsterka prekážok si odskočila na hladkú 400-ku a vyhrala ju."
       - text: Femke Bolová
-        why: "Holanďanka vyhrala 400 m prekážok, bronz brala Emma Zapletalová."
+        why: "Holanďanka obhájila titul na 400 m prekážok časom 51,54."
       - text: Rai Benjamin
         why: "Na 400 m prekážok porazil Alisona dos Santosa."
       - text: Faith Kipyegonová
@@ -78,7 +79,7 @@ questions:
       - text: Armand Duplantis
         why: "Tretí titul v rade a k tomu svetový rekord 6,30 m."
       - text: Daniel Ståhl
-        why: "Švéd vyhral disk pred svetovým rekordmanom Aleknom."
+        why: "Švéd obhájil titul z Budapešti, rozhodol posledným hodom 70,47 m."
     wrong:
       - text: Kishane Thompson
         why: "Opäť striebro na 100 m, tentoraz za krajanom Sevillom."
@@ -95,41 +96,41 @@ questions:
       - text: Yulimar Rojasová
         why: "Svetová rekordérka v trojskoku brala bronz, zlato Kubánka Leyanis Pérezová."
       - text: Emma Zapletalová
-        why: "Bronz na 400 m prekážok v slovenskom rekorde 53,00, titul nie."
+        why: "Bronz na 400 m prekážok vo vtedajšom slovenskom rekorde 53,00, titul nie."
 
   - id: zrd-drzitelia-rekordu
     type: pick
     prompt: Kto z týchto žrdkárov niekedy držal svetový rekord mužov v skoku o žrdi?
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Men%27s_pole_vault_world_record_progression
+    source: https://www.olympedia.org/athletes/77394; https://www.olympedia.org/athletes/68468; https://www.olympedia.org/athletes/79014; https://worldathletics.org/news/press-release/pole-vault-world-record-ratified; https://worldathletics.org/news/report/duplantis-breaks-world-pole-vault-record-in-uppsala; https://en.wikipedia.org/wiki/Men%27s_pole_vault_world_record_progression
     tags: [skok-o-zrdi, rekordy]
     correct:
       - text: Sergej Bubka
-        why: "Rekord zlepšoval po centimetroch, prvý z nich skočil v roku 1984 v Bratislave."
+        why: "Rekord zlepšoval po centimetroch, prvý vonkajší skočil v roku 1984 v Bratislave."
       - text: Armand Duplantis
         why: "Pätnásť svetových rekordov, naposledy 6,31 m v Uppsale v marci 2026."
       - text: Renaud Lavillenie
-        why: "V roku 2014 v hale v Donecku skočil 6,16 m a prekonal Bubku."
+        why: "V roku 2014 v hale v Donecku skočil 6,16 m, o centimeter viac než dovtedajší rekord."
       - text: Władysław Kozakiewicz
         why: "Poliak skočil svetový rekord 5,78 m priamo vo finále OH v Moskve 1980."
       - text: Thierry Vigneron
-        why: "Francúz sa v rokoch 1980 až 1984 o rekord preťahoval s Kozakiewiczom a Bubkom."
+        why: "Francúz skočil v roku 1983 rekordných 5,83 m, len tri dni po predchádzajúcom rekorde."
       - text: Pierre Quinon
-        why: "V roku 1983 skočil v Kolíne 5,82 m, rekord držal štyri dni."
+        why: "V roku 1983 skočil v Kolíne 5,82 m, rekord držal len tri dni."
       - text: Bob Seagren
-        why: "Američan držal rekord v 60. a 70. rokoch viackrát."
+        why: "Americký žrdkár zlepšil svetový rekord vonku šesťkrát."
       - text: Wolfgang Nordwig
-        why: "Východonemecký žrdkár, svetový rekord v roku 1970."
+        why: "Východonemecký žrdkár, v rokoch 1970 a 1971 troma rekordmi (5,40; 5,45; 5,46 m) ho zlepšil."
     wrong:
       - text: Sam Kendricks
         why: "Olympijské striebro z Paríža a bronz z Ria, svetový rekord však nemá."
       - text: Emmanouil Karalis
-        why: "V roku 2026 skočil 6,20 m, najvyšší skok, ktorý nestačil na víťazstvo; rekord to nebol."
+        why: "V auguste 2026 v Zürichu skočil 6,20 m (grécky rekord), svetový rekord však nemá."
       - text: Thiago Braz
         why: "Olympijský víťaz z Ria 2016, svetový rekord nikdy neskočil."
       - text: Kurtis Marschall
-        why: "Austrálčan v júni 2026 ako prvý po takmer troch rokoch porazil Duplantisa, rekord nemá."
+        why: "Austrálčan v júni 2026 v Štokholme porazil Duplantisa, svetový rekord však nemá."
       - text: Maksim Tarasov
         why: "Olympijský víťaz z Barcelony 1992, v tabuľke svetových rekordov chýba."
       - text: Steve Hooker
@@ -140,25 +141,25 @@ questions:
     prompt: Ktoré z týchto svetových rekordov v olympijských disciplínach platia ešte z 80. rokov?
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
+    source: https://www.olympedia.org/lists/76/manual; https://worldathletics.org/news/news/30-years-on-jarmila-kratochvilovas-800m-wor; https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
     tags: [rekordy]
     correct:
       - text: 800 m žien (Jarmila Kratochvílová)
-        why: "1:53,28 z Mníchova 1983, najstarší platný individuálny svetový rekord."
+        why: "1:53,28 z Mníchova 1983, najstarší platný individuálny svetový rekord v atletike."
       - text: 400 m žien (Marita Kochová)
-        why: "47,60 z austrálskej Canberry v roku 1985."
+        why: "47,60 z roku 1985, rekord platí dodnes."
       - text: 100 m žien (Florence Griffithová-Joynerová)
         why: "10,49 z roku 1988, odvtedy sa k nemu nikto nedostal."
       - text: 200 m žien (Florence Griffithová-Joynerová)
         why: "21,34 zabehla na olympiáde v Soule 1988."
       - text: skok do diaľky žien (Galina Čisťakovová)
-        why: "7,52 m v Leningrade v roku 1988."
+        why: "7,52 m z 11. júna 1988, rekord platí dodnes."
       - text: vrh guľou žien (Natalja Lisovská)
-        why: "22,63 m v Moskve v roku 1987."
+        why: "22,63 m z roku 1987, rekord platí dodnes."
       - text: hod diskom žien (Gabriele Reinschová)
         why: "76,80 m z roku 1988, ďalej ako svetový rekord mužov (s ľahším diskom)."
       - text: hod kladivom mužov (Jurij Sedych)
-        why: "86,74 m zo Stuttgartu 1986, jediný mužský rekord z 80. rokov v olympijskej disciplíne."
+        why: "86,74 m z roku 1986, jediný mužský rekord z 80. rokov v olympijskej disciplíne."
       - text: sedemboj (Jackie Joynerová-Kerseeová)
         why: "7291 bodov na olympiáde v Soule 1988."
     wrong:
@@ -171,18 +172,18 @@ questions:
       - text: hod oštepom mužov (Jan Železný)
         why: "98,48 m z Jeny 1996."
       - text: 1500 m mužov (Hicham El Guerrouj)
-        why: "3:26,00 z Ríma 1998."
+        why: "3:26,00 z roku 1998."
       - text: štafeta 4 × 400 m mužov (USA)
         why: "Michael Johnson a spol. v roku 1993."
       - text: skok o žrdi žien (Jelena Isinbajevová)
-        why: "5,06 m v Zürichu 2009."
+        why: "5,06 m z roku 2009."
 
   - id: europania-svetove-rekordy
     type: pick
     prompt: Kto z týchto Európanov drží aktuálny svetový rekord v niektorej olympijskej atletickej disciplíne?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
+    source: https://www.olympedia.org/lists/76/manual; https://worldathletics.org/news/report/decastar-talence-2018-mayer-world-record; https://worldathletics.org/news/report/zurich-weltklasse-dos-santos-world-400m-hurdles-record; https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
     tags: [rekordy]
     correct:
       - text: Armand Duplantis
@@ -190,7 +191,7 @@ questions:
       - text: Jan Železný
         why: "Oštep, 98,48 m od roku 1996."
       - text: Barbora Špotáková
-        why: "Oštep žien, 72,28 m zo Stuttgartu 2008."
+        why: "Oštep žien, 72,28 m z roku 2008."
       - text: Jarmila Kratochvílová
         why: "800 m, 1:53,28 z roku 1983."
       - text: Jonathan Edwards
@@ -202,20 +203,20 @@ questions:
       - text: Kevin Mayer
         why: "Desaťboj, 9126 bodov v roku 2018 vo francúzskom Talence."
       - text: Anita Włodarczyková
-        why: "Kladivo žien, 82,98 m vo Varšave 2016."
+        why: "Kladivo žien, 82,98 m z roku 2016."
       - text: Jaroslava Mahučichová
-        why: "Výška žien, 2,10 m v Paríži 2024."
+        why: "Výška žien, 2,10 m z roku 2024."
     wrong:
       - text: Karsten Warholm
         why: "Jeho 45,94 na 400 m prekážok z Tokia 2021 v auguste 2026 prekonal Alison dos Santos."
       - text: Stefka Kostadinovová
-        why: "Jej výškarský rekord 2,09 m vydržal od roku 1987 až do roku 2024, keď ho zlepšila Mahučichová."
+        why: "Jej výškarský rekord 2,09 m vydržal od roku 1987 až do roku 2024, keď ho zlepšila Ukrajinka."
       - text: Jürgen Schult
         why: "Diskársky rekord z roku 1986 mu v roku 2024 vzal Mykolas Alekna."
       - text: Sergej Bubka
         why: "Kráľ žrde, ale jeho rekordy už prekonali Lavillenie a Duplantis."
       - text: Femke Bolová
-        why: "Na 400 m prekážok jej patrí európsky rekord, svetový drží Sydney McLaughlinová-Levroneová."
+        why: "Na 400 m prekážok svetový rekord (50,37) drží Sydney McLaughlinová-Levroneová, Bolová ho nemá."
       - text: Colin Jackson
         why: "Jeho 12,91 na 110 m prekážok z roku 1993 už dávno neplatí."
       - text: Paula Radcliffová
@@ -225,7 +226,7 @@ questions:
     type: pick
     prompt: Ktoré krajiny získali na MS v atletike v Tokiu 2025 aspoň jednu zlatú medailu?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/2025_World_Athletics_Championships
+    source: https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-------.MD2.pdf; https://en.wikipedia.org/wiki/2025_World_Athletics_Championships
     tags: [majstrovstva-sveta, medaily]
     correct:
       - text: Botswana
@@ -241,7 +242,7 @@ questions:
       - text: Švajčiarsko
         why: "Ditaji Kambundji na 100 m prekážok."
       - text: Tanzánia
-        why: "Maratónec Alphonce Simbu, prvé zlato Tanzánie v histórii MS."
+        why: "Maratónec Alphonce Simbu, prvé globálne zlato Tanzánie."
       - text: Ekvádor
         why: "Oštepárka Juleisy Angulová."
       - text: Kuba
@@ -271,11 +272,11 @@ questions:
     prompt: Kto z týchto bežcov niekedy držal svetový rekord v maratóne mužov?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Marathon_world_record_progression
+    source: https://www.olympedia.org/athletes/67392; https://www.olympedia.org/athletes/74956; https://www.olympedia.org/athletes/72854; https://www.olympedia.org/athletes/67405; https://worldathletics.org/news/press-releases/ratified-world-marathon-record-kelvin-kiptum; https://worldathletics.org/news/report/sawe-two-hour-assefa-world-record-london-marathon; https://en.wikipedia.org/wiki/Marathon_world_record_progression
     tags: [maraton, rekordy]
     correct:
       - text: Abebe Bikila
-        why: "Svetový najlepší čas zabehol priamo na olympiáde v Ríme 1960 a znova v Tokiu 1964."
+        why: "Svetový najlepší čas zabehol priamo ako víťaz olympiády v Ríme 1960 (2:15:16) a znova v Tokiu 1964 (2:12:11)."
       - text: Carlos Lopes
         why: "Portugalec zabehol rekord 2:07:12 v Rotterdame 1985, rok po olympijskom zlate."
       - text: Paul Tergat
@@ -287,9 +288,9 @@ questions:
       - text: Eliud Kipchoge
         why: "Rekordy v Berlíne 2018 (2:01:39) a 2022 (2:01:09)."
       - text: Kelvin Kiptum
-        why: "2:00:35 v Chicagu 2023; rekord ratifikovali päť dní pred jeho tragickou smrťou."
+        why: "2:00:35 v Chicagu 2023, prvý pod 2:01 na rekordnej trati; rekord ratifikovali v februári 2024."
       - text: Sabastian Sawe
-        why: "1:59:30 v Londýne 2026, prvý legálny maratón pod dve hodiny."
+        why: "1:59:30 v Londýne 2026, prvý oficiálny maratón pod dve hodiny."
     wrong:
       - text: Kenenisa Bekele
         why: "V Berlíne 2019 zabehol 2:01:41, chýbali mu dve sekundy."
@@ -308,17 +309,17 @@ questions:
     type: pick
     prompt: Kto z týchto šprintérov vyhral olympijské zlato v behu mužov na 100 m?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/100_metres_at_the_Olympics
+    source: https://www.olympedia.org/results/2013500; https://www.olympedia.org/athletes/78692; https://www.olympedia.org/athletes/68957; https://www.olympedia.org/athletes/105512; https://en.wikipedia.org/wiki/100_metres_at_the_Olympics
     tags: [sprint, olympiada]
     correct:
       - text: Usain Bolt
         why: "Trikrát za sebou: 2008, 2012 a 2016."
       - text: Carl Lewis
-        why: "Zlato 1984 a 1988, druhé až po diskvalifikácii Bena Johnsona."
+        why: "Zlato 1984 aj 1988, to druhé až po diskvalifikácii pôvodného víťaza pre doping."
       - text: Jesse Owens
         why: "Berlín 1936, jedno zo štyroch zlatých."
       - text: Linford Christie
-        why: "Barcelona 1992, ako 32-ročný najstarší víťaz olympijskej stovky."
+        why: "Barcelona 1992, zlato vybojoval ako 32-ročný."
       - text: Donovan Bailey
         why: "Atlanta 1996 vo svetovom rekorde 9,84."
       - text: Maurice Greene
@@ -329,7 +330,7 @@ questions:
         why: "Paríž 2024, o päť tisícin sekundy."
     wrong:
       - text: Asafa Powell
-        why: "Štyrikrát svetový rekord na stovke, olympijskú stovku však nevyhral."
+        why: "Svetový rekord na stovke držal v rokoch 2005 až 2008, olympijskú stovku však nevyhral."
       - text: Yohan Blake
         why: "V Londýne 2012 striebro za Boltom."
       - text: Frankie Fredericks
@@ -345,17 +346,17 @@ questions:
     type: pick
     prompt: V ktorých disciplínach vyhral Jesse Owens olympijské zlato v Berlíne 1936?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Jesse_Owens
+    source: https://www.olympedia.org/athletes/78869; https://en.wikipedia.org/wiki/Jesse_Owens
     tags: [olympiada, legendy]
     correct:
       - text: beh na 100 m
         why: "Prvé zo štyroch berlínskych zlatých."
       - text: beh na 200 m
-        why: "Druhé šprintérske zlato."
+        why: "Druhé šprintérske zlato, na 200 m s vtedajším svetovým rekordom 20,7 s."
       - text: skok do diaľky
-        why: "Rovnakú štvoricu disciplín zopakoval Carl Lewis v Los Angeles 1984."
+        why: "Jeho svetový rekord 8,13 m z roku 1935 vydržal 25 rokov."
       - text: štafeta 4 × 100 m
-        why: "Štvrté zlato, so štafetou USA."
+        why: "Štvrté zlato, štafeta USA pritom bežala svetový rekord."
     wrong:
       - text: beh na 400 m
         why: "Štyristovku Owens v Berlíne nebežal."
@@ -375,7 +376,7 @@ questions:
     prompt: V ktorých bežeckých disciplínach drží svetový rekord Keňan alebo Keňanka?
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
+    source: https://www.olympedia.org/lists/76/manual; https://worldathletics.org/news/press-releases/ratified-faith-kipyegon-world-1500m-record-eugene; https://worldathletics.org/news/report/chebet-world-5000m-record-eugene-sub-14-prefontaine-classic; https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
     tags: [rekordy, vytrvalost]
     correct:
       - text: 800 m mužov
@@ -385,11 +386,11 @@ questions:
       - text: 1500 m žien
         why: "Faith Kipyegonová, 3:48,68 v Eugene 2025."
       - text: 5000 m žien
-        why: "Beatrice Chebetová, 13:58,06, prvá žena pod 14 minút."
+        why: "Beatrice Chebetová, 13:58,06 z Eugene 2025, prvá žena v histórii pod 14 minút."
       - text: 10 000 m žien
-        why: "Opäť Beatrice Chebetová, 28:54,14 z roku 2024."
+        why: "Opäť Beatrice Chebetová, 28:54,14 z mája 2024."
       - text: 3000 m prekážok žien
-        why: "Beatrice Chepkoechová, 8:44,32 z Monaka 2018."
+        why: "Beatrice Chepkoechová, 8:44,32 z roku 2018."
     wrong:
       - text: 5000 m mužov
         why: "Joshua Cheptegei z Ugandy, susednej krajiny."
@@ -411,7 +412,7 @@ questions:
     prompt: Čo platí o Usainovi Boltovi?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Usain_Bolt
+    source: https://www.olympedia.org/athletes/105512; https://www.sbs.com.au/sport/article/i-didnt-get-a-fair-chance-at-mariners-says-bolt/dkya9m1fa; https://en.wikipedia.org/wiki/Usain_Bolt
     tags: [sprint, legendy]
     correct:
       - text: Má osem olympijských zlatých medailí
@@ -442,13 +443,13 @@ questions:
     type: pick
     prompt: Kto vyhral olympijské zlato v atletike za Československo alebo Česko?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Czechoslovakia_at_the_Olympics
+    source: https://www.olympedia.org/countries/TCH; https://www.olympedia.org/athletes/76736; https://en.wikipedia.org/wiki/Czechoslovakia_at_the_Olympics
     tags: [ceskoslovensko, olympiada]
     correct:
       - text: Emil Zátopek
         why: "Štyri zlatá: 10 000 m v Londýne 1948 a trojkoruna v Helsinkách 1952."
       - text: Dana Zátopková
-        why: "Oštep v Helsinkách 1952, pár minút po Emilovom víťazstve na 5000 m."
+        why: "Oštep v Helsinkách 1952, o osem rokov neskôr pridala ešte striebro."
       - text: Olga Fikotová
         why: "Disk v Melbourne 1956; potom sa vydala za amerického kladivára Harolda Connollyho."
       - text: Miloslava Rezková
@@ -456,7 +457,7 @@ questions:
       - text: Ludvík Daněk
         why: "Disk v Mníchove 1972."
       - text: Jozef Pribilinec
-        why: "Slovák z Kopernice vyhral chôdzu na 20 km v Soule 1988."
+        why: "Slovák vyhral chôdzu na 20 km v Soule 1988."
       - text: Robert Změlík
         why: "Desaťboj v Barcelone 1992."
       - text: Jan Železný
@@ -483,7 +484,7 @@ questions:
     type: pick
     prompt: Ktorí z týchto atlétov sú Slováci?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Mat%C4%9Bj_T%C3%B3th
+    source: https://www.olympedia.org/athletes/105545; https://www.olympedia.org/athletes/88988; https://www.olympedia.org/athletes/76689; https://sita.sk/jan-volko-jasne-vyhral-iv-rozbeh-na-60-m-v-glasgowe-do-semifinale-postupil-aj-bujna/; https://worldathletics.org/athletes/_/14647721; https://en.wikipedia.org/wiki/Mat%C4%9Bj_T%C3%B3th
     tags: [slovensko, ceskoslovensko]
     correct:
       - text: Matej Tóth
@@ -493,7 +494,7 @@ questions:
       - text: Ján Volko
         why: "Šprintér, halový majster Európy na 60 m z roku 2019."
       - text: Jozef Pribilinec
-        why: "Chodec z Kopernice, olympijský víťaz 1988."
+        why: "Chodec, olympijský víťaz 1988 v Soule."
       - text: Libor Charfreitag
         why: "Kladivár z Trnavy, majster Európy 2010."
     wrong:
@@ -512,7 +513,7 @@ questions:
       - text: Jan Štefela
         why: "Český výškar, bronz na MS v Tokiu 2025."
       - text: Ludvík Daněk
-        why: "Diskár z Blanska, olympijský víťaz 1972."
+        why: "Český diskár, olympijský víťaz 1972."
       - text: Miloslava Rezková
         why: "Výškarka z Prahy, olympijská víťazka 1968."
 
@@ -520,17 +521,17 @@ questions:
     type: pick
     prompt: Ktorí z týchto bežcov sú Etiópčania (a nie Keňania)?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)
+    source: https://www.olympedia.org/athletes/67392; https://www.olympedia.org/athletes/67434; https://www.olympedia.org/results/62252; https://www.olympedia.org/athletes/133746; https://www.olympedia.org/athletes/142622; https://www.olympedia.org/lists/76/manual; https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)
     tags: [vytrvalost]
     correct:
       - text: Abebe Bikila
-        why: "Olympijský maratón vyhral v Ríme 1960 bosý a v Tokiu 1964 znova."
+        why: "Olympijský maratón vyhral v Ríme 1960 a v Tokiu 1964 znova."
       - text: Haile Gebrselassie
         why: "Dve olympijské zlatá na 10 000 m (1996, 2000) a dva maratónske rekordy."
       - text: Kenenisa Bekele
         why: "Trojnásobný olympijský víťaz na dráhe, v maratóne mu k rekordu chýbali dve sekundy."
       - text: Miruts Yifter
-        why: "Prezývaný „Yifter the Shifter“, v Moskve 1980 vyhral 5000 aj 10 000 m."
+        why: "V Moskve 1980 vyhral 5000 aj 10 000 m."
       - text: Mamo Wolde
         why: "Olympijský víťaz v maratóne z Mexika 1968."
       - text: Tamirat Tola
@@ -559,17 +560,17 @@ questions:
     type: pick
     prompt: V ktorých pretekoch vyhral Emil Zátopek olympijské zlato?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Emil_Z%C3%A1topek
+    source: https://www.olympedia.org/athletes/76736; https://www.olympedia.org/athletes/76547; https://en.wikipedia.org/wiki/Emil_Z%C3%A1topek
     tags: [ceskoslovensko, olympiada, legendy]
     correct:
       - text: 10 000 m, Londýn 1948
         why: "Prvé olympijské zlato „Českej lokomotívy“."
       - text: 5000 m, Helsinki 1952
-        why: "V ten istý deň vyhrala oštep jeho manželka Dana."
+        why: "V ten istý deň, 24. júla 1952, vyhrala oštep aj jeho manželka Dana."
       - text: 10 000 m, Helsinki 1952
         why: "Obhájil titul z Londýna."
       - text: maratón, Helsinki 1952
-        why: "Prvý maratón v živote, na štart sa rozhodol na poslednú chvíľu."
+        why: "Maratón bežal v živote prvýkrát a hneď ho vyhral."
     wrong:
       - text: 5000 m, Londýn 1948
         why: "Tu bral striebro."
@@ -580,7 +581,7 @@ questions:
       - text: 3000 m prekážok, Helsinki 1952
         why: "Prekážky Zátopek na olympiáde nebežal."
       - text: 10 000 m, Melbourne 1956
-        why: "V Melbourne už zlato nezískal."
+        why: "Na desaťtisícke v Melbourne 1956 nenaštartoval."
       - text: maratón, Melbourne 1956
         why: "Maratón v Melbourne nevyhral."
 
@@ -588,7 +589,7 @@ questions:
     type: pick
     prompt: Kto vyhral tú istú individuálnu atletickú disciplínu na olympiáde aspoň trikrát?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)
+    source: https://www.olympedia.org/athletes/78857; https://www.olympedia.org/athletes/105512; https://www.olympedia.org/athletes/78692; https://www.olympedia.org/athletes/66875; https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)
     tags: [olympiada, legendy]
     correct:
       - text: Usain Bolt
@@ -624,15 +625,16 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Men%27s_100_metres_world_record_progression
+    asOf: "2026-11"
+    source: https://www.olympedia.org/athletes/78559; https://www.olympedia.org/athletes/79052; https://www.olympedia.org/athletes/65955; https://www.olympedia.org/athletes/89129; https://www.olympedia.org/athletes/105482; https://www.olympedia.org/athletes/105512; https://en.wikipedia.org/wiki/Men%27s_100_metres_world_record_progression
     tags: [sprint, rekordy]
     items:
       - { text: "Jim Hines, 9,95", value: 1968, why: "Prvá stovka pod 10 sekúnd s elektronickou časomierou, v Mexiku." }
-      - { text: "Calvin Smith, 9,93", value: 1983, why: "Vydržal štyri roky, kým ho nevyrovnal Carl Lewis." }
-      - { text: "Carl Lewis, 9,86", value: 1991, why: "Na MS v Tokiu 1991, rekord mu predtým na dva mesiace vzal Leroy Burrell." }
+      - { text: "Calvin Smith, 9,93", value: 1983, why: "Jeho 9,93 z júla 1983 zlepšilo o dve stotiny rekord z roku 1968." }
+      - { text: "Carl Lewis, 9,86", value: 1991, why: "Na MS v Tokiu 1991, v rovnakom šampionáte, kde Mike Powell skočil 8,95 m do diaľky." }
       - { text: "Donovan Bailey, 9,84", value: 1996, why: "Olympijské finále v Atlante." }
       - { text: "Maurice Greene, 9,79", value: 1999, why: "Atény, vtedy obrovský skok o päť stotín." }
-      - { text: "Asafa Powell, 9,74", value: 2007, why: "Jeho štvrtý svetový rekord, v talianskom Rieti." }
+      - { text: "Asafa Powell, 9,74", value: 2007, why: "V talianskom Rieti, po tom, čo 9,77 predtým zabehol a dvakrát vyrovnal." }
       - { text: "Usain Bolt, 9,58", value: 2009, why: "MS v Berlíne, platí doteraz." }
 
   - id: olympijske-zlata-krajiny
@@ -642,7 +644,7 @@ questions:
     unit: zlatých
     difficulty: 2
     asOf: "2026-11"
-    source: https://www.olympedia.org/sports/ATH
+    source: https://www.olympedia.org/countries/USA; https://www.olympedia.org/countries/GBR; https://www.olympedia.org/countries/FIN; https://www.olympedia.org/countries/KEN; https://www.olympedia.org/countries/JAM; https://www.olympedia.org/countries/ETH
     tags: [olympiada, medaily]
     items:
       - { text: USA, value: 358, why: "Viac ako päťkrát toľko ako druhý Sovietsky zväz." }
@@ -659,15 +661,15 @@ questions:
     unit: m
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
+    source: https://www.olympedia.org/lists/76/manual; https://worldathletics.org/news/feature/jan-zelezny-javelin-world-record-silver-anniversary; https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
     tags: [rekordy, vrhy]
     items:
       - { text: oštep mužov (Železný), value: 98.48, why: "Jena 1996, takmer stometrový hod." }
-      - { text: kladivo mužov (Sedych), value: 86.74, why: "Stuttgart 1986." }
-      - { text: kladivo žien (Włodarczyková), value: 82.98, why: "Varšava 2016." }
+      - { text: kladivo mužov (Sedych), value: 86.74, why: "Rekord z roku 1986." }
+      - { text: kladivo žien (Włodarczyková), value: 82.98, why: "Rekord z roku 2016." }
       - { text: disk žien (Reinschová), value: 76.80, why: "Ženský disk váži 1 kg, mužský 2 kg, preto ženy hádžu ďalej." }
       - { text: disk mužov (Alekna), value: 75.56, why: "Litovec, rekord z roku 2025." }
-      - { text: oštep žien (Špotáková), value: 72.28, why: "Stuttgart 2008." }
+      - { text: oštep žien (Špotáková), value: 72.28, why: "Rekord z roku 2008." }
       - { text: guľa mužov (Crouser), value: 23.56, why: "Ryan Crouser v roku 2023." }
 
   - id: cs-sk-atletika-chronologia
@@ -676,17 +678,17 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Czechoslovakia_at_the_Olympics
+    source: https://www.olympedia.org/athletes/76736; https://www.olympedia.org/athletes/76689; https://worldathletics.org/news/news/30-years-on-jarmila-kratochvilovas-800m-wor; https://www.agi.it/sport/news/2020-07-11/bubka-record-salto-con-asta-oltre-6-metri-35-anni-fa-9128221/; https://worldathletics.org/news/news/sebrle-makes-history-by-reaching-9000-points; https://worldathletics.org/athletes/_/14647721; https://en.wikipedia.org/wiki/Czechoslovakia_at_the_Olympics
     tags: [ceskoslovensko, slovensko]
     items:
       - { text: Zátopkova trojkoruna v Helsinkách, value: 1952, why: "5000 m, 10 000 m a maratón na jedných hrách, nikto to nezopakoval." }
       - { text: Kratochvílovej svetový rekord na 800 m, value: 1983, why: "1:53,28 v Mníchove, platí dodnes." }
-      - { text: Bubkov prvý svetový rekord v Bratislave, value: 1984, why: "5,85 m na štadióne v Bratislave, prvý z jeho rekordov." }
+      - { text: Bubkov prvý vonkajší svetový rekord v Bratislave, value: 1984, why: "5,85 m v Bratislave, prvý z jeho vonkajších rekordov." }
       - { text: Pribilinec vyhral chôdzu na olympiáde v Soule, value: 1988, why: "20 km, zlato pre Slováka v drese Československa." }
       - { text: "Železného svetový rekord 98,48 m", value: 1996, why: "V nemeckej Jene, platí dodnes." }
       - { text: Šebrle ako prvý desaťbojár nad 9000 bodov, value: 2001, why: "9026 bodov v rakúskom Götzise." }
       - { text: Tóth majstrom sveta v chôdzi na 50 km, value: 2015, why: "V Pekingu, rok pred olympijským zlatom v Riu." }
-      - { text: Zapletalová bronzová na MS v Tokiu, value: 2025, why: "400 m prekážok v slovenskom rekorde 53,00." }
+      - { text: Zapletalová bronzová na MS v Tokiu, value: 2025, why: "400 m prekážok, vtedy slovenský rekord 53,00." }
 
   - id: tokio-2025-medailova-tabulka
     type: order
@@ -694,7 +696,7 @@ questions:
     direction: desc
     unit: zlatých
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/2025_World_Athletics_Championships
+    source: https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-------.MD2.pdf; https://en.wikipedia.org/wiki/2025_World_Athletics_Championships
     tags: [majstrovstva-sveta, medaily]
     items:
       - { text: USA, value: 16, why: "S veľkým náskokom prví." }
@@ -715,7 +717,7 @@ questions:
     why: "Skočil ho v marci 2026 v Uppsale, bol to jeho 15. svetový rekord, o centimeter vyššie než 6,30 m z MS v Tokiu."
     asOf: "2026-11"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Men%27s_pole_vault_world_record_progression
+    source: https://worldathletics.org/news/report/duplantis-breaks-world-pole-vault-record-in-uppsala; https://en.wikipedia.org/wiki/Men%27s_pole_vault_world_record_progression
     tags: [skok-o-zrdi, rekordy]
 
   - id: cislo-kratochvilova-rok
@@ -728,7 +730,7 @@ questions:
     why: "1:53,28 v Mníchove 26. júla 1983, najstarší platný individuálny svetový rekord v atletike."
     asOf: "2026-11"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Jarmila_Kratochv%C3%ADlov%C3%A1
+    source: https://worldathletics.org/news/news/30-years-on-jarmila-kratochvilovas-800m-wor; https://en.wikipedia.org/wiki/Jarmila_Kratochv%C3%ADlov%C3%A1
     tags: [ceskoslovensko, rekordy]
 
   - id: cislo-bolt-100m
@@ -741,7 +743,7 @@ questions:
     why: "Usain Bolt na MS v Berlíne 2009, o 11 stotín lepšie než jeho rekord z Pekingu."
     asOf: "2026-11"
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Men%27s_100_metres_world_record_progression
+    source: https://www.olympedia.org/athletes/105512; https://en.wikipedia.org/wiki/Men%27s_100_metres_world_record_progression
     tags: [sprint, rekordy]
 
   - id: cislo-zelezny-ostep
@@ -751,10 +753,10 @@ questions:
     unit: m
     scale: linear
     tolerance: 2
-    why: "Hodil ho v Jene v roku 1996; okrem rekordu mu patria aj 4., 5. a 6. najdlhší hod histórie."
+    why: "Hodil ho v Jene 25. mája 1996 a rekord platí dodnes."
     asOf: "2026-11"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Jan_%C5%BDelezn%C3%BD
+    source: https://worldathletics.org/news/feature/jan-zelezny-javelin-world-record-silver-anniversary; https://en.wikipedia.org/wiki/Jan_%C5%BDelezn%C3%BD
     tags: [ceskoslovensko, rekordy]
 
   - id: cislo-ceskoslovensko-zlata
@@ -778,24 +780,25 @@ questions:
       why: "V roku 2001 v Götzise nazbieral 9026 bodov."
     wrong:
       - { text: Tomáš Dvořák, why: "Jeho krajan sa v roku 1999 zastavil na 8994 bodoch, šesť bodov pod hranicou." }
-      - { text: Ashton Eaton, why: "Američan prekonal 9000 bodov až po Šebrlovi, prvýkrát v roku 2012 (9039)." }
-      - { text: Kevin Mayer, why: "Súčasný rekordman (9126), ale až v roku 2018." }
+      - { text: Ashton Eaton, why: "Americký rekordman (9045 bodov v roku 2015) 9000 bodov dosiahol až po Šebrlovi." }
+      - { text: Kevin Mayer, why: "Súčasný rekordman (9126), ale až v roku 2018 vo francúzskom Talence." }
+    asOf: "2026-11"
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Roman_%C5%A0ebrle
+    source: https://worldathletics.org/news/news/sebrle-makes-history-by-reaching-9000-points; https://worldathletics.org/news/news/sebrle-makes-athletics-history-by-crossing-th; https://en.wikipedia.org/wiki/Roman_%C5%A0ebrle
     tags: [desatboj, ceskoslovensko]
 
   - id: bubka-prvy-rekord
     type: choice
-    prompt: V ktorom meste skočil Sergej Bubka svoj prvý svetový rekord v skoku o žrdi?
+    prompt: V ktorom meste skočil Sergej Bubka svoj prvý vonkajší svetový rekord v skoku o žrdi?
     correct:
       text: Bratislava
       why: "26. mája 1984 skočil v Bratislave 5,85 m."
     wrong:
-      - { text: Paríž, why: "Tu o týždeň neskôr zlepšil rekord na 5,88 m." }
+      - { text: Paríž, why: "Tu v roku 1985 ako prvý v histórii preskočil šesť metrov." }
       - { text: Moskva, why: "V Moskve skočil rekord 5,78 m Poliak Kozakiewicz na OH 1980." }
       - { text: Kyjev, why: "Hlavné mesto Ukrajiny, prvý Bubkov rekord tam nepadol." }
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Men%27s_pole_vault_world_record_progression
+    source: https://www.agi.it/sport/news/2020-07-11/bubka-record-salto-con-asta-oltre-6-metri-35-anni-fa-9128221/; https://www.olympedia.org/athletes/77394; https://worldathletics.org/news/feature/sergey-bubka-first-six-metre-pole-vault; https://en.wikipedia.org/wiki/Men%27s_pole_vault_world_record_progression
     tags: [skok-o-zrdi, slovensko]
 
   - id: warholm-rekord-padol
@@ -810,7 +813,7 @@ questions:
       - { text: Kevin Young, why: "Jeho rekord 46,78 z Barcelony 1992 padol už dávno." }
     asOf: "2026-11"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
+    source: https://worldathletics.org/news/report/zurich-weltklasse-dos-santos-world-400m-hurdles-record; https://en.wikipedia.org/wiki/List_of_world_records_in_athletics
     tags: [rekordy, prekazky]
 
   - id: volko-halovy-titul
@@ -821,8 +824,8 @@ questions:
       why: "Titul získal 2. marca 2019; o dva roky predtým bral na šesťdesiatke striebro."
     wrong:
       - { text: 200 m, why: "Dvestovku beháva, halový titul to však nie je." }
-      - { text: 400 m, why: "To je skôr doména Emmy Zapletalovej." }
+      - { text: 400 m, why: "Šprintér Volko sa špecializuje na krátke trate, titul na 400 m nemá." }
       - { text: 60 m prekážok, why: "Volko nie je prekážkar." }
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/J%C3%A1n_Volko
+    source: https://sita.sk/jan-volko-jasne-vyhral-iv-rozbeh-na-60-m-v-glasgowe-do-semifinale-postupil-aj-bujna/; https://worldathletics.org/athletes/_/14511687; https://en.wikipedia.org/wiki/J%C3%A1n_Volko
     tags: [slovensko, sprint]
