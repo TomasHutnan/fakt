@@ -14,24 +14,24 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [autá, Bratislava]
-    source: https://sk.wikipedia.org/wiki/Volkswagen_Slovakia
+    source: "https://www.audi-mediacenter.com/en/audi-in-slovakia-bratislava-5537/profile-of-location-14530; https://www.volkswagen-newsroom.com/en/volkswagen-slovakia-a-s-3740; https://www.auto.cz/milionty-slovensky-volkswagen-17742; https://sk.wikipedia.org/wiki/Volkswagen_Slovakia"
     correct:
       - text: Volkswagen Touareg
         why: V Bratislave sa vyrába od roku 2002.
       - text: Porsche Cayenne
         why: Aj toto luxusné SUV schádza z bratislavských liniek od roku 2002.
       - text: Audi Q7
-        why: Prvé Audi v Bratislave, výroba sa rozbehla v roku 2006.
+        why: Audi ho v Bratislave vyrába od roku 2005, pri 20. výročí o tom Audi písalo ako o veľkom míľniku.
       - text: Audi Q8
-        why: Do bratislavského portfólia pribudlo v roku 2017.
+        why: Audi ho v Bratislave vyrába od roku 2018.
       - text: Škoda Superb
-        why: Superb Combi aj sedan sa dnes vyrábajú v Bratislave.
+        why: Superb aj Superb Combi sa dnes vyrábajú v Bratislave.
       - text: Volkswagen Passat
-        why: Passat Variant bol v Bratislave už od roku 1992.
+        why: Bol prvým modelom závodu (od roku 1992) a po viac ako 30 rokoch sa do Bratislavy vrátil.
       - text: "Volkswagen up!"
-        why: Mestské miniauto sa tu vyrábalo od roku 2011 do konca roka 2023.
+        why: Mestské miniauto sa tu vyrábalo od roku 2011; malé autá už z Bratislavy odišli.
       - text: Volkswagen Golf
-        why: Golf patril k modelom, ktoré závod vyrábal po Passate v 90. rokoch.
+        why: Golf z bratislavských liniek schádzal už v 90. rokoch.
     wrong:
       - text: Volkswagen Tiguan
         why: Nepatrí medzi modely vyrábané v bratislavskom závode.
@@ -48,22 +48,22 @@ questions:
     difficulty: 1
     asOf: "2026-11"
     tags: [autá, priemysel]
-    source: https://sk.wikipedia.org/wiki/Kia_Slovakia
+    source: "https://sita.sk/vpriemysle/kia-v-ziline-vyrobila-uz-pat-milionov-aut-na-slovensku-preinvestovala-vyse-dve-miliardy-eur/; https://www.kia.com/sk/about-kia/kia-slovakia/; https://sita.sk/vpriemysle/trnavsky-stellantis-zazil-transformacny-rok-presiel-si-viacerymi-zmenami-a-ma-velke-plany/; https://media.jlr.com/corporate/news/2023/10/jlr-confirms-nitras-electric-future-it-celebrates-plants-5th-anniversary; https://sk.wikipedia.org/wiki/Kia_Slovakia"
     correct:
       - text: Kia Sportage
         why: Model Sportage sa vyrába v Kia Slovakia pri Žiline.
       - text: Kia Ceed
-        why: Ceed v rôznych karosériách schádza z žilinského závodu.
+        why: Ceed v rôznych karosériách vyrábali v žilinskom závode.
       - text: Kia XCeed
-        why: Crossover XCeed vyrába žilinská Kia, aj v plug-in hybridnej verzii.
+        why: Crossover XCeed vyrába žilinská Kia.
       - text: Citroën C3
-        why: V trnavskom závode Stellantis sa vyrába nový C3, aj elektrický ë-C3.
+        why: V trnavskom závode Stellantis sa od roku 2024 vyrába nový model v elektrickej aj spaľovacej verzii.
       - text: Peugeot 208
-        why: V Trnave sa vyrábal do októbra 2023, potom výrobu presunuli do Španielska a Maroka.
+        why: V Trnave sa vyrábal do roku 2023, potom jeho výrobu ukončili.
       - text: Land Rover Defender
-        why: Nitriansky závod Jaguar Land Rover ho vyrába spolu s modelom Discovery.
+        why: Ikonický terénny Land Rover schádza z liniek nitrianskeho závodu Jaguar Land Rover.
       - text: Land Rover Discovery
-        why: Nitriansky závod JLR rozbehol v októbri 2018.
+        why: V Nitre sa vyrába od rozbehu závodu v októbri 2018.
     wrong:
       - text: Hyundai Tucson
         why: Žilinský závod vyrába značku Kia, nie Hyundai.
@@ -74,7 +74,7 @@ questions:
       - text: Peugeot 3008
         why: Trnava vyrába Citroën C3, 3008 medzi modelmi závodu nie je.
       - text: Range Rover Evoque
-        why: Nitra vyrába len Defender a Discovery.
+        why: Nitra vyrába Defender a Discovery, Evoque medzi modelmi závodu nie je.
       - text: Opel Corsa
         why: Nie je medzi modelmi z trnavského závodu.
 
@@ -84,16 +84,16 @@ questions:
     difficulty: 1
     asOf: "2026-11"
     tags: [MHD, trolejbusy]
-    source: https://sk.wikipedia.org/wiki/Trolejbusová_doprava_v_Prešove
+    source: "https://www.noviny.sk/slovensko/32464-trolejbusy-budu-opat-premavat; https://imhd.sk/za/doc/en/10752/History-of-Trolleybus-Transport; https://sita.sk/nasadoprava/dopravny-podnik-mesta-presov-si-pripomenie-60-vyrocie-prevadzky-trolejbusov-vypravi-nostalgicku-linku/; https://sk.wikipedia.org/wiki/Trolejbusová_doprava_v_Prešove"
     correct:
       - text: Bratislava
-        why: Najviac trolejbusov na Slovensku jazdí práve v hlavnom meste.
+        why: Trolejbusy tu jazdia spolu s električkami a autobusmi.
       - text: Prešov
-        why: Prešovský trolejbusový systém z roku 1962 je druhý najstarší na Slovensku.
+        why: Prvé trolejbusy vyštartovali do prešovských ulíc 13. mája 1962.
       - text: Žilina
-        why: Trolejbusy tu jazdia od roku 1994, je to najmladšia sieť u nás.
+        why: Pravidelná trolejbusová doprava sa tu rozbehla 17. novembra 1994.
       - text: Banská Bystrica
-        why: Trolejbusy jazdia na viacerých linkách, napríklad 1, 2, 4, 6, 7 a 8.
+        why: Po prestávke, ktorá trvala od začiatku roka 2006, sa trolejbusy do mesta vrátili v novembri 2007.
     wrong:
       - text: Trnava
         why: Mestskú dopravu zabezpečujú autobusy, trolejbusy tu nejazdia.
@@ -116,20 +116,20 @@ questions:
     difficulty: 1
     asOf: "2026-11"
     tags: [Bratislava, mosty, Dunaj]
-    source: https://sk.wikipedia.org/wiki/Zoznam_mostov_v_Bratislave
+    source: "https://www.teraz.sk/publicistika/ulicami-bratislavy-podcast-mosty/902535-clanok.html; https://www.teraz.sk/slovensko/historia-bratislavsky-most-snp-sluz/277163-clanok.html; https://sk.wikipedia.org/wiki/Zoznam_mostov_v_Bratislave"
     correct:
       - text: Most SNP
-        why: Zavesený most z roku 1972 je jediný bratislavský most bez piliera v prúde Dunaja.
+        why: Zavesený most z roku 1972 nemá pylón priamo v Dunaji.
       - text: Starý most
-        why: Pôvodný Most Františka Jozefa z roku 1890, dnes prestavaný pre električky, chodcov a cyklistov.
+        why: Pôvodný Most Františka Jozefa slúžil od roku 1891; dnešný Starý most znovu otvorili v roku 2016.
       - text: Most Apollo
-        why: Otvorili ho v roku 2005; oceľovú konštrukciu zmontovanú na brehu otočili cez rieku.
+        why: Otvorili ho v roku 2005 a pomenovali podľa zbombardovanej rafinérie, ktorá stála na mieste, kde dnešný most ústí.
       - text: Prístavný most
-        why: Dvojposchodový most nesie diaľnicu D1 a železničnú trať.
+        why: Je v ňom aj železničná trať, preto ho ľudia volali železničný most; oficiálne otvorený 1983, dokončený 1985.
       - text: Most Lanfranconi
-        why: Diaľničný most na D2, otvorený v roku 1992; názov sa dlho písal ako Lafranconi.
+        why: Do prevádzky ho uviedli začiatkom 90. rokov ako Most mládeže; názov nesie po talianskom Lanfranconim, ktorý sa zaoberal reguláciou Dunaja.
       - text: Lužný most
-        why: Diaľničný most na obchvate D4 otvorili 26. septembra 2021.
+        why: Postavili ho v roku 2021 a je to najdlhší most v Bratislave.
     wrong:
       - text: Cyklomost slobody
         why: Vedie cez rieku Moravu do Rakúska.
@@ -148,22 +148,22 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [železnice, história]
-    source: https://sk.wikipedia.org/wiki/Čiernohronská_železnica
+    source: "https://slovakia.travel/en/the-ciernohronska-railway-cierny-balog; https://slovakia.travel/en/historical-trains; https://www.teraz.sk/regiony/strbske-pleso-oslavuje-150-vyrocie/649717-clanok.html; https://sita.sk/nasadoprava/pred-111-rokmi-otvorili-prvu-trat-tatranskej-elektrickej-zeleznice-nesluzila-len-na-prepravu-osob/; https://visitkosice.org/en/vidiet-a-zazit/kosice-childrens-heritage-railway; https://www.teraz.sk/trenciansky-kraj/trencianska-zeleznica-oslavi-110-vy/370432-clanok.html; https://sk.wikipedia.org/wiki/Čiernohronská_železnica"
     correct:
       - text: Tatranská elektrická železnica
-        why: Metrová horská dráha v Tatrách, prvý úsek otvorili v decembri 1908.
+        why: Elektrická železnica v Tatrách, prvú trať otvorili 17. decembra 1908.
       - text: Ozubnicová železnica Štrba – Štrbské Pleso
-        why: Zubačka bola v prevádzke už od roku 1896, po pauze ju obnovili v 70. rokoch.
+        why: Parná zubačka tu jazdila od roku 1896, elektrická od roku 1970; dnes ju nahradili hybridné vozidlá.
       - text: Čiernohronská železnica
-        why: Lesná úzkorozchodná železnica na Horehroní vozí turistov.
+        why: Lesná železnica z roku 1908 pôvodne vozila drevo z Rudohoria, dnes vozí turistov.
       - text: Košická detská historická železnica
-        why: Úzkorozchodná dráha v Čermeľskej doline pri Košiciach.
+        why: Postavili ju v 50. rokoch ako prvú detskú železnicu v Československu.
       - text: Historická lesná úvraťová železnica Vychylovka
-        why: Úvraťová trať, na ktorej vlak mení smer jazdy cikcakom.
+        why: Jediná fungujúca historická úvraťová lesná železnica v Európe, vlak na nej mení smer jazdy cikcakom.
       - text: Oravská lesná železnica
-        why: Turistická úzkorozchodná dráha v oravských lesoch.
+        why: Od roku 2008 vozí turistov z Tanečníka v Oravskej Lesnej na sedlo Beskyd.
       - text: Trenčianska elektrická železnica
-        why: Úzkorozchodná električka z Trenčianskej Teplej do Trenčianskych Teplíc.
+        why: Električka z Trenčianskej Teplej do Trenčianskych Teplíc; pravidelná doprava skončila v roku 2011, záchranu zariadili dobrovoľníci a v lete 2015 sa električka opäť vydala na trať.
     wrong:
       - text: Jindřichohradecká úzkokolejka
         why: Úzkorozchodná dráha v južných Čechách.
@@ -181,24 +181,24 @@ questions:
     prompt: Ktoré z týchto slovenských miest ležia priamo na hlavnej trase historickej Košicko-bohumínskej železnice?
     difficulty: 3
     tags: [železnice, história]
-    source: https://sk.wikipedia.org/wiki/Košicko-bohumínska_železnica
+    source: "https://www.teraz.sk/magazin/unikatny-vlakovy-videoprojekt-zo-zil/329502-clanok.html; https://www.teraz.sk/magazin/unikatny-vlakovy-videoprojekt-cestuje/224396-clanok.html; https://sk.wikipedia.org/wiki/Košicko-bohumínska_železnica"
     correct:
       - text: Košice
-        why: Východný koniec trate, ktorú dokončili v roku 1872.
+        why: Východný koniec trate Košice – Bohumín, ktorú dokončili v roku 1872.
       - text: Spišská Nová Ves
-        why: Úsek Spišská Nová Ves – Kysak otvorili v marci 1872.
+        why: Úsek Spišská Nová Ves – Kysak otvorili 12. marca 1872 a trať bola hotová.
       - text: Poprad
-        why: Úsek Žilina – Poprad otvorili v decembri 1871.
+        why: Trať sem dorazila v decembri 1871, pár mesiacov pred dokončením celej trasy.
       - text: Liptovský Mikuláš
-        why: Leží na trase medzi Žilinou a Popradom.
+        why: Stanica na liptovskom úseku dnešnej trate ŽSR č. 180, ktorá je pôvodnou dráhou z rokov 1871 – 1872.
       - text: Ružomberok
-        why: Leží na trase medzi Žilinou a Popradom.
+        why: Veľká stanica na pôvodnej trati, dnes súčasť trate ŽSR č. 180.
       - text: Vrútky
-        why: Leží na trase medzi Žilinou a Ružomberkom.
+        why: Stanica na dnešnej trati ŽSR č. 180, ktorá je pôvodnou dráhou z rokov 1871 – 1872.
       - text: Žilina
-        why: Úsek Český Těšín – Žilina otvorili v januári 1871.
+        why: Úsek Český Těšín – Žilina otvorili v roku 1871.
       - text: Čadca
-        why: Trať viedla z Bohumína cez Jablunkovský priesmyk a Čadcu do Žiliny.
+        why: Trať z Bohumína vstupovala na Slovensko pri Jablunkove a mierila k Čadci; úsek odovzdali do prevádzky v roku 1871.
     wrong:
       - text: Bratislava
         why: Leží na západe, mimo trasy Bohumín – Žilina – Košice.
@@ -220,20 +220,20 @@ questions:
     prompt: Ktoré z týchto známych technologických alebo softvérových firiem vznikli na Slovensku?
     difficulty: 1
     tags: [IT, firmy]
-    source: https://sk.wikipedia.org/wiki/ESET
+    source: "https://www.startitup.sk/?p=413923; https://www.startitup.sk/obrovsky-uspech-slovensky-startup-photoneo-kupil-globalny-americky-gigant/; https://www.eset.com/sk/eset-kyberbezpecnost-zo-slovenska/; https://sk.wikipedia.org/wiki/ESET"
     correct:
       - text: ESET
         why: Antivírusová firma z Bratislavy, oficiálne založená v roku 1992.
       - text: Sygic
-        why: Offline navigácia z Bratislavy, vznikla v roku 2004.
+        why: Navigačná aplikácia z Bratislavy, stiahlo si ju vyše 200 miliónov ľudí.
       - text: Slido
-        why: Slovenský nástroj na ankety a otázky pre publikum na konferenciách.
+        why: Slovenský nástroj na ankety a otázky pre publikum; zakladateľ Peter Komorník s nápadom prišiel počas doktorandského štúdia.
       - text: Pixel Federation
         why: Bratislavské herné štúdio známe hrami Diggy's Adventure a TrainStation 2.
       - text: Photoneo
-        why: Bratislavská firma zameraná na 3D videnie pre roboty.
+        why: Slovenský startup zameraný na 3D videnie pre roboty, kúpila ho americká spoločnosť Zebra.
       - text: Innovatrics
-        why: Bratislavská firma zameraná na biometriu, najmä tvár a odtlačky prstov.
+        why: Firmu založil Ján Lunter ešte počas vysokej školy, dnes robí biometriu tváre a odtlačkov prstov.
     wrong:
       - text: Avast
         why: Antivírus z Prahy.
@@ -255,20 +255,20 @@ questions:
     prompt: Ktoré z týchto technických vynálezov alebo strojov vytvorili vynálezcovia zo Slovenska (alebo pôsobiaci na dnešnom Slovensku)?
     difficulty: 2
     tags: [vynálezy, história]
-    source: https://sk.wikipedia.org/wiki/Štefan_Banič
+    source: "https://www.startitup.sk/pozna-nas-vdaka-nim-cely-svet-toto-je-sedem-najznamejsich-vynalezov-slovakov-ktore-nas-preslavili/; https://www.startitup.sk/6-vynalezov-objavov-zo-slovenska-ktore-ulahcili-zivot-celemu-svetu/; https://vedanadosah.cvtisr.sk/wp-content/uploads/2020/12/Svetove-objavy-slovenskych-vedcov.pdf; https://www.euronews.com/2022/01/26/slovak-flying-car-gets-approval-from-civil-aviation-regulators; https://www.hnf.de/en/permanent-exhibition/exhibition-areas/the-mechanization-of-information-technology/early-automatons-miracles-of-technology/wolfgang-von-kempelens-chess-turk.html; https://sk.wikipedia.org/wiki/Štefan_Banič"
     correct:
       - text: letecký padák
-        why: Rodák zo Smoleníc Štefan Banič získal na padák americký patent v roku 1914.
-      - text: motorový vrtuľník
-        why: Ján Bahýľ zo Zvolenskej Slatiny získal v roku 1895 patent na vrtuľník s benzínovým motorom.
+        why: Rodák zo Smoleníc Štefan Banič získal na padák americký patent 25. augusta 1914.
+      - text: vrtuľník (helikoptéra)
+        why: Ján Bahýľ zo Zvolenskej Slatiny predstavil koncept vrtuľníka verejne už v roku 1901.
       - text: bezdrôtová telegrafia
-        why: Kňaz Jozef Murgaš z Tajova získal v USA v roku 1904 dva patenty na bezdrôtovú telegrafiu.
+        why: Kňaz a maliar Jozef Murgaš, ktorý pôsobil v USA, získal na začiatku 20. storočia dva patenty na bezdrôtovú telegrafiu.
       - text: teória parných a plynových turbín
-        why: Liptovskomikulášsky rodák Aurel Stodola, profesor v Zürichu, je zakladateľom tejto teórie.
+        why: Liptovskomikulášsky rodák Aurel Stodola, profesor v Zürichu, vypracoval náuku o stavbe parných turbín a bol priekopníkom plynových turbín.
       - text: šachový automat Turek
         why: Bratislavčan Wolfgang Kempelen ním ohúril Európu, no šachy hral skrytý človek.
-      - text: banský vodostĺpcový čerpací stroj
-        why: Jozef Karol Hell ho postavil v roku 1749 v banskoštiavnických baniach.
+      - text: banský čerpací stroj na stlačený vzduch
+        why: Jozef Karol Hell z Banskej Štiavnice ako prvý použil na pohon banských strojov stlačený vzduch.
       - text: lietajúce auto AirCar
         why: Slovenský konštruktér Štefan Klein získal v januári 2022 osvedčenie letovej spôsobilosti od slovenského Dopravného úradu.
     wrong:
@@ -286,10 +286,10 @@ questions:
     prompt: Ktoré z týchto áut, motoriek, autobusov alebo lietadiel sa vyrábali v Československu?
     difficulty: 1
     tags: [autá, história]
-    source: https://sk.wikipedia.org/wiki/Babetta
+    source: "https://babetta.eu/?p=8601; https://acr.mo.gov.cz/scripts/detail.php?id=6212; https://www.auto.cz/tatra-tradice-neumira-2-cast-1933-1998-1478; https://expats.cz/czech-news/article/czech-automobile-veteran-history; https://sk.wikipedia.org/wiki/Babetta"
     correct:
       - text: moped Babetta
-        why: Vyvinuli a vyrábali ho v Považských strojárňach v Považskej Bystrici, neskôr v Kolárove.
+        why: Vyrábať ho začali v roku 1970 v Považských strojárňach v Považskej Bystrici, neskôr aj v Kolárove.
       - text: motorka Jawa 50 Pionier
         why: Legendárna značka Jawa je česká.
       - text: trojkolka Velorex
@@ -297,11 +297,11 @@ questions:
       - text: nákladné auto Praga V3S
         why: Najznámejší model značky Praga, prezývaný „vejtrieska“.
       - text: Tatra 603
-        why: Limuzína, ktorú predstavili na československej strojárskej výstave v roku 1956.
+        why: Limuzínu predstavili na strojárenskom veľtrhu v Brne v septembri 1956, sériová výroba sa rozbehla o rok neskôr.
       - text: autobus Karosa
         why: Karosa pochádza z Vysokého Mýta.
       - text: lietadlo L-410 Turbolet
-        why: Malé dopravné lietadlo z Kunovíc, vyrobilo sa ich vyše 1 200.
+        why: Malé dopravné lietadlo z Kunovíc, vyrobilo sa ich približne 1 100.
     wrong:
       - text: Trabant
         why: Vyrábala ho firma Sachsenring v nemeckom Zwickau (NDR).
@@ -319,16 +319,16 @@ questions:
     prompt: Ktoré z týchto značiek spotrebnej elektroniky a domácich spotrebičov pochádzajú zo Slovenska alebo z Česka?
     difficulty: 2
     tags: [technika, história]
-    source: https://sk.wikipedia.org/wiki/Calex
+    source: "https://www.secop.com/updates/news/the-60-millionth-compressor-in-zlate-moravce; https://www.tesla.sk/history; https://meopta.com/en/brief-history; https://www.novinky.cz/clanek/vase-zpravy-eta-slavi-70-narozeniny-40146337; https://www.blumenbecker.com/references/development-of-a-robot-welding-system; https://sk.wikipedia.org/wiki/Calex"
     correct:
       - text: Calex
-        why: Značka chladničiek zo Zlatých Moraviec, hlavný československý výrobca chladničiek.
+        why: Značka chladničiek zo Zlatých Moraviec, výrobu tam rozbehli v roku 1950.
       - text: Tatramat
-        why: Značka bojlerov a práčok z Popradu.
+        why: Značka ohrievačov vody (bojlerov) z Popradu.
       - text: Tesla
-        why: Československá značka elektroniky, mala aj slovenský závod v Stropkove.
+        why: Československá značka elektroniky, slovenský závod v Stropkove vznikol v roku 1960.
       - text: ETA
-        why: Česká značka domácich spotrebičov.
+        why: Česká značka malých domácich spotrebičov z Hlinska.
       - text: Meopta
         why: Český výrobca optiky z Přerova, v minulosti aj fotoaparátov a projektorov.
     wrong:
@@ -341,7 +341,7 @@ questions:
       - text: Videoton
         why: Maďarská firma zo Székesfehérváru.
       - text: Orion
-        why: Maďarský výrobca elektroniky z 50. rokov.
+        why: Maďarský výrobca elektroniky, známy najmä rádiami a televízormi.
 
   - id: slovenske-aerolinky
     type: pick
@@ -349,20 +349,20 @@ questions:
     difficulty: 3
     asOf: "2026-11"
     tags: [letectvo, história]
-    source: https://en.wikipedia.org/wiki/List_of_defunct_airlines_of_Slovakia
+    source: "https://www.startitup.sk/vlastne-aerolinky-malo-aj-slovensko-ich-osudy-su-vsak-tragikomicke-pribeh-slovakian-airlines-vynika-najviac/; https://www.aerotelegraph.com/allgemein/die-unbekannte-air-slovakia/rfc82q2; https://en.wikipedia.org/wiki/List_of_defunct_airlines_of_Slovakia"
     correct:
       - text: SkyEurope Airlines
-        why: Slovenská nízkonákladovka, fungovala v rokoch 2001 – 2009.
+        why: Prvá nízkonákladovka v strednej Európe; lietať začala v roku 2002, bankrot vyhlásila v auguste 2009.
       - text: Danube Wings
-        why: Slovenský regionálny dopravca, lietal v rokoch 2008 – 2013.
+        why: Slovenský dopravca s pravidelnými aj charterovými linkami, lietal od roku 2008 a skončil v konkurze.
       - text: Air Slovakia
-        why: Slovenská charterová aerolinka z rokov 1993 – 2010.
+        why: Slovenská charterová aerolinka, fungovala od roku 1993 do roku 2010.
       - text: Go2Sky
-        why: Slovenská charterová aerolinka založená v roku 2013.
+        why: Slovenská charterová aerolinka z Bratislavy.
       - text: Tatra Air
-        why: Slovenská aerolinka z rokov 1992 – 1999.
+        why: Lietala z Bratislavy do Zürichu, Prahy a Košíc v rokoch 1991 – 1999.
       - text: Seagle Air
-        why: Slovenská aerolinka z rokov 1995 – 2009.
+        why: Aerolinka z Trenčína, pôvodne letecká škola z roku 1995; lety pozastavila 23. októbra 2009.
     wrong:
       - text: České aerolínie (ČSA)
         why: Český dopravca so sídlom v Prahe.
@@ -384,22 +384,22 @@ questions:
     prompt: Ktoré z týchto známych technológií alebo služieb sa objavili ešte pred rokom 2000?
     difficulty: 1
     tags: [technika, história]
-    source: https://en.wikipedia.org/wiki/SMS
+    source: "https://www.history.com/this-day-in-history/first-sms-text-message-sent; https://www.mp3-history.com/en/timeline.html; https://www.theregister.com/2005/07/14/mp3_tenth_birthday/; https://www.wi-fi.org/who-we-are/history; https://www.bluetooth.com/blog/celebrating-20-years-of-market-creation/; https://www.playstation.com/en-my/playstation-history/1994-ps-one/; https://about.google/our-story/; https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/; https://openai.com/index/chatgpt/; https://newsroom.spotify.com/company-info/; https://about.fb.com/company-info/; https://en.wikipedia.org/wiki/SMS"
     correct:
       - text: prvá SMS správa
         why: Neil Papworth ju poslal 3. decembra 1992 s textom Merry Christmas.
       - text: formát MP3
-        why: Vznikol začiatkom 90. rokov, príponu .mp3 zvolili 14. júla 1995.
+        why: Štandard vznikol v roku 1992, príponu .mp3 zvolili v Fraunhoferovom inštitúte 14. júla 1995.
       - text: disk DVD
-        why: Philips a Sony ho predstavili v januári 1995, v Japonsku vyšiel 1. novembra 1996.
+        why: Formát vznikol v polovici 90. rokov, prvé prehrávače sa predávali v Japonsku v roku 1996.
       - text: štandard Wi-Fi
-        why: Prvá verzia protokolu 802.11 vyšla v roku 1997, názov Wi-Fi sa používa od roku 1999.
+        why: Prvá verzia protokolu 802.11 vyšla v roku 1997, združenie Wi-Fi Alliance vzniklo v roku 1999.
       - text: technológia Bluetooth
-        why: Hlavný vývoj sa začal v roku 1994, verzia 1.0 vyšla v roku 1999.
+        why: Priemyselná skupina Bluetooth SIG vznikla v roku 1998.
       - text: Internet Explorer
-        why: Prvá verzia vyšla 24. augusta 1995.
+        why: Prvá verzia vyšla v lete 1995.
       - text: vyhľadávač Google
-        why: Larry Page a Sergey Brin založili Google 4. septembra 1998.
+        why: Larry Page a Sergey Brin založili Google v roku 1998, firma Google Inc. oficiálne vznikla v auguste 1998.
       - text: prvý PlayStation
         why: V Japonsku vyšiel 3. decembra 1994.
     wrong:
@@ -412,7 +412,7 @@ questions:
       - text: prvý iPhone
         why: Steve Jobs ho predstavil 9. januára 2007.
       - text: Spotify
-        why: Spustili ho 7. októbra 2008.
+        why: Spustili ho v roku 2008.
       - text: operačný systém Android
         why: Prvé komerčné vydanie Android 1.0 prišlo 23. septembra 2008.
       - text: ChatGPT
@@ -423,25 +423,25 @@ questions:
     prompt: Ktoré z týchto dopravných stavieb na Slovensku vznikli už pred rokom 1918 (za čias Rakúsko-Uhorska)?
     difficulty: 2
     tags: [doprava, história]
-    source: https://sk.wikipedia.org/wiki/Konská_železnica
+    source: "https://sita.sk/pred-170-rokmi-prisiel-do-trnavy-prvy-vlak-tahali-ho-kone/; https://www.teraz.sk/publicistika/ulicami-bratislavy-podcast-mosty/902535-clanok.html; https://www.teraz.sk/nitriansky-kraj/most-sturovo-ostrihom-vyrocie-dzurinda/95718-clanok.html; https://www.teraz.sk/magazin/unikatny-vlakovy-videoprojekt-zo-zil/329502-clanok.html; https://www.teraz.sk/regiony/strbske-pleso-oslavuje-150-vyrocie/649717-clanok.html; https://sita.sk/nasadoprava/pred-111-rokmi-otvorili-prvu-trat-tatranskej-elektrickej-zeleznice-nesluzila-len-na-prepravu-osob/; https://sk.wikipedia.org/wiki/Konská_železnica"
     correct:
       - text: bratislavská konská železnica
-        why: Prvá konská železnica na Slovensku (Bratislava – Svätý Jur) začala jazdiť v roku 1840.
+        why: Prvý úsek z Bratislavy do Svätého Jura slávnostne otvorili v septembri 1840.
       - text: Starý most v Bratislave
-        why: Pôvodný Most Františka Jozefa otvorili v roku 1890.
+        why: Pôvodný Most Františka Jozefa slúžil od roku 1891.
       - text: Košicko-bohumínska železnica
         why: Celú trať dokončili v roku 1872.
       - text: ozubnicová železnica na Štrbské Pleso
-        why: Otvorili ju v roku 1896.
+        why: Parná zubačka tu začala jazdiť v roku 1896.
       - text: Tatranská elektrická železnica
-        why: Prvý úsek otvorili v decembri 1908.
+        why: Prvú trať otvorili 17. decembra 1908.
       - text: Most Márie Valérie v Štúrove
-        why: Most medzi Štúrovom a Ostrihomom dokončili v roku 1895.
+        why: Most medzi Štúrovom a Ostrihomom postavili v roku 1895.
     wrong:
       - text: Most SNP v Bratislave
         why: Otvorili ho až 26. augusta 1972.
       - text: Prístavný most v Bratislave
-        why: Staval sa v rokoch 1977 – 1985.
+        why: Oficiálne ho otvorili v roku 1983, dokončený bol v roku 1985.
       - text: Most Apollo v Bratislave
         why: Otvorili ho v roku 2005.
       - text: Lužný most v Bratislave
@@ -452,20 +452,19 @@ questions:
   # ---------------------------------------------------------------- order
   - id: tunely-dlzka
     type: order
-    prompt: Zoraď slovenské cestné tunely od najdlhšieho.
+    prompt: Zoraď slovenské cestné tunely od najdlhšieho (podľa približných dĺžok).
     direction: desc
     unit: m
     difficulty: 2
     asOf: "2026-11"
     tags: [diaľnice, tunely]
-    source: https://sk.wikipedia.org/wiki/Zoznam_cestných_tunelov_na_Slovensku
+    source: "https://www.teraz.sk/ekonomika/nds-za-poslednych-20-rokov-pribudlo-do/865676-clanok.html; https://www.teraz.sk/magazin/pred-20-rokmi-uviedli-do-prevadzky-bran/724597-clanok.html; https://www.noviny.sk/481115-tunel-horelica-je-v-prevadzke-patnast-rokov-denne-nim-prejde-v-priemere-15-tisic-vozidiel; https://www.teraz.sk/regiony/dolny-hricov-tunel-ovciarsko/97759-clanok.html; https://sk.wikipedia.org/wiki/Zoznam_cestných_tunelov_na_Slovensku"
     items:
-      - { text: Tunel Višňové, value: 7520 }
+      - { text: Tunel Višňové, value: 7500 }
       - { text: Tunel Branisko, value: 4975 }
-      - { text: Tunel Čebrať, value: 3619 }
-      - { text: Tunel Ovčiarsko, value: 2367 }
-      - { text: Tunel Sitina, value: 1440 }
-      - { text: Tunel Horelica, value: 605 }
+      - { text: Tunel Ovčiarsko, value: 2400 }
+      - { text: Tunel Sitina, value: 1400 }
+      - { text: Tunel Horelica, value: 600 }
 
   - id: mosty-bratislava-rok
     type: order
@@ -474,12 +473,12 @@ questions:
     unit: rok
     difficulty: 3
     tags: [Bratislava, mosty]
-    source: https://sk.wikipedia.org/wiki/Zoznam_mostov_v_Bratislave
+    source: "https://www.teraz.sk/publicistika/ulicami-bratislavy-podcast-mosty/902535-clanok.html; https://www.teraz.sk/slovensko/historia-bratislavsky-most-snp-sluz/277163-clanok.html; https://sk.wikipedia.org/wiki/Zoznam_mostov_v_Bratislave"
     items:
-      - { text: Starý most (Most Františka Jozefa), value: 1890 }
+      - { text: Starý most (Most Františka Jozefa), value: 1891 }
       - { text: Most SNP, value: 1972 }
       - { text: Prístavný most, value: 1985 }
-      - { text: Most Lanfranconi, value: 1992 }
+      - { text: Most Lanfranconi, value: 1991 }
       - { text: Most Apollo, value: 2005 }
       - { text: Lužný most, value: 2021 }
 
@@ -490,7 +489,7 @@ questions:
     unit: rok
     difficulty: 2
     tags: [vynálezy, história]
-    source: https://sk.wikipedia.org/wiki/Štefan_Banič
+    source: "https://www.startitup.sk/pozna-nas-vdaka-nim-cely-svet-toto-je-sedem-najznamejsich-vynalezov-slovakov-ktore-nas-preslavili/; https://www.eset.com/sk/eset-kyberbezpecnost-zo-slovenska/; https://sita.sk/pred-170-rokmi-prisiel-do-trnavy-prvy-vlak-tahali-ho-kone/; https://www.teraz.sk/slovensko/historia-bratislavsky-most-snp-sluz/277163-clanok.html; https://www.teraz.sk/publicistika/ulicami-bratislavy-podcast-mosty/902535-clanok.html; https://www.euronews.com/2022/01/26/slovak-flying-car-gets-approval-from-civil-aviation-regulators; https://sk.wikipedia.org/wiki/Štefan_Banič"
     items:
       - { text: prvá konská železnica na Slovensku, value: 1840 }
       - { text: patent padáka Štefana Baniča, value: 1914 }
@@ -506,7 +505,7 @@ questions:
     unit: rok
     difficulty: 1
     tags: [technika, história]
-    source: https://en.wikipedia.org/wiki/SMS
+    source: "https://www.history.com/this-day-in-history/first-sms-text-message-sent; https://www.playstation.com/en-my/playstation-history/1994-ps-one/; https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/; https://openai.com/index/chatgpt/; https://en.wikipedia.org/wiki/SMS"
     items:
       - { text: prvá SMS správa, value: 1992 }
       - { text: prvá herná konzola PlayStation, value: 1994 }
@@ -536,23 +535,23 @@ questions:
     unit: m
     scale: linear
     tolerance: 10
-    why: Podľa Wikipédie má celková výška 95 metrov; samotný pylón meria 84,6 metra.
+    why: Podľa TASR má celková výška od základov po vrchol 95 metrov; samotný pylón meria 84,6 metra.
     difficulty: 2
     tags: [Bratislava, mosty]
-    source: https://sk.wikipedia.org/wiki/Most_SNP
+    source: "https://www.teraz.sk/slovensko/historia-bratislavsky-most-snp-sluz/277163-clanok.html; https://sk.wikipedia.org/wiki/Most_SNP"
 
   - id: tunel-visnove-dlzka
     type: number
     prompt: Koľko metrov meria najdlhší slovenský diaľničný tunel Višňové?
-    answer: 7520
+    answer: 7500
     unit: m
     scale: linear
     tolerance: 300
     asOf: "2026-11"
-    why: Tunel na D1 otvorili v decembri 2025; zdroje uvádzajú 7 445 až 7 520 metrov.
+    why: Tunel na D1 otvorili v decembri 2025; NDS ho opisuje ako dlhý takmer 7,5 km, zdroje uvádzajú 7 445 až 7 520 metrov.
     difficulty: 3
     tags: [diaľnice, tunely]
-    source: https://sk.wikipedia.org/wiki/Tunel_Višňové
+    source: "https://www.teraz.sk/ekonomika/nds-za-poslednych-20-rokov-pribudlo-do/865676-clanok.html; https://sita.sk/nasadoprava/nds-tento-rok-dokoncila-styri-nove-dialnicne-useky-najocakavanejsou-udalostou-bolo-otvorenie-tunela-visnove-video/; https://sk.wikipedia.org/wiki/Tunel_Višňové"
 
   - id: konska-zeleznica-rok
     type: number
@@ -561,26 +560,26 @@ questions:
     unit: rok
     scale: linear
     tolerance: 5
-    why: Prvý úsek z Bratislavy do Svätého Jura začal fungovať v roku 1840, do roku 1846 ho predĺžili cez Trnavu do Serede.
+    why: Prvý úsek z Bratislavy do Svätého Jura slávnostne otvorili v septembri 1840, do konca roka 1846 ho predĺžili cez Trnavu do Serede.
     difficulty: 3
     tags: [železnice, história]
-    source: https://sk.wikipedia.org/wiki/Konská_železnica
+    source: "https://sita.sk/pred-170-rokmi-prisiel-do-trnavy-prvy-vlak-tahali-ho-kone/; https://sk.wikipedia.org/wiki/Konská_železnica"
 
   # ---------------------------------------------------------------- choice
   - id: murgas-vynalez
     type: choice
-    prompt: Ktorý slovenský vynálezca získal v USA v roku 1904 patenty na bezdrôtovú telegrafiu (predchodca rádia)?
+    prompt: Ktorý slovenský vynálezca získal v USA na začiatku 20. storočia patenty na bezdrôtovú telegrafiu (predchodca rádia)?
     difficulty: 1
     tags: [vynálezy, história]
-    source: https://sk.wikipedia.org/wiki/Jozef_Murgaš
+    source: "https://www.startitup.sk/6-vynalezov-objavov-zo-slovenska-ktore-ulahcili-zivot-celemu-svetu/; https://vedanadosah.cvtisr.sk/wp-content/uploads/2020/12/Svetove-objavy-slovenskych-vedcov.pdf; https://sk.wikipedia.org/wiki/Jozef_Murgaš"
     correct:
       text: Jozef Murgaš
-      why: Kňaz z Tajova, ktorý pôsobil v USA.
+      why: Kňaz, maliar a vynálezca, ktorý pôsobil v USA.
     wrong:
       - text: Štefan Banič
         why: Zostrojil a v USA si dal patentovať letecký padák.
       - text: Ján Bahýľ
-        why: Konštruktér zo Zvolenskej Slatiny, ktorý navrhol motorový vrtuľník.
+        why: Konštruktér zo Zvolenskej Slatiny, ktorý navrhol vrtuľník.
       - text: Aurel Stodola
         why: Svetoznámy profesor v Zürichu, priekopník parných a plynových turbín.
 
@@ -589,7 +588,7 @@ questions:
     prompt: Akým spôsobom prekonávajú riečne lode výškový rozdiel na Vodnom diele Gabčíkovo na Dunaji?
     difficulty: 2
     tags: [Dunaj, lodná doprava]
-    source: https://sk.wikipedia.org/wiki/Gabčíkovo_(vodné_dielo)
+    source: "https://www.fig.net/bratislava/tours/gabcikovo.pdf; https://sk.wikipedia.org/wiki/Gabčíkovo_(vodné_dielo)"
     correct:
       text: Cez plavebné komory dlhé 275 metrov
       why: Komory (34 × 275 m) umožňujú lodiam prekonať výškový rozdiel 16 až 23,3 metra.
