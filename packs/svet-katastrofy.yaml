@@ -35,7 +35,7 @@ questions:
     prompt: "Ktoré tvrdenia o havárii v Černobyle sú pravdivé?"
     difficulty: 1
     tags: [jadro, černobyľ]
-    source: "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident; https://en.wikipedia.org/wiki/Chernobyl_disaster"
+    source: "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident; https://ensi.admin.ch/en/topic/chernobyl/; https://en.wikipedia.org/wiki/Chernobyl_disaster"
     correct:
       - { text: "Výbuch nastal v reaktore č. 4 počas bezpečnostného testu", why: "Test mal overiť, ako dlho dokáže dobiehajúca turbína napájať čerpadlá po strate hlavného napájania." }
       - { text: "Mesto Pripiať evakuovali až nasledujúci deň po výbuchu", why: "K výbuchu došlo v noci 26. apríla a evakuácia sa uskutočnila 27. apríla." }
@@ -43,6 +43,7 @@ questions:
       - { text: "Nad zničeným reaktorom postavili nový ochranný kryt", why: "Oblúk vysoký 110 metrov postavili vedľa a na koľajniciach ho presunuli nad starý sarkofág." }
       - { text: "Elektráreň stojí na území dnešnej Ukrajiny", why: "Vtedy bola súčasťou Sovietskeho zväzu." }
       - { text: "Elektráreň mala reaktory typu RBMK", why: "Išlo o sovietsky grafitový reaktor s tlakovými kanálmi." }
+      - { text: "Dostala najvyšší, siedmy stupeň na stupnici INES", why: "Ide o stupeň veľkej havárie; dlho to bola jediná havária s týmto stupňom." }
     wrong:
       - { text: "Príčinou bolo zemetrasenie", why: "Reaktor explodoval pri teste, nie po prírodnej udalosti." }
       - { text: "Elektráreň stála v Bielorusku", why: "Stála na Ukrajine, asi 10 km od hranice s Bieloruskom." }
@@ -175,7 +176,7 @@ questions:
     prompt: "Ktoré tvrdenia o erupcii Vezuvu a zániku Pompejí sú pravdivé?"
     difficulty: 2
     tags: [sopky, antika]
-    source: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7925681/; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6157861/; https://www.gutenberg.org/files/2811/2811-h/2811-h.htm; https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+    source: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7925681/; https://www2.iath.virginia.edu/struct/pompeii/patterns/sec-02.html; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6157861/; https://www.gutenberg.org/files/2811/2811-h/2811-h.htm; https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
     correct:
       - { text: "Erupcia nastala v roku 79 nášho letopočtu", why: "Presný deň sa dodnes spresňuje: tradične 24. august, no novšie štúdie uvádzajú 24. október." }
       - { text: "Pochovala nielen Pompeje, ale aj Herculaneum", why: "Pochovala aj Stabiae a ďalšie osady v okolí." }
@@ -183,6 +184,7 @@ questions:
       - { text: "Pompeje ležali asi 10 km od kráteru", why: "Presnejšie sa uvádza vzdialenosť okolo 10 km vzdušnou čiarou." }
       - { text: "Očitý opis erupcie zanechal Plínius mladší", why: "Opísal ju v dvoch listoch historikovi Tacitovi." }
       - { text: "Celkový počet obetí nie je známy", why: "Našli sa stovky obetí, no presný súčet nikto nepozná." }
+      - { text: "Pompeje poškodilo zemetrasenie už v roku 62", why: "Podľa Tacita zbúralo veľkú časť mesta, sedemnásť rokov pred erupciou." }
     wrong:
       - { text: "Pompeje zničil prúd lávy", why: "Mestá pochovala pemza, popol a pyroklastické prúdy, nie láva." }
       - { text: "Erupcia nastala v roku 79 pred naším letopočtom", why: "Nastala v roku 79 nášho letopočtu." }
@@ -234,7 +236,7 @@ questions:
     prompt: "Ktoré tvrdenia o atómových bombardovaniach Hirošimy a Nagasaki sú pravdivé?"
     difficulty: 2
     tags: [vojna, japonsko]
-    source: "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/nagasaki.htm; https://www.nps.gov/articles/000/the-atomic-bombings-of-hiroshima-and-nagasaki.htm; https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    source: "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/nagasaki.htm; https://www.nbcnews.com/id/wbna29865222; https://www.nps.gov/articles/000/the-atomic-bombings-of-hiroshima-and-nagasaki.htm; https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
     correct:
       - { text: "Hirošimu bombardovali 6. augusta 1945", why: "Bomba mala názov Little Boy." }
       - { text: "Nagasaki bombardovali 9. augusta 1945", why: "Bomba mala názov Fat Man." }
@@ -242,6 +244,7 @@ questions:
       - { text: "Bomba na Nagasaki bola plutóniová", why: "Fat Man bola plutóniová bomba implozívneho typu." }
       - { text: "Pôvodným cieľom z 9. augusta bola Kokura", why: "Mesto zakrývali dym a opar, preto posádka letela na náhradný cieľ." }
       - { text: "Bombardér Bockscar zhodil bombu na Nagasaki", why: "Lietadlo B-29 vzlietlo z ostrova Tinian v Tichom oceáne." }
+      - { text: "Tsutomu Yamaguchi bol v roku 2009 úradne uznaný za človeka, ktorý prežil oba útoky", why: "Ako prvý dostal úradné potvrdenie, že zažil výbuch v oboch mestách; zomrel v roku 2010." }
     wrong:
       - { text: "Prvé bombardovali Nagasaki", why: "Prvá bola Hirošima." }
       - { text: "Obe bomby boli rovnakého typu", why: "Jedna bola uránová, druhá plutóniová." }
@@ -315,7 +318,7 @@ questions:
     prompt: "Ktoré tvrdenia o zemetrasení v Lisabone v roku 1755 sú pravdivé?"
     difficulty: 2
     tags: [zemetrasenia, portugalsko]
-    source: "https://hakaimagazine.com/features/the-earthquake-that-brought-enlightenment/; https://www.europeana.eu/en/stories/what-was-the-impact-of-the-great-lisbon-earthquake-in-1755; https://www.portugal.com/history-and-culture/the-great-lisbon-earthquake-of-1755/; https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
+    source: "https://hakaimagazine.com/features/the-earthquake-that-brought-enlightenment/; https://www.earthmagazine.org/article/quakes-impact-western-thinking; https://www.europeana.eu/en/stories/what-was-the-impact-of-the-great-lisbon-earthquake-in-1755; https://www.portugal.com/history-and-culture/the-great-lisbon-earthquake-of-1755/; https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
     correct:
       - { text: "Stalo sa 1. novembra, na sviatok Všetkých svätých", why: "Zemetrasenie prišlo ráno, približne o 9.40 miestneho času." }
       - { text: "Po zemetrasení prišlo cunami a požiare", why: "Požiare rozšírili aj prevrhnuté sviečky, ktoré v deň sviatku horeli v domoch a kostoloch." }
@@ -323,6 +326,7 @@ questions:
       - { text: "Cunami dosiahlo Karibik a Brazíliu", why: "Účinky sa prejavili aj v Španielsku, Maroku a Írsku." }
       - { text: "Obnovu mesta viedol markíz de Pombal", why: "Nový stavebný poriadok zaviedol protipožiarne steny a drevenú výstuž Pombalina." }
       - { text: "Prispelo k rozvoju seizmológie", why: "Obnovený Lisabon odrážal moderné myslenie o zemetraseniach, stavbách a ochrane pred katastrofami." }
+      - { text: "Voltaire o ňom napísal báseň", why: "Báseň o lisabonskej katastrofe spochybňovala myšlienku, že všetko je na svete zariadené k najlepšiemu." }
     wrong:
       - { text: "Stalo sa v lete", why: "Stalo sa 1. novembra." }
       - { text: "Epicentrum bolo priamo pod Lisabonom", why: "Epicentrum bolo na mori pri pobreží." }
