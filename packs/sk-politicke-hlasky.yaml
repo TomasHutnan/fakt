@@ -451,15 +451,15 @@ questions:
     direction: asc
     unit: rok
     difficulty: 1
-    source: "https://sk.wikipedia.org/wiki/Zoznam_predsedov_vlády_Slovenska"
+    source: "https://www.teraz.sk/slovensko/velky-prehlad-vlady-slovenska/188440-clanok.html; https://www.startitup.sk/otec-naroda-dnes-oslavuje-jubileum-meciarovou-pracovnou-metodou-bolo-klamstvo/; https://www.noviny.sk/politika/791831-prezidentka-vymenovala-vladu-odbornikov; https://sk.wikipedia.org/wiki/Zoznam_predsedov_vlády_Slovenska"
     items:
-      - { text: "Vladimír Mečiar", value: 1990, why: "Prvý raz v júni 1990, ešte v ČSFR; premiérom bol aj pri vzniku samostatnej republiky." }
+      - { text: "Vladimír Mečiar", value: 1990, why: "Prvý raz od 27. júna 1990, ešte v ČSFR; premiérom bol aj pri vzniku samostatnej republiky." }
       - { text: "Mikuláš Dzurinda", value: 1998, why: "Od 30. októbra 1998, dve vlády po sebe." }
       - { text: "Robert Fico", value: 2006, why: "Prvá vláda od 4. júla 2006." }
-      - { text: "Iveta Radičová", value: 2010, why: "Od 8. júla 2010 do apríla 2012." }
-      - { text: "Peter Pellegrini", value: 2018, why: "Od 22. marca 2018." }
-      - { text: "Igor Matovič", value: 2020, why: "Od 21. marca 2020 do 1. apríla 2021." }
-      - { text: "Ľudovít Ódor", value: 2023, why: "Úradnícka vláda od mája do októbra 2023." }
+      - { text: "Iveta Radičová", value: 2010, why: "Od júla 2010 do apríla 2012." }
+      - { text: "Peter Pellegrini", value: 2018, why: "Od marca 2018." }
+      - { text: "Igor Matovič", value: 2020, why: "Od marca 2020 do 1. apríla 2021." }
+      - { text: "Ľudovít Ódor", value: 2023, why: "Úradnícka vláda od 15. mája do októbra 2023." }
 
   - id: matovic-dni-premierom
     type: number
