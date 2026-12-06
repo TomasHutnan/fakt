@@ -12,7 +12,7 @@ questions:
     prompt: Kto z týchto ľudí sa dožil aspoň 116 rokov?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_the_verified_oldest_people
+    source: "https://www.guinnessworldrecords.com/news/2024/2/oldest-person-ever-122-year-old-jeanne-calments-extraordinary-life-765016; https://www.guinnessworldrecords.com/news/2022/4/worlds-oldest-person-kane-tanaka-dies-aged-119-699226; https://www.guinnessworldrecords.com/news/2013/6/world%E2%80%99s-oldest-man-ever-passes-away-aged-116-49080/; https://www.guinnessworldrecords.com/news/2024/8/worlds-oldest-person-maria-branyas-morera-dies-aged-117; https://www.cbsnews.com/news/worlds-oldest-person-dies-30-12-1999; https://www.cbsnews.com/news/sister-andre-worlds-oldest-known-person-dies-at-118; https://www.cbsnews.com/news/nabi-tajima-dead-worlds-oldest-person-117; https://guinnessworldrecords.com/world-records/84549-oldest-person-living; https://en.wikipedia.org/wiki/List_of_the_verified_oldest_people"
     tags: [ludia, vek]
     correct:
       - text: Jeanne Calmentová
@@ -20,7 +20,7 @@ questions:
       - text: Kane Tanaková
         why: "Japonka sa dožila 119 rokov a 107 dní, druhý najvyšší overený vek."
       - text: Sarah Knaussová
-        why: "Američanka sa dožila 119 rokov a 97 dní, od Tanakovej ju delí desať dní."
+        why: "Američanka z Pensylvánie sa dožila 119 rokov a 97 dní, doteraz najstaršia Američanka."
       - text: Lucile Randonová
         why: "Francúzska rehoľníčka sestra André, zomrela v januári 2023 vo veku 118 rokov."
       - text: Nabi Tadžimová
@@ -52,24 +52,24 @@ questions:
     prompt: Ktoré tvrdenia o rekordných ľuďoch sú pravdivé?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Robert_Wadlow
+    source: "https://www.guinnessworldrecords.com/world-records/tallest-man-ever; https://www.guinnessworldrecords.com/world-records/tallest-man-living; https://www.guinnessworldrecords.com/world-records/tallest-woman-living; https://www.guinnessworldrecords.com/world-records/shortest-woman-living-(mobile); https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever; https://www.guinnessworldrecords.com/news/2021/5/people-with-the-worlds-longest-nails-and-why-they-grow-them-660111; https://en.wikipedia.org/wiki/Robert_Wadlow"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Sultan_Kösen, /Rumeysa_Gelgi, /Jyoti_Amge, /Chandra_Bahadur_Dangi, /Shridhar_Chillal"
     tags: [ludia, telo]
     correct:
       - text: Robert Wadlow, najvyšší človek v histórii, meral 272 cm
-        why: "Američan z mesta Alton v štáte Illinois, rástol až do smrti v roku 1940."
+        why: "Američan z mesta Alton v štáte Illinois, naposledy ho zmerali v júni 1940, krátko pred smrťou."
       - text: Robert Wadlow zomrel ako 22-ročný
         why: "Narodil sa vo februári 1918 a zomrel v júli 1940 na infekciu."
       - text: Najvyšší žijúci muž Sultan Kösen je z Turecka
         why: "Pri meraní v roku 2011 mal 251 cm."
       - text: Najvyššia žijúca žena Rumeysa Gelgiová je z Turecka
-        why: "Meria 215,16 cm, titul drží od roku 2021 – Turecko tak má oba rekordy."
+        why: "Meria 215,16 cm, titul drží od roku 2021."
       - text: Najmenšia žijúca žena Jyoti Amgeová meria menej ako 65 cm
-        why: "Indka meria 62,8 cm, hrala aj v seriáli American Horror Story."
+        why: "Indka meria 62,8 cm, zmerali ju v Nágpure na 18. narodeniny."
       - text: Najmenší overený dospelý v histórii meral 54,6 cm
-        why: "Bol to Nepálčan Chandra Bahadur Dangi, Guinness ho uznal v roku 2012."
+        why: "Bol to Nepálčan Chandra Bahadur Dangi, Guinness ho uznal v roku 2012 po troch meraniach za 24 hodín."
       - text: Šrídhar Čillal mal nechty na jednej ruke dlhé spolu vyše 9 metrov
-        why: "Spolu 909,6 cm; nestrihal si ich od roku 1952, ostrihali mu ich až v roku 2018."
+        why: "Spolu 909,6 cm; nestrihal si ich od roku 1952, ostrihal ich až v júli 2018."
     wrong:
       - text: Robert Wadlow meral viac ako tri metre
         why: "Meral 272 cm, teda o necelých 30 cm menej."
@@ -87,12 +87,12 @@ questions:
     prompt: Ktoré z týchto rekordov naozaj patria Slovákom alebo Čechom?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Slovakia_women%27s_national_ice_hockey_team
+    source: "https://www.guinnessworldrecords.com/world-records/highest-score-in-an-ice-hockey-match; https://www.guinnessworldrecords.com/world-records/538926-most-wins-of-the-points-classification-at-the-tour-de-france; https://www.guinnessworldrecords.com/world-records/fastest-run-800-metres-(female); https://www.guinnessworldrecords.com/world-records/516186-first-woman-to-win-individual-gold-medals-in-different-sports-at-a-winter-olympic; https://www.nhl.com/islanders/news/7-facts-zdeno-chara-326201162; https://www.nhl.com/news/nhl-hardest-shot-past-champions-break-down-science-of-all-star-skills-competition; https://www.wtatennis.com/legends/140007/martina-navratilova/record; https://en.wikipedia.org/wiki/Slovakia_women%27s_national_ice_hockey_team"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Zdeno_Chára, /Peter_Sagan, /Martina_Navratilova, /Ester_Ledecká, /Jaromír_Jágr, /Vezina_Trophy, /Marian_Hossa, /Anastasiya_Kuzmina"
     tags: [slovensko, cesko, sport]
     correct:
       - text: "Zdeno Chára: najvyšší hráč v histórii NHL"
-        why: "Meria 206 cm, vyšší hráč v NHL nikdy nehral."
+        why: "Meria 206 cm (6 stôp 9 palcov), vyšší hráč v NHL nikdy nehral."
       - text: "Zdeno Chára: najtvrdšia strela v súťaži zručností NHL"
         why: "V roku 2012 vystrelil 108,8 míle za hodinu, teda 175,1 km/h."
       - text: "Slovenské hokejistky: najvyššie víťazstvo v histórii IIHF"
@@ -124,59 +124,59 @@ questions:
     prompt: Ktoré rekordy z internetu a hudby sú uvedené správne?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos
+    source: "https://www.guinnessworldrecords.com/world-records/95003-most-viewed-video-online; https://www.guinnessworldrecords.com/world-records/most-subscribers-on-youtube; https://www.guinnessworldrecords.com/world-records/397515-most-followers-on-instagram/; https://www.guinnessworldrecords.com/world-records/70133-best-selling-album; https://www.guinnessworldrecords.com/world-records/69631-highest-grossing-music-tour; https://www.guinnessworldrecords.com/world-records/652119-most-grammy-awards-won-by-a-vocalist; https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels, /List_of_most-followed_Instagram_accounts, /List_of_best-selling_albums, /List_of_highest-grossing_concert_tours, /List_of_Grammy_Award_records"
     tags: [internet, hudba]
     correct:
       - text: "Najsledovanejšie video na YouTube: Baby Shark Dance"
-        why: "Despacito predbehlo v novembri 2020, dnes má vyše 17 miliárd pozretí."
+        why: "Titul drží od novembra 2020, Guinness mu k februáru 2026 počíta vyše 16,6 miliardy pozretí."
       - text: "Najviac odberateľov na YouTube: MrBeast"
-        why: "Na čelo sa dostal v júni 2024, keď predbehol indickú T-Series."
+        why: "Guinness mu k októbru 2025 počíta 449 miliónov odberateľov, najviac na svete."
       - text: "Najsledovanejší človek na Instagrame: Cristiano Ronaldo"
-        why: "Má vyše 680 miliónov sledujúcich, viac má len samotný účet Instagramu."
+        why: "Guinness mu vo februári 2024 počítal vyše 620 miliónov sledujúcich, druhý v poradí mal takmer 500 miliónov."
       - text: "Najpredávanejší album: Thriller od Michaela Jacksona"
-        why: "Odhaduje sa okolo 70 miliónov predaných kusov."
+        why: "Guinness odhaduje, že sa ho predalo vyše 67 miliónov kusov."
       - text: "Najzárobkovejšie koncertné turné: The Eras Tour od Taylor Swiftovej"
-        why: "Zarobilo vyše 2 miliárd dolárov, ako prvé v histórii."
+        why: "Zarobilo vyše 2 miliardy dolárov, ako prvé turné v histórii prekročilo aj hranicu jednej miliardy."
       - text: "Najviac cien Grammy: Beyoncé"
-        why: "Má ich 35, viac ako ktokoľvek iný."
+        why: "Má ich 35 (február 2025), viac ako ktorýkoľvek iný spevák či speváčka."
     wrong:
       - text: "Najsledovanejšie video na YouTube: Gangnam Style"
         why: "Bolo prvé s miliardou pozretí (2012), ale rekord už dávno stratilo."
       - text: "Najsledovanejšie video na YouTube: Despacito"
         why: "Kraľovalo do roku 2020, potom ho predbehol Baby Shark."
       - text: "Najviac odberateľov na YouTube: PewDiePie"
-        why: "Na čele bol rekordne štyrikrát, naposledy do apríla 2019; dnes je ďaleko za MrBeastom."
+        why: "Dlho viedol, v roku 2019 ho predbehla indická T-Series; dnes je ďaleko za MrBeastom."
       - text: "Najsledovanejší človek na Instagrame: Lionel Messi"
-        why: "Je druhý s vyše 500 miliónmi, Ronaldo má o vyše 150 miliónov viac."
+        why: "Je druhý s takmer 500 miliónmi (február 2024), Ronaldo mal o vyše 120 miliónov viac."
       - text: "Najpredávanejší album: Back in Black od AC/DC"
-        why: "Je druhý s odhadom okolo 50 miliónov, Thriller je vyššie."
+        why: "Je to obrovský album, no rekord drží Thriller s odhadom vyše 67 miliónov kusov."
       - text: "Najzárobkovejšie koncertné turné: U2 360° Tour"
-        why: "Rekord držalo okolo roku 2011, potom ho prekonali Ed Sheeran, Elton John aj Taylor Swiftová."
+        why: "Rekord držalo od roku 2011 do roku 2019, potom ho prekonali Ed Sheeran, Elton John aj Taylor Swiftová."
 
   - id: sportovi-rekordmani
     type: pick
     prompt: Ktoré dvojice rekord – rekordér sú správne?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_NHL_players_with_1,000_points
+    source: "https://www.espn.com/nhl/story/_/id/41679163/which-player-most-career-points-nhl-history; https://www.npr.org/2025/04/06/nx-s1-5354189/alex-ovechkin-breaks-wayne-gretzky-nhl-scoring-record; https://www.cbsnews.com/losangeles/news/lebron-james-breaks-nbas-all-time-scoring-record-kareem-abdul-jabbar/; https://www.olympedia.org/athletes/93860; https://www.thescore.com/atp/news/2711406; https://www.guinnessworldrecords.com/records/hall-of-fame/cristiano-ronaldo-most-goals-in-mens-internationals; https://www.guinnessworldrecords.com/world-records/highest-pole-vault-male; https://en.wikipedia.org/wiki/List_of_NHL_players_with_1,000_points"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/List_of_National_Basketball_Association_career_scoring_leaders, /Michael_Phelps, /List_of_Grand_Slam_men's_singles_champions, /List_of_men's_footballers_with_50_or_more_international_goals, /Men's_pole_vault_world_record_progression"
     tags: [sport]
     correct:
       - text: "Najviac gólov v histórii NHL: Alexander Ovečkin"
-        why: "Gretzkého 894 gólov prekonal v apríli 2025."
+        why: "Dlhoročný rekord prekonal v apríli 2025 svojím 895. gólom."
       - text: "Najviac bodov v histórii NHL: Wayne Gretzky"
-        why: "2 857 bodov, druhý Jaromír Jágr má o 936 menej."
+        why: "2 857 bodov, druhý v poradí má o 936 menej."
       - text: "Najviac bodov v histórii NBA: LeBron James"
-        why: "Kareema Abdula-Jabbara predbehol v roku 2023."
+        why: "Rekord z roku 1984 prekonal v februári 2023."
       - text: "Najviac olympijských zlatých medailí: Michael Phelps"
         why: "23 zlatých a 28 medailí celkovo, z toho osem zlatých len v Pekingu 2008."
       - text: "Najviac grandslamov v dvojhre mužov: Novak Djokovič"
-        why: "Má ich 24, z toho rekordných desať z Australian Open."
+        why: "Má ich 24, viac ako ktorýkoľvek iný muž v histórii."
       - text: "Najviac gólov za reprezentáciu: Cristiano Ronaldo"
-        why: "Za Portugalsko ich nastrieľal vyše 140, Messi je druhý."
+        why: "Za Portugalsko ich nastrieľal vyše 140, viac ako ktorýkoľvek iný hráč."
       - text: "Svetový rekord v skoku o žrdi: Armand Duplantis"
-        why: "Švéd ho zlepšuje po centimetri, dnes je nad 6,30 m."
+        why: "Švéd ho zlepšuje po centimetri, dnes je na 6,31 m."
     wrong:
       - text: "Najviac gólov v histórii NHL: Wayne Gretzky"
         why: "Rekord 894 gólov mu v roku 2025 vzal Ovečkin; bodový rekord mu ostal."
@@ -197,7 +197,7 @@ questions:
     type: pick
     prompt: Ktoré prírodné rekordy sú uvedené správne?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth
+    source: "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf; https://wmo.int/ar/asu-map?map=Temp_001; https://www.guinnessworldrecords.com/world-records/deepest-lake; https://www.guinnessworldrecords.com/world-records/66669-largest-lake; https://www.guinnessworldrecords.com/world-records/smallest-country; https://www.guinnessworldrecords.com/world-records/deepest-point-in-the-sea; https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Lowest_temperature_recorded_on_Earth, /Lake_Baikal, /Caspian_Sea, /Vatican_City, /Mariana_Trench"
     tags: [priroda, geografia]
     correct:
@@ -206,7 +206,7 @@ questions:
       - text: "Najnižšia nameraná teplota: stanica Vostok v Antarktíde"
         why: "−89,2 °C v júli 1983."
       - text: "Najhlbšie jazero: Bajkal"
-        why: "Hlboké viac ako 1 600 metrov, obsahuje aj najviac sladkej vody spomedzi jazier."
+        why: "Hlboké viac ako 1 600 metrov (1 642 m), obsahuje aj najviac sladkej vody spomedzi jazier."
       - text: "Najväčšie jazero: Kaspické more"
         why: "Napriek menu je to jazero, väčšie ako celé Nemecko."
       - text: "Najmenší štát: Vatikán"
@@ -215,7 +215,7 @@ questions:
         why: "Priepasť Challenger je hlboká skoro 11 kilometrov."
     wrong:
       - text: "Najvyššia oficiálne uznaná teplota: Al Azízíja v Líbyi"
-        why: "57,8 °C z roku 1922 platilo 90 rokov, v roku 2012 ho WMO zrušila ako chybné meranie."
+        why: "58 °C z roku 1922 platilo 90 rokov, v roku 2012 ho WMO zrušila ako chybné meranie."
       - text: "Najnižšia nameraná teplota: Ojmiakon na Sibíri"
         why: "Platí za najchladnejšie trvalo obývané miesto, ale −67,7 °C na Antarktídu nestačí."
       - text: "Najhlbšie jazero: Tanganika"
@@ -232,7 +232,7 @@ questions:
     prompt: Ktoré rekordy stavieb a strojov sú uvedené správne?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_tallest_buildings
+    source: "https://www.skyscrapercenter.com/buildings; https://www.guinnessworldrecords.com/world-records/70181-tallest-statue; https://www.guinnessworldrecords.com/world-records/longest-bridge; https://www.earthdate.org/episodes/kola-superdeep; https://www.guinnessworldrecords.com/news/2015/8/60/1997-land-speed-record-392880; https://www.guinnessworldrecords.com/world-records/63087-fastest-speed-for-a-manned-aircraft; https://science.nasa.gov/missions/parker-solar-probe/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/; https://en.wikipedia.org/wiki/List_of_tallest_buildings"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Statue_of_Unity, /Danyang–Kunshan_Grand_Bridge, /Kola_Superdeep_Borehole, /Land_speed_record, /Lockheed_SR-71_Blackbird, /Parker_Solar_Probe"
     tags: [stavby, technika]
     correct:
@@ -241,15 +241,15 @@ questions:
       - text: "Najvyššia socha: Socha jednoty v Indii"
         why: "182 metrov, zobrazuje indického politika Vallabhbhaiho Patela."
       - text: "Najdlhší most: Danyang–Kunshan v Číne"
-        why: "Železničný viadukt dlhý 164,8 km, otvorený v roku 2011."
+        why: "Železničný viadukt dlhý okolo 164 km, otvorený v roku 2011."
       - text: "Najhlbšia diera vyvŕtaná človekom: Kolský superhlboký vrt"
         why: "V roku 1989 dosiahol hĺbku 12 262 metrov."
       - text: "Rýchlostný rekord na zemi: ThrustSSC"
-        why: "V roku 1997 išiel 1 228 km/h, ako prvé auto prekonal rýchlosť zvuku."
+        why: "V roku 1997 išiel 1 228 km/h, ako prvé auto prekonalo rýchlosť zvuku."
       - text: "Najrýchlejšie lietadlo s posádkou a prúdovým motorom: SR-71 Blackbird"
-        why: "Rekord z roku 1976 dodnes nikto neprekonal."
+        why: "Rekord 3 529,56 km/h z roku 1976 dodnes nikto neprekonal."
       - text: "Najrýchlejší objekt vyrobený človekom: sonda Parker Solar Probe"
-        why: "Pri Slnku v decembri 2024 letela 690 000 km/h."
+        why: "Pri Slnku v decembri 2024 letela 430 000 míľ za hodinu, teda okolo 690 000 km/h."
     wrong:
       - text: "Najvyššia budova: Šanghajská veža"
         why: "Má 632 metrov a je až tretia, pred ňou je aj Merdeka 118 v Kuala Lumpur."
@@ -266,7 +266,7 @@ questions:
     type: pick
     prompt: Ktoré zvieracie rekordy sú uvedené správne?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Largest_and_heaviest_animals
+    source: "https://www.guinnessworldrecords.com/world-records/115537-largest-animal; https://kids.guinnessworldrecords.com/news/2024/11/birds-with-superpowers-these-are-the-worlds-most-amazing-feathered-record-break-773586; https://nationalzoo.si.edu/animals/cheetah; https://nationalzoo.si.edu/animals/ostrich; https://www.guinnessworldrecords.com/news/2023/9/sea-giants-explained-discover-the-largest-creatures-of-the-ocean-758792; https://nationalzoo.si.edu/animals/komodo-dragon; https://australian.museum/learn/animals/reptiles/inland-taipan/; https://www.scientificamerican.com/article/near-blind-shark-is-world-s-longest-lived-vertebrate1/; https://en.wikipedia.org/wiki/Largest_and_heaviest_animals"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Fastest_animals, /Inland_taipan, /Greenland_shark"
     tags: [zvierata]
     correct:
@@ -275,17 +275,17 @@ questions:
       - text: "Najrýchlejšie zviera: sokol sťahovavý"
         why: "Strmhlav na korisť letí vyše 300 km/h."
       - text: "Najrýchlejšie suchozemské zviera: gepard"
-        why: "Spoľahlivo nameraných je 104 km/h."
+        why: "V šprinte dosahuje okolo 100 km/h, vydrží to len pár sto metrov."
       - text: "Najväčší žijúci vták: pštros"
-        why: "Nevie lietať, ale beží až okolo 70 km/h."
+        why: "Nevie lietať, ale je najvyšší a najťažší vták na svete."
       - text: "Najväčšia žijúca ryba: žralok veľrybí"
         why: "Napriek veľkosti sa živí planktónom."
       - text: "Najväčšia jašterica: varan komodský"
-        why: "Indonézsky drak meria aj okolo troch metrov."
+        why: "Indonézsky drak, najväčší overený exemplár mal vyše troch metrov."
       - text: "Najjedovatejší had: taipan menší"
         why: "Austrálsky had s najsilnejším jedom podľa pokusov na myšiach."
       - text: "Najdlhšie žijúci stavovec: žralok grónsky"
-        why: "Odhadom sa dožíva aspoň 272 rokov, možno aj vyše 500."
+        why: "Štúdia z roku 2016 odhadla, že sa dožíva aspoň 272 rokov, možno aj vyše 500."
     wrong:
       - text: "Najrýchlejšie suchozemské zviera: lev"
         why: "Lev v šprinte nedosiahne ani 80 km/h, na geparda nemá."
@@ -305,24 +305,24 @@ questions:
     prompt: Ktoré rekordy z umenia, kníh a peňazí sú uvedené správne?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_most_expensive_paintings
+    source: "https://www.artforum.com/news/leonardo-da-vinci-painting-shatters-auction-records-selling-for-450-3-million-72306; https://www.guinnessworldrecords.com/world-records/highest-insurance-valuation-for-a-painting; https://www.guinnessworldrecords.com/world-records/most-expensive-football-player-(soccer-player)-single-transfer; https://artdaily.com/news/146611/RM-Sotheby-s-sells-the-most-valuable-car-in-the-eorld-for--euro-135-million; https://www.guinnessworldrecords.com/world-records/most-translated-author-same-book; https://www.wycliffe.net/resources/statistics/; https://www.scholastic.com/content/newsroom/online-press-kits/harry-potter/harry-potter-highlights-and-milestones.html; https://en.wikipedia.org/wiki/List_of_most_expensive_paintings"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/List_of_most_expensive_association_football_transfers, /List_of_most_expensive_cars_sold_at_auction, /List_of_literary_works_by_number_of_translations, /List_of_best-selling_books, /The_Scream"
     tags: [umenie, knihy, peniaze]
     correct:
       - text: "Najdrahší predaný obraz: Salvator Mundi"
         why: "Leonardovi pripisovaný obraz sa v roku 2017 predal za 450,3 milióna dolárov."
       - text: "Najvyššia poistná hodnota obrazu: Mona Lisa"
-        why: "V roku 1962 ju na účely poistenia ocenili na 100 miliónov dolárov, Guinness to vedie ako rekord."
+        why: "V roku 1962 ju pri cestách do USA ocenili na 100 miliónov dolárov; poistenie sa nakoniec neuzavrelo, no Guinness hodnotu vedie ako rekord."
       - text: "Najdrahší futbalový prestup: Neymar"
         why: "PSG zaň v roku 2017 zaplatilo Barcelone 222 miliónov eur."
       - text: "Najdrahšie auto predané na aukcii: Mercedes-Benz 300 SLR Uhlenhaut Coupé"
-        why: "V roku 2022 sa predal za 143 miliónov dolárov."
+        why: "V roku 2022 sa predal za 135 miliónov eur, teda okolo 143 miliónov dolárov."
       - text: "Najprekladanejšia kniha: Biblia"
-        why: "Aspoň časť vyšla vo viac ako 4 000 jazykoch."
+        why: "Aspoň časť vyšla v tisíckach jazykov."
       - text: "Najprekladanejšia nenáboženská kniha: Malý princ"
-        why: "Preložili ho do vyše 600 jazykov."
+        why: "Guinness eviduje preklady do 382 jazykov a dialektov."
       - text: "Najpredávanejšia knižná séria: Harry Potter"
-        why: "Okolo 600 miliónov predaných kusov."
+        why: "Vyše 600 miliónov predaných kusov."
     wrong:
       - text: "Najdrahší predaný obraz: Mona Lisa"
         why: "Mona Lisa sa nikdy nepredávala, patrí Francúzsku a visí v Louvri."
@@ -331,9 +331,9 @@ questions:
       - text: "Najdrahší futbalový prestup: Kylian Mbappé"
         why: "180 miliónov eur z Monaka do PSG, druhý najdrahší."
       - text: "Najprekladanejšia nenáboženská kniha: Harry Potter"
-        why: "Vyšiel približne v 85 jazykoch, Malý princ vo vyše 600."
+        why: "Prekladov má oveľa menej, Guinness eviduje Malého princa v 382 jazykoch a dialektoch."
       - text: "Najprekladanejšia nenáboženská kniha: Pinocchio"
-        why: "Druhý za Malým princom, okolo 250 jazykov."
+        why: "Je známy aj v zahraničí, ale rekord v počte jazykov drží Malý princ."
       - text: "Najpredávanejšia knižná séria: Husia koža"
         why: "Strašidelná séria R. L. Stinea predala okolo 400 miliónov, Harry Potter viac."
 
@@ -342,7 +342,7 @@ questions:
     prompt: Ktoré z týchto rekordov dodnes nikto neprekonal?
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Valeri_Polyakov
+    source: "https://www.guinnessworldrecords.com/world-records/66119-longest-manned-spaceflight; https://www.guinnessworldrecords.com/news/2024/2/oldest-person-ever-122-year-old-jeanne-calments-extraordinary-life-765016; https://www.guinnessworldrecords.com/news/2015/8/60/1997-land-speed-record-392880; https://www.guinnessworldrecords.com/world-records/63087-fastest-speed-for-a-manned-aircraft; https://www.guinnessworldrecords.com/world-records/fastest-run-800-metres-(female); https://www.guinnessworldrecords.com/world-records/tallest-man-ever; https://www.cbsnews.com/news/bobi-loses-worlds-oldest-ever-dog-title-after-guinness-investigation/; https://www.guinnessworldrecords.com/world-records/70181-tallest-statue; https://en.wikipedia.org/wiki/Valeri_Polyakov"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Jeanne_Calment, /Land_speed_record, /Lockheed_SR-71_Blackbird, /Jarmila_Kratochvílová, /Robert_Wadlow, /Statue_of_Unity, /Bobi_(dog), /List_of_highest-grossing_concert_tours"
     tags: [historia]
     correct:
@@ -380,7 +380,7 @@ questions:
     unit: cm
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Robert_Wadlow
+    source: "https://www.guinnessworldrecords.com/world-records/tallest-man-ever; https://www.guinnessworldrecords.com/world-records/tallest-man-living; https://www.guinnessworldrecords.com/world-records/tallest-woman-living; https://www.nhl.com/islanders/news/7-facts-zdeno-chara-326201162; https://www.guinnessworldrecords.com/world-records/shortest-woman-living-(mobile); https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever; https://en.wikipedia.org/wiki/Robert_Wadlow"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Sultan_Kösen, /Rumeysa_Gelgi, /Zdeno_Chára, /Jyoti_Amge, /Chandra_Bahadur_Dangi"
     tags: [ludia, telo]
     items:
@@ -398,7 +398,7 @@ questions:
     unit: m
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_tallest_buildings
+    source: "https://www.skyscrapercenter.com/buildings; https://en.wikipedia.org/wiki/List_of_tallest_buildings"
     tags: [stavby]
     items:
       - { text: Burdž Chalífa (Dubaj), value: 828, why: "Najvyššia budova sveta od roku 2010." }
@@ -414,14 +414,14 @@ questions:
     unit: mil. USD
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_highest-grossing_concert_tours
+    source: "https://www.billboard.com/pro/coldplay-year-end-billboard-boxscore-charts-top-tour/; https://www.billboard.com/music/chart-beat/coldplay-biggest-rock-tour-of-all-time-music-of-the-spheres-1235754741/; https://www.guitar.com/news/music-news/ed-sheeran-record-for-highest-grossing-tour/; https://www.guinnessworldrecords.com/world-records/69631-highest-grossing-music-tour; https://en.wikipedia.org/wiki/List_of_highest-grossing_concert_tours"
     tags: [hudba]
     items:
       - { text: "Taylor Swiftová – The Eras Tour", value: 2078, why: "Prvé turné nad dve miliardy dolárov." }
-      - { text: "Coldplay – Music of the Spheres", value: 1524, why: "Druhé najzárobkovejšie v histórii." }
+      - { text: "Coldplay – Music of the Spheres", value: 1500, why: "Druhé najzárobkovejšie v histórii, vyše 1,5 miliardy dolárov." }
       - { text: "Elton John – Farewell Yellow Brick Road", value: 939, why: "Rozlúčkové turné, rekord držalo v roku 2023." }
       - { text: "Ed Sheeran – ÷ Tour", value: 776, why: "Rekordér z roku 2019." }
-      - { text: "U2 – 360° Tour", value: 736, why: "Rekordér okolo roku 2011." }
+      - { text: "U2 – 360° Tour", value: 735, why: "Rekordér okolo roku 2011." }
 
   - id: rok-rekordov
     type: order
@@ -430,7 +430,7 @@ questions:
     unit: rok
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird
+    source: "https://www.guinnessworldrecords.com/world-records/63087-fastest-speed-for-a-manned-aircraft; https://www.guinnessworldrecords.com/world-records/fastest-run-800-metres-(female); https://www.earthdate.org/episodes/kola-superdeep; https://www.guinnessworldrecords.com/world-records/66119-longest-manned-spaceflight; https://www.guinnessworldrecords.com/news/2015/8/60/1997-land-speed-record-392880; https://www.guinnessworldrecords.com/news/2015/8/60/2009-fastest-100-m-392856; https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Jarmila_Kratochvílová, /Kola_Superdeep_Borehole, /Valeri_Polyakov, /Land_speed_record, /Men's_100_metres_world_record_progression"
     tags: [historia]
     items:
@@ -451,7 +451,7 @@ questions:
     tolerance: 2
     why: "122 rokov a 164 dní. Narodila sa v roku 1875 a fajčila skoro až do 117 rokov."
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Jeanne_Calment
+    source: "https://www.guinnessworldrecords.com/news/2024/2/oldest-person-ever-122-year-old-jeanne-calments-extraordinary-life-765016; https://en.wikipedia.org/wiki/Jeanne_Calment"
     tags: [ludia, vek]
 
   - id: cislo-hot-dogy
@@ -464,7 +464,7 @@ questions:
     asOf: "2026-11"
     why: "Rekord z roku 2021. Ženský rekord drží Miki Sudo s 51 kusmi."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Nathan%27s_Hot_Dog_Eating_Contest
+    source: "https://guinnessworldrecords.com/world-records/546576-most-hot-dogs-eaten-at-a-nathans-hot-dog-eating-contest-male; https://www.guinnessworldrecords.com/news/2026/8/whats-the-record-for-hot-dog-eating-inside-famous-contest-dominated-by-joey-chestnut; https://en.wikipedia.org/wiki/Nathan%27s_Hot_Dog_Eating_Contest"
     tags: [jedlo]
 
   - id: cislo-polyakov
@@ -475,9 +475,9 @@ questions:
     scale: log
     tolerance: 0.1
     asOf: "2026-11"
-    why: "437 dní a 18 hodín na stanici Mir v rokoch 1994 a 1995."
+    why: "437 dní a takmer 18 hodín na stanici Mir v rokoch 1994 a 1995."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Valeri_Polyakov
+    source: "https://www.guinnessworldrecords.com/world-records/66119-longest-manned-spaceflight; https://en.wikipedia.org/wiki/Valeri_Polyakov"
     tags: [vesmir]
 
   - id: cislo-hokejistky
@@ -489,7 +489,7 @@ questions:
     tolerance: 0.15
     why: "Výsledok 82:0 je najvyššie víťazstvo v histórii IIHF a zapísal ho aj Guinness."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Slovakia_women%27s_national_ice_hockey_team
+    source: "https://www.guinnessworldrecords.com/world-records/highest-score-in-an-ice-hockey-match; https://en.wikipedia.org/wiki/Slovakia_women%27s_national_ice_hockey_team"
     tags: [slovensko, sport]
 
   - id: cislo-kolsky-vrt
@@ -501,7 +501,7 @@ questions:
     tolerance: 0.1
     why: "12 262 metrov v roku 1989."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole
+    source: "https://www.earthdate.org/episodes/kola-superdeep; https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
     tags: [stavby]
 
   - id: cislo-prve-vydanie
@@ -511,9 +511,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 3
-    why: "Zviazali ho 27. augusta 1955 a do Vianoc bolo v Británii bestsellerom."
+    why: "Vyšla v októbri 1955 a ešte pred Vianocami bola v Británii bestsellerom."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Guinness_World_Records
+    source: "https://guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607; https://en.wikipedia.org/wiki/Guinness_World_Records"
     tags: [guinness]
 
   # ---------------------------------------------------------------- CHOICE
@@ -521,9 +521,9 @@ questions:
     type: choice
     prompt: O čom sa v roku 1951 hádal šéf pivovaru Guinness Hugh Beaver, keď dostal nápad na knihu rekordov?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Guinness_World_Records
+    source: "https://guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607; https://en.wikipedia.org/wiki/Guinness_World_Records"
     tags: [guinness]
-    correct: { text: Ktorý lovný vták v Európe je najrýchlejší, why: "Kulík zlatý alebo škótska snehuľa? Odpoveď v knihách nenašiel." }
+    correct: { text: Ktorý lovný vták v Európe je najrýchlejší, why: "Kulík zlatý mu v ten deň ušiel pred puškou a žiadna kniha spor nevedela rozsúdiť." }
     wrong:
       - { text: Ktorý írsky pub je najstarší, why: "Znie to ako téma pre pivovar, ale spor bol o vtákoch." }
       - { text: Ktorý pivovar varí najviac piva, why: "Hádka vznikla na poľovačke, nie pri pive." }
@@ -534,7 +534,7 @@ questions:
     prompt: Kde žije korytnačka Jonathan, najstaršie žijúce suchozemské zviera?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Jonathan_(tortoise)
+    source: "https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal; https://en.wikipedia.org/wiki/Jonathan_(tortoise)"
     tags: [zvierata]
     correct: { text: Na ostrove Svätá Helena, why: "Žije v záhrade guvernérovej rezidencie, odhadom sa vyliahla okolo roku 1832." }
     wrong:
@@ -546,7 +546,7 @@ questions:
     type: choice
     prompt: Ktorému psovi Guinness v roku 2024 odobral titul najstaršieho psa všetkých čias?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Bobi_(dog)
+    source: "https://www.cbsnews.com/news/bobi-loses-worlds-oldest-ever-dog-title-after-guinness-investigation/; https://www.guinnessworldrecords.com/news/2023/2/oldest-dog-ever-record-broken-by-30-year-old-bobi-from-portugal-736224; https://en.wikipedia.org/wiki/Bobi_(dog)"
     tags: [zvierata]
     correct: { text: Bobi z Portugalska, why: "Titul dostal v roku 2023 ako 30-ročný, chýbali však dôkazy o dátume narodenia." }
     wrong:
@@ -559,7 +559,7 @@ questions:
     prompt: V ktorej krajine stojí najvyššia socha sveta?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Statue_of_Unity
+    source: "https://www.guinnessworldrecords.com/world-records/70181-tallest-statue; https://en.wikipedia.org/wiki/Statue_of_Unity"
     tags: [stavby]
     correct: { text: India, why: "Socha jednoty má 182 metrov, odhalili ju v roku 2018." }
     wrong:
