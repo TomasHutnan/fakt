@@ -14,9 +14,9 @@ const dir = join(import.meta.dirname, "..", "packs");
 
 const WIKI = /^https?:\/\/([a-z-]+\.)?(m\.)?(wikipedia\.org|wikidata\.org|wikiquote\.org|wikimedia\.org)\//i;
 
-/** Sources split on ";" and whitespace-separated URLs; true when every one is a wiki page. */
+/** Sources split on "; " (a ";" inside a URL stays) and whitespace-separated URLs; true when every one is a wiki page. */
 export function wikiOnly(source: string): boolean {
-  const parts = source.split(/;\s*|\s+(?=https?:)/).map((s) => s.trim()).filter(Boolean);
+  const parts = source.split(/;\s+|;(?=https?:)|\s+(?=https?:)/).map((s) => s.trim()).filter(Boolean);
   return parts.length > 0 && parts.every((p) => WIKI.test(p));
 }
 
