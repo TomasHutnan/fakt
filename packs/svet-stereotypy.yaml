@@ -14,21 +14,21 @@ questions:
     difficulty: 1
     tags: [stereotypy, jedlo, údaje]
     asOf: "2022"
-    source: "https://en.wikipedia.org/wiki/Pasta https://en.wikipedia.org/wiki/List_of_countries_by_tea_consumption_per_capita https://en.wikipedia.org/wiki/Fallout_shelter https://en.wikipedia.org/wiki/Sauna https://www.fao.org/faostat/en/#data/FBS https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2023&endPeriod=2023 https://ghoapi.azureedge.net/api/M_Est_tob_curr"
+    source: "https://www.fao.org/faostat/en/#data/FBS; https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2023&endPeriod=2023; https://ghoapi.azureedge.net/api/M_Est_tob_curr; https://internationalpasta.org/news/world-pasta-day-2024-a-billion-plates-of-pasta-in-10-years-to-feed-the-planet/; https://www.worldatlas.com/articles/top-10-tea-loving-countries-in-the-world.html; https://ourworldindata.org/grapher/fish-and-seafood-consumption-per-capita; https://en.wikipedia.org/wiki/Fallout_shelter; https://en.wikipedia.org/wiki/Sauna"
     correct:
-      - { text: "Taliani jedia najviac cestovín na obyvateľa", why: "V roku 2015 to bolo asi 23,5 kg na osobu; druhé bolo prekvapivo Tunisko so 16 kg." }
+      - { text: "Taliani jedia najviac cestovín na obyvateľa", why: "Podľa Medzinárodnej organizácie cestovín asi 23,3 kg na osobu ročne; druhé je prekvapivo Tunisko so 17 kg." }
       - { text: "Argentínčania jedia najviac hovädzieho na obyvateľa", why: "Podľa FAO bolo v roku 2022 v Argentíne k dispozícii okolo 46 kg hovädzieho na osobu, viac než kdekoľvek inde." }
-      - { text: "Turci pijú najviac čaju na obyvateľa", why: "Turecko vedie svetový rebríček s odstupom, asi 3,2 kg suchého čaju na osobu ročne (údaje za rok 2016)." }
+      - { text: "Turci pijú najviac čaju na obyvateľa", why: "Vedie svetový rebríček s odstupom, asi 3,2 kg suchého čaju na osobu ročne (údaje za rok 2016)." }
       - { text: "Švajčiari majú úkryty pre celé obyvateľstvo", why: "Švajčiarsko malo okolo roku 2006 v úkrytoch 8,6 milióna miest, čo je 114 % obyvateľov." }
       - { text: "Vo Fínsku je aspoň jedna sauna na každých troch obyvateľov", why: "Oficiálne registre uvádzajú aspoň 2 milióny sáun pre 5,5 milióna obyvateľov; Fínska saunová spoločnosť odhaduje až 3,2 milióna." }
     wrong:
       - { text: "Nemci pracujú najviac hodín zo všetkých krajín OECD", why: "Naopak: v roku 2023 mali s 1 338 hodinami na pracovníka najmenej v zozname OECD." }
       - { text: "Japonci pracujú ročne viac hodín než Američania", why: "Podľa OECD v roku 2023 asi 1 610 hodín oproti 1 804 hodinám v USA." }
-      - { text: "Briti pijú najviac čaju na obyvateľa", why: "Veľká Británia je v zozname z roku 2016 až štvrtá, za Tureckom, Írskom a Azerbajdžanom." }
-      - { text: "Íri jedia najviac zemiakov na obyvateľa", why: "Írsko je podľa FAO ďaleko od vrchu rebríčka; vedie Bielorusko so 167 kg na osobu." }
+      - { text: "Briti pijú najviac čaju na obyvateľa", why: "Veľká Británia je v zozname z roku 2016 až za Tureckom a Írskom." }
+      - { text: "Íri jedia najviac zemiakov na obyvateľa", why: "Írsko má podľa FAO asi 85 kg na osobu, no rebríček vedie Bielorusko so 167 kg." }
       - { text: "Číňania pijú viac čaju na obyvateľa než Briti", why: "Podľa zoznamu z roku 2016 je to naopak: Briti vypijú na hlavu asi trikrát viac než Číňania." }
       - { text: "Francúzi užívajú tabak najviac v celej Európe", why: "Podľa WHO je francúzsky podiel (28,6 %) vysoký, ale Srbsko (36,5 %) či Bulharsko (35,5 %) sú vyššie." }
-      - { text: "Japonci jedia najviac rýb na obyvateľa", why: "Japonsko má asi 45 kg ročne, no Island má 85 kg a Portugalsko 54 kg." }
+      - { text: "Japonci jedia najviac rýb na obyvateľa", why: "Japonsko má asi 41 kg ročne, no Island má 89 kg a Portugalsko 54 kg." }
 
   - id: stereo-hodiny-pod-priemerom
     type: pick
@@ -67,7 +67,7 @@ questions:
       - { text: "Francúzsko", why: "Odhad WHO pre rok 2022 je asi 28,6 % dospelých." }
       - { text: "Grécko", why: "Asi 28,9 %: jedno z najvyšších čísel v EÚ." }
       - { text: "Maďarsko", why: "Okolo 28,7 % dospelých." }
-      - { text: "Slovensko", why: "Odhad WHO je asi 27,7 %, teda viac než v Nemecku či Taliansku." }
+      - { text: "Slovensko", why: "Odhad WHO pre rok 2022 je asi 27,7 % dospelých." }
       - { text: "Česko", why: "Asi 26,7 % dospelých." }
       - { text: "Turecko", why: "Asi 31,1 %." }
       - { text: "Bulharsko", why: "Asi 35,5 %: medzi najvyššími v EÚ." }
@@ -108,11 +108,11 @@ questions:
     difficulty: 2
     tags: [stereotypy, nápoje]
     asOf: "2016"
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_tea_consumption_per_capita"
+    source: "https://www.worldatlas.com/articles/top-10-tea-loving-countries-in-the-world.html; https://vividmaps.com/?p=6156"
     correct:
       - { text: "Turecko", why: "Asi 3,2 kg na osobu: prvé miesto s veľkým náskokom." }
-      - { text: "Írsko", why: "Asi 2,4 kg: Íri predbehli aj Britov." }
-      - { text: "Spojené kráľovstvo", why: "Asi 1,8 kg, ale to je len štvrté miesto." }
+      - { text: "Írsko", why: "Asi 2,2 kg na osobu: takmer štvornásobok čínskeho čísla." }
+      - { text: "Spojené kráľovstvo", why: "Asi 1,9 kg na osobu: tretie miesto v zozname." }
       - { text: "Rusko", why: "Asi 1,4 kg; samovar nie je len dekorácia." }
       - { text: "Poľsko", why: "Asi 1,0 kg na osobu." }
       - { text: "Japonsko", why: "Asi 1,0 kg na osobu." }
@@ -130,19 +130,18 @@ questions:
 
   - id: stereo-ryby-viac-nez-japonsko
     type: pick
-    prompt: "Ktoré z týchto krajín majú podľa FAO viac rýb a morských plodov na obyvateľa než Japonsko (asi 45 kg ročne)?"
+    prompt: "Ktoré z týchto krajín majú podľa FAO viac rýb a morských plodov na obyvateľa než Japonsko (asi 41 kg ročne)?"
     difficulty: 1
     tags: [stereotypy, jedlo, FAO]
     asOf: "2022"
     source: "https://ourworldindata.org/grapher/fish-and-seafood-consumption-per-capita"
     correct:
-      - { text: "Island", why: "Asi 85 kg na osobu: takmer dvojnásobok Japonska." }
+      - { text: "Island", why: "Asi 89 kg na osobu: viac než dvojnásobok japonského čísla." }
       - { text: "Portugalsko", why: "Asi 54 kg; Portugalci milujú bacalhau (sušenú tresku)." }
       - { text: "Južná Kórea", why: "Asi 53 kg na osobu." }
       - { text: "Nórsko", why: "Asi 50 kg." }
       - { text: "Malajzia", why: "Asi 52 kg na osobu." }
     wrong:
-      - { text: "Čína", why: "Asi 42 kg: veľa, ale stále menej než Japonsko." }
       - { text: "Španielsko", why: "Asi 37 kg." }
       - { text: "Francúzsko", why: "Asi 33 kg." }
       - { text: "Taliansko", why: "Asi 29 kg." }
@@ -161,10 +160,10 @@ questions:
     source: "https://ourworldindata.org/grapher/meat-supply-per-person"
     correct:
       - { text: "Spojené štáty", why: "Asi 122 kg na osobu ročne." }
-      - { text: "Argentína", why: "Asi 114 kg: najmä hovädzie." }
+      - { text: "Argentína", why: "Asi 114 kg na osobu." }
       - { text: "Austrália", why: "Asi 113 kg na osobu." }
-      - { text: "Izrael", why: "Asi 113 kg, väčšinou hydina." }
-      - { text: "Mongolsko", why: "Asi 132 kg na osobu: z toho viac než polovica je baranie a kozie." }
+      - { text: "Izrael", why: "Asi 113 kg na osobu." }
+      - { text: "Mongolsko", why: "Asi 157 kg na osobu: viac než kdekoľvek inde." }
     wrong:
       - { text: "Nemecko", why: "Asi 71 kg na osobu." }
       - { text: "Francúzsko", why: "Asi 83 kg." }
@@ -239,11 +238,11 @@ questions:
     unit: "kg na osobu ročne"
     difficulty: 2
     asOf: "2016"
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_tea_consumption_per_capita"
+    source: "https://www.worldatlas.com/articles/top-10-tea-loving-countries-in-the-world.html; https://vividmaps.com/?p=6156"
     items:
       - { text: Turecko, value: 3.16, why: "Prvé miesto s veľkým náskokom." }
-      - { text: Írsko, value: 2.36, why: "Írsko predbehlo Britov." }
-      - { text: Spojené kráľovstvo, value: 1.82, why: "Len štvrté miesto." }
+      - { text: Írsko, value: 2.19, why: "Druhé miesto v zozname z roku 2016." }
+      - { text: Spojené kráľovstvo, value: 1.94, why: "Napriek povesti čajového národa len tretie miesto." }
       - { text: Rusko, value: 1.38, why: "Čaj sa tam tradične pije zo samovaru." }
       - { text: Japonsko, value: 0.97, why: "Pije sa najmä zelený čaj." }
       - { text: Čína, value: 0.57, why: "Najväčší pestovateľ čaju, ale na osobu pijú len málo." }
@@ -257,10 +256,10 @@ questions:
     asOf: "2022"
     source: "https://ourworldindata.org/grapher/fish-and-seafood-consumption-per-capita"
     items:
-      - { text: Island, value: 85.4, why: "Najviac rýb spomedzi európskych štátov." }
+      - { text: Island, value: 89.4, why: "Najviac rýb spomedzi európskych štátov." }
       - { text: Portugalsko, value: 53.6, why: "Viac než Japonsko." }
-      - { text: Japonsko, value: 45.0, why: "Slávne sushi, ale nie prvé miesto." }
-      - { text: Francúzsko, value: 32.7, why: "Podstatne menej než v Portugalsku." }
+      - { text: Japonsko, value: 41.5, why: "Slávne sushi, ale nie prvé miesto." }
+      - { text: Francúzsko, value: 33.5, why: "Podstatne menej než v Portugalsku." }
       - { text: Nemecko, value: 13.1, why: "Podstatne menej než v ostatných." }
 
   - id: stereo-poradie-bravcove
@@ -299,21 +298,21 @@ questions:
     unit: slová
     scale: linear
     tolerance: 1
-    why: "Boas uviedol aput (sneh na zemi), qana (padajúci), piqsirpoq (vejúci) a qimuqsuq (závej); do roku 1978 sa z toho v populárnych textoch stalo 50."
+    why: "Boas uviedol aput (sneh na zemi), qana (padajúci), piqsirpoq (vejúci) a qimuqsuq (závej); v populárnych textoch z toho neskôr vznikli čísla od deviatich po sto."
     difficulty: 2
-    source: "https://en.wikipedia.org/wiki/Eskimo_words_for_snow"
+    source: "https://www.uaf.edu/anlc/research-and-resources/resources/archives/inuit_snow_terms.php; https://en.wikipedia.org/wiki/Eskimo_words_for_snow"
 
   - id: stereo-cestoviny-taliansko
     type: number
-    prompt: "Koľko kilogramov cestovín zjedol v roku 2015 v priemere jeden Talian?"
-    answer: 23.5
+    prompt: "Koľko kilogramov cestovín zje podľa Medzinárodnej organizácie cestovín (IPO, 2024) ročne v priemere jeden Talian?"
+    answer: 23.3
     unit: kg
     scale: log
     tolerance: 0.15
-    asOf: "2015"
-    why: "Taliani sú v cestovinách prví: ešte pred Tuniskom (16 kg), Venezuelou (12 kg) a Gréckom (11 kg)."
+    asOf: "2024"
+    why: "Taliani sú v cestovinách prví: ešte pred Tuniskom (17 kg), Venezuelou (13,6 kg) a Gréckom (12,2 kg)."
     difficulty: 2
-    source: "https://en.wikipedia.org/wiki/Pasta"
+    source: "https://internationalpasta.org/news/world-pasta-day-2024-a-billion-plates-of-pasta-in-10-years-to-feed-the-planet/; https://en.wikipedia.org/wiki/Pasta"
 
   - id: stereo-argentina-hovadzie
     type: number
@@ -334,9 +333,9 @@ questions:
     unit: cm
     scale: linear
     tolerance: 3
-    why: "Britská tlač ho zosmiešňovala ako malého muža („Little Boney“), hoci mal priemernú výšku (asi 168 cm)."
+    why: "Britskí karikaturisti ho kreslili ako drobného „Little Boney“, hoci mal podľa pozorovateľov aj pitvy asi päť stôp a šesť palcov (asi 168 cm)."
     difficulty: 1
-    source: "https://en.wikipedia.org/wiki/Napoleon"
+    source: "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history; https://en.wikipedia.org/wiki/Napoleon"
 
   # ================================================================ CHOICE
   - id: stereo-vikingske-prilby
@@ -344,7 +343,7 @@ questions:
     prompt: "Odkiaľ sa vzala predstava vikingov s rohatými prilbami?"
     difficulty: 1
     tags: [stereotypy, história, mýty]
-    source: "https://en.wikipedia.org/wiki/Horned_helmet"
+    source: "https://lex.dk/MYTE_Havde_vikingernes_hjelme_horn%3F; https://en.wikipedia.org/wiki/Horned_helmet"
     correct: { text: "Z 19. storočia, najmä z Wagnerových opier", why: "Žiadna nájdená prilba z doby vikingov nemá rohy; jediné škandinávske rohaté prilby sú z doby bronzovej (Veksø)." }
     wrong:
       - { text: "Z archeologických nálezov prilieb z doby vikingov", why: "Žiadna nájdená prilba z tohto obdobia rohy nemá." }
@@ -358,7 +357,7 @@ questions:
     tags: [stereotypy, jedlo, FAO]
     asOf: "2022"
     source: "https://www.fao.org/faostat/en/#data/FBS"
-    correct: { text: "Bielorusko", why: "Asi 167 kg na osobu: dvaapolkrát viac než v Nemecku." }
+    correct: { text: "Bielorusko", why: "Asi 167 kg na osobu ročne, najviac na svete." }
     wrong:
       - { text: "Írsko", why: "Asi 85 kg: výrazne menej než v Bielorusku." }
       - { text: "Nemecko", why: "Asi 61 kg." }
