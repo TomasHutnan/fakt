@@ -12,30 +12,30 @@ questions:
     prompt: Kto vyhral svoju disciplínu vo finále Diamantovej ligy 2026 v Bruseli?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/2026_Diamond_League
+    source: "https://worldathletics.org/news/report/diamond-league-final-2026-day-one; https://worldathletics.org/news/report/seven-meeting-records-set-on-final-night-of-diamond-league-season; https://en.wikipedia.org/wiki/2026_Diamond_League"
     tags: [diamantova-liga]
     correct:
       - text: Collen Kebinatshipi
         why: 400 m za 43,40 s, už tretí rekord Diamantovej ligy v jednej sezóne.
       - text: Audrey Werro
-        why: 800 m za 1:54,75, o 6 stotín pred Femke Broeders-Bolovou; obhájila titul.
+        why: 800 m, o šesť stotín pred druhou v cieli; vo vyrovnanom finiši vytvorila rekord mítingu.
       - text: Klaudia Kazimierska
-        why: 1500 m za 3:54,05, poľský rekord a svetové maximum roka.
+        why: 1500 m za 3:54,05, osobák o jeden a pol sekundy a rekord mítingu, vtedy aj svetové maximum roka.
       - text: Alison dos Santos
         why: 400 m prekážok za 46,70 týždeň po svetovom rekorde v Zürichu.
       - text: Emmanouil Karalis
-        why: Žrď 6,12 m, rekord mítingu. Duplantis sa krátko pred súťažou odhlásil.
+        why: Žrď 6,12 m, o centimeter vyššie ako doterajší rekord mítingu.
       - text: Masai Russell
         why: 100 m prekážok za 12,20 s, rekord mítingu.
       - text: Kenny Bednarek
-        why: 200 m za 19,62 s, vyrovnal vtedajšie svetové maximum.
+        why: 200 m za 19,62 s, po prechladnutí vyrovnal vtedajšie svetové maximum roka.
       - text: Oblique Seville
         why: Úradujúci majster sveta vyhral stovku za 9,90 s.
       - text: Emmanuel Wanyonyi
-        why: 800 m za 1:41,80, rekord mítingu.
+        why: 800 m za 1:41,80, štvrtý titul v Diamantovej lige v rade.
     wrong:
       - text: Mondo Duplantis
-        why: Zo žrde sa preventívne odhlásil chvíľu pred začiatkom, vyhral Karalis.
+        why: Zo žrde sa preventívne odhlásil chvíľu pred začiatkom pre napätie v nohe, vyhral Karalis.
       - text: Emma Zapletalová
         why: Druhá na 400 m prekážok (53,10), Anna Cockrellová ju zdolala o 9 stotín.
       - text: Femke Broeders-Bol
@@ -43,7 +43,7 @@ questions:
       - text: Jereem Richards
         why: Na 400 m druhý za 43,68 s, čo bol aj tak národný rekord Trinidadu a Tobaga.
       - text: Letsile Tebogo
-        why: Olympijský víťaz na 200 m skončil v Bruseli až štvrtý.
+        why: Olympijský víťaz na 200 m skončil v Bruseli mimo stupňov víťazov (20,01 s).
       - text: Karsten Warholm
         why: Titul na 400 m prekážok bral Alison dos Santos.
       - text: Noah Lyles
@@ -54,11 +54,11 @@ questions:
     prompt: Kto získal individuálne zlato na ME v atletike 2026 v Birminghame?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/2026_European_Athletics_Championships
+    source: "https://worldathletics.org/news/report/european-championships-2026-birmingham-duplantis-hunt-vainio; https://worldathletics.org/news/report/2026-european-championships-birmingham-werro-warholm-tamberi; https://worldathletics.org/news/report/2026-european-championships-birmingham-ceh-hunt-hudson-smith; https://worldathletics.org/news/report/ingebrigtsen-hunt-schilder-fabbri-2026-european-championships-birmingham; https://worldathletics.org/news/report/2026-european-championships-birmingham-halasz-glave-battocletti-tentoglou; https://worldathletics.org/news/feature/european-championships-2026-birmingham-maria-perez-world-half-marathon-race-walk-record; https://en.wikipedia.org/wiki/2026_European_Athletics_Championships"
     tags: [me]
     correct:
       - text: Emma Zapletalová
-        why: 400 m prekážok za 52,91 s.
+        why: 400 m prekážok za 52,91 s, s veľkým náskokom pred druhou v cieli.
       - text: Mondo Duplantis
         why: Žrď 6,15 m, rekord šampionátu.
       - text: Karsten Warholm
@@ -77,7 +77,7 @@ questions:
         why: Výška 1,97 m.
     wrong:
       - text: Keely Hodgkinson
-        why: Na 800 m strieborná, Werrovej podľahla o 20 stotín.
+        why: Na 800 m strieborná (1:55,01), Werrovej podľahla o 20 stotín.
       - text: Emmanouil Karalis
         why: Strieborný za Duplantisom (6,00 m).
       - text: Mykolas Alekna
@@ -96,23 +96,23 @@ questions:
     prompt: Kto sa stal šampiónom na prvom World Athletics Ultimate Championship v Budapešti (september 2026)?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/2026_World_Athletics_Ultimate_Championship
+    source: "https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/results/men/100-metres/finals/results; https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/results/women/400-metres-hurdles/final/results; https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/results/men/pole-vault/final/results; https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/results/men/5000-metres/final/results; https://en.wikipedia.org/wiki/2026_World_Athletics_Ultimate_Championship"
     tags: [ultimate]
     correct:
       - text: Kenny Bednarek
         why: Double 100 m (9,85) a 200 m (19,52, svetové maximum roka).
       - text: Melissa Jefferson-Wooden
-        why: Tiež double, 100 m za 10,62 a 200 m za 21,47.
+        why: Stovka za 10,62 aj dvestovka za 21,47, obe svetové maximá roka.
       - text: Collen Kebinatshipi
         why: 400 m za 43,39 s, rekord Botswany.
       - text: Mondo Duplantis
-        why: Žrď 6,20 m, Karalis skončil druhý s 6,15.
+        why: Žrď 6,20 m, o päť centimetrov viac ako druhý v poradí.
       - text: Gianmarco Tamberi
         why: Výška 2,37 m, svetové maximum sezóny.
       - text: Jakob Ingebrigtsen
-        why: 5000 m za 12:59,24 pred Colom Hockerom; štartoval na voľnú kartu.
+        why: 5000 m za 12:59,24, o 81 stotín pred Colom Hockerom.
       - text: Josh Kerr
-        why: 1500 m za 3:29,35, tiež na voľnú kartu.
+        why: 1500 m za 3:29,35; do štartu sa dostal výnimočným pozvaním.
       - text: Jaroslava Mahučichová
         why: Výška 1,99 m.
       - text: Larissa Iapichino
@@ -140,7 +140,7 @@ questions:
     prompt: Kto v roku 2026 vytvoril svetový rekord?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/2026_in_the_sport_of_athletics
+    source: "https://worldathletics.org/news/press-releases/ratified-world-records-sawe-ehammer-charlton-mcrae-yan-duplantis-assefa; https://worldathletics.org/news/press-releases/ratified-world-records-kiplimo-tharp-wanyonyi; https://worldathletics.org/news/press-releases/ratified-world-records-dos-santos-kejelcha-kerr-russell; https://en.wikipedia.org/wiki/2026_in_the_sport_of_athletics"
     tags: [rekordy]
     correct:
       - text: Sabastian Sawe
@@ -150,7 +150,7 @@ questions:
       - text: Alison dos Santos
         why: 400 m prekážok za 45,80 s v Zürichu.
       - text: Masai Russell
-        why: 100 m prekážok za 12,09 s v Zürichu, v ten istý večer ako dos Santos.
+        why: 100 m prekážok za 12,09 s v Zürichu, o tri stotiny rýchlejšie ako doterajší rekord z roku 2022.
       - text: Josh Kerr
         why: Míľa za 3:42,66 na mítingu v Londýne.
       - text: Mondo Duplantis
@@ -169,7 +169,7 @@ questions:
       - text: Femke Broeders-Bol
         why: Po prechode na 800 m bez svetového rekordu.
       - text: Faith Kipyegon
-        why: V zozname svetových rekordov roka 2026 nefiguruje.
+        why: Medzi ratifikovanými svetovými rekordmi roka 2026 nefiguruje.
       - text: Beatrice Chebet
         why: V roku 2026 svetový rekord nevytvorila.
       - text: Jakob Ingebrigtsen
@@ -182,25 +182,25 @@ questions:
     prompt: Čo z tohto dosiahla Emma Zapletalová v sezóne 2026?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Emma_Zapletalov%C3%A1
+    source: "https://worldathletics.org/news/report/doha-diamond-league-zapletalova-paulino-velazco-pichardo; https://www.teraz.sk/sport/zapletalova-zvitazila-aj-v-dauhe-vo-v/971807-clanok.html; https://www.teraz.sk/sport/zapletalova-na-zlatej-tretre-stvrta-n/970870-clanok.html; https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/results/women/400-metres-hurdles/final/results; https://en.wikipedia.org/wiki/Emma_Zapletalov%C3%A1"
     tags: [slovensko, zapletalova]
     correct:
       - text: Zlato na ME v Birminghame
-        why: 400 m prekážok za 52,91 s, prvý veľký titul jej kariéry.
+        why: 400 m prekážok za 52,91 s, s veľkým náskokom pred druhou v cieli.
       - text: Druhé miesto na Ultimate Championship v Budapešti
-        why: 52,68 s za Američankou Jasmine Jonesovou.
+        why: Zabehla 52,68 s, o 23 stotín pomalšie ako víťazka.
       - text: Druhé miesto vo finále Diamantovej ligy
-        why: V Bruseli ju o 9 stotín zdolala Anna Cockrellová.
+        why: V Bruseli ju o 9 stotín (53,10 s) predbehla súperka.
       - text: Víťazstvo na mítingu Diamantovej ligy v Dauhe
-        why: 52,30 s, slovenský rekord a rekord mítingu.
+        why: Rekord mítingu; je šiesta najrýchlejšia bežkyňa histórie na 400 m prekážok.
       - text: Víťazstvo na mítingu Diamantovej ligy v Ríme
         why: 52,58 s, vtedy nový slovenský rekord.
       - text: Víťazstvo na Bislett Games v Osle
         why: Jedno z jej piatich víťazstiev v Diamantovej lige 2026.
       - text: Slovenský rekord na 400 m hladkých
-        why: 50,59 s na Zlatej tretre v Ostrave.
+        why: 50,59 s, o 17 stotín lepšie ako jej predošlý rekord z Maribora.
       - text: Slovenský rekord 52,30 s na 400 m prekážok
-        why: Zabehla ho 19. júna v Dauhe.
+        why: Zabehla ho 19. júna a predošlý slovenský rekord zlepšila o 28 stotín.
     wrong:
       - text: Víťazstvo vo finále Diamantovej ligy
         why: Titul brala Anna Cockrellová, Zapletalová bola druhá.
@@ -213,7 +213,7 @@ questions:
       - text: Víťazstvo na mítingu v Zürichu
         why: V Zürichu vyhrala Cockrellová svetovým maximom 52,13 s.
       - text: Medaila z halových MS v Toruni
-        why: Na 400 m postúpila do semifinále, medailu nezískala.
+        why: V rozbehu na 400 m zabehla 51,70 s, no do semifinále už nenastúpila.
       - text: Svetový rekord
         why: Ten drží Sydney McLaughlin-Levrone.
       - text: Víťazstvo na 400 m na Zlatej tretre
@@ -223,12 +223,12 @@ questions:
     type: pick
     prompt: Kto mal na konci sezóny 2026 najlepší výkon roka na svete (svetové maximum, vrátane hál) vo svojej hlavnej disciplíne?
     difficulty: 3
-    asOf: "2026-11"
-    source: https://worldathletics.org/records/toplists
+    asOf: "2026-12"
+    source: "https://worldathletics.org/records/toplists/sprints/100-metres/all/men/senior/2026; https://worldathletics.org/records/toplists/sprints/400-metres/all/men/senior/2026; https://worldathletics.org/records/toplists/middlelong/800-metres/all/men/senior/2026; https://worldathletics.org/records/toplists/jumps/pole-vault/all/men/senior/2026"
     tags: [tabulky]
     correct:
-      - text: Noah Lyles
-        why: 100 m za 9,79 s v New Yorku.
+      - text: Noah Lyles (100 m)
+        why: Stovka za 9,79 s v New Yorku.
       - text: Kenny Bednarek
         why: 200 m za 19,52 s na Ultimate Championship v Budapešti.
       - text: Emmanuel Wanyonyi
@@ -250,7 +250,7 @@ questions:
         why: 43,39 s, no Nigérijčan Samuel Ogazi zabehol 43,38, o stotinu rýchlejšie.
       - text: Oblique Seville
         why: 9,82 s, druhý za Lylesom.
-      - text: Julien Alfred
+      - text: Julien Alfred (200 m)
         why: 200 m za 21,51, Jefferson-Wooden v Budapešti 21,47.
       - text: Keely Hodgkinson
         why: 1:54,33, druhá za Werrovou.
@@ -268,7 +268,7 @@ questions:
     prompt: Kto vyhral svoju disciplínu na halových MS 2026 v poľskej Toruni?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/2026_World_Athletics_Indoor_Championships
+    source: "https://worldathletics.org/competitions/world-athletics-indoor-championships/world-athletics-indoor-championships-7199326/news/report/day-one-evening-round-up-wic-kujawy-pomorze-26; https://worldathletics.org/competitions/world-athletics-indoor-championships/world-athletics-indoor-championships-7199326/news/report/day-two-evening-round-up-wic-kujawy-pomorze-26; https://worldathletics.org/competitions/world-athletics-indoor-championships/world-athletics-indoor-championships-7199326/news/report/day-three-evening-round-up-wic-kujawy-pomorze-26; https://en.wikipedia.org/wiki/2026_World_Athletics_Indoor_Championships"
     tags: [hala]
     correct:
       - text: Mondo Duplantis
@@ -278,7 +278,7 @@ questions:
       - text: Georgia Hunter Bell
         why: 1500 m za 3:58,53.
       - text: Josh Kerr
-        why: 3000 m za 7:35,56, o 14 stotín pred Colom Hockerom.
+        why: 3000 m za 7:35,56, druhý najlepší čas v histórii halových MS.
       - text: Lurdes Gloria Manuel
         why: Česká senzácia, 400 m za 50,76 s.
       - text: Jaroslava Mahučichová
@@ -310,7 +310,7 @@ questions:
     prompt: Ktoré mestá hostili míting Diamantovej ligy 2026?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/2026_Diamond_League
+    source: "https://www.diamondleague.com/; https://en.wikipedia.org/wiki/2026_Diamond_League"
     tags: [diamantova-liga]
     correct:
       - text: Rím
@@ -337,7 +337,7 @@ questions:
       - text: Ostrava
         why: Zlatá tretra nie je mítingom Diamantovej ligy.
       - text: Berlín
-        why: Chase Jacksonová tam síce hodila 21,02 m, no Berlín v Diamantovej lige nie je.
+        why: Berlínsky ISTAF je veľký míting, no do Diamantovej ligy nepatrí.
       - text: Budapešť
         why: Hostila Ultimate Championship, nie Diamantovú ligu.
       - text: Birmingham
@@ -352,7 +352,7 @@ questions:
     prompt: Ktoré krajiny získali na ME 2026 v Birminghame aspoň jednu zlatú medailu?
     difficulty: 2
     asOf: "2026-11"
-    source: https://athleticsweekly.com/news/birmingham-2026-in-numbers-a-statisticians-verdict-on-one-of-the-best-european-champs-yet-1040012707/
+    source: "https://etusuora.com/en/news/athletics-european-championships-2026-birmingham-medal-table; https://worldathletics.org/news/report/european-championships-2026-birmingham-duplantis-hunt-vainio"
     tags: [me]
     correct:
       - text: Slovensko
@@ -381,7 +381,7 @@ questions:
       - text: Poľsko
         why: Šesť strieborných a dve bronzové, žiadne zlato.
       - text: Česko
-        why: Prekvapivo bez jedinej medaily, najlepšie dve štvrté miesta.
+        why: Prekvapivo bez jedinej medaily.
       - text: Belgicko
         why: Jedno striebro a tri bronzy.
       - text: Portugalsko
@@ -399,7 +399,7 @@ questions:
     unit: zlatých
     difficulty: 2
     asOf: "2026-11"
-    source: https://athleticsweekly.com/news/birmingham-2026-in-numbers-a-statisticians-verdict-on-one-of-the-best-european-champs-yet-1040012707/
+    source: "https://etusuora.com/en/news/athletics-european-championships-2026-birmingham-medal-table; https://worldathletics.org/news/report/european-championships-2026-birmingham-duplantis-hunt-vainio"
     tags: [me]
     items:
       - { text: Taliansko, value: 10, why: "Vyhralo medailovú tabuľku až v poslednej disciplíne, štafete 4 × 400 m mužov." }
@@ -415,7 +415,7 @@ questions:
     direction: asc
     unit: s
     difficulty: 3
-    asOf: "2026-11"
+    asOf: "2026-12"
     source: https://worldathletics.org/records/toplists/hurdles/400-metres-hurdles/all/women/senior/2026
     tags: [tabulky, zapletalova]
     items:
@@ -431,7 +431,7 @@ questions:
     direction: asc
     unit: s
     difficulty: 3
-    asOf: "2026-11"
+    asOf: "2026-12"
     source: https://worldathletics.org/records/toplists/middlelong/800-metres/all/women/senior/2026
     tags: [tabulky]
     items:
@@ -450,7 +450,7 @@ questions:
     scale: log
     tolerance: 0.1
     asOf: "2026-11"
-    why: Celkový balík 10 miliónov dolárov bol najväčší v histórii atletiky; finančnú odmenu dostal každý štartujúci.
+    why: Celkový balík 10 miliónov dolárov bol najväčší v histórii atletiky; víťazi dostali 150 000 dolárov.
     difficulty: 2
     source: https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/press-releases/world-athletics-ultimate-championship
     tags: [ultimate]
@@ -474,25 +474,25 @@ questions:
     prompt: Ktorá atlétka sa v marci 2026 v Toruni stala halovou majsterkou sveta na 400 m?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/2026_World_Athletics_Indoor_Championships
+    source: "https://www.ceskenoviny.cz/zpravy/ceska-ctvrkarka-manuel-je-halovou-mistryni-sveta/2802294; https://worldathletics.org/competitions/world-athletics-indoor-championships/world-athletics-indoor-championships-7199326/news/report/day-two-evening-round-up-wic-kujawy-pomorze-26; https://en.wikipedia.org/wiki/2026_World_Athletics_Indoor_Championships"
     tags: [hala, cesko]
     correct:
       text: Lurdes Gloria Manuel
-      why: Česká 20-ročná bežkyňa zabehla 50,76 s, čo bolo jediné české zlato v Toruni.
+      why: Česká 20-ročná bežkyňa zabehla 50,76 s a po ôsmich rokoch ukončila české čakanie na medailu z halových MS.
     wrong:
       - text: Natalia Bukowiecka
         why: Domáca Poľka bola druhá, o 7 stotín.
       - text: Lieke Klaver
         why: Holanďanka brala bronz za 51,02.
       - text: Henriette Jæger
-        why: Medailu z Torune nemá; vrchol jej sezóny bolo zlato na ME v Birminghame.
+        why: V Toruni v behu zakopla a klesla zo druhého miesta na štvrté; v lete získala zlato na ME v Birminghame.
 
   - id: sawe-maraton-2026
     type: choice
     prompt: Kto 26. apríla 2026 v Londýne zabehol maratón za 1:59:30, prvý regulárny svetový rekord pod dve hodiny?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/2026_in_the_sport_of_athletics
+    source: "https://worldathletics.org/news/report/sawe-two-hour-assefa-world-record-london-marathon; https://en.wikipedia.org/wiki/2026_in_the_sport_of_athletics"
     tags: [rekordy, maraton]
     correct:
       text: Sabastian Sawe
