@@ -11,40 +11,40 @@ questions:
     type: pick
     prompt: Ktoré z týchto piesní nahral Elán?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Elán_(skupina)
+    source: "https://www.hudb.sk/wiki/Voda,_čo_ma_drží_nad_vodou_–_Elán; https://www.hudb.sk/wiki/Tanečnice_z_Lúčnice_–_Elán; https://www.hudb.sk/wiki/Kráľovná_bielych_tenisiek_–_Elán; https://www.hudb.sk/wiki/Stužková_–_Elán; https://www.hudb.sk/wiki/Kaskadér_–_Elán; https://www.ceskenoviny.cz/zpravy/2836687; https://escstats.com/esc93.htm; https://sk.wikipedia.org/wiki/Elán_(skupina)"
     correct:
-      - { text: "Voda, čo ma drží nad vodou", why: "Jeden z najväčších evergreenov kapely." }
-      - { text: Tanečnice z Lúčnice, why: Patrí k najznámejším hitom Elánu. }
-      - { text: Kráľovná bielych tenisiek, why: Klasika z repertoára Joža Ráža a spol. }
-      - { text: Neviem byť sám, why: Jedna z najhranejších balád kapely. }
-      - { text: Stužková, why: Hymna každého maturitného ročníka. }
-      - { text: Amnestia na neveru, why: S touto piesňou sa Elán v roku 1993 pokúsil dostať na Eurovíziu. }
-      - { text: Kaskadér, why: Ďalší z dlhého radu elánovských hitov. }
+      - { text: "Voda, čo ma drží nad vodou", why: "Pieseň z roku 1999 z albumu Fontána pre Zuzanu 3." }
+      - { text: Tanečnice z Lúčnice, why: Pieseň z albumu Detektívka z roku 1986. }
+      - { text: Kráľovná bielych tenisiek, why: Pieseň z albumu Hodina slovenčiny z roku 1985. }
+      - { text: Neviem byť sám, why: Podľa ČTK patrí medzi najväčšie hity kapely. }
+      - { text: Stužková, why: "Z albumu Hodina slovenčiny z roku 1985; názov prezrádza, na akých oslavách sa hráva." }
+      - { text: Amnestia na neveru, why: "S touto piesňou skončil Elán v roku 1993 štvrtý v kvalifikácii na Eurovíziu, s 50 bodmi." }
+      - { text: Kaskadér, why: Pieseň z debutového albumu Ôsmy svetadiel z roku 1981. }
     wrong:
-      - { text: Nepoznám, why: Hit skupiny IMT Smile z albumu Klik-klak. }
-      - { text: Maštaľ, why: Singel Horkýže Slíže z albumu V rámci oného. }
-      - { text: "Žily", why: "Pieseň, ktorá preslávila No Name aj v Česku." }
-      - { text: Hey Now, why: Najznámejšia pieseň Peter Bič Project. }
-      - { text: Lavíny, why: Desmod za ňu v roku 2008 dostal Zlatého slávika za hit roka. }
-      - { text: Vrany, why: Druhý singel IMT Smile z albumu Klik-klak. }
+      - { text: Nepoznám, why: Pieseň skupiny IMT Smile z albumu Klik-Klak. }
+      - { text: Maštaľ, why: Pieseň Horkýže Slíže z albumu V rámci oného. }
+      - { text: "Žily", why: "Pieseň skupiny No Name z albumu Počkám si na zázrak." }
+      - { text: Hey Now, why: Pieseň Peter Bič Project z albumu Say It Loud. }
+      - { text: Lavíny, why: Pieseň skupiny Desmod. }
+      - { text: Vrany, why: Pieseň skupiny IMT Smile z albumu Klik-Klak. }
       - { text: Horehronie, why: Pieseň Kristíny z Eurovízie 2010. }
-      - { text: Gilotína, why: Pieseň Horkýže Slíže. }
+      - { text: Gilotína, why: Pieseň Horkýže Slíže z albumu Vo štvorici po opici. }
 
   - id: elan-clenovia
     type: pick
     prompt: Ktorí z týchto hudobníkov boli alebo sú členmi Elánu?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Elán_(skupina)
+    source: "https://www.teraz.sk/magazin/elan-predstavil-program-na-rok-2026/920282-clanok.html; https://www.ceskenoviny.cz/zpravy/2793818; https://ct24.ceskatelevize.cz/kultura/3608483-zemrel-hudebnik-a-zakladatel-skupiny-elan-vaso-patejdl; https://www.hudebniknihovna.cz/elan.html; https://sk.wikipedia.org/wiki/Elán_(skupina)"
     asOf: "2026-11"
     correct:
-      - { text: "Jožo Ráž", why: "Basgitarista a spevák, v kapele od založenia v roku 1968." }
-      - { text: Vašo Patejdl, why: Klávesista a spevák; v kapele bol do roku 1985 a potom v rokoch 1996 až 2023. }
-      - { text: "Juraj Farkaš", why: "Zakladateľ, gitarista a spevák; v kapele do roku 1985." }
-      - { text: Zdeno Baláž, why: Zakladajúci bubeník. }
-      - { text: "Ján Baláž", why: "Sólový gitarista, v kapele od roku 1981." }
-      - { text: "Fero Turák", why: "Klávesista, trubkár, spevák a huslista, v kapele v rokoch 1975 až 1980 a 1990 až 1991." }
-      - { text: "Peter Farnbauer", why: "Gitarista a klávesista, v kapele od roku 1990." }
-      - { text: "Henry Tóth", why: "Gitarista, v kapele v rokoch 2003 až 2013." }
+      - { text: "Jožo Ráž", why: "Frontman, basgitarista a spevák kapely." }
+      - { text: Vašo Patejdl, why: "Klávesista a spevák, spoluzakladateľ kapely; zomrel v auguste 2023." }
+      - { text: "Juraj Farkaš", why: "Zakladajúci člen a gitarista, dnes už bývalý člen kapely." }
+      - { text: Zdeno Baláž, why: "Bubeník, bývalý člen kapely." }
+      - { text: "Ján Baláž", why: "Gitarista a dlhoročný protagonista kapely." }
+      - { text: "Fero Turák", why: "Trubkár a klávesista, v kapele v rokoch 1975 až 1980." }
+      - { text: "Peter Farnbauer", why: "Gitarista a spevák, súčasný člen kapely." }
+      - { text: "Henry Tóth", why: "Gitarista, v kapele pôsobil dvanásť rokov od roku 2003." }
     wrong:
       - { text: Martin Ďurinda, why: Líder Tublatanky. }
       - { text: Pavol Habera, why: Spevák skupiny Team. }
@@ -57,12 +57,12 @@ questions:
     type: pick
     prompt: Ktoré z týchto albumov vydal Kontrafakt ako skupina?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Kontrafakt_(hudobná_skupina)
+    source: "https://www.hudb.sk/wiki/Kontrafakt; https://musicbrainz.org/artist/380e8b3c-9df4-46d1-8da2-f57e1db1431a; https://sk.wikipedia.org/wiki/Kontrafakt_(hudobná_skupina)"
     asOf: "2026-11"
     correct:
       - { text: E.R.A., why: Debutový album z roku 2004. }
       - { text: Bozk na rozlúčku, why: Vyšiel v roku 2007. }
-      - { text: "Navždy", why: "Z roku 2013, s hitmi Stokujeme vonku a JBMNT." }
+      - { text: "Navždy", why: "Z roku 2013." }
       - { text: Real Newz, why: Z roku 2019. }
       - { text: KF ako Rolls, why: Z roku 2021. }
     wrong:
@@ -77,14 +77,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto albumov vydal Majk Spirit ako sólista?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Majk_Spirit
+    source: "https://www.hudb.sk/wiki/Majk_Spirit; https://musicbrainz.org/artist/e12c457a-fd2f-4436-8d23-ad73fab73485; https://sk.wikipedia.org/wiki/Majk_Spirit"
     asOf: "2026-11"
     correct:
       - { text: Nový človek, why: Debut z roku 2011. }
-      - { text: Ypsilon Black, why: Vyšiel 31. marca 2015. }
-      - { text: "Ypsilon White", why: "Vyšiel len o päť týždňov po Black, 5. mája 2015." }
+      - { text: Ypsilon Black, why: Z roku 2015. }
+      - { text: "Ypsilon White", why: "Z roku 2015." }
       - { text: Nie som tu náhodou, why: Z decembra 2018. }
-      - { text: "PLAYLI5T", why: "Z roku 2023, vyšiel iba digitálne." }
+      - { text: "PLAYLI5T", why: "Z roku 2023." }
     wrong:
       - { text: "Kvalitný materiál", why: "Album skupiny H16 z roku 2006, nie sólový." }
       - { text: Čísla nepustia, why: Album skupiny H16 z roku 2008. }
@@ -98,13 +98,13 @@ questions:
     type: pick
     prompt: Ktoré z týchto albumov vydali Horkýže Slíže?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Horkýže_Slíže
+    source: "https://www.hudb.sk/wiki/Horkýže_Slíže; https://www.hudb.sk/wiki/Maštaľ_–_Horkýže_Slíže; https://sk.wikipedia.org/wiki/Horkýže_Slíže"
     asOf: "2026-11"
     correct:
-      - { text: V rámci oného, why: Debut z roku 1997 so singlom Maštaľ. }
+      - { text: V rámci oného, why: "Debut z roku 1997, je na ňom Maštaľ." }
       - { text: Vo štvorici po opici, why: Vyšiel v roku 1998. }
       - { text: Ja chaču tebja, why: Album z roku 2000. }
-      - { text: "Festival Chorobná", why: "Z roku 2001, obsahuje Lístok na Mars." }
+      - { text: "Festival Chorobná", why: "Z roku 2001, je na ňom Lístok na Mars." }
       - { text: "Kýže sliz", why: "Z roku 2002, je na ňom Malá Žužu aj Vlak." }
       - { text: Alibaba a 40 krátkych songov, why: Z roku 2003; pokračovanie vyšlo až v roku 2021. }
       - { text: Ukáž tú tvoju ZOO, why: Z roku 2007. }
@@ -121,12 +121,12 @@ questions:
     type: pick
     prompt: Ktoré z týchto albumov vydal Desmod?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Desmod
+    source: "https://musicbrainz.org/artist/733b051e-082a-4748-8a23-93e6fc80c65b; https://sk.wikipedia.org/wiki/Desmod"
     asOf: "2026-11"
     correct:
       - { text: Derylov svet, why: Album z roku 2003. }
       - { text: Skupinová terapia, why: Album z roku 2004. }
-      - { text: "Uhol pohľadu", why: "Z roku 2006, je na ňom cover Karola Duchoňa V dolinách." }
+      - { text: "Uhol pohľadu", why: "Z roku 2006." }
       - { text: Kyvadlo, why: Album z roku 2007. }
       - { text: Vitajte na konci sveta, why: Album z roku 2010. }
       - { text: Molekuly zvuku, why: Album z roku 2017. }
@@ -137,22 +137,21 @@ questions:
       - { text: Labyrint, why: Album Peter Bič Project z roku 2019. }
       - { text: Počkám si na zázrak, why: Album No Name z roku 2000. }
       - { text: Ukáž tú tvoju ZOO, why: Album Horkýže Slíže z roku 2007. }
-      - { text: Zodiak, why: Debut Kataríny Knechtovej po odchode z Pehy. }
+      - { text: Zodiak, why: Album Kataríny Knechtovej z roku 2008. }
 
   - id: imt-smile-clenovia
     type: pick
     prompt: Kto z týchto hudobníkov bol alebo je členom IMT Smile?
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/IMT_Smile
+    source: "https://imt-smile2.webnode.sk/kapela/; https://soda.o2.sk/pribehy/kultura-a-umenie/oslavte-20-te-narodeniny-skupiny-imt-smile-seriou-koncertov-history/; https://www.hudb.sk/wiki/IMT_Smile; https://sk.wikipedia.org/wiki/IMT_Smile"
     asOf: "2026-11"
     correct:
-      - { text: "Katarína Knechtová", why: "Bola speváčkou IMT Smile do roku 1998, potom odišla do Pehy." }
-      - { text: Peter Bič, why: Po odchode z kapely v roku 2010 založil Peter Bič Project. }
-      - { text: "Martin Valihora", why: "Bubeník, ktorý neskôr hral aj so svetovými jazzovými menami." }
-      - { text: Martin Migaš, why: Bol členom kapely v minulosti. }
-      - { text: "Mário Gapa Garbera", why: "Saxofonista, ktorý v kapele hral." }
-      - { text: "Ivan Tásler", why: "Spevák, gitarista a zakladateľ kapely." }
-      - { text: Miro Tásler, why: Klávesista a zakladateľ; názov vznikol z iniciálok bratov. }
+      - { text: "Katarína Knechtová", why: "Speváčka, ktorá s kapelou nahrala singel Nepoznám; neskôr hrala v Peha." }
+      - { text: Peter Bič, why: "Gitarista z konzervatória; neskôr založil vlastný projekt." }
+      - { text: Martin Migaš, why: "Bubeník, člen pôvodnej zostavy kapely." }
+      - { text: "Mário Gapa Garbera", why: "Saxofonista a klarinetista kapely." }
+      - { text: "Ivan Tásler", why: "Spevák, gitarista a spoluzakladateľ kapely." }
+      - { text: Miro Tásler, why: Klávesista a spoluzakladateľ; názov kapely vznikol z iniciálok bratov. }
     wrong:
       - { text: Vašo Patejdl, why: Klávesista Elánu. }
       - { text: Peter Hrivňák Kuko, why: Spevák Horkýže Slíže. }
@@ -165,12 +164,12 @@ questions:
     type: pick
     prompt: Kto z týchto interpretov reprezentoval Slovensko na Eurovízii?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Slovakia_in_the_Eurovision_Song_Contest
+    source: "https://www.formulatv.com/eurovision/eslovaquia/; https://www.escchat.com/eurovision/participants/slovakia/; https://en.wikipedia.org/wiki/Slovakia_in_the_Eurovision_Song_Contest"
     asOf: "2026-11"
     correct:
       - { text: Kristína, why: V Osle 2010 spievala Horehronie a skončila v semifinále šestnásta. }
       - { text: Twiins, why: V roku 2011 s piesňou I'm Still Alive. }
-      - { text: "Max Jason Mai", why: "V roku 2012 s Don't Close Your Eyes; v semifinále skončil posledný, s 22 bodmi." }
+      - { text: "Max Jason Mai", why: "V roku 2012 s Don't Close Your Eyes; v semifinále skončil osemnásty, s 22 bodmi." }
       - { text: Marcel Palonder, why: V roku 1996 s piesňou Kým nás máš. }
       - { text: Katarína Hasprová, why: V roku 1998 s piesňou Modlitba. }
       - { text: "Kamil Mikulčík a Nela Pocisková", why: "Návrat po jedenástich rokoch, v roku 2009 s piesňou Leť tmou." }
@@ -188,16 +187,16 @@ questions:
     type: pick
     prompt: Ktoré z týchto albumov vydala Sima Martausová?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Sima_Martausová
+    source: "https://www.hudb.sk/wiki/Sima_Martausová; https://sk.wikipedia.org/wiki/Sima_Martausová"
     asOf: "2026-11"
     correct:
       - { text: Vyzliecť si človeka, why: Debut z roku 2012. }
-      - { text: "Dobrý deň, to som ja", why: "Z roku 2013, získal dvojitú platinu." }
+      - { text: "Dobrý deň, to som ja", why: "Z roku 2013." }
       - { text: Na pravom poludní, why: Z roku 2014. }
       - { text: Smej sa duša moja, why: Z roku 2016. }
       - { text: Len tak sa stíšim, why: Z roku 2019. }
       - { text: Oslobodená, why: Z roku 2020. }
-      - { text: Premena, why: Z roku 2024; SOZA ho ocenila ako najúspešnejší zvukový nosič roka. }
+      - { text: Premena, why: "Z roku 2024, vyšiel pod menom Sima Magušinová." }
     wrong:
       - { text: Zodiak, why: Album Kataríny Knechtovej z roku 2008. }
       - { text: Veci sa menia, why: Album Tiny z roku 2009. }
@@ -210,7 +209,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto albumov vydal Peter Bič Project?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Peter_Bič_Project
+    source: "https://www.hudb.sk/wiki/Peter_Bič_Project; https://sk.wikipedia.org/wiki/Peter_Bič_Project"
     asOf: "2026-11"
     correct:
       - { text: "Say It Loud", why: "Debut z roku 2012, so singlom Hey Now." }
@@ -218,7 +217,7 @@ questions:
       - { text: Dream, why: Z roku 2017. }
       - { text: Labyrint, why: Z roku 2019. }
       - { text: Hlava, why: Z roku 2021. }
-      - { text: "Stále ťa má niekto rád", why: "Najnovší štúdiový album, z roku 2025." }
+      - { text: "Stále ťa má niekto rád", why: "Z roku 2025." }
     wrong:
       - { text: "Hlava má sedem otvorov", why: "Album IMT Smile z roku 2008, odkiaľ Bič pochádza." }
       - { text: Rodina, why: Album IMT Smile z roku 2012. }
@@ -230,13 +229,13 @@ questions:
     type: pick
     prompt: Ktoré z týchto albumov vydal Separ, sólovo alebo s DMS?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Separ
+    source: "https://www.hudb.sk/wiki/Separ; https://www.hudb.sk/wiki/DMS; https://sk.wikipedia.org/wiki/Separ"
     asOf: "2026-11"
     correct:
       - { text: Buldozér, why: Sólový debut z roku 2012. }
-      - { text: "Pirát", why: "Z roku 2014, je na ňom Bublina s Tinou." }
+      - { text: "Pirát", why: "Z roku 2014." }
       - { text: Pancier, why: Z roku 2017. }
-      - { text: "Flowdemort", why: "Z roku 2023, podľa Separovej prezývky." }
+      - { text: "Flowdemort", why: "Z roku 2023." }
       - { text: Čo sa stalo?!, why: Album DMS z roku 2011. }
       - { text: MMXV, why: Album DMS z decembra 2015. }
       - { text: MDMS, why: Album DMS z roku 2019. }
@@ -253,35 +252,36 @@ questions:
     type: pick
     prompt: Ktoré z týchto piesní nahrali No Name?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/No_Name
+    source: "https://cdmusic.cz/en/slovak-popmusic/no-name-pockam-si-na-zazrak-2000-%5Bid=0143212%5D; https://www.supraphonline.cz/album/3985-pockam-si-na-zazrak; https://magazin.aktualne.cz/kultura/karel-gott-a-skupina-no-name-vydaji-duet-kdo-dokaze-gott-si/r~b40c09fe5fe911e793d0002590604f2e/; https://www.ireport.cz/12343-no-name-vydali-nove-album-pomohla-jim-lucie-bila; https://www.teraz.sk/kultura/no-name-predstavili-novinku-elity-k-25/573330-clanok.html; https://sk.wikipedia.org/wiki/No_Name"
+    asOf: "2026-11"
     correct:
-      - { text: "Žily", why: "Pieseň, ktorá kapelu preslávila aj v Česku." }
-      - { text: Ty a tvoja sestra, why: Úspešný singel z albumu Počkám si na zázrak. }
-      - { text: "Ďakujem, že si", why: "Singel z albumu Počkám si na zázrak." }
-      - { text: Kto dokáže, why: Singel z roku 2017 s Karlom Gottom. }
-      - { text: Ženušky, why: Duet s Luciou Bílou z albumu Nový album. }
-      - { text: Elity, why: Vyšla k 25. výročiu kapely v roku 2021. }
+      - { text: "Žily", why: "Pieseň, ktorá otvára album Počkám si na zázrak." }
+      - { text: Ty a tvoja sestra, why: Druhá skladba albumu Počkám si na zázrak. }
+      - { text: "Ďakujem, že si", why: "Päta skladba albumu Počkám si na zázrak." }
+      - { text: Kto dokáže, why: "Duet s Karlom Gottom z roku 2017, napísal ho líder kapely Igor Timko." }
+      - { text: Ženušky, why: "Duet s Luciou Bílou, hlavný singel albumu z roku 2011." }
+      - { text: Elity, why: Vyšla v auguste 2021 k 25. výročiu vzniku kapely. }
     wrong:
       - { text: Nepoznám, why: Hit IMT Smile. }
       - { text: Maštaľ, why: Hit Horkýže Slíže. }
       - { text: Hey Now, why: Hit Peter Bič Project. }
       - { text: Lavíny, why: Hit Desmodu. }
-      - { text: "Pár dní", why: "Pieseň Desmodu, ocenená Aurelom v roku 2005." }
+      - { text: "Pár dní", why: "Pieseň Desmodu so Zuzanou Smatanovou z roku 2004." }
       - { text: Horehronie, why: Pieseň Kristíny z Eurovízie. }
 
   - id: obcianske-mena
     type: pick
     prompt: Ktoré dvojice umelecké meno a občianske meno sú správne?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Majk_Spirit
-    note: Údaje sú podľa článkov na slovenskej Wikipédii o jednotlivých interpretoch.
+    source: "https://www.hudb.sk/wiki/Rytmus; https://www.hudb.sk/wiki/Majk_Spirit; https://www.hudb.sk/wiki/Separ; https://www.hudb.sk/wiki/Ego; https://www.hudb.sk/wiki/Kristína; https://hashtag.zoznam.sk/kto-je-tina-2/"
+    note: Údaje sú podľa hudobnej databázy HuDb, pri Tine podľa portálu Zoznam.sk; pri priezvisku Tiny sa v zdrojoch objavuje aj pravopis Csillagová.
     correct:
-      - { text: Rytmus je Patrik Vrbovský, why: Narodil sa 3. januára 1977 v Kroměříži. }
-      - { text: Majk Spirit je Michal Dušička, why: Narodil sa v Bratislave v roku 1984. }
-      - { text: "Separ je Michael Kmeť", why: "Bratislavský raper, prezývaný aj FlowDemort." }
-      - { text: Ego je Michal Straka, why: Rodák z Lučenca a absolvent práva. }
+      - { text: Rytmus je Patrik Vrbovský, why: Narodil sa 3. januára 1977. }
+      - { text: Majk Spirit je Michal Dušička, why: Narodil sa 28. augusta 1984. }
+      - { text: "Separ je Michael Kmeť", why: "Narodil sa 18. novembra 1986." }
+      - { text: Ego je Michal Straka, why: Narodil sa 8. novembra 1983. }
       - { text: "Tina je Martina Csillaghová", why: "Rodáčka z Prešova, narodená 11. marca 1984." }
-      - { text: Kristína je Kristína Peláková, why: Rodáčka zo Svidníka. }
+      - { text: Kristína je Kristína Peláková, why: Narodila sa 20. augusta 1987. }
     wrong:
       - { text: Majk Spirit je Michal Straka, why: Straka je občianske meno Ega. }
       - { text: Separ je Michal Vrbovský, why: Vrbovský je priezvisko Rytmusa; Separ je Michael Kmeť. }
@@ -296,7 +296,7 @@ questions:
     direction: asc
     unit: rok vydania
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Elán_(skupina)
+    source: "https://www.hudb.sk/wiki/Elán; https://sk.wikipedia.org/wiki/Elán_(skupina)"
     items:
       - { text: Ôsmy svetadiel, value: 1981 }
       - { text: Hodina slovenčiny, value: 1985 }
@@ -311,7 +311,7 @@ questions:
     direction: asc
     unit: rok vydania
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Rytmus_(raper)
+    source: "https://www.hudb.sk/wiki/Rytmus; https://sk.wikipedia.org/wiki/Rytmus_(raper)"
     items:
       - { text: Bengoro, value: 2006 }
       - { text: Kral, value: 2009 }
@@ -324,7 +324,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Slovakia_in_the_Eurovision_Song_Contest
+    source: "https://www.formulatv.com/eurovision/eslovaquia/; https://en.wikipedia.org/wiki/Slovakia_in_the_Eurovision_Song_Contest"
     items:
       - { text: Tublatanka, value: 1994 }
       - { text: Marcel Palonder, value: 1996 }
@@ -339,7 +339,7 @@ questions:
     direction: asc
     unit: rok vydania
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Horkýže_Slíže
+    source: "https://www.hudb.sk/wiki/Horkýže_Slíže; https://sk.wikipedia.org/wiki/Horkýže_Slíže"
     items:
       - { text: V rámci oného, value: 1997 }
       - { text: Ja chaču tebja, value: 2000 }
@@ -355,21 +355,21 @@ questions:
     unit: rok
     scale: linear
     tolerance: 3
-    why: Kapela z Bratislavy je takmer o desaťročie staršia než jej prvý album Ôsmy svetadiel z roku 1981.
+    why: Kapela z Bratislavy je o trinásť rokov staršia než jej prvý album Ôsmy svetadiel z roku 1981.
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Elán_(skupina)
+    source: "https://ct24.ceskatelevize.cz/kultura/3608483-zemrel-hudebnik-a-zakladatel-skupiny-elan-vaso-patejdl; https://www.teraz.sk/magazin/dirigent-martin-sanda-koncert-elan-70/825842-clanok.html; https://sk.wikipedia.org/wiki/Elán_(skupina)"
 
   - id: elan-pocet-albumov
     type: number
-    prompt: Koľko štúdiových albumov vydal Elán od debutu Ôsmy svetadiel (1981) po Najvyšší čas (2019)?
+    prompt: Koľko slovenských štúdiových albumov (bez anglických verzií) vydal Elán od debutu Ôsmy svetadiel (1981) po Najvyšší čas (2019)?
     answer: 15
     unit: albumov
     scale: linear
     tolerance: 1
     asOf: "2026-11"
-    why: Podľa slovenskej Wikipédie je to pätnásť štúdiových albumov.
+    why: Pätnásť štúdiových albumov, popri nich vyšlo ešte päť anglických verzií.
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Elán_(skupina)
+    source: "https://ct24.ceskatelevize.cz/kultura/3608483-zemrel-hudebnik-a-zakladatel-skupiny-elan-vaso-patejdl; https://www.hudb.sk/wiki/Elán; https://sk.wikipedia.org/wiki/Elán_(skupina)"
 
   - id: rytmus-narodenie
     type: number
@@ -378,9 +378,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 2
-    why: Patrik Vrbovský sa narodil v Kroměříži, vtedy v Československu.
+    why: Patrik Vrbovský sa narodil 3. januára 1977, ešte v Československu.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Rytmus_(raper)
+    source: "https://www.hudb.sk/wiki/Rytmus; https://sk.wikipedia.org/wiki/Rytmus_(raper)"
 
   - id: hs-zalozenie
     type: number
@@ -389,28 +389,28 @@ questions:
     unit: rok
     scale: linear
     tolerance: 2
-    why: Podľa slovenskej Wikipédie vznikli 4. novembra 1992 a prvý oficiálny album vydali až v roku 1997.
+    why: Vznikli 4. novembra 1992 a prvý oficiálny album vydali až v roku 1997.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Horkýže_Slíže
+    source: "https://www.o2arena.cz/en/horkyze-slize-35-the-biggest-concert-in-the-bands-history/; https://musicbrainz.org/artist/e17335ff-4be6-425c-b8b2-fcbd4fee5776; https://www.hudb.sk/wiki/Horkýže_Slíže; https://sk.wikipedia.org/wiki/Horkýže_Slíže"
 
   - id: tina-pribeh
     type: choice
     prompt: S ktorou speváčkou nahral Rytmus rádiový hit Príbeh z roku 2009?
-    correct: { text: Tina, why: Príbeh z albumu Veci sa menia sa stal veľkým rádiovým hitom. }
+    correct: { text: Tina, why: "Príbeh je na jej albume Veci sa menia z roku 2009, Rytmus na ňom hosťuje." }
     wrong:
-      - { text: Kristína, why: Kristína nahrala napríklad Vráť mi tie hviezdy. }
+      - { text: Kristína, why: Kristína spievala Horehronie. }
       - { text: Celeste Buckingham, why: S Majkom Spiritom nahrala Ja a ty a I Was Wrong. }
       - { text: Katarína Knechtová, why: Spievala v skupinách IMT Smile a Peha. }
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Rytmus_(raper)
+    source: "https://www.hudb.sk/wiki/Príbeh_–_Tina; https://www.hudb.sk/wiki/Veci_sa_menia_–_Tina_(album); https://sk.wikipedia.org/wiki/Rytmus_(raper)"
 
   - id: superstar-prvy-rocnik
     type: choice
     prompt: Kto vyhral prvý ročník súťaže Slovensko hľadá SuperStar v rokoch 2004 až 2005?
-    correct: { text: "Katarína Koščová", why: "Vyhrala prvú sériu, ktorú vysielala STV." }
+    correct: { text: "Katarína Koščová", why: "Vyhrala prvú slovenskú SuperStar; v roku 2005 bola objavom roka a vo Slávikovi skončila štvrtá." }
     wrong:
       - { text: Martina Šindlerová, why: Skončila druhá v prvom ročníku. }
       - { text: Mária Bundová, why: Skončila druhá v druhom ročníku. }
       - { text: Dominika Mirgová, why: Skončila druhá v treťom ročníku. }
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/SuperStar_Search_Slovakia
+    source: "https://tn.nova.cz/red/zajimavosti/superstar-retro-to-nejlepsi-ze-slovenske-superstar.html; https://en.wikipedia.org/wiki/SuperStar_Search_Slovakia"
