@@ -33,16 +33,16 @@ questions:
 
   - id: ddbc-jano-fakty
     type: pick
-    prompt: Čo všetko platí o Starom Janovi v oboch filmoch?
+    prompt: Čo všetko platí o Starom Janovi vo filmoch?
     difficulty: 2
     source: "Dano Drevo a tajomná komnata (titulky, 00:06:31–00:06:37, 01:16:26–01:16:29, 02:19:39–02:20:31); Dano Drevo a turnaj Mekyho Žbirku (titulky, 01:47:18–01:47:27, 02:20:18–02:20:30)"
     correct:
       - { text: Píše Danovi listy s nemravnými vecami, why: "Janko Španiel ich má, ale Danovi ich nechce dať." }
       - { text: Volá Dana kúpať sa do vírivky, why: "„Za chvíľu sa ideme kúpať do výrivky,“ vysvetlí Poslušnému." }
-      - { text: Vyhráža sa Danovi vyhodením zo školy, why: "„Som na tejto škole riaditeľom, takže ťa kedykoľvek môžem vyhodiť.“" }
+      - { text: Vyhráža sa Danovi vyhodením zo školy, why: "Svoju hrozbu opiera o funkciu na škole: kedykoľvek ho môže vyhodiť." }
       - { text: Ponúkne Danovi svoj klobúk, why: "Ako odmenu, ak Dano prijme jeho „drobnú požiadavku“." }
       - { text: Na súd prišiel kvôli mladému stážistovi, why: "„…na ktorého som mal zálusk.“" }
-      - { text: Zmietne zo stola Danovu žiadosť o prestup, why: "„Dokiaľ ja budem riaditeľom tejto školy…“" }
+      - { text: Zmietne zo stola Danovu žiadosť o prestup, why: "Odmietne ho s odvolaním sa na svoju funkciu na škole." }
       - { text: Je riaditeľom Rokfortu, why: "Paródia Dumbledora." }
     wrong:
       - { text: Bol tajným pomocníkom Mekyho Žbirku, why: "Dano ho podozrieva, no pomocníkom bol Jerguš Gombit." }
@@ -121,7 +121,7 @@ questions:
       - { text: ryšavé prasatá, why: "Narážka na Pedra." }
       - { text: kurence, why: "„Obľúbenou potravou pre Syneka sú kurence.“" }
       - { text: lesby, why: "Oznam profesorov; podľa Sárosimy je jeho obľúbené jedlo „lesba na syrovej omáčke“." }
-      - { text: černosi, why: "V tom istom ozname ako lesby a ľudia s dlhou hlavou." }
+      - { text: černosi, why: "Varovanie pre nich zaznie v ozname profesorov." }
       - { text: ryšavky, why: "„A okrem toho je ryšavka a tie sú Paťove obľúbené,“ hovorí DiskoMiňo o Ctibor." }
     wrong:
       - { text: okuliarnatí, why: "Danove okuliare Paťa nezaujímajú; oči mu vyklove vrabec." }
@@ -262,7 +262,7 @@ questions:
 
   - id: ddbc-losovanie
     type: choice
-    prompt: Pod akou prezývkou vytiahne Meky z modrastého plamienka posledného súťažiaceho, Šaňa Feketeho?
+    prompt: Pod akou prezývkou je z modrastého plamienka vytiahnutý posledný súťažiaci, Šaňo Fekete?
     difficulty: 1
     source: "Dano Drevo a turnaj Mekyho Žbirku (titulky, 00:32:02–00:32:56, 02:05:14)"
     correct: { text: Pojebatý Cigán, why: "Z publika sa ozve „Abys skapal Cigoš!“ a „Je to čierny Cigán.“" }
@@ -325,12 +325,12 @@ questions:
     correct:
       - { text: forinty, why: "Hneď po „drahých peniazoch“." }
       - { text: puklice, why: "Spolu s autorádiami." }
-      - { text: dopravné značky, why: "Medzi chladičmi a karburátormi." }
+      - { text: dopravné značky, why: "Hneď po chladičoch." }
       - { text: karburátory, why: "Predposledná položka." }
       - { text: pneumatiky, why: "Hneď po elektronike." }
-      - { text: starožitnosti, why: "Za autorádiami a puklicami." }
+      - { text: starožitnosti, why: "Za autorádiami v zozname." }
       - { text: reťaze, why: "Zoznam končí reťazami." }
-      - { text: bicykle, why: "Medzi pneumatikami a chladičmi." }
+      - { text: bicykle, why: "Tesne pred chladičmi." }
     wrong:
       - { text: kone, why: "Kone majú na Rokforte iný osud." }
       - { text: knihy Zavárame na chalupe, why: "Knihu dostane víťaz turnaja." }
