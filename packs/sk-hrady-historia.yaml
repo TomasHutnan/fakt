@@ -11,7 +11,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest alebo lokalít sú zapísané na zozname svetového dedičstva UNESCO?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Slovakia
+    source: "https://whc.unesco.org/en/statesparties/sk; https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Slovakia"
     tags: [unesco]
     correct:
       - text: Banská Štiavnica
@@ -27,7 +27,7 @@ questions:
       - text: Karpatské bukové pralesy
         why: Zápis z roku 2007 zdieľa Slovensko s viacerými európskymi krajinami.
       - text: drevené kostoly v slovenských Karpatoch
-        why: Osem kostolíkov (Hervartov, Tvrdošín, Kežmarok, Bodružal...) zapísaných v roku 2008.
+        why: Kostolíky v Hervartove, Tvrdošíne, Kežmarku, Bodružale a ďalších obciach zapísali v roku 2008.
       - text: Dunajský limes (hranica Rímskej ríše)
         why: Slovenské lokality Gerulata (Rusovce) a Celemantia (Iža) boli zapísané v roku 2021.
     wrong:
@@ -42,9 +42,9 @@ questions:
       - text: Kremnica
         why: Mesto s najstaršou fungujúcou mincovňou sveta nie je v zozname UNESCO.
       - text: historické jadro Košíc
-        why: Na predbežnom zozname je, ale zapísané nebolo.
+        why: Pamiatková rezervácia s Dómom svätej Alžbety, no na zozname UNESCO nie je.
       - text: Vysoké Tatry
-        why: Tatry sú len na predbežnom zozname, nie zapísané.
+        why: Národný park, ale na zozname svetového dedičstva UNESCO nie sú.
       - text: Krásna Hôrka
         why: Slávny hrad pri Rožňave, na zozname UNESCO ho nenájdete.
 
@@ -52,23 +52,23 @@ questions:
     type: pick
     prompt: Ktoré osobnosti sa spájajú s dejinami Veľkej Moravy?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Great_Moravia
+    source: "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html; https://dennikn.sk/989232/bola-velka-morava-velky-stat/; https://en.wikipedia.org/wiki/Great_Moravia"
     tags: [velka-morava]
     correct:
       - text: Rastislav
-        why: Roku 862 požiadal byzantského cisára o učiteľov viery v zrozumiteľnom jazyku.
+        why: Požiadal o učiteľov viery, ktorí budú ľudu hovoriť jeho vlastnou rečou.
       - text: Svätopluk I.
-        why: Panoval do roku 894 a za jeho vlády bola ríša najrozsiahlejšia.
+        why: Za jeho vlády zažila Morava najväčšiu slávu aj územný rozmach.
       - text: Mojmír I.
-        why: Prvý známy panovník zjednotenej Moravy, ktorý podmanil Nitriansko.
+        why: Azda v roku 833 vyhnal z Nitry Pribinu.
       - text: Konštantín (Cyril)
         why: Spolu s bratom vytvoril hlaholiku.
       - text: Metod
-        why: Zomrel v roku 885 ako arcibiskup.
+        why: Stal sa arcibiskupom a pokračoval v preklade posvätných textov.
       - text: cisár Michal III.
         why: Byzantský panovník, ktorý bratov na Moravu vyslal.
       - text: pápež Hadrián II.
-        why: Schválil slovanskú liturgiu.
+        why: Schválil slovanské liturgické knihy a dal ich uložiť na oltár.
     wrong:
       - text: Matúš Čák Trenčiansky
         why: Pán Váhu a Tatier žil o pár storočí neskôr.
@@ -89,7 +89,7 @@ questions:
     type: pick
     prompt: Čo platí o Konštantínovi (Cyrilovi) a Metodovi?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Cyril_and_Methodius
+    source: "https://www.vaticannews.va/en/saints/02/14/sts--cyril--monk-and-methodius--bishop-patrons-of-europe.html; https://www.teraz.sk/slovensko/prichod-cyrila-a-metoda-na-velku-mora/806612-clanok.html; https://en.wikipedia.org/wiki/Cyril_and_Methodius"
     tags: [velka-morava, cyril-metod]
     correct:
       - text: pochádzali zo Solúna
@@ -97,15 +97,15 @@ questions:
       - text: vytvorili hlaholiku
         why: Bola to prvá abeceda určená pre slovanský jazyk.
       - text: na Veľkú Moravu prišli v roku 863
-        why: Po Rastislavovej žiadosti z roku 862.
+        why: Prišli na žiadosť moravského kniežaťa, ktoré chcelo slovanských misionárov.
       - text: Metod zomrel v roku 885
-        why: Zomrel 6. apríla ako moravský arcibiskup.
+        why: Zomrel ako arcibiskup a po bratovej smrti viedol misiu ďalej.
       - text: Cyril zomrel v Ríme
-        why: Krátko pred smrťou v roku 869 sa stal mníchom a prijal meno Cyril.
+        why: Zomrel 14. februára 869.
       - text: v roku 1980 ich pápež vyhlásil za spolupatrónov Európy
-        why: Spolu so svätým Benediktom z Nursie.
+        why: Urobil to apoštolským listom Egregiae virtutis z 31. decembra 1980.
       - text: 5. júl je na Slovensku štátny sviatok
-        why: Pripomína príchod vierozvestcov a nie je pracovným dňom.
+        why: Je to deň pracovného pokoja venovaný vierozvestom.
       - text: prekladali evanjeliá a liturgické knihy do staroslovienčiny
         why: Staroslovienčina bola prvým spisovným slovanským jazykom.
     wrong:
@@ -126,7 +126,7 @@ questions:
     type: pick
     prompt: Čo platí o Slovenskom národnom povstaní?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Slovak_National_Uprising
+    source: "https://www.upn.gov.sk/data/files/SKL-SNP-SK-151211-web.pdf; https://en.wikipedia.org/wiki/Slovak_National_Uprising"
     tags: [snp, 1944]
     correct:
       - text: začalo sa v lete 1944
@@ -134,11 +134,11 @@ questions:
       - text: jeho centrom bola Banská Bystrica
         why: Mesto sa stalo hlavným mestom povstaleckého územia.
       - text: prvým veliteľom bol Ján Golian
-        why: Po zhruba 40 dňoch ho vystriedal generál Rudolf Viest.
+        why: Začiatkom septembra 1944 ho povýšili na brigádneho generála.
       - text: Viest velil povstaniu od októbra 1944
         why: Funkciu prevzal 7. októbra.
       - text: politicky ho viedla Slovenská národná rada
-        why: Zložená z predstaviteľov občianskeho odboja a komunistov.
+        why: Zložená z predstaviteľov Demokratickej strany a komunistov.
       - text: Banská Bystrica padla 27. októbra 1944
         why: Armáda potom prešla do partizánskeho boja.
     wrong:
@@ -159,11 +159,11 @@ questions:
     type: pick
     prompt: Vojská ktorých krajín v auguste 1968 vtrhli do Československa?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Prague_Spring
+    source: "https://ct24.ceskatelevize.cz/domaci/3608478-pred-petapadesati-lety-vtrhly-do-ceskoslovenska-sovetske-tanky-invaze-ukoncila; https://www.upn.gov.sk/data/files/SKL-1968-SK-web.pdf; https://en.wikipedia.org/wiki/Prague_Spring"
     tags: [1968]
     correct:
       - text: Sovietsky zväz
-        why: Hlavná invazná sila, spolu s ďalšími krajinami vtrhla do krajiny v noci 20. na 21. augusta.
+        why: Hlavná invazná sila, jej vojská vtrhli do krajiny v noci z 20. na 21. augusta.
       - text: Poľsko
         why: Poľská armáda sa na invázii zúčastnila.
       - text: Maďarsko
@@ -174,7 +174,7 @@ questions:
       - text: Rumunsko
         why: Hoci bolo členom Varšavskej zmluvy, odmietlo sa zúčastniť a inváziu verejne odsúdilo.
       - text: Albánsko
-        why: Zúčastniť sa odmietlo a z Varšavskej zmluvy neskôr vystúpilo.
+        why: Do Československa žiadne vojská neposlalo.
       - text: Juhoslávia
         why: Nebola v bloku, invázia ju ostro pobúrila.
       - text: Kuba
@@ -192,21 +192,21 @@ questions:
     type: pick
     prompt: Čo platí o Spišskom hrade?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Spi%C5%A1_Castle
+    source: "https://slovakia.travel/spissky-hrad; https://en.wikipedia.org/wiki/Spi%C5%A1_Castle"
     tags: [hrady, spis]
     correct:
-      - text: najstaršia nepriama písomná zmienka je z roku 1209
-        why: Listina z roku 1209 spomína spišského prepošta, hrad bol sídlom župy.
+      - text: stojí na travertínovej kope
+        why: Travertín je vápenec, ktorý vytvárajú pramene bohaté na minerály.
       - text: v zozname UNESCO je od roku 1993
         why: Zapísali ho spolu s okolitými pamiatkami, v roku 2009 pribudla Levoča.
       - text: v roku 1780 ho zničil požiar
-        why: Príčina požiaru nie je známa.
+        why: Hrad sa potom postupne zmenil na zrúcaninu.
       - text: patril Thurzovcom
-        why: Majiteľmi boli v rokoch 1531 až 1635.
+        why: Pod ich vedením sa robili posledné stavebné práce na hornom hrade.
       - text: patril Csákyovcom
-        why: V ich rukách bol od roku 1638 až do roku 1945.
+        why: Patrili k rodom, ktoré riadili posledné stavebné práce na hornom hrade.
       - text: stojí nad Spišským Podhradím
-        why: Pod hradom leží aj Spišská Kapitula.
+        why: Z Podhradia vedie k hradu pešia cesta, ktorá trvá asi hodinu.
     wrong:
       - text: stojí nad Váhom
         why: Spiš je ďaleko od Váhu, v povodí Hornádu.
@@ -227,24 +227,24 @@ questions:
     type: pick
     prompt: Ktoré dvojice hradu a osobnosti alebo rodu sú správne?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Tren%C4%8D%C3%ADn_Castle
+    source: "https://www.snm.sk/muzea-snm/muzeum-bojnice/muzeum-bojnice/o-muzeu/muzeum-bojnice-sidlo-a-dalsie-objekty-muzea; https://www.pamiatky.sk/fileadmin/documents/PZ_ZASADY/Beckov/0101-Beckov-text.pdf; https://slovakia.travel/cachticky-hrad; https://www.snm.sk/muzeum-online/podcast-muzeum?clanok=davny-hrad-devin-znicil-ho-napoleon; https://www.oravskemuzeum.sk/en/?p=3593; https://slovakia.travel/spissky-hrad; https://visit.trencin.sk/en/trencin-castle/; https://en.wikipedia.org/wiki/Tren%C4%8D%C3%ADn_Castle"
     note: Ďalšie zdroje - en.wikipedia.org/wiki/Bojnice_Castle, Orava_Castle, Spi%C5%A1_Castle, Dev%C3%ADn_Castle, Bratislava_Castle.
     tags: [hrady]
     correct:
       - text: Čachtice a Alžbeta Bátoriová
-        why: Hrad dostala ako svadobný dar od Nádasdyovcov a dnes je zrúcaninou.
+        why: Hrad stojí nad obcou Čachtice a dnes je zrúcaninou.
       - text: Beckov a Stibor zo Stiboríc
-        why: Kráľ Žigmund mu ho daroval roku 1388 a Stibor z neho urobil rodové sídlo.
+        why: Kráľ Žigmund mu ho daroval v roku 1388 a Stibor z neho urobil hlavné rodové sídlo.
       - text: Bojnice a Pálffyovci
-        why: Gróf Ján František Pálffy hrad v rokoch 1888 až 1910 romanticky prestaval.
+        why: Gróf Ján František Pálfi hrad v rokoch 1889 až 1910 prestaval na romantický zámok.
       - text: Trenčín a Matúš Čák
         why: Po Pánovi Váhu a Tatier sa volá aj hradná Matúšova veža.
       - text: Orava a Thurzovci
-        why: Baníckych magnátov dnes pripomína renesančná prestavba hradu.
+        why: Od roku 1556 im patril hrad a vykonali na ňom najrozsiahlejšiu prestavbu.
       - text: Spiš a Csákyovci
-        why: Vlastnili ho viac než tri storočia, do roku 1945.
+        why: Posledné stavebné práce na hornom hrade riadili aj oni.
       - text: Devín a Napoleonove vojská
-        why: Pri ústupe po obliehaní Bratislavy ho v roku 1809 vyhodili do vzduchu.
+        why: Hrad v roku 1809 podmínovali a vyhodili do vzduchu.
     wrong:
       - text: Trenčín a Alžbeta Bátoriová
         why: Bátoriová je spojená s Čachticami, nie s Trenčínom.
@@ -263,25 +263,25 @@ questions:
     type: pick
     prompt: Čo platí o Ľudovítovi Štúrovi?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/%C4%BDudov%C3%ADt_%C5%A0t%C3%BAr
+    source: "https://www.teraz.sk/slovensko/v-dejinach-slovenskeho-jazyka-zaujal-stu/309020-clanok.html; https://show.ernie.uva.nl/LSt; https://en.wikipedia.org/wiki/%C4%BDudov%C3%ADt_%C5%A0t%C3%BAr"
     tags: [stur, jazyk]
     correct:
       - text: narodil sa v Uhrovci
-        why: Vtedy sa obec volala Zayugróc.
+        why: Vtedy sa obec volala Zay-Uhrovec.
       - text: študoval na univerzite v Halle
-        why: Tam ho ovplyvnili Hegel a Herder.
+        why: Študoval tam v rokoch 1838 až 1840.
       - text: spisovnú slovenčinu dohodol v roku 1843
         why: Stretnutie sa konalo na fare v Hlbokom.
       - text: základom spisovnej slovenčiny sa stala stredoslovenčina
-        why: Štúr odmietol západoslovenskú podobu, ktorú predtým kodifikoval Bernolák.
+        why: Nárečie zo stredu Slovenska sa tak stalo základom dnešnej spisovnej slovenčiny.
       - text: spolupracoval s Jozefom Miloslavom Hurbanom a Michalom Miloslavom Hodžom
         why: Trojica tvorí jadro štúrovskej generácie.
       - text: vydával Slovenskje národňje novini
-        why: Noviny začali vychádzať v roku 1845.
+        why: Noviny začali vychádzať v auguste 1845.
       - text: bol poslancom uhorského snemu
-        why: Do snemu sa dostal v roku 1847.
+        why: V rokoch 1847 až 1848 zastupoval mesto Zvolen.
       - text: zomrel v Modre po poľovníckom úraze
-        why: Stalo sa to v januári 1856.
+        why: Žil tam v ústraní u príbuzných, pod policajným dozorom.
     wrong:
       - text: narodil sa v Martine
         why: Martin je sídlom Matice slovenskej, nie Štúrovým rodiskom.
@@ -300,25 +300,25 @@ questions:
     type: pick
     prompt: Čo platí o Milanovi Rastislavovi Štefánikovi?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Milan_Rastislav_%C5%A0tef%C3%A1nik
+    source: "https://www.teraz.sk/slovensko/a/546155-clanok.html; https://www.teraz.sk/kultura/pred-135-rokmi-sa-narodil-m-r-stefanik/146520-clanok.html; https://en.wikipedia.org/wiki/Milan_Rastislav_%C5%A0tef%C3%A1nik"
     tags: [stefanik]
     correct:
       - text: bol astronóm
         why: Pracoval v observatóriu v Meudone pri Paríži a skúmal Slnko.
       - text: stal sa generálom francúzskej armády
-        why: Pred vojnou sa vyučil aj za letca.
+        why: Vo francúzskej armáde sa vypracoval až na generála.
       - text: bol spoluzakladateľom Česko-slovenskej národnej rady
-        why: Roku 1916 ju v Paríži založil spolu s Masarykom a Benešom.
-      - text: bol prvým ministrom vojny Česko-Slovenska
-        why: Funkciu zastával od 29. októbra 1918 do svojej smrti.
+        why: V roku 1916 ju v Paríži viedol spolu s Masarykom a Benešom.
+      - text: bol vojnovým pilotom
+        why: Bojoval ako letec na francúzskom fronte.
       - text: zomrel pri páde lietadla pri Ivanke pri Dunaji
-        why: Stalo sa to 4. mája 1919, okolnosti sa dodnes diskutujú.
+        why: Stalo sa to 4. mája 1919 a nehoda nie je dodnes celkom vysvetlená.
       - text: narodil sa v Košariskách
-        why: Dedinka pod Bradlom, kde je dnes aj jeho mohyla.
+        why: Narodil sa 21. júla 1880 ako šieste dieťa evanjelického farára.
       - text: pozoroval na Mont Blancu
-        why: Vyšiel na štít, aby tam pozoroval Mesiac a Mars.
-      - text: bratislavské letisko nesie jeho meno
-        why: Letisko M. R. Štefánika je najväčšie na Slovensku.
+        why: Vystúpil na ňu viackrát a pracoval tam v malom observatóriu.
+      - text: od roku 1912 bol francúzskym občanom
+        why: O dva roky neskôr ho vymenovali za rytiera Čestnej légie.
     wrong:
       - text: bol prvým prezidentom Česko-Slovenska
         why: Tým sa stal Tomáš Masaryk.
@@ -329,7 +329,7 @@ questions:
       - text: slúžil ako generál v rakúsko-uhorskej armáde
         why: Slúžil vo francúzskej armáde a bojoval proti Rakúsku-Uhorsku.
       - text: získal Nobelovu cenu za astronómiu
-        why: Dostal Cenu Julesa Janssena, nie Nobelovu cenu.
+        why: Nobelovu cenu nikdy nezískal, ale pracoval pod astronómom Julesom Janssenom.
       - text: zomrel v roku 1944
         why: Zomrel v roku 1919.
 
@@ -337,31 +337,31 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o slovenských vynálezcoch sú pravdivé?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/%C5%A0tefan_Bani%C4%8D
+    source: "https://www.teraz.sk/magazin/padak-stefan-banic-patent/95612-clanok.html; https://www.cvtisr.sk/buxus/docs//cvti/Tlacove_spravy/2016/Pozvanka_vystava_Bahyl_CVTISR_FINAL.pdf; https://www.startitup.sk/jozef-murgas-slovensky-vynalezca-knaz-ktory-prispek-vzniku-wifi/; https://en.wikipedia.org/wiki/%C5%A0tefan_Bani%C4%8D"
     note: Ďalšie zdroje - en.wikipedia.org/wiki/J%C3%A1n_Bah%C3%BD%C4%BE, Jozef_Murga%C5%A1.
     tags: [vynalezcovia]
     correct:
       - text: Štefan Banič získal americký patent na padák
         why: Patent číslo 1 108 484 dostal 25. augusta 1914.
       - text: Banič svoj patent prenechal americkej armáde
-        why: Zdroje sa líšia, či ho predal alebo daroval, no armáda ho nezaviedla.
-      - text: Banič robil v USA v bani
-        why: Pracoval ako baník v Pensylvánii.
+        why: Armáda ho podľa TASR odkúpila za pár dolárov, no vo väčšom nezaviedla.
+      - text: Banič sa v USA usadil v Pensylvánii
+        why: Uvádza sa tam ako usadený v meste Greenville.
       - text: Banič sa narodil pri Smoleniciach
-        why: Po vojne sa vrátil domov a skúmal jaskyňu Driny.
-      - text: Ján Bahýľ dostal patent na vrtuľník
-        why: Patent mal už v roku 1895.
-      - text: Bahýľ mal spolu 17 patentov
-        why: Vrtuľník bol len jeden z jeho vynálezov.
+        why: Po návrate na Slovensko žil v ústraní ako murársky majster.
+      - text: Ján Bahýľ navrhol vrtuľník
+        why: Konštrukcia vrtule a vrtuľníka je jeho najznámejšie dielo.
+      - text: Bahýľ mal počas života 17 patentov
+        why: Medzi jeho návrhmi je aj výťah na Bratislavský hrad a parný tank.
       - text: Jozef Murgaš bol katolícky kňaz a maliar
-        why: Duchovný, maliar a vynálezca v jednej osobe.
+        why: Z predaja obrazov si financoval vlastné laboratórium.
       - text: Murgaš získal americké patenty na bezdrôtovú telegrafiu
-        why: Prvé dva patenty dostal v roku 1904.
+        why: V roku 1904 získal patent na zariadenie na bezdrôtovú telegrafiu.
     wrong:
       - text: Banič svoj padák vyskúšal pod Eiffelovou vežou
-        why: Údajne skúšal vo Washingtone, nie v Paríži.
+        why: Zoskok vyskúšali z mrakodrapu (pravdepodobne z budovy Cairo vo Washingtone), nie v Paríži.
       - text: Banič patent daroval Rakúsko-Uhorsku
-        why: Patent prenechal americkej armáde, nie Rakúsko-Uhorsku.
+        why: Patent získal v USA a vynález odkúpila americká armáda.
       - text: Bahýľ vynašiel žiarovku
         why: Slovenským vynálezom je vrtuľník, nie žiarovka.
       - text: Murgaš bol lekár v Prahe
@@ -373,26 +373,26 @@ questions:
     type: pick
     prompt: Čo platí o Bojnickom zámku?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Bojnice_Castle
+    source: "https://www.snm.sk/muzea-snm/muzeum-bojnice/muzeum-bojnice/o-muzeu/muzeum-bojnice-sidlo-a-dalsie-objekty-muzea; https://www.teraz.sk/kultura/filmove-miesta-potesia-filmovych-div/597170-clanok.html; https://www.teraz.sk/kaleidoskop/pribeh-o-demonoch-v-nas-na-zamku-v-bojni/325032-clanok.html; https://en.wikipedia.org/wiki/Bojnice_Castle"
     tags: [hrady, bojnice]
     correct:
-      - text: dnešnú romantickú podobu dostal v rokoch 1888 až 1910
-        why: Prestavbu viedol gróf Ján František Pálffy, ktorý bol aj architektom.
-      - text: Pálffy sa inšpiroval zámkami na Loire
-        why: Preto Bojnice pripomínajú francúzske zámky.
+      - text: dnešnú romantickú podobu dostal v rokoch 1889 až 1910
+        why: Prestavbu kreslil, navrhoval a riadil sám majiteľ zámku.
+      - text: Pálffy sa inšpiroval hradmi z údolia Loiry
+        why: Vzorom boli aj pápežský palác v Avignone a tirolské hrady.
       - text: prvá písomná zmienka je z roku 1113
         why: Zachovala sa v listine zoborského opátstva.
-      - text: vlastnil ho Matej Korvín
-        why: Pod lipou, dnes nazývanou Matejova, vraj diktoval kráľovské výnosy.
+      - text: Matej Korvín ho daroval svojmu nemanželskému synovi
+        why: Stalo sa to v roku 1489, hrad bol dovtedy kráľovský majetok.
       - text: vlastnili ho Thurzovci
-        why: V roku 1528 ho získali a začali renesančnú premenu.
-      - text: koná sa tu Medzinárodný festival duchov a strašidiel
-        why: Pravidelné podujatie, ktoré láka tisíce návštevníkov.
+        why: Kráľ Ferdinand I. ho v roku 1527 daroval Alexejovi Thurzovi, ktorý ho prestaval na renesančné sídlo.
+      - text: konal sa tu Medzinárodný festival duchov a strašidiel
+        why: Podujatie sa dožilo 25 ročníkov a lákalo tisíce návštevníkov.
       - text: natáčala sa tu talianska rozprávka Fantaghirò
-        why: Zámok je obľúbená filmová kulisa.
+        why: Po zámku sa prechádzala aj zlá kráľovná v podaní Brigitte Nielsen.
     wrong:
       - text: postavili ho celý až v 20. storočí
-        why: Jadro je románske, romantická prestavba prebehla na prelome 19. a 20. storočia.
+        why: Hrad stál už v 12. storočí, romantická prestavba prišla až na prelome 19. a 20. storočia.
       - text: patril Alžbete Bátoriovej
         why: Tá sídlila na Čachticiach.
       - text: v roku 1811 ho zničil požiar
@@ -400,27 +400,27 @@ questions:
       - text: leží v Prešovskom kraji
         why: Bojnice sú v Trenčianskom kraji.
       - text: vzorom prestavby bol Versailles
-        why: Vzorom boli zámky na Loire.
+        why: Vzorom boli francúzske gotické hrady z údolia Loiry.
 
   - id: oravsky-hrad-fakty
     type: pick
     prompt: Čo platí o Oravskom hrade?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Orava_Castle
+    source: "https://www.oravskemuzeum.sk/en/?p=3593; https://slovakia.travel/en/oravsky-hrad-castle; https://www.teraz.sk/kultura/filmove-miesta-potesia-filmovych-div/597170-clanok.html; https://en.wikipedia.org/wiki/Orava_Castle"
     tags: [hrady, orava]
     correct:
-      - text: stojí na vápencovom brale nad riekou Orava
-        why: Bralo je vysoké asi 112 metrov.
+      - text: stojí na vápencovom brale
+        why: Hrad sa na ňom pnie ako orlie hniezdo.
       - text: prvá písomná zmienka je z roku 1267
         why: Najstaršie časti pochádzajú z 13. storočia.
       - text: natáčali sa tu scény pre film Upír Nosferatu z roku 1922
-        why: Hrad zahral domov grófa Orloka.
-      - text: "natáčal sa tu film Dragonheart: A New Beginning"
-        why: Fantasy z roku 2000.
-      - text: od roku 1370 bol sídlom Oravskej župy
-        why: Župa sa po maďarsky volala Árva.
+        why: Slávny nemý horor je s hradom spätý dodnes.
+      - text: natáčala sa tu rozprávka Láska na vlásku
+        why: Hrali v nej Samo Spišák a Celeste Buckingham.
+      - text: od roku 1370 bol župným hradom
+        why: Patrila mu takmer celá Orava.
       - text: Thurzovci ho výrazne prestavali
-        why: Baníckych magnátov pripomína najmä renesančná prestavba.
+        why: Od roku 1556 im patril hrad a vykonali na ňom najrozsiahlejšiu prestavbu.
       - text: nachádza sa pri obci Oravský Podzámok
         why: Podzámok je názov podľa hradu.
     wrong:
@@ -431,7 +431,7 @@ questions:
       - text: bol sídlom Alžbety Bátoriovej
         why: Tá sídlila na Čachticiach.
       - text: vznikol v 19. storočí
-        why: Je stredoveký, prestavba dokončená v 17. storočí.
+        why: Je stredoveký a dnešnú podobu dostal v roku 1611.
       - text: stojí v Liptove
         why: Hrad je na Orave.
 
@@ -439,21 +439,21 @@ questions:
     type: pick
     prompt: Čo platí o Bratislavskom hrade?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Bratislava_Castle
+    source: "https://slovakia.travel/bratislavsky-hrad; https://www.teraz.sk/regiony/poziar-bratislavsky-hrad-vyrocie/198833-clanok.html; https://www.visitbratislava.com/sk/atrakcie/bratislavsky-hrad/; https://en.wikipedia.org/wiki/Bratislava_Castle"
     tags: [hrady, bratislava]
     correct:
       - text: v roku 1811 ho zničil požiar
-        why: Bol to kasárenský požiar a hrad potom stál ako ruina vyše sto rokov.
+        why: Požiar vypukol 28. mája 1811 a ruina čakala na obnovu približne 150 rokov.
       - text: v 9. storočí tu stála veľkomoravská bazilika
-        why: Hrad stojí na mieste veľmi starého osídlenia.
-      - text: Žigmund Luxemburský z neho urobil gotickú pevnosť
-        why: Stalo sa to v 30. rokoch 15. storočia.
-      - text: Mária Terézia ho premenila na rokokové sídlo
-        why: Prestavba prebehla v 60. rokoch 18. storočia.
-      - text: stojí na brale nad Dunajom
-        why: Výhľad na rieku patrí k najslávnejším v meste.
-      - text: bola tu uložená uhorská korunovačná koruna
-        why: Svätoštefanská koruna sa tu istý čas uchovávala.
+        why: Jej zvyšky odkryli archeológovia na hradnom kopci.
+      - text: Žigmund Luxemburský z neho urobil gotický hrad
+        why: Veľkolepá prestavba sa začala v roku 1423.
+      - text: Mária Terézia ho prestavala na prepychové sídlo
+        why: Poslednú veľkú stavebnú etapu hradu viedla ona.
+      - text: stojí na kopci nad Dunajom
+        why: Týči sa zhruba 80 metrov nad riekou.
+      - text: uhorské korunovačné klenoty boli uložené v jeho Korunnej veži
+        why: V 16. až 18. storočí tam boli s prestávkami.
     wrong:
       - text: zničili ho Napoleonove vojská v roku 1809
         why: To bol osud Devína.
@@ -470,7 +470,7 @@ questions:
     type: pick
     prompt: Ktoré udalosti sa naozaj stali v uvedenom roku?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Slovakia
+    source: "https://slovakia.travel/en/review-of-important-historical-events-and-dates; https://www.nato.int/cps/en/natohq/topics_52044.htm; https://european-union.europa.eu/principles-countries-history/eu-countries/slovakia_en; https://en.wikipedia.org/wiki/Slovakia"
     tags: [datumy]
     correct:
       - text: 1918 – vznik Česko-Slovenska
@@ -484,7 +484,7 @@ questions:
       - text: 2004 – vstup do NATO aj EÚ
         why: NATO 29. marca, EÚ 1. mája.
       - text: 2007 – vstup do Schengenu
-        why: Hraničné kontroly s Českom, Maďarskom a Rakúskom skončili 21. decembra.
+        why: Slovensko sa stalo súčasťou schengenského priestoru v decembri.
       - text: 2009 – zavedenie eura
         why: Kurz bol 30,126 koruny za euro.
     wrong:
@@ -505,21 +505,21 @@ questions:
     type: pick
     prompt: Čo platí o Trenčianskom hrade?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Tren%C4%8D%C3%ADn_Castle
+    source: "https://slovakia.travel/trenciansky-hrad; https://www.trencinregion.sk/46645/trenciansky-hrad; https://visit.trencin.sk/en/trencin-castle/; https://www.pravda.sk/spravy/neznama-historia/clanok/2078237-polsky-kral-neprisiel-zo-strachu-z-atentatu-cesky-chcel-peniaze-cesta-k-mieru-v-strednej-europe-viedla-cez-trencin; https://en.wikipedia.org/wiki/Tren%C4%8D%C3%ADn_Castle"
     tags: [hrady, trencin]
     correct:
       - text: je na ňom rímsky nápis z roku 179
-        why: Pripomína víťazstvo vojska pri Laugariciu, dnešnom Trenčíne.
+        why: Vytesali ho do hradného brala na pamiatku víťazstva nad Kvádmi.
       - text: sídlil tu Matúš Čák
-        why: Mocný pán Váhu a Tatier žil v 13. a 14. storočí.
-      - text: najstaršou stavbou je kamenná rotunda
-        why: Údajne vznikla už v čase Veľkej Moravy.
+        why: Z hradu urobil centrum svojich rozsiahlych dŕžav.
+      - text: v hornom nádvorí sú zvyšky rotundy z 11. storočia
+        why: Hrad vtedy tvorili obytná veža a rotunda.
       - text: v hrade je hlboká studňa lásky
-        why: Podľa legendy ju kopal turecký väzeň Omar pre milú Fatimu.
-      - text: je to národná kultúrna pamiatka
-        why: Sídli v ňom Trenčianske múzeum.
-      - text: v roku 1335 sa tu uzavrela Trenčianska zmluva medzi Českom, Poľskom a Uhorskom
-        why: Poľského kráľa zastupovali vyslanci; rokovalo sa aj o sporoch o Sliezsko.
+        why: Podľa povesti ju kopal Omar, aby oslobodil svoju milú Fatimu.
+      - text: v roku 1790 ho poškodil veľký požiar mesta
+        why: Hrad potom pustol a chátral.
+      - text: v roku 1335 sa tu rokovalo o zmierení Česka a Poľska pod vedením uhorského kráľa
+        why: Poľský kráľ na rokovanie neprišiel a poslal vyslancov.
     wrong:
       - text: sídlila tu Alžbeta Bátoriová
         why: Tá bola na Čachticiach.
@@ -530,7 +530,7 @@ questions:
       - text: postavili ho až v 19. storočí
         why: Má stredoveké a staršie korene.
       - text: je sídlom slovenského parlamentu
-        why: Parlament je na Bratislavskom hrade.
+        why: Parlament sídli v Bratislave, nie v Trenčíne.
       - text: nachádza sa v Žilinskom kraji
         why: Trenčín je v Trenčianskom kraji.
 
@@ -540,11 +540,10 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Great_Moravia
-    note: Ďalšie zdroje - sk.wikipedia.org/wiki/Spi%C5%A1sk%C3%BD_hrad, en.wikipedia.org/wiki/History_of_Slovakia.
+    source: "https://www.teraz.sk/slovensko/prichod-cyrila-a-metoda-na-velku-mora/806612-clanok.html; https://slovakia.travel/spissky-hrad; https://www.teraz.sk/slovensko/v-dejinach-slovenskeho-jazyka-zaujal-stu/309020-clanok.html; https://www.teraz.sk/kultura/slovensko-zalozenie-matice-slovenskej/209870-clanok.html; https://slovakia.travel/en/review-of-important-historical-events-and-dates; https://en.wikipedia.org/wiki/Great_Moravia"
     items:
       - { text: Cyril a Metod prichádzajú na Veľkú Moravu, value: 863 }
-      - { text: Prvá písomná zmienka o Spišskom hrade, value: 1209 }
+      - { text: Požiar na Spišskom hrade, value: 1780 }
       - { text: Kodifikácia spisovnej slovenčiny podľa Štúra, value: 1843 }
       - { text: Založenie Matice slovenskej, value: 1863 }
       - { text: Vznik Česko-Slovenska, value: 1918 }
@@ -555,7 +554,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/History_of_Slovakia
+    source: "https://slovakia.travel/en/review-of-important-historical-events-and-dates; https://www.upn.gov.sk/data/files/SKL-1968-SK-web.pdf; https://www.ecb.europa.eu/euro/changeover/slovakia/html/index.en.html; https://en.wikipedia.org/wiki/History_of_Slovakia"
     items:
       - { text: Vznik Slovenského štátu, value: 1939 }
       - { text: Slovenské národné povstanie, value: 1944 }
@@ -572,7 +571,7 @@ questions:
     tolerance: 2
     why: Dohodli sa na fare v Hlbokom a základom sa stala stredoslovenčina.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/%C4%BDudov%C3%ADt_%C5%A0t%C3%BAr
+    source: "https://www.teraz.sk/slovensko/v-dejinach-slovenskeho-jazyka-zaujal-stu/309020-clanok.html; https://en.wikipedia.org/wiki/%C4%BDudov%C3%ADt_%C5%A0t%C3%BAr"
 
   - id: kurz-euro-koruna
     type: number
@@ -581,20 +580,20 @@ questions:
     unit: Sk za euro
     scale: log
     tolerance: 0.05
-    why: Konverzný kurz 30,1260 platil od 1. januára 2009 a platí dodnes pre výmenu.
+    why: Nezvratne stanovený konverzný kurz bol 30,1260 koruny za euro, euro platí od 1. januára 2009.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Slovak_koruna
+    source: "https://www.ecb.europa.eu/euro/changeover/slovakia/html/index.en.html; https://en.wikipedia.org/wiki/Slovak_koruna"
 
   - id: vyska-brala-oravskeho-hradu
     type: number
-    prompt: Aké vysoké je bralo, na ktorom stojí Oravský hrad, nad riekou Orava?
+    prompt: Aké vysoké je bralo, na ktorom stojí Oravský hrad (od päty po vrch)?
     answer: 112
     unit: m
     scale: log
     tolerance: 0.2
     why: Hrad stojí na vápencovom brale vysokom asi 112 metrov.
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Orava_Castle
+    source: "https://www.teraz.sk/regiony/orava-ponuka-turistiku-kupanie-hist/478909-clanok.html; https://en.wikipedia.org/wiki/Orava_Castle"
 
   - id: rok-poziaru-spisa
     type: number
@@ -603,9 +602,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 5
-    why: Príčina požiaru nie je známa a odvtedy je hrad ruinou.
+    why: Hrad sa potom postupne zmenil na zrúcaninu.
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Spi%C5%A1_Castle
+    source: "https://slovakia.travel/spissky-hrad; https://en.wikipedia.org/wiki/Spi%C5%A1_Castle"
 
   - id: devin-sutok
     type: choice
@@ -616,7 +615,7 @@ questions:
       - { text: Dunaj a Hron, why: Hron sa vlieva do Dunaja pri Štúrove. }
       - { text: Dunaj a Ipeľ, why: Ipeľ tvorí hranicu s Maďarskom. }
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Dev%C3%ADn_Castle
+    source: "https://www.visitbratislava.com/places/devin-castle; https://en.wikipedia.org/wiki/Dev%C3%ADn_Castle"
 
   - id: sidlo-matice
     type: choice
@@ -627,4 +626,4 @@ questions:
       - { text: Nitra, why: Bola sídlom Pribinovho kniežatstva. }
       - { text: "Žilina", why: "Leží neďaleko, ale sídlom Matice nie je." }
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Matica_slovensk%C3%A1
+    source: "https://www.teraz.sk/kultura/slovensko-zalozenie-matice-slovenskej/209870-clanok.html; https://en.wikipedia.org/wiki/Matica_slovensk%C3%A1"
