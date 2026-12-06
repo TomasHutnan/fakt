@@ -304,13 +304,13 @@ questions:
     prompt: Ktoré z týchto značiek sú z Južnej Kórey?
     difficulty: 1
     tags: [krajiny, elektronika]
-    source: https://en.wikipedia.org/wiki/Samsung
+    source: "https://www.koreatimes.co.kr/lifestyle/people-events/20111012/10-lee-byung-chull-founder-of-samsung-group; https://lgcorp.com/about/ci/story; https://www.kia.com/sk/about-kia/; https://www.hyundai-motor.cz/en/?p=6871; https://www.koreatimes.co.kr/business/companies/20161125/hyundai-motor-cuts-dealings-with-hankook-tire; https://www.kumhotire.com/fileViewer/pdf/1693282849612_2002058538052071765/attr/company/2023_Kumho_Tire_Sustainability_Report.pdf; https://en.wikipedia.org/wiki/Samsung"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/LG_Corporation, /Hyundai_Motor_Company, /Kia, /Hankook_Tire, /Kumho_Tire, /Sony, /Panasonic, /Toshiba, /Huawei, /Xiaomi, /Suzuki, /Canon_Inc., /Asus, /Hisense"
     correct:
-      - { text: "Samsung", why: "Založený v roku 1938 ako obchodná firma, elektroniku začal vyrábať až koncom 60. rokov." }
+      - { text: "Samsung", why: "Založený v roku 1938 ako malá obchodná firma, elektroniku začal vyrábať až koncom 60. rokov." }
       - { text: "LG", why: "Pôvodne Lucky a Goldstar, odtiaľ skratka LG." }
-      - { text: "Hyundai", why: "Automobilka zo Soulu, autá vyrába aj v Česku." }
-      - { text: "Kia", why: "Sídli v Soule; slovenský závod má pri Žiline." }
+      - { text: "Hyundai", why: "Kórejská automobilka, autá vyrába aj v Česku, v Nošoviciach." }
+      - { text: "Kia", why: "Kórejská automobilka; slovenský závod má pri Žiline." }
       - { text: "Hankook", why: "Pneumatiky z Kórey, v Európe ich vyrába v Maďarsku." }
       - { text: "Kumho", why: "Výrobca pneumatík z mesta Kwangdžu." }
     wrong:
@@ -351,11 +351,11 @@ questions:
     prompt: Ktoré z týchto značiek nesú priezvisko svojho zakladateľa?
     difficulty: 2
     tags: [názvy]
-    source: https://en.wikipedia.org/wiki/Ferrari
+    source: "https://www.biography.com/business-leaders/enzo-ferrari; https://newsroom.porsche.com/christophorus/en/2021/398/ferdinand-porsche-engineering.html; https://www.history.com/this-day-in-history/june-16/ford-motor-company-incorporated; https://investors.delltechnologies.com/news-events/press-releases/detail/425/dell-technologies-reimagines-the-modern-data-center-for-the-ai-era; https://www.historylink.org/file/8023; https://www.history.com/this-day-in-history/september-24/honda-motor-company-is-incorporated; https://www.bosch.com/company/our-history/; https://www.lamborghini.com/en-en/history; https://middle-east.michelin.com/en/unveiling-the-michelin-man-origins-the-iconic-mascot-story; https://www.historyofinformation.com/detail.php?id=5048; https://group.mercedes-benz.com/company/tradition/mercedes-benz/120-years-mercedes-brand-name.html; https://en.wikipedia.org/wiki/Ferrari"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Porsche, /Ford_Motor_Company, /Dell, /Boeing, /Honda, /Robert_Bosch_GmbH, /Lamborghini, /Michelin, /Siemens, /Tesla,_Inc., /Mercedes-Benz, /Puma_(brand), /Adidas"
     correct:
       - { text: "Ferrari", why: "Založil ju Enzo Ferrari." }
-      - { text: "Porsche", why: "Ferdinand Porsche ju založil spolu s Antonom Piëchom." }
+      - { text: "Porsche", why: "Ferdinand Porsche ju v roku 1931 založil v Stuttgarte ako konštrukčnú kanceláriu." }
       - { text: "Ford", why: "Založil ju Henry Ford." }
       - { text: "Dell", why: "Založil ju Michael Dell, sídli v texaskom Round Rocku." }
       - { text: "Boeing", why: "Založil ju William E. Boeing." }
@@ -461,14 +461,14 @@ questions:
     unit: rok
     difficulty: 1
     tags: [internet, história]
-    source: https://en.wikipedia.org/wiki/Microsoft
+    source: "https://www.history.com/this-day-in-history/april-4/microsoft-founded; https://fortune.com/2016/04/01/a-look-back-at-40-years-of-apple/; https://www.history.com/this-day-in-history/july-5/amazon-is-founded-by-jeff-bezos; https://about.meta.com/company-info/; https://www.ebsco.com/research-starters/business-and-management/spotify-company; https://en.wikipedia.org/wiki/Microsoft"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Apple_Inc., /Amazon_(company), /Facebook, /Spotify, /WhatsApp, /Instagram"
     items:
       - { text: "Microsoft", value: 1975, why: "Bill Gates a Paul Allen ho založili v Albuquerque." }
       - { text: "Apple", value: 1976, why: "Založený 1. apríla 1976." }
       - { text: "Amazon", value: 1994, why: "Najprv pod menom Cadabra." }
-      - { text: "Facebook", value: 2004, why: "Spustený vo februári 2004 na Harvarde." }
-      - { text: "Spotify", value: 2006, why: "Firmu založili v apríli 2006 v Štokholme." }
+      - { text: "Facebook", value: 2004, why: "Spustený 4. februára 2004, odštartoval ho Mark Zuckerberg." }
+      - { text: "Spotify", value: 2006, why: "Firmu založili v Štokholme Daniel Ek a Martin Lorentzon." }
 
   - id: ceny-akvizicii
     type: order
@@ -563,7 +563,7 @@ questions:
 
   - id: adidas-pruhy
     type: number
-    prompt: Za koľko eur (v prepočte) kúpil Adidas v roku 1952 svoje tri pruhy od fínskej firmy Karhu?
+    prompt: Za koľko eur (v prepočte) kúpil Adidas okolo roku 1952 svoje tri pruhy od fínskej firmy Karhu?
     answer: 1600
     unit: eur
     scale: log
@@ -571,7 +571,7 @@ questions:
     why: "Asi 1 600 eur a k tomu dve fľaše whisky."
     difficulty: 3
     tags: [história]
-    source: https://en.wikipedia.org/wiki/Adidas
+    source: "https://telex.hu/eszkombajn/2021/06/17/adidas-harom-csik-vedjegy-megvasarlas-karhu-ket-uveg-whiskey-1600-euro; https://en.wikipedia.org/wiki/Adidas"
 
   # ================================================================ CHOICE
   - id: nod-skratka
@@ -579,9 +579,9 @@ questions:
     prompt: Čo znamená skratka NOD v názve slovenského antivírusu NOD32 od ESET-u?
     difficulty: 2
     tags: [slovensko, názvy]
-    source: https://en.wikipedia.org/wiki/ESET_NOD32
+    source: "https://www.startitup.sk/pribeh-esetu-slovensky-technologicky-gigant/; https://en.wikipedia.org/wiki/ESET_NOD32"
     note: "Meno firmy podľa en.wikipedia.org/wiki/ESET pochádza z egyptskej bohyne Eset (Isis)."
-    correct: { text: "Nemocnica na okraji disku", why: "Pôvodný antivírus z Bratislavy; samotné meno ESET je slovenské meno egyptskej bohyne Isis." }
+    correct: { text: "Nemocnica na okraji disku", why: "Pôvodný antivírus z Bratislavy; meno firmy ESET pochádza od staroegyptskej bohyne Eset (Isis)." }
     wrong:
       - { text: "Nový ochranný doplnok", why: "Skratka je vtipnejšia: Nemocnica na okraji disku." }
       - { text: "Národná obrana dát", why: "Nie, ide o Nemocnicu na okraji disku." }
@@ -616,7 +616,7 @@ questions:
     prompt: Ako nazval Rudolf Dassler svoju firmu po rozchode s bratom Adim, kým ju premenoval na Puma?
     difficulty: 3
     tags: [názvy]
-    source: https://en.wikipedia.org/wiki/Puma_(brand)
+    source: "https://annual-report.puma.com/2023/en/magazine/helmut-fischer-and-the-history-of-puma; https://en.wikipedia.org/wiki/Puma_(brand)"
     correct: { text: "Ruda", why: "Z Ru-dolf Da-ssler, podobne ako Adidas z Adi Dassler." }
     wrong:
       - { text: "Rudas", why: "Bolo to len Ruda, bez s." }
