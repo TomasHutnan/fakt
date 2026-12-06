@@ -11,13 +11,13 @@ questions:
     type: pick
     prompt: S ktorými krajinami má Slovensko spoločnú pozemnú hranicu?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Slovakia
+    source: "https://slovakia.travel/o-slovensku/fakty-o-slovensku; https://en.wikipedia.org/wiki/Slovakia"
     tags: [hranice]
     correct:
       - { text: Česko, why: Do roku 1993 sme boli jeden štát. }
       - { text: "Poľsko", why: "Hranica vedie hlavne po horách, napríklad cez Tatry." }
-      - { text: "Ukrajina", why: "Najvýchodnejší sused, hlavný priechod je pri Vyšnom Nemeckom." }
-      - { text: "Maďarsko", why: "Dlhá južná hranica, veľká časť vedie po Dunaji a Ipli." }
+      - { text: "Ukrajina", why: "Najvýchodnejší sused, spoločná hranica má necelých 100 km." }
+      - { text: "Maďarsko", why: "Najdlhšia hranica Slovenska (asi 655 km), veľká časť vedie po Dunaji a Ipli." }
       - { text: Rakúsko, why: Susedí priamo s Bratislavou. }
     wrong:
       - { text: Rumunsko, why: Medzi nami leží Maďarsko alebo Ukrajina. }
@@ -33,16 +33,17 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest sú sídlom samosprávneho kraja?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Regions_of_Slovakia
+    source: "https://static.slov-lex.sk/static/SK/ZZ/1996/221/vyhlasene_znenie.html; https://en.wikipedia.org/wiki/Regions_of_Slovakia"
+    asOf: "2025"
     tags: [kraje]
     correct:
       - { text: Bratislava, why: Hlavné mesto je zároveň sídlom najmenšieho kraja. }
-      - { text: "Trnava", why: "Sídlo Trnavského kraja, nie Piešťany ani Dunajská Streda." }
+      - { text: "Trnava", why: "Trnavský kraj nesie jej meno." }
       - { text: Trenčín, why: Sídlo najmenej ľudnatého kraja na Slovensku. }
-      - { text: "Nitra", why: "Sídlo kraja je v Nitre, nie v Nových Zámkoch." }
-      - { text: "Žilina", why: "Nie Martin, hoci Martin je v tom istom kraji." }
+      - { text: "Nitra", why: "Kraj dostal meno podľa svojho sídla." }
+      - { text: "Žilina", why: "Žilinský kraj nesie meno svojho sídla." }
       - { text: Banská Bystrica, why: Sídlo najväčšieho kraja podľa rozlohy. }
-      - { text: "Prešov", why: "Sídlo najľudnatejšieho kraja, nie Poprad." }
+      - { text: "Prešov", why: "Sídlo najľudnatejšieho kraja." }
       - { text: Košice, why: Druhé najväčšie mesto Slovenska. }
     wrong:
       - { text: "Martin", why: "Deviate najväčšie mesto, no krajské sídlo je Žilina." }
@@ -57,7 +58,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest ležia na rieke Váh?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/V%C3%A1h
+    source: "https://www.shmu.sk/File/pv_kv/vah02.pdf; https://static.slov-lex.sk/static/SK/ZZ/1996/258/vyhlasene_znenie.html; https://trencin.sk/pre-obcanov/podnikanie/geografia-a-doprava/; https://www.ruzomberok.sk/wp-content/uploads/2024/01/UPN-M_00_Textova_cast.pdf; https://en.wikipedia.org/wiki/V%C3%A1h"
     tags: [rieky]
     correct:
       - { text: Žilina, why: Váh preteká cez celé mesto. }
@@ -65,11 +66,11 @@ questions:
       - { text: Piešťany, why: Kúpeľný ostrov leží priamo na Váhu. }
       - { text: Ružomberok, why: Mesto leží na hornom toku Váhu. }
       - { text: Liptovský Mikuláš, why: Pri meste je vodná nádrž Liptovská Mara. }
-      - { text: Hlohovec, why: Mesto na strednom toku Váhu. }
+      - { text: Hlohovec, why: Mesto na dolnom toku Váhu. }
       - { text: Šaľa, why: Leží na oboch brehoch dolného Váhu. }
       - { text: Komárno, why: Váh sa tu vlieva do Dunaja. }
     wrong:
-      - { text: "Nitra", why: "Má vlastnú rieku Nitru, ktorá sa do Váhu vlieva až pri Komárne." }
+      - { text: "Nitra", why: "Má vlastnú rieku Nitru, ľavý prítok Váhu." }
       - { text: Zvolen, why: Leží na Hrone. }
       - { text: "Prešov", why: "Leží na Torysi, ktorá je na východe." }
       - { text: Banská Bystrica, why: Leží na Hrone. }
@@ -81,7 +82,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest ležia v Prešovskom kraji?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku
+    source: "https://static.slov-lex.sk/static/SK/ZZ/1996/221/vyhlasene_znenie.html; https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku"
     tags: [kraje]
     correct:
       - { text: "Poprad", why: "Po Prešove najväčšie mesto kraja, má okolo 48 000 obyvateľov." }
@@ -105,7 +106,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest ležia v Žilinskom kraji?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku
+    source: "https://static.slov-lex.sk/static/SK/ZZ/1996/221/vyhlasene_znenie.html; https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku"
     tags: [kraje]
     correct:
       - { text: "Martin", why: "Má okolo 50 000 obyvateľov, hoci krajské sídlo je Žilina." }
@@ -115,7 +116,7 @@ questions:
       - { text: Dolný Kubín, why: Mesto na Orave. }
       - { text: Námestovo, why: Mesto na Orave pri Oravskej priehrade. }
       - { text: "Turčianske Teplice", why: "Sú v Turci, nie v Trenčianskom kraji." }
-      - { text: Bytča, why: Mesto na Váhu medzi Žilinou a Považskou Bystricou. }
+      - { text: Bytča, why: Mesto na Váhu neďaleko Žiliny. }
     wrong:
       - { text: "Považská Bystrica", why: "Hoci je blízko Žiliny, patrí do Trenčianskeho kraja." }
       - { text: Púchov, why: Je v Trenčianskom kraji. }
@@ -128,7 +129,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest ležia v Košickom kraji?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku
+    source: "https://static.slov-lex.sk/static/SK/ZZ/1996/221/vyhlasene_znenie.html; https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku"
     tags: [kraje]
     correct:
       - { text: Michalovce, why: Mesto na Zemplíne s vyše 34 000 obyvateľmi. }
@@ -151,7 +152,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest ležia v Trenčianskom kraji?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku
+    source: "https://static.slov-lex.sk/static/SK/ZZ/1996/221/vyhlasene_znenie.html; https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku"
     tags: [kraje]
     correct:
       - { text: Trenčín, why: Krajské sídlo má vyše 54 000 obyvateľov. }
@@ -174,15 +175,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest ležia na rieke Nitra?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Nitra_(rieka)
+    source: "http://www.prievidza.sk/upload/wsw/files/file/MESTO/Rozvoj%20mesta/PRMPD%202016%20-%202023%20final.pdf; https://www.topolcany.sk/zakladne-informacie.html; https://www.partizanske.sk/download_file_f.php?id=1182682; https://www.shmu.sk/File/pv_kv/nitra02.pdf; https://sk.wikipedia.org/wiki/Nitra_(rieka)"
     tags: [rieky]
     correct:
-      - { text: Prievidza, why: Najväčšie mesto na Hornej Nitre. }
-      - { text: Partizánske, why: Mesto na strednej Nitre. }
-      - { text: Topoľčany, why: Mesto pod Tribečom na rieke Nitra. }
+      - { text: Prievidza, why: Rieka ním preteká asi 5 km a oddeľuje ho od Bojníc. }
+      - { text: Partizánske, why: Leží na sútoku tejto rieky s jej prítokom. }
+      - { text: Topoľčany, why: Rieka preteká východnou časťou mesta. }
       - { text: Nitra, why: Rieka dala meno mestu aj kraju. }
-      - { text: Šurany, why: Mesto na dolnom toku. }
-      - { text: Nové Zámky, why: Mesto na dolnom toku Nitry. }
+      - { text: Nové Zámky, why: "Dolný tok rieky, ktorý tu sleduje aj hydrologická stanica SHMÚ." }
     wrong:
       - { text: "Levice", why: "Ležia v povodí Hrona, nie Nitry." }
       - { text: Trnava, why: Leží na Trnávke. }
@@ -196,14 +196,13 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest ležia na rieke Hron?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Hron
+    source: "https://www.shmu.sk/File/pv_kv/hron02.pdf; https://www.zvolen.sk/download_file_f.php?id=17508; https://en.wikipedia.org/wiki/Hron"
     tags: [rieky]
     correct:
       - { text: Brezno, why: Mesto v hornom Pohroní. }
       - { text: Banská Bystrica, why: Hron preteká priamo mestom. }
       - { text: Zvolen, why: Mesto na strednom Hrone. }
       - { text: Žiar nad Hronom, why: Meno mesta nesie rieku. }
-      - { text: Žarnovica, why: Mesto v Pohroní. }
     wrong:
       - { text: "Lučenec", why: "Leží v povodí Ipľa, nie Hrona." }
       - { text: Prievidza, why: Leží na Nitre. }
@@ -217,16 +216,15 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest sú známe kúpeľmi?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_spa_towns_in_Slovakia
+    source: "https://slovakia.travel/co-vidiet-a-robit/kupele-a-relax; https://slovakia.travel/co-vidiet-a-robit/kupele-a-relax/aquaparky-a-termalne-kupaliska; https://en.wikipedia.org/wiki/List_of_spa_towns_in_Slovakia"
     tags: [kupele]
     correct:
       - { text: Piešťany, why: Kúpeľný ostrov a barlička sú symbolmi slovenských kúpeľov. }
       - { text: Trenčianske Teplice, why: Majú orientálny kúpeľ Hammam. }
-      - { text: Rajecké Teplice, why: Kúpele v Rajeckej doline pri Žiline. }
-      - { text: Turčianske Teplice, why: Kúpeľné mesto v Turci. }
-      - { text: Dudince, why: Majú okolo 1 400 obyvateľov a patria k najmenším mestám Slovenska. }
-      - { text: Sliač, why: Kúpele Sliač sú neďaleko Zvolena. }
-      - { text: Bojnice, why: Kúpele aj hrad v jednom meste. }
+      - { text: Rajecké Teplice, why: Kúpele v malebnej Rajeckej doline. }
+      - { text: Turčianske Teplice, why: Preslávila ich procedúra zvaná Turčianska zlatá kúra. }
+      - { text: Dudince, why: "Malé mesto, ktoré preslávili kúpele a termálna voda." }
+      - { text: Bojnice, why: Kúpeľné mestečko pod zámkom. }
     wrong:
       - { text: "Žilina", why: "Žilina je dopravná križovatka, nie kúpeľné mesto." }
       - { text: "Nitra", why: "Nitra je mesto s hradom, nie kúpeľmi." }
@@ -239,11 +237,11 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest alebo osád majú na svojom území pamiatku zapísanú v zozname UNESCO?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Slovakia
+    source: "https://www.pamiatky.sk/ochrana-pamiatok/svetove-dedicstvo-unesco; https://whc.unesco.org/en/statesparties/sk; https://slovakia.travel/drevene-kostoliky-svetoveho-dedicstva-unesco; https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Slovakia"
     tags: [unesco]
     correct:
       - { text: Banská Štiavnica, why: Zapísaná v roku 1993 spolu s technickými pamiatkami okolia. }
-      - { text: "Bardejov", why: "Ochranná rezervácia, zapísaná v roku 2000." }
+      - { text: "Bardejov", why: "Pamiatková rezervácia, zapísaná v roku 2000." }
       - { text: Levoča, why: Zapísaná spolu so Spišským hradom. }
       - { text: Kežmarok, why: Drevený artikulárny kostol je v zozname UNESCO. }
       - { text: Tvrdošín, why: Drevený kostol Všetkých svätých je v zozname UNESCO. }
@@ -260,7 +258,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto hraničných priechodov vedú do Maďarska?
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Zoznam_hraničných_priechodov_na_Slovensku
+    source: "https://static.slov-lex.sk/static/SK/ZZ/2004/696/vyhlasene_znenie.html; https://sk.wikipedia.org/wiki/Zoznam_hraničných_priechodov_na_Slovensku"
     tags: [hranice]
     correct:
       - { text: Štúrovo, why: Cez Dunaj ide most do Ostrihomu. }
@@ -280,16 +278,16 @@ questions:
     type: pick
     prompt: Ktoré dvojice zo značky a mesta sú správne? (Pôvodné okresné EČV pred rokom 2023.)
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Slovakia
+    source: "https://static.slov-lex.sk/static/SK/ZZ/1997/90/vyhlasene_znenie.html; https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Slovakia"
     tags: [evc]
     correct:
-      - { text: SN – Spišská Nová Ves, why: Snina má SV. }
-      - { text: SV – Snina, why: Svidník má SK. }
-      - { text: "PP – Poprad", why: "Dvojica P a P, nie PO (to je Prešov)." }
+      - { text: SN – Spišská Nová Ves, why: "Dve písmená z názvu mesta, S a N." }
+      - { text: SV – Snina, why: "Východniarsky kód okresu, nové sa prestali prideľovať v roku 2023." }
+      - { text: "PP – Poprad", why: "Dve písmená P z názvu mesta." }
       - { text: RK – Ružomberok, why: Prvé a posledné písmeno názvu. }
       - { text: LM – Liptovský Mikuláš, why: Začiatočné písmená oboch slov. }
-      - { text: KK – Kežmarok, why: Prvé a posledné písmeno názvu (KE patria Košiciam). }
-      - { text: "BJ – Bardejov", why: "Nie BR, tá patrí Breznu." }
+      - { text: KK – Kežmarok, why: Prvé a posledné písmeno názvu. }
+      - { text: "BJ – Bardejov", why: "Písmená B a J z názvu mesta." }
     wrong:
       - { text: BR – Bardejov, why: BR patrí Breznu. }
       - { text: "ZV – Žilina", why: "ZV patrí Zvolenu, Žilina mala ZA." }
@@ -304,7 +302,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest ležia v Nitrianskom kraji?
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku
+    source: "https://static.slov-lex.sk/static/SK/ZZ/1996/221/vyhlasene_znenie.html; https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku"
     tags: [kraje]
     correct:
       - { text: Nitra, why: Krajské mesto má vyše 75 000 obyvateľov. }
@@ -328,7 +326,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto miest mali koncom roka 2025 viac ako 30 000 obyvateľov?
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku
+    source: "https://www.citypopulation.de/en/slovakia/cities/; https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku"
     asOf: "2025-12"
     tags: [obyvatelia]
     correct:
@@ -354,7 +352,7 @@ questions:
     direction: desc
     unit: obyvateľov
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku
+    source: "https://www.citypopulation.de/en/slovakia/cities/; https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku"
     asOf: "2025-12"
     items:
       - { text: Prešov, value: 81223 }
@@ -370,7 +368,7 @@ questions:
     direction: desc
     unit: km²
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Regions_of_Slovakia
+    source: "https://www.citypopulation.de/en/slovakia/cities/; https://en.wikipedia.org/wiki/Regions_of_Slovakia"
     items:
       - { text: Banskobystrický kraj, value: 9454 }
       - { text: Prešovský kraj, value: 8973 }
@@ -385,7 +383,7 @@ questions:
     direction: desc
     unit: obyvateľov
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Regions_of_Slovakia
+    source: "https://www.citypopulation.de/en/slovakia/cities/; https://en.wikipedia.org/wiki/Regions_of_Slovakia"
     asOf: "2025"
     items:
       - { text: Prešovský kraj, value: 810075 }
@@ -405,7 +403,7 @@ questions:
     asOf: "2025-12"
     why: Druhé najväčšie mesto Slovenska, od Bratislavy ich delí viac ako 250 000 ľudí.
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku
+    source: "https://www.citypopulation.de/en/slovakia/cities/; https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku"
 
   - id: obyvatelia-banska-bystrica
     type: number
@@ -417,7 +415,7 @@ questions:
     asOf: "2025-12"
     why: Je šieste najväčšie mesto Slovenska.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku
+    source: "https://www.citypopulation.de/en/slovakia/cities/; https://sk.wikipedia.org/wiki/Zoznam_miest_na_Slovensku"
 
   - id: pocet-okresov
     type: number
@@ -429,19 +427,19 @@ questions:
     asOf: "2026"
     why: Slovensko má 79 okresov a 8 krajov.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_municipalities_and_towns_in_Slovakia
+    source: "https://static.slov-lex.sk/static/SK/ZZ/1996/221/vyhlasene_znenie.html; https://slovakia.travel/o-slovensku/fakty-o-slovensku; https://en.wikipedia.org/wiki/List_of_municipalities_and_towns_in_Slovakia"
 
   - id: pocet-obci
     type: number
     prompt: Koľko obcí (vrátane miest) je na Slovensku?
-    answer: 2890
+    answer: 2891
     unit: obcí
     scale: log
     tolerance: 0.05
-    asOf: "2016"
+    asOf: "2013"
     why: Priemerná obec má asi 1 900 obyvateľov.
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Zoznam_obcí_na_Slovensku
+    source: "https://slovakia.travel/o-slovensku/fakty-o-slovensku; https://sk.wikipedia.org/wiki/Zoznam_obcí_na_Slovensku"
 
   - id: rieka-banska-bystrica
     type: choice
@@ -452,15 +450,15 @@ questions:
       - { text: Nitra, why: Nitra preteká Prievidzou a Nitrou. }
       - { text: Hornád, why: Hornád preteká Košicami. }
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Hron
+    source: "https://www.shmu.sk/File/pv_kv/hron02.pdf; https://www.zvolen.sk/download_file_f.php?id=17508; https://en.wikipedia.org/wiki/Hron"
 
   - id: bratislava-susedia
     type: choice
     prompt: S ktorými dvoma štátmi hraničí Bratislava priamo svojím územím?
-    correct: { text: "Rakúsko a Maďarsko", why: "Je jediné hlavné mesto na svete, ktoré priamo susedí s dvoma cudzími štátmi." }
+    correct: { text: "Rakúsko a Maďarsko", why: "Mestská časť Čunovo susedí s Maďarskom, Jarovce a Petržalka s Rakúskom." }
     wrong:
-      - { text: "Rakúsko a Česko", why: "S Českom Bratislava nehraničí, najbližší prechod je až v Brodskom." }
+      - { text: "Rakúsko a Česko", why: "S Českom Bratislava nehraničí, leží severozápadne od nej." }
       - { text: Maďarsko a Ukrajina, why: Ukrajina je na opačnom konci krajiny. }
       - { text: Poľsko a Rakúsko, why: Poľsko je ďaleko na severe. }
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Bratislava
+    source: "https://static.slov-lex.sk/static/SK/ZZ/2004/696/vyhlasene_znenie.html; https://en.wikipedia.org/wiki/Bratislava"
