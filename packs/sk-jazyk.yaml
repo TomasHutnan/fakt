@@ -10,12 +10,12 @@ questions:
     type: pick
     prompt: "Ktoré z týchto znakov sú samostatné písmená slovenskej abecedy?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda
+    source: "https://www.juls.savba.sk/ediela/psp2000/psp.pdf; https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda"
     tags: [abeceda]
     correct:
-      - { text: ä, why: "Tretie písmeno abecedy, hovorovo „široké e“." }
+      - { text: ä, why: "Tretie písmeno abecedy, v názve sa hláskuje ako „široké e“." }
       - { text: ô, why: "Číta sa [uo] a v abecede je 29. v poradí." }
-      - { text: ĺ, why: "Dlhé el, spolu s ŕ sú jediné spoluhlásky s dĺžňom." }
+      - { text: ĺ, why: "Dlhé el, jedna z dvoch spoluhlások s dĺžňom." }
       - { text: ŕ, why: "Dlhé er, slabikotvorné r." }
       - { text: ch, why: "Je jedno písmeno a v abecede stojí hneď za h." }
       - { text: dz, why: "Dvojznak, ale samostatné písmeno abecedy." }
@@ -29,22 +29,22 @@ questions:
       - { text: ě, why: "České písmeno, v slovenčine nie je." }
       - { text: ř, why: "České písmeno, v slovenčine nie je." }
       - { text: ů, why: "České písmeno, v slovenčine nie je." }
-      - { text: ö, why: "V slovenskej abecede nie je, objaví sa len v cudzích menách." }
+      - { text: ö, why: "V slovenskej abecede nie je, objaví sa len v cudzích slovách a menách." }
 
   - id: cs-sk-ine-vyznam
     type: pick
     prompt: "Ktoré slová sa v češtine píšu a čítajú rovnako (alebo takmer rovnako), ale znamenajú niečo iné?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Czech%E2%80%93Slovak_languages
+    source: "https://cesky.radio.cz/kdyz-se-na-slova-neda-spolehnout-falesni-pratele-v-jazyce-8900187; https://ssjc.ujc.cas.cz/search.php?hledej=Hledat&heslo=pivnice&where=hesla&hsubstr=no; https://ssjc.ujc.cas.cz/search.php?hledej=Hledat&heslo=stávka&where=hesla&hsubstr=no; https://en.wikipedia.org/wiki/Czech%E2%80%93Slovak_languages"
     tags: [čeština, falošní priatelia]
     correct:
       - { text: horký, why: "Slovensky horká chuť (česky hořký), česky horký je „horúci“." }
-      - { text: chudý, why: "Slovensky „štíhly“, česky „chudobný“." }
+      - { text: chudý, why: "Slovensky aj „hubený“, česky chudý je „nemajetný“." }
       - { text: pivnica, why: "Slovensky pivnica, česky pivnice je krčma." }
       - { text: syrový, why: "Slovensky „ako zo syra“, česky „surový“." }
       - { text: spraviť, why: "Slovensky „urobiť“, česky spravit je „opraviť“." }
       - { text: stávka, why: "Slovensky „stávka“ pri hre, česky stávka je štrajk." }
-      - { text: kapusta, why: "Česky je kapusta len savojská kapusta." }
+      - { text: kapusta, why: "Česky je kapusta len hlávková kapusta s kučeravými listami, teda savojská." }
     wrong:
       - { text: voda, why: "V oboch jazykoch znamená to isté." }
       - { text: strom, why: "V oboch jazykoch znamená to isté." }
@@ -55,7 +55,7 @@ questions:
     type: pick
     prompt: "Pri ktorých slovenských slovách Česi povedia pre ten istý pojem úplne iné slovo?"
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/%C4%8Ce%C5%A1tina
+    source: "https://ssjc.ujc.cas.cz/search.php?hledej=Hledat&heslo=podzim&where=hesla&hsubstr=no; https://ssjc.ujc.cas.cz/search.php?hledej=Hledat&heslo=velbloud&where=hesla&hsubstr=no; https://ssjc.ujc.cas.cz/search.php?hledej=Hledat&heslo=želva&where=hesla&hsubstr=no; https://sk.wikipedia.org/wiki/%C4%8Ce%C5%A1tina"
     tags: [čeština]
     correct:
       - { text: mačka, why: "Česky kočka." }
@@ -190,11 +190,11 @@ questions:
     source: https://en.wiktionary.org/wiki/Category:Slovak_slang
     tags: [slang]
     correct:
-      - { text: matika, why: "Skrátené z matematika." }
+      - { text: matika, why: "Žiacke skrátenie názvu školského predmetu." }
       - { text: mekáč, why: "McDonald's, skrátené a s príponou -áč." }
       - { text: šprt, why: "Priveľmi usilovný žiak." }
       - { text: lóve, why: "Peniaze, slovo z rómčiny." }
-      - { text: dovi, why: "Skrátené z dovidenia." }
+      - { text: dovi, why: "Kamarátske skrátené rozlúčenie." }
       - { text: profík, why: "Odborník, z profesionál." }
       - { text: cieľovka, why: "Cieľová skupina, najmä v marketingu." }
     wrong:
@@ -232,21 +232,22 @@ questions:
     type: pick
     prompt: "Ktoré dvojice východoslovenského tvaru a spisovného slova sú správne?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Eastern_Slovak_dialects
+    source: "https://www.ilonas.net/valal/pdf/Karpinsky2010_sotacke_narecia.pdf; https://en.wikipedia.org/wiki/Eastern_Slovak_dialects"
     tags: [nárečia, východ]
     correct:
-      - { text: "dzeci = deti", why: "Východniari mäkčia d na dz." }
+      - { text: "dzeci = deti", why: "Východniari namiesto ď hovoria dz." }
       - { text: "dzevec = deväť", why: "Číslovka deväť znie dzevec." }
       - { text: "robic = robiť", why: "Infinitív sa končí na -c." }
-      - { text: "Ďura = Juraj", why: "Východniarska podoba mena Juraj." }
-      - { text: "ce = ťa", why: "Zámená ma, ťa, sa znejú me, ce, še." }
-      - { text: "muha = mucha", why: "Tak sa hovorí napríklad v Above." }
+      - { text: "cicho = ticho", why: "Namiesto ť sa hovorí c." }
+      - { text: "buc = byť", why: "Aj sloveso byť má v neurčitku koncovku -c." }
+      - { text: "še = sa", why: "Zvratné zámeno sa znie še." }
+      - { text: "me = sme", why: "Tvar slovesa byť v 1. osobe množného čísla." }
     wrong:
       - { text: "dzevec = desať", why: "Dzevec je deväť." }
       - { text: "robic = rozprávať", why: "Robic je robiť." }
-      - { text: "Ďura = Ján", why: "Ďura je Juraj." }
+      - { text: "buc = robiť", why: "Buc je byť." }
+      - { text: "cicho = hlasno", why: "Cicho je ticho." }
       - { text: "še = ma", why: "Še je zámeno sa." }
-      - { text: "muha = osa", why: "Muha je mucha." }
       - { text: "dzeci = dievčatá", why: "Dzeci sú deti." }
 
   - id: pravopis-y
@@ -285,7 +286,7 @@ questions:
       - { text: deväť, why: "Po v sa píše ä." }
       - { text: päsť, why: "Po p sa píše ä." }
       - { text: svätý, why: "Po v sa píše ä." }
-      - { text: pamiatka, why: "Hoci pamäť má ä, pamiatka má dvojhlásku ia." }
+      - { text: pamiatka, why: "Píše sa s dvojhláskou ia, nie s ä." }
       - { text: meno, why: "Obyčajné e, ä tu nie je." }
     wrong:
       - { text: pämiatka, why: "Správne pamiatka; ä je v slove pamäť, nie v pamiatke." }
@@ -298,7 +299,7 @@ questions:
     type: pick
     prompt: "Ktoré písmená alebo dvojznaky má slovenčina, ale čeština nie?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/%C4%8Ce%C5%A1tina
+    source: "https://www.juls.savba.sk/ediela/psp2000/psp.pdf; https://prirucka.ujc.cas.cz/?id=149; https://sk.wikipedia.org/wiki/%C4%8Ce%C5%A1tina"
     tags: [čeština, abeceda]
     correct:
       - { text: ä, why: "V češtine nie je." }
@@ -321,7 +322,7 @@ questions:
     type: pick
     prompt: "Ktoré tvrdenia o slovenskej abecede sú pravdivé?"
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda
+    source: "https://www.juls.savba.sk/ediela/psp2000/psp.pdf; https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda"
     tags: [abeceda]
     correct:
       - { text: "ch sa radí v abecede za h", why: "Je jedno písmeno a stojí hneď za h." }
@@ -344,7 +345,7 @@ questions:
     direction: asc
     unit: ". miesto"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda
+    source: "https://www.juls.savba.sk/ediela/psp2000/psp.pdf; https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda"
     items:
       - { text: ä, value: 3 }
       - { text: ch, value: 16 }
@@ -358,10 +359,10 @@ questions:
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Dejiny_sloven%C4%8Diny
+    source: "https://www.juls.savba.sk/attachments/pub_ludovit_stur/stur_a_rec_slovenska.pdf; https://nbs.sk/en/banknotes-and-coins/euro-coins/collector-coins/silver-collector-coin-in-nominal-value-of-10-euro/; https://sk.wikipedia.org/wiki/Dejiny_sloven%C4%8Diny"
     items:
       - { text: "Rozhodnutie o novom spisovnom jazyku (14. februára)", value: 1843 }
-      - { text: "Oficiálne uznanie štúrovskej slovenčiny na prvom zasadaní Tatrína", value: 1844 }
+      - { text: "Prvé zasadanie Tatrína: uznesenie o liptovskom základe spisovnej slovenčiny", value: 1844 }
       - { text: "Kompromisná reforma (októbrové stretnutie)", value: 1851 }
       - { text: "Vznik Matice slovenskej", value: 1863 }
 
@@ -375,7 +376,7 @@ questions:
     tolerance: 2
     why: "Je v nej 26 základných latinských písmen a 20 ďalších, napríklad s mäkčeňmi a dĺžňami."
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda
+    source: "https://www.juls.savba.sk/ediela/psp2000/psp.pdf; https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda"
 
   - id: pocet-modifikovanych
     type: number
@@ -386,7 +387,7 @@ questions:
     tolerance: 2
     why: "Spolu je v abecede 46 písmen, z toho 20 upravených alebo zložených."
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda
+    source: "https://www.juls.savba.sk/ediela/psp2000/psp.pdf; https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda"
 
   - id: rok-nauka-reci
     type: number
@@ -397,7 +398,7 @@ questions:
     tolerance: 3
     why: "Pravidlá štúrovskej slovenčiny vyšli o tri roky po rozhodnutí z roku 1843."
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Dejiny_sloven%C4%8Diny
+    source: "https://www.juls.savba.sk/attachments/pub_ludovit_stur/stur_a_rec_slovenska.pdf; https://sk.wikipedia.org/wiki/Dejiny_sloven%C4%8Diny"
 
   - id: pocet-hovoriacich
     type: number
@@ -416,7 +417,7 @@ questions:
     type: choice
     prompt: "Ktoré z týchto písmen existuje v slovenčine, ale v češtine nie?"
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/%C4%8Ce%C5%A1tina
+    source: "https://www.juls.savba.sk/ediela/psp2000/psp.pdf; https://prirucka.ujc.cas.cz/?id=149; https://sk.wikipedia.org/wiki/%C4%8Ce%C5%A1tina"
     correct: { text: ô, why: "Číta sa [uo], v češtine ho nenájdeš." }
     wrong:
       - { text: ř, why: "České písmeno, v slovenčine nie je." }
@@ -427,7 +428,7 @@ questions:
     type: choice
     prompt: "Na ktorých nárečiach stojí spisovná slovenčina od Štúrovej kodifikácie?"
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Stredoslovensk%C3%A9_n%C3%A1re%C4%8Dia
+    source: "https://www.juls.savba.sk/attachments/pub_ludovit_stur/stur_a_rec_slovenska.pdf; https://sk.wikipedia.org/wiki/Stredoslovensk%C3%A9_n%C3%A1re%C4%8Dia"
     correct: { text: stredoslovenských, why: "Štúr si vybral stredoslovenské nárečia, ktoré tvoria základ dodnes." }
     wrong:
       - { text: východoslovenských, why: "Východoslovenské nárečia sú samostatná skupina." }
