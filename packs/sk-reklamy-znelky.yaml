@@ -16,7 +16,7 @@ questions:
       - { text: "To najlepšie, čo doma máme", why: "Starší slogan Zlatého Bažanta od agentúry Creative Department." }
       - { text: "Na zdravie, Slovensko!", why: "Nový slogan Zlatého Bažanta z apríla 2015; podľa značky ide o tradičný prípitok pre všetkých Slovákov." }
       - { text: "Srdcom východniar", why: "Slogan Šarišu z kampane, ktorá odštartovala v máji 2009." }
-      - { text: "S iskrou v srdci", why: "Nový slogan Šarišu z roku 2021, ktorým sa pivovar rozlúčil so „Srdcom východniar“." }
+      - { text: "S iskrou v srdci", why: "Nový slogan Šarišu z roku 2021, ktorým sa pivovar rozlúčil so starším sloganom." }
     wrong:
       - { text: "Keď ju miluješ, nie je čo riešiť", why: "Slogan Kofoly." }
       - { text: "Z lásky k Slovensku", why: "Slogan Kauflandu z televíznej kampane z roku 2015." }
@@ -222,11 +222,11 @@ questions:
       - { text: "Billa v roku 2012 nahradila v reklame šťastnú rodinku talianskym šéfkuchárom", why: "Šéfkuchár Giuseppe Daddio radil, ako chutne variť z bežných potravín." }
       - { text: "Slogan T-Mobilu „Zažime to spolu“ je slovenským ekvivalentom „Life is for sharing“", why: "Vychádzalo to zo zmeny identity celej skupiny Deutsche Telekom." }
       - { text: "Kaufland mal na Slovensku prvýkrát reklamu v televízii v roku 2015", why: "V Česku bežala obdobná kampaň „Z lásky k Česku“." }
-      - { text: "Zlatý Bažant v roku 2015 po siedmich rokoch vymenil reklamnú agentúru", why: "Istropolitanu Ogilvy nahradil Wiktor Leo Burnett." }
+      - { text: "Zlatý Bažant v roku 2015 po siedmich rokoch vymenil reklamnú agentúru", why: "Novou agentúrou sa stala Wiktor Leo Burnett." }
       - { text: "Šariš sa v roku 2021 rozlúčil so sloganom „Srdcom východniar“", why: "Nový slogan „S iskrou v srdci“ mal osloviť všetkých Slovákov." }
       - { text: "Rajec Bylinka mal v lete 2015 v televíznom spote svetlušky", why: "Na jar 2015 bol hrdinom spotu pre pramenitú vodu medveď." }
       - { text: "Orange v roku 2009 nahradil víziu „Budúcnosť je jasná, budúcnosť je Orange“ novým sloganom", why: "Nový slogan znel „spolu dokážeme viac“." }
-      - { text: "Budiš v roku 2005 skrátil slogan na „božská chuť“", why: "Pôvodne znel „božská chuť minerálky“." }
+      - { text: "Budiš v roku 2005 skrátil slogan na „božská chuť“", why: "Pôvodný slogan sa skrátil o posledné slovo." }
     wrong:
       - { text: "Billa nahradila rodinku v reklame slovenským šéfkuchárom", why: "Bol to taliansky šéfkuchár." }
       - { text: "Kaufland vysielal na Slovensku televízne spoty už v 90. rokoch", why: "Prvú televíznu kampaň spustil v roku 2015." }
