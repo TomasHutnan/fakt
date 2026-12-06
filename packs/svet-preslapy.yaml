@@ -19,8 +19,8 @@ questions:
       - { text: "Zničenie sondy Mariner 1 (1962)", why: "V ručne písanej matematickej špecifikácii navádzania chýbala jediná vodorovná čiarka nad symbolom; Arthur C. Clarke to nazval najdrahším spojovníkom v histórii." }
       - { text: "Pád pristávacieho modulu Schiaparelli na Mars (2016)", why: "Výpočet mu na chvíľu ukázal zápornú výšku, a tak sa správal, akoby už pristál – v skutočnosti bol 3,7 km nad povrchom." }
     wrong:
-      - { text: "Rozmazané snímky Hubblovho teleskopu", why: "Zrkadlo vybrúsili presne, ale do zlého tvaru: šošovka v testovacom prístroji bola posunutá o 1,3 mm." }
-      - { text: "Neotvorený padák kapsuly Genesis (2004)", why: "Snímač zrýchlenia bol navrhnutý a namontovaný naopak – chyba hardvéru, nie programu." }
+      - { text: "Rozmazané snímky Hubblovho teleskopu", why: "Zrkadlo vybrúsili presne, ale do zlého tvaru: v testovacom prístroji bol jeden prvok posunutý o 1,3 mm." }
+      - { text: "Neotvorený padák kapsuly Genesis (2004)", why: "Spínače padáku namontovali naopak podľa chybnej schémy – chyba hardvéru, nie programu." }
       - { text: "Sklon šikmej veže v Pise", why: "Za sklon môže mäkké podložie a základy hlboké len asi tri metre." }
       - { text: "Roztavené časti auta pod londýnskym mrakodrapom Walkie-Talkie", why: "Prehnutá sklenená fasáda sústreďovala slnečné lúče na ulicu." }
       - { text: "Zmiznutie jazera Peigneur v Louisiane (1980)", why: "Vrták ropnej plošiny prerazil strop soľnej bane pod jazerom a voda sa vliala dnu." }
@@ -39,7 +39,7 @@ questions:
       - { text: "Most cez Rýn v Laufenburgu, ktorého polovice sa nestretli (2003)", why: "Nemecko meria nadmorskú výšku od Severného mora, Švajčiarsko od Stredozemného; známy 27 cm rozdiel omylom zdvojnásobili na 54 cm." }
     wrong:
       - { text: "Výbuch rakety Ariane 5 (1996)", why: "Číslo sa nezmestilo do 16-bitovej premennej; jednotky boli v poriadku." }
-      - { text: "Chybne vybrúsené zrkadlo Hubblovho teleskopu", why: "Chybu spôsobila zle zložená testovacia optika, šošovka posunutá o 1,3 mm." }
+      - { text: "Chybne vybrúsené zrkadlo Hubblovho teleskopu", why: "Chybu spôsobila zle zložená testovacia optika, jej prvok bol posunutý o 1,3 mm." }
       - { text: "Kolísanie londýnskeho mosta Millennium", why: "Most rozkývali chodci, ktorí nevedomky prispôsobili krok jeho kmitaniu." }
       - { text: "Francúzske vlaky širšie ako nástupištia", why: "Údaje o nástupištiach boli neúplné, nie v zlých jednotkách." }
       - { text: "Ťažké španielske ponorky S-80", why: "Konštruktéri sa v hmotnosti pomýlili asi o 100 ton; o jednotky nešlo." }
@@ -51,29 +51,29 @@ questions:
     prompt: "Ktoré tvrdenia o švédskej vojnovej lodi Vasa sú pravdivé?"
     difficulty: 2
     tags: [lode, história]
-    source: https://en.wikipedia.org/wiki/Vasa_(ship)
+    source: "https://www.vasamuseet.se/en/explore/vasa-history/disaster; https://www.vasamuseet.se/en/explore/vasa-history/inquest; https://www.vasamuseet.se/en/explore/vasa-history/salvage; https://www.vasamuseet.se/en/explore/vasa-history/timeline; https://theworld.org/stories/2013/08/15/new-clues-emerge-centuries-old-swedish-shipwreck; https://en.wikipedia.org/wiki/Vasa_(ship)"
     correct:
       - { text: "Potopila sa na svojej prvej plavbe v roku 1628", why: "Vyplávala 10. augusta 1628 a potopila sa ešte v štokholmskom prístave." }
-      - { text: "Pri skúške stability po jej palube pobehovalo 30 mužov", why: "Admirál skúšku zastavil po troch behoch, lebo sa bál, že sa loď prevráti – a aj tak ju poslali na more." }
+      - { text: "Pri skúške stability po jej palube pobehovalo 30 mužov", why: "Skúšku prerušili už po niekoľkých behoch, lebo sa viceadmirál bál, že sa loď prevráti pri móle – a aj tak ju poslali na more." }
       - { text: "Voda vnikla dnu otvorenými strieľňami na delá", why: "Silnejší poryv vetra ju naklonil tak, že spodné strieľne sa ponorili pod hladinu." }
       - { text: "Z morského dna ju vyzdvihli v roku 1961", why: "Na dne preležala 333 rokov a zachovala sa takmer celá." }
       - { text: "Za potopenie nakoniec nikoho nepotrestali", why: "Vyšetrovanie pred tribunálom Tajnej rady a admirality sa skončilo bez trestu." }
       - { text: "Stavitelia používali pravítka s rôzne dlhými stopami", why: "Našli sa štyri pravítka: dve vo švédskych stopách, dve v amsterdamských." }
     wrong:
       - { text: "Potopili ju poľské lode v bitke", why: "Potopila sa sama, pár minút po stretnutí so silnejším vetrom, bez jediného nepriateľa." }
-      - { text: "Na palube bol aj kráľ Gustáv II. Adolf", why: "Kráľ bol vtedy s armádou v Poľsku; netrpezlivo čakal, kedy loď vypláva." }
-      - { text: "Vrak dodnes leží na dne mora", why: "Stojí v Múzeu Vasa v Štokholme; od roku 1961 ju videlo vyše 45 miliónov ľudí." }
+      - { text: "Na palube bol aj kráľ Gustáv II. Adolf", why: "Kráľ bol vtedy zaneprázdnený vojnou proti Poľsku a Litve; netrpezlivo čakal, kedy loď vypláva." }
+      - { text: "Vrak dodnes leží na dne mora", why: "Stojí v Múzeu Vasa v Štokholme a zachovala sa takmer celá." }
       - { text: "Potopila sa v prístave v Göteborgu", why: "Potopila sa v Štokholme, kde ju aj postavili." }
-      - { text: "Všetky jej bronzové delá našli až v roku 1961", why: "Vyše 50 z nich vylovili potápači s jednoduchým potápačským zvonom už v 17. storočí." }
+      - { text: "Všetky jej bronzové delá našli až v roku 1961", why: "Takmer všetky ich vylovili potápači s potápačským zvonom už v rokoch 1663 – 1665." }
 
   - id: preslapy-pisa
     type: pick
     prompt: "Ktoré tvrdenia o šikmej veži v Pise sú pravdivé?"
     difficulty: 1
     tags: [stavby, taliansko]
-    source: https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa
+    source: "https://www.cnn.com/2001/WORLD/europe/12/15/pisa.tower/; https://practical.engineering/blog/2023/12/19/how-engineers-straightened-the-leaning-tower-of-pisa; https://pisa.guide/en/leaning-tower-of-pisa-history-and-facts/; https://research-information.bris.ac.uk/en/publications/leaning-tower-of-pisa-recent-advances-on-dynamic-response-and-soi/; https://www.cnn.com/travel/article/leaning-tower-of-pisa-tilt-scli-intl/index.html; https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
     correct:
-      - { text: "Začala sa nakláňať už počas stavby", why: "V roku 1178, keď stavba dosiahla druhé poschodie." }
+      - { text: "Začala sa nakláňať už počas stavby", why: "Stavbu prerušili v roku 1178, keď mala veža asi tretinu výšky – a už sa nakláňala." }
       - { text: "Má základy hlboké len asi tri metre", why: "A to v mäkkom, nestabilnom podloží – chyba bola v návrhu od začiatku." }
       - { text: "Je mierne zakrivená", why: "Stavitelia robili horné poschodia na jednej strane vyššie, aby sklon vyrovnali." }
       - { text: "Je to zvonica katedrály", why: "Priestor pre zvony na vrchu pridali až v roku 1372." }
@@ -82,91 +82,90 @@ questions:
       - { text: "Mäkká pôda ju chráni pred zemetraseniami", why: "Podľa štúdie z roku 2018 veža vďaka nej nerezonuje s otrasmi pôdy." }
     wrong:
       - { text: "Naklonila sa po bombardovaní v 2. svetovej vojne", why: "Nakláňala sa už od 12. storočia." }
-      - { text: "Po oprave stojí úplne rovno", why: "Sklon zmenšili z 5,5° na 3,97°, nakláňa sa dodnes." }
+      - { text: "Po oprave stojí úplne rovno", why: "Sklon zmenšili len asi o pol stupňa (na vrchole o 40 cm), veža sa nakláňa dodnes." }
       - { text: "Sklon spôsobilo zemetrasenie", why: "Za sklon môže mäkké podložie; zemetrasenia naopak prečkala." }
-      - { text: "Ako protiváhu k nej pristavili betónový blok", why: "Protiváha bola z olova – 870 ton, uložených od roku 1993." }
-      - { text: "Sklon sa dnes rok čo rok zväčšuje", why: "Po prácach v rokoch 1993 – 2001 ju vyhlásili za stabilnú najmenej na 300 rokov." }
+      - { text: "Ako protiváhu k nej pristavili betónový blok", why: "Protiváha bola z olova – stovky ton ingotov, ktoré po stabilizácii odstránili." }
+      - { text: "Sklon sa dnes rok čo rok zväčšuje", why: "Po prácach v rokoch 1993 – 2001 sa sklon naopak pomaly zmenšuje." }
 
   - id: preslapy-mosty
     type: pick
     prompt: "Ktoré tvrdenia o londýnskom moste Millennium a americkom moste Tacoma Narrows sú pravdivé?"
     difficulty: 1
     tags: [stavby, mosty]
-    source: "https://en.wikipedia.org/wiki/Millennium_Bridge,_London https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+    source: "https://www.citybridgefoundation.org.uk/news-and-blog/its-25-up-for-londons-iconic-millennium-bridge; https://www.sciencedaily.com/releases/2005/11/051103080801.htm; https://www.wsdot.wa.gov/tnbhistory/collapse.htm; https://www.wsdot.wa.gov/tnbhistory/; https://www.historylink.org/file/5048; https://en.wikipedia.org/wiki/Millennium_Bridge,_London; https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
     correct:
-      - { text: "Most Millennium zatvorili dva dni po otvorení", why: "Londýnčania mu začali hovoriť Wobbly Bridge, kolísavý most." }
+      - { text: "Most Millennium museli zatvoriť do troch dní po otvorení", why: "Otvorili ho v sobotu 10. júna 2000; Londýnčania mu začali hovoriť Wobbly Bridge, kolísavý most." }
       - { text: "Most Millennium rozkývali samotní chodci", why: "Nevedomky prispôsobovali krok jeho kývaniu, čím ho rozkývali ešte viac." }
-      - { text: "Most Millennium upokojili desiatky tlmičov", why: "37 kvapalinových a 52 ďalších tlmičov; oprava stála 5 miliónov libier." }
+      - { text: "Most Millennium upokojili desiatky tlmičov", why: "Namontovali približne 90 tlmičov a most bol zatvorený vyše roka." }
       - { text: "Most Tacoma Narrows sa zrútil v tom istom roku, keď ho otvorili", why: "Otvorili ho 1. júla 1940 a zrútil sa 7. novembra 1940." }
-      - { text: "Robotníci dali mostu Tacoma prezývku Cválajúca Gertie", why: "Vlnil sa vo vetre už počas stavby." }
-      - { text: "Jedinou obeťou zrútenia mosta Tacoma bol pes", why: "Trojnohý kokeršpaniel Tubby zostal v aute uprostred mosta." }
+      - { text: "Most Tacoma mal prezývku Cválajúca Gertie", why: "Vlnil sa už pri dostavbe a v noci po otvorení sa rozcválal." }
+      - { text: "Jedinou obeťou zrútenia mosta Tacoma bol pes", why: "Pes Tubby zostal v aute uprostred mosta; záchrancu pohrýzol a zachrániť ho sa nepodarilo." }
     wrong:
-      - { text: "Most Tacoma zničil hurikán", why: "Stačil mierny vietor okolo 64 km/h, ktorý most rozkrútil." }
+      - { text: "Most Tacoma zničil hurikán", why: "Stačil vietor okolo 68 km/h, ktorý most rozkrútil." }
       - { text: "Most Millennium museli zbúrať a postaviť nanovo", why: "Opravili ho tlmičmi a vo februári 2002 znovu otvorili." }
       - { text: "Most Millennium je určený aj pre autá", why: "Je to oceľová visutá lávka len pre chodcov." }
       - { text: "Na mieste mosta Tacoma už nikdy nepostavili nový", why: "Nový most otvorili na tom istom mieste v roku 1950." }
-      - { text: "Most Millennium otvorili presne načas", why: "Otvorili ho 10. júna 2000 s mesačným oneskorením." }
+      - { text: "Most Millennium otvorili presne načas", why: "Otvorili ho 10. júna 2000 a hneď sa ukázalo, že sa kýve." }
 
   - id: preslapy-produkty
     type: pick
     prompt: "Ktoré tvrdenia o výrobkoch, ktoré prepadli, sú pravdivé?"
     difficulty: 2
     tags: [výrobky, technika]
-    source: "https://en.wikipedia.org/wiki/Microsoft_Kin https://en.wikipedia.org/wiki/Quibi https://en.wikipedia.org/wiki/Virtual_Boy https://en.wikipedia.org/wiki/Sinclair_C5 https://en.wikipedia.org/wiki/Fire_Phone https://en.wikipedia.org/wiki/Juicero https://en.wikipedia.org/wiki/Edsel https://en.wikipedia.org/wiki/Zune https://en.wikipedia.org/wiki/N-Gage_(device) https://en.wikipedia.org/wiki/Google%2B"
+    source: "https://www.gsmarena.com/flashback_androids_homely_cousin_dies_twice_at_the_hands_of_microsoft_and_verizon-news-44863.php; https://variety.com/2020/digital/news/quibi-officially-shuts-down-1234842926/; https://www.engadget.com/2242784/nintendo-most-unsuccessful-console-not-gamecube-wii-u/; https://www.lanemotormuseum.org/collection/bicycles/item/sinclair-c5-1985/; https://fortune.com/2015/09/09/amazon-killing-fire-phone/; https://fortune.com/2017/04/19/juicero-investors-hands/; https://www.motorcities.org/story-of-the-week/2015/the-rise-and-fall-of-the-1960-edsel-ford; https://www.theregister.com/2009/11/02/nokia_n_gage_closure/; https://blog.google/innovation-and-ai/technology/safety-security/project-strobe/; https://bgr.com/2328039/why-microsoft-zune-discontinued; https://en.wikipedia.org/wiki/Microsoft_Kin"
     correct:
-      - { text: "Microsoft stiahol telefóny Kin z predaja ešte v roku ich uvedenia", why: "Predávali sa od mája do 30. júna 2010." }
+      - { text: "Microsoft stiahol telefóny Kin z predaja ešte v roku ich uvedenia", why: "Predávali sa len 48 dní." }
       - { text: "Streamovacia služba Quibi získala od investorov 1,75 miliardy dolárov", why: "Spustili ju v apríli 2020 a v decembri 2020 skončila." }
-      - { text: "Nintendo Virtual Boy zobrazoval hry len v červenej a čiernej", why: "Je to najmenej predávaná konzola Nintenda, predali len 770 000 kusov." }
-      - { text: "Elektrické vozidlo Sinclair C5 išlo najviac 24 km/h", why: "Zo 14 000 vyrobených kusov predali len 5 000." }
-      - { text: "Amazon kvôli telefónu Fire Phone odpísal 170 miliónov dolárov", why: "Výrobu zastavil v auguste 2015, rok po uvedení." }
-      - { text: "Šťava z vreciek pre lis Juicero sa dala vytlačiť aj rukou", why: "Ukázal to Bloomberg v roku 2017; firma potom predaj lisov zastavila." }
+      - { text: "Nintendo Virtual Boy zobrazoval hry len v červenej a čiernej", why: "Do Európy sa nikdy nedostal a Nintendo ho po pár mesiacoch tiše stiahlo." }
+      - { text: "Elektrické vozidlo Sinclair C5 išlo najviac 24 km/h", why: "Vďaka nízkej rýchlosti ho mohol viesť aj človek bez vodičáku." }
+      - { text: "Amazon kvôli telefónu Fire Phone odpísal 170 miliónov dolárov", why: "V auguste 2015 boli posledné kusy vypredané a Amazon už nedovyrábal." }
+      - { text: "Šťava z vreciek pre lis Juicero sa dala vytlačiť aj rukou", why: "Ukázal to Bloomberg v apríli 2017; ani niektorí investori o tom nevedeli." }
       - { text: "Edsel bola automobilová značka Fordu", why: "Ford ju zrušil v novembri 1959, ani nie dva a pol roka po uvedení." }
     wrong:
       - { text: "Telefóny Kin vyrábal Apple", why: "Boli to telefóny Microsoftu, vyrábala ich firma Sharp a predával Verizon." }
       - { text: "Quibi vydržalo vyše troch rokov", why: "Skončilo po necelých ôsmich mesiacoch." }
-      - { text: "Virtual Boy predal vyše 10 miliónov kusov", why: "Predal len 770 000 kusov a vyšlo naň iba 22 hier." }
+      - { text: "Virtual Boy predal vyše 10 miliónov kusov", why: "Predal len asi 770 000 kusov – najmenej zo všetkých konzol Nintenda." }
       - { text: "Sinclair C5 jazdil na benzín", why: "Bol elektrický, na batériu." }
-      - { text: "Hudobný prehrávač Zune vyrábala Sony", why: "Zune predával Microsoft v rokoch 2006 – 2012." }
-      - { text: "Herný telefón N-Gage vyrábal Samsung", why: "Vyrábala ho Nokia; za dva roky predala len 3 milióny kusov." }
-      - { text: "Sociálnu sieť Google+ zrušili po roku", why: "Fungovala od roku 2011 do apríla 2019." }
+      - { text: "Hudobný prehrávač Zune vyrábala Sony", why: "Zune predával Microsoft od roku 2006; v roku 2011 ho prestal vyrábať." }
+      - { text: "Herný telefón N-Gage vyrábal Samsung", why: "Vyrábala ho Nokia; dúfala v 6 miliónov kusov, predala len asi 2 milióny." }
+      - { text: "Sociálnu sieť Google+ zrušili po roku", why: "Google ju zrušil až v roku 2019, no 90 % relácií na nej trvalo menej než päť sekúnd." }
 
   - id: preslapy-new-coke
     type: pick
     prompt: "V roku 1985 nahradila Coca-Cola svoju receptúru novou, New Coke. Ktoré tvrdenia o tom sú pravdivé?"
     difficulty: 1
     tags: [výrobky, reklama]
-    source: https://en.wikipedia.org/wiki/New_Coke
+    source: "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever; https://www.coca-colacompany.com/about-us/history/coke-history-1985-new-coke-and-stranger-things; https://en.wikipedia.org/wiki/New_Coke"
     correct:
-      - { text: "V slepých testoch chutila ľuďom viac ako pôvodná", why: "Sladšia receptúra porážala v testoch starú Coca-Colu aj Pepsi." }
+      - { text: "V slepých testoch chutila ľuďom viac ako pôvodná", why: "Coca-Cola ju vybrala podľa testov takmer 200 000 ľudí." }
       - { text: "Pôvodná receptúra sa vrátila ešte v tom istom roku", why: "Pod názvom Coca-Cola Classic; návrat ohlásili 11. júla 1985." }
       - { text: "Zákaznícka linka dostávala vyše 1 500 hovorov denne", why: "Pred zmenou ich bolo okolo 400." }
-      - { text: "New Coke sa neskôr predávala ako Coke II", why: "Premenovali ju v roku 1990 a predávala sa až do roku 2002." }
+      - { text: "New Coke sa neskôr predávala ako Coke II", why: "Neskôr ju premenovali na Coke II; dnes sa už v USA nepredáva." }
       - { text: "V roku 2019 sa na chvíľu vrátila kvôli seriálu Stranger Things", why: "Išlo o obmedzenú reklamnú spoluprácu s Netflixom." }
     wrong:
       - { text: "Zmena prišla v roku stých narodenín Coca-Coly", why: "O rok skôr: nápoj vznikol v roku 1886, storočnicu oslavoval v roku 1986." }
       - { text: "Ľuďom nechutila už v testoch", why: "Naopak, testy jasne vyhrávala – nevadila chuť, ale zmena." }
       - { text: "Pôvodná receptúra sa vrátila až po piatich rokoch", why: "Vrátila sa už po necelých troch mesiacoch." }
-      - { text: "McDonald's zostal aj potom pri New Coke", why: "McDonald's sa hneď po návrate vrátil k pôvodnú Coca-Colu." }
-      - { text: "New Coke bol výrobok firmy Pepsi", why: "Bol to krok samotnej Coca-Coly; sladšia Pepsi ju predtým porážala v testoch." }
-      - { text: "Po návrate pôvodnej Coca-Coly zmizla New Coke okamžite z obchodov", why: "Predávala sa ďalej, od roku 1990 ako Coke II." }
+      - { text: "New Coke bol výrobok firmy Pepsi", why: "Bol to krok samotnej Coca-Coly." }
+      - { text: "Po návrate pôvodnej Coca-Coly zmizla New Coke okamžite z obchodov", why: "Predávala sa ďalej popri Classic a neskôr ako Coke II." }
 
   - id: preslapy-ber
     type: pick
     prompt: "Ktoré tvrdenia o novom berlínskom letisku BER sú pravdivé?"
     difficulty: 1
     tags: [letiská, nemecko]
-    source: https://en.wikipedia.org/wiki/Berlin_Brandenburg_Airport
+    source: "https://www.airport-technology.com/features/berlin-brandenburg-construction-timeline/; https://www.bundesregierung.de/breg-en/service/archive/ber-opens-1806626; https://corporate.berlin-airport.de/en/company-media/history/berlin-brandenburg-airport.html; https://en.wikipedia.org/wiki/Berlin_Brandenburg_Airport"
     correct:
       - { text: "Pôvodne ho mali otvoriť v roku 2011", why: "Plán počítal s otvorením v októbri 2011." }
       - { text: "Otvorili ho napokon v októbri 2020", why: "31. októbra 2020, uprostred pandémie." }
-      - { text: "Najväčším problémom bol protipožiarny systém", why: "Práve protipožiarna ochrana a signalizácia boli hlavnou príčinou odkladov." }
-      - { text: "Deutsche Bahn žalovala letisko za nevyužívanú stanicu", why: "Vlaková stanica pod letiskom stála bez cestujúcich; letisko muselo platiť odškodné." }
+      - { text: "Najväčším problémom bol protipožiarny systém", why: "Práve protipožiarna ochrana bola hlavnou príčinou odkladov." }
+      - { text: "Pri kontrole odhalili vyše 20 000 chýb len v požiarnej signalizácii a núdzovom osvetlení", why: "Všetky sa museli opraviť, kým letisko mohlo otvoriť." }
       - { text: "Druhý terminál otvorili až v roku 2022", why: "Pre pandémiu ho otvorili 24. marca 2022." }
       - { text: "Po otvorení BER zatvorili letisko Tegel", why: "Posledné aerolinky sa z Tegelu presťahovali do 8. novembra 2020." }
     wrong:
-      - { text: "BER postavili na mieste letiska Tempelhof", why: "Tempelhof zatvorili už v roku 2008; BER stojí pri bývalom letisku Schönefeld." }
-      - { text: "Stavba stála menej, než sa plánovalo", why: "Už do konca roka 2012 sa náklady takmer zdvojnásobili." }
-      - { text: "BER otvorili v roku 2012 a hneď ho zas zatvorili", why: "Otvorenie plánované na jún 2012 sa nekonalo; prvé lety prišli až v roku 2020." }
+      - { text: "BER postavili na mieste letiska Tempelhof", why: "Tempelhof už letiskom nie je; BER stojí pri bývalom letisku Schönefeld." }
+      - { text: "Stavba stála menej, než sa plánovalo", why: "Prvá stavebná fáza stála asi 5,9 miliardy eur a stavba sa roky ťahala." }
+      - { text: "BER otvorili v roku 2012 a hneď ho zas zatvorili", why: "Otvorenie plánované na jún 2012 zrušili 8. mája 2012; prvé lety prišli až v roku 2020." }
       - { text: "Letisko Tegel funguje popri BER dodnes", why: "Tegel zatvorili v novembri 2020, keď sa všetky aerolinky presťahovali na BER." }
 
   - id: preslapy-bizarne
@@ -174,11 +173,11 @@ questions:
     prompt: "Ktoré z týchto bizarných príhod sa naozaj stali?"
     difficulty: 1
     tags: [kuriozity]
-    source: "https://en.wikipedia.org/wiki/20_Fenchurch_Street https://en.wikipedia.org/wiki/Hughes_H-4_Hercules https://en.wikipedia.org/wiki/Lake_Peigneur https://telex.hu/english/2023/05/08/the-canopy-walkway-without-a-canopy-built-from-eu-funds https://en.wikipedia.org/wiki/Genesis_(spacecraft)"
+    source: "https://edition.cnn.com/2013/09/03/world/europe/uk-london-building-melts-car; https://www.evergreenmuseum.org/exhibit/the-spruce-goose/; https://www.futura-sciences.com/en/in-1980-a-texaco-crew-drilling-in-louisianas-lake-peigneur-punched-into-a-salt-mine-below-within-hours-the-whole-lake-drained-into-it-and-all-55-miners-got-out-alive_903751/; https://en.wikipedia.org/wiki/20_Fenchurch_Street https://en.wikipedia.org/wiki/Hughes_H-4_Hercules https://en.wikipedia.org/wiki/Lake_Peigneur https://telex.hu/english/2023/05/08/the-canopy-walkway-without-a-canopy-built-from-eu-funds https://en.wikipedia.org/wiki/Genesis_(spacecraft)"
     correct:
       - { text: "Odraz slnka od londýnskeho mrakodrapu roztavil časti zaparkovaného auta", why: "Majiteľovi zaplatili 946 libier za opravu; budove začali hovoriť Walkie-Scorchie." }
       - { text: "Novinár usmažil pod tým istým mrakodrapom vajce na chodníku", why: "Lúč odrazený od fasády bol až šesťkrát silnejší ako priame slnko." }
-      - { text: "Obrovské drevené lietadlo Spruce Goose vzlietlo jediný raz", why: "V roku 1947 letelo 26 sekúnd asi 21 metrov nad vodou." }
+      - { text: "Obrovské drevené lietadlo Spruce Goose vzlietlo jediný raz", why: "V roku 1947 letelo necelú minútu tesne nad hladinou prístavu." }
       - { text: "Celé jazero v Louisiane vytieklo do soľnej bane", why: "V roku 1980 prerazil vrták strop bane; pri spätnom prúdení vznikol 50-metrový vodopád." }
       - { text: "V Maďarsku postavili z eurofondov chodník v korunách stromov, pri ktorom stromy nie sú", why: "Les pri obci Nyírmártonfalva vyrúbali v roku 2022; starosta sľúbil novú výsadbu." }
       - { text: "Kapsulu so vzorkami zo Slnka mala chytiť vo vzduchu helikoptéra", why: "Plán misie Genesis; padák sa však neotvoril a kapsula v roku 2004 narazila do púšte v Utahu." }
@@ -186,7 +185,7 @@ questions:
       - { text: "Mrakodrap Walkie-Talkie dostal cenu za najlepšiu novú budovu", why: "Naopak, v roku 2015 dostal Carbuncle Cup pre najhoršiu novú budovu v Británii." }
       - { text: "Pri vytečení jazera Peigneur zahynuli desiatky ľudí", why: "Nezahynul ani jeden človek, uhynuli tri psy." }
       - { text: "Jazero Peigneur zostalo navždy vyschnuté", why: "Znovu sa naplnilo, tentoraz slanou vodou z kanála a morského zálivu." }
-      - { text: "Spruce Goose preletelo Atlantik", why: "Letelo len asi míľu, teda 1,6 km." }
+      - { text: "Spruce Goose preletelo Atlantik", why: "Letelo len krátko nad prístavom Long Beach." }
       - { text: "Z 11 člnov, ktoré jazero Peigneur pohltilo, sa už žiadny neukázal", why: "Deväť z jedenástich sa o pár dní samo vynorilo na hladinu." }
 
   - id: preslapy-hubble
@@ -194,17 +193,17 @@ questions:
     prompt: "Ktoré tvrdenia o chybe Hubblovho vesmírneho teleskopu sú pravdivé?"
     difficulty: 2
     tags: [vesmír]
-    source: https://en.wikipedia.org/wiki/Hubble_Space_Telescope
+    source: "https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/; https://arxiv.org/pdf/1203.0002; https://airandspace.si.edu/collection-objects/mirror-primary-backup-hubble-space-telescope/nasm_A20010288000; https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
     correct:
-      - { text: "Zrkadlo bolo na okraji príliš ploché", why: "Asi o 2 200 nanometrov, čo stačilo na rozmazaný obraz." }
+      - { text: "Zrkadlo bolo na okraji príliš ploché", why: "Asi o 0,003 mm (podľa NASA) – to stačilo na rozmazaný obraz." }
       - { text: "Zrkadlo vybrúsili veľmi presne, ale do zlého tvaru", why: "Preto sa dalo opraviť ako zrak: „okuliarmi“ s rovnakou chybou naopak." }
-      - { text: "Chybu spôsobil zle zložený testovací prístroj", why: "Jedna jeho šošovka bola posunutá o 1,3 mm." }
+      - { text: "Chybu spôsobil zle zložený testovací prístroj", why: "Jeho prvok bol nesprávne posunutý o 1,3 mm." }
       - { text: "Opravu urobili astronauti v roku 1993", why: "Misia raketoplánu STS-61 nainštalovala korekčnú optiku COSTAR." }
       - { text: "Záložné zrkadlo vyrobil Kodak", why: "Nikdy neletelo, dnes je vystavené v Národnom múzeu letectva a kozmonautiky." }
     wrong:
       - { text: "Astronauti vymenili zrkadlo priamo na obežnej dráhe", why: "Výmena na orbite nebola možná, teleskop dostal korekčnú optiku." }
       - { text: "Teleskop priviezli na opravu späť na Zem", why: "Bolo by to príliš drahé a zdĺhavé." }
-      - { text: "Zrkadlo bolo krivé o niekoľko milimetrov", why: "Chyba mala asi 2,2 mikrometra, vyše tisíckrát menej." }
+      - { text: "Zrkadlo bolo krivé o niekoľko milimetrov", why: "Chyba bola len niekoľko tisícin milimetra, teda tisíckrát menšia." }
       - { text: "Hubble vyniesla ruská raketa", why: "Vyniesol ho raketoplán Discovery 24. apríla 1990." }
       - { text: "Chybu napravili až v roku 2009", why: "Prvá servisná misia STS-61 ju napravila už v decembri 1993." }
 
@@ -213,18 +212,18 @@ questions:
     prompt: "Ktoré tvrdenia o predražených a nedokončených stavbách sú pravdivé?"
     difficulty: 2
     tags: [stavby, peniaze]
-    source: "https://en.wikipedia.org/wiki/Sydney_Opera_House https://en.wikipedia.org/wiki/Scottish_Parliament_Building https://en.wikipedia.org/wiki/Olympic_Stadium_(Montreal) https://en.wikipedia.org/wiki/Garden_Bridge"
+    source: "https://www.abc.net.au/news/2013-10-20/40-years-of-the-sydney-opera-house/5025816; https://mhnsw.au/utzon-v-the-minister/; https://www.archdaily.com/111869/ad-classics-the-scottish-parliament-enric-miralles; https://www.cbc.ca/news/canada/montreal/quebec-s-big-owe-stadium-debt-is-over-1.602530; https://www.dezeen.com/2017/04/07/garden-bridge-thomas-heatherwick-margaret-hodge-review-sadiq-khan-london-uk-news/; https://en.wikipedia.org/wiki/Sydney_Opera_House"
     correct:
       - { text: "Opera v Sydney mala podľa odhadu z roku 1957 stáť 7 miliónov austrálskych dolárov", why: "Nakoniec stála 102 miliónov a dokončili ju v roku 1973." }
-      - { text: "Budovu škótskeho parlamentu odhadovali na 10 až 40 miliónov libier", why: "Konečná suma bola asi 414 miliónov libier." }
-      - { text: "Montreal splácal olympijský štadión z roku 1976 vyše 30 rokov", why: "Dlh splatili v novembri 2006; štadiónu sa prezýva The Big Owe, veľký dlh." }
+      - { text: "Často citovaný prvý odhad budovy škótskeho parlamentu bol 40 miliónov libier", why: "Konečná suma bola asi 414 miliónov libier; 40 miliónov však bol odhad pre kancelársku budovu bez pozemku, nie pre túto stavbu." }
+      - { text: "Montreal splácal olympijský štadión z roku 1976 celé tri desaťročia", why: "Posledná splátka prišla v polovici novembra 2006; štadión prezývali The Big Owe, čo znie ako veľký dlh." }
       - { text: "Na montrealský štadión sa skladali fajčiari", why: "Splácal sa zo špeciálnej dane z tabaku; zákaz fajčenia v roku 2006 splátky spomalil." }
-      - { text: "Za londýnsky Garden Bridge minuli 53 miliónov libier, hoci ho nepostavili", why: "Z toho 43 miliónov boli verejné peniaze; projekt ukončili v auguste 2017." }
+      - { text: "Na londýnsky Garden Bridge išli desiatky miliónov libier verejných peňazí, hoci ho nepostavili", why: "Do apríla 2017 to bolo 37,4 milióna libier; odhad nákladov medzitým vyskočil zo 60 na vyše 200 miliónov." }
     wrong:
       - { text: "Operu v Sydney dostaval jej autor Jørn Utzon", why: "Utzon v roku 1966 odstúpil, budovu dokončil austrálsky tím." }
       - { text: "Garden Bridge dnes spája oba brehy Temže", why: "Lávku pre chodcov nikdy nepostavili." }
       - { text: "Škótsky parlament zasadá vo svojej budove od roku 1999", why: "Do roku 2004 zasadal v sále cirkvi Church of Scotland na The Mound." }
-      - { text: "Strechu montrealského štadióna stihli dokončiť na olympiádu", why: "Veža a strecha boli hotové až v roku 1987." }
+      - { text: "Strechu montrealského štadióna stihli dokončiť na olympiádu", why: "Strecha pribudla až zhruba o desať rokov po otvorení štadióna." }
       - { text: "Opera v Sydney stála nakoniec dvojnásobok odhadu", why: "Stála takmer 15-krát viac: 102 miliónov namiesto 7." }
 
   - id: preslapy-prilezitosti
@@ -233,14 +232,14 @@ questions:
     difficulty: 1
     tags: [hudba, biznis]
     asOf: "2026-11"
-    source: "https://en.wikipedia.org/wiki/Decca_audition https://en.wikipedia.org/wiki/The_Rolling_Stones https://en.wikipedia.org/wiki/Steven_Sasson https://en.wikipedia.org/wiki/Kodak https://en.wikipedia.org/wiki/Blockbuster_(retailer)"
+    source: "https://www.beatlesbible.com/1962/01/01/recording-decca-audition/; https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-digital-revolution/1975-the-invention/; https://www.financierworldwide.com/eastman-kodak-finally-exits-bankruptcy; https://www.cnbc.com/make-it/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html; https://en.wikipedia.org/wiki/Decca_audition; https://en.wikipedia.org/wiki/Steven_Sasson"
     correct:
       - { text: "Vydavateľstvo Decca odmietlo Beatles po konkurze v roku 1962", why: "Konkurz bol 1. januára 1962; Beatles na ňom nahrali 15 piesní." }
-      - { text: "Decca neskôr podpísala zmluvu s Rolling Stones", why: "Vydavateľstvo, ktoré odmietlo Beatles, dalo Stones zmluvu s výhodnými podmienkami." }
-      - { text: "Prvý digitálny fotoaparát zostrojil inžinier Kodaku", why: "Steven Sasson ho postavil v roku 1975, vážil 3,6 kg." }
+      - { text: "Decca neskôr podpísala zmluvu s Rolling Stones", why: "Dick Rowe ich podpísal na odporúčanie George Harrisona." }
+      - { text: "Prvý digitálny fotoaparát zostrojil inžinier Kodaku", why: "Steven Sasson ho postavil v roku 1975." }
       - { text: "Kodak v roku 2012 požiadal o ochranu pred veriteľmi", why: "Bankrotové konanie začal v januári 2012, skončil ho v roku 2013." }
       - { text: "Blockbuster mal v roku 2000 možnosť kúpiť Netflix za 50 miliónov dolárov", why: "Ponuku odmietol; sám v roku 2010 požiadal o ochranu pred veriteľmi." }
-      - { text: "Posledná predajňa Blockbuster na svete je v Oregone", why: "Jediná zostala otvorená v meste Bend; posledná mimo USA zavrela v roku 2020 na Novom Zélande." }
+      - { text: "Posledná predajňa Blockbuster na svete je v Oregone", why: "Jediná zostala otvorená v meste Bend." }
     wrong:
       - { text: "Na konkurze v Decce bubnoval Ringo Starr", why: "Bubnoval ešte Pete Best." }
       - { text: "Konkurz Beatles v Decce sa konal v Liverpoole", why: "Bol v štúdiu Decca v londýnskom West Hampsteade." }
@@ -272,54 +271,54 @@ questions:
     prompt: "Reklama Pepsi z roku 1996 ukazovala, že za zbierané Pepsi body sa dá získať stíhačka Harrier. Ktoré tvrdenia o tomto prípade sú pravdivé?"
     difficulty: 2
     tags: [reklama, súd]
-    source: https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc.
+    source: "https://www.cbsnews.com/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet/; https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc."
     correct:
       - { text: "Body sa dali dokúpiť za 10 centov kus", why: "To si všimol 21-ročný študent a od investorov zohnal 700 000 dolárov." }
       - { text: "Prípad skončil na súde", why: "Súd rozhodol, že nijaký rozumný človek nemohol ponuku brať vážne." }
-      - { text: "Stíhačka mala vtedy hodnotu vyše 37 miliónov dolárov", why: "Pepsi tvrdila, že reklama mala byť len vtipná." }
+      - { text: "Pepsi tvrdila, že reklama bola len vtip", why: "Podľa jej hovorcu ju „pochopili a zasmiali sa“ desiatky miliónov ľudí." }
       - { text: "Pepsi neskôr reklamu upravila a cenu stíhačky zvýšila", why: "V novej verzii stála 700 miliónov bodov." }
-      - { text: "O prípade natočil Netflix dokumentárny seriál", why: "Pepsi, Where's My Jet? vyšiel v novembri 2022." }
+      - { text: "O prípade natočil Netflix dokumentárny seriál", why: "Pepsi, Where's My Jet? vyšiel v roku 2022." }
     wrong:
       - { text: "Študent stíhačku nakoniec dostal", why: "Pepsi odmietla a súd jej dal za pravdu." }
       - { text: "Za body sa dali získať len nápoje", why: "Menili sa aj za tričká či kožené bundy." }
-      - { text: "Súdilo sa v Londýne", why: "Súdil federálny súd v New Yorku." }
+      - { text: "Súdilo sa v Londýne", why: "Súdil americký federálny súd." }
       - { text: "Reklama ponúkala vrtuľník Apache", why: "Bola to stíhačka Harrier s kolmým štartom." }
-      - { text: "Odvolací súd rozsudok zmenil", why: "Potvrdil ho a odvolal sa na pôvodné zdôvodnenie." }
+      - { text: "Odvolací súd rozsudok zmenil", why: "Potvrdil ho." }
 
   - id: preslapy-britania
     type: pick
     prompt: "Ktoré z týchto prešľapov sa odohrali v Spojenom kráľovstve?"
     difficulty: 1
     tags: [geografia]
-    source: "https://en.wikipedia.org/wiki/Decca_audition https://en.wikipedia.org/wiki/20_Fenchurch_Street https://en.wikipedia.org/wiki/Sinclair_C5 https://en.wikipedia.org/wiki/Garden_Bridge https://en.wikipedia.org/wiki/Scottish_Parliament_Building https://en.wikipedia.org/wiki/Gimli_Glider https://en.wikipedia.org/wiki/Laufenburg,_Germany https://en.wikipedia.org/wiki/Sydney_Opera_House https://en.wikipedia.org/wiki/Ciudad_Real_Central_Airport https://en.wikipedia.org/wiki/Elbphilharmonie https://en.wikipedia.org/wiki/Olympic_Stadium_(Montreal)"
+    source: "https://www.beatlesbible.com/1962/01/01/recording-decca-audition/; https://edition.cnn.com/2013/09/03/world/europe/uk-london-building-melts-car; https://www.lanemotormuseum.org/collection/bicycles/item/sinclair-c5-1985/; https://www.dezeen.com/2017/04/07/garden-bridge-thomas-heatherwick-margaret-hodge-review-sadiq-khan-london-uk-news/; https://www.archdaily.com/111869/ad-classics-the-scottish-parliament-enric-miralles; https://code7700.com/case_study_air_canada_143.htm; https://www.thelocal.de/20100903/29599; https://www.abc.net.au/news/2013-10-20/40-years-of-the-sydney-opera-house/5025816; https://english.elpais.com/elpais/2015/07/17/inenglish/1437141343_057819.html; https://www.cbc.ca/news/canada/montreal/quebec-s-big-owe-stadium-debt-is-over-1.602530; https://www.luxuo.com/culture/design/elbphilharmonie-opens-in-hamburg-germany-dazzling-concert-hall-takes-its-bow-after-6-year-delay.html; https://en.wikipedia.org/wiki/Decca_audition"
     correct:
-      - { text: "Konkurz, po ktorom Decca odmietla Beatles", why: "Štúdio Decca v Londýne, 1. januára 1962." }
-      - { text: "Mrakodrap, ktorého odraz tavil autá", why: "20 Fenchurch Street, prezývaný Walkie-Talkie, v londýnskom City." }
-      - { text: "Elektrické vozidlo Sinclair C5, ktoré nikto nechcel", why: "Predstavili ho v januári 1985 v londýnskom Alexandra Palace." }
+      - { text: "Konkurz, po ktorom Decca odmietla Beatles", why: "Štúdio Decca v londýnskom West Hampsteade, 1. januára 1962." }
+      - { text: "Mrakodrap, ktorého odraz tavil autá", why: "20 Fenchurch Street, prezývaný Walkie-Talkie, v Londýne." }
+      - { text: "Elektrické vozidlo Sinclair C5, ktoré nikto nechcel", why: "Vozidlo britského vynálezcu Clive Sinclaira." }
       - { text: "Lávka cez rieku, ktorú za milióny nepostavili", why: "Garden Bridge mal viesť cez Temžu v Londýne." }
       - { text: "Parlament, ktorého budova stála mnohonásobok odhadu", why: "Škótsky parlament v Edinburghu." }
     wrong:
-      - { text: "Lietadlo, ktorému vo výške 12 km došlo palivo", why: "Stalo sa v Kanade; Boeing 767 núdzovo pristál v Gimli v Manitobe." }
+      - { text: "Lietadlo, ktorému vo výške 11 km došlo palivo", why: "Stalo sa v Kanade; Boeing 767 núdzovo pristál v Gimli v Manitobe." }
       - { text: "Most, ktorého polovice sa minuli o 54 cm", why: "Spája Nemecko a Švajčiarsko v Laufenburgu." }
       - { text: "Opera, ktorá stála takmer 15-krát viac, než sa plánovalo", why: "Opera v Sydney v Austrálii." }
       - { text: "Letisko, za ktoré ponúkli 10 000 eur", why: "Ciudad Real v Španielsku." }
       - { text: "Predražená koncertná sieň na brehu Labe", why: "Elbphilharmonie v Hamburgu." }
-      - { text: "Olympijský štadión, ktorý splácali vyše 30 rokov", why: "Montreal v Kanade." }
+      - { text: "Olympijský štadión, ktorý splácali tri desaťročia", why: "Montreal v Kanade." }
 
   - id: preslapy-sondy
     type: pick
     prompt: "Ktoré tvrdenia o nehodách vesmírnych sond sú pravdivé?"
     difficulty: 3
     tags: [vesmír]
-    source: "https://en.wikipedia.org/wiki/Genesis_(spacecraft) https://en.wikipedia.org/wiki/Schiaparelli_EDM https://en.wikipedia.org/wiki/Mariner_1"
+    source: "https://www.space.com/space-exploration/on-this-day-in-space-september-8-2026; https://www.esa.int/articles/schiaparelli-landing-investigation-completed; https://science.nasa.gov/mission/mariner-1/; https://en.wikipedia.org/wiki/Genesis_(spacecraft); https://en.wikipedia.org/wiki/Schiaparelli_EDM; https://en.wikipedia.org/wiki/Mariner_1"
     correct:
-      - { text: "Snímač zrýchlenia v kapsule Genesis bol navrhnutý naopak", why: "Kontrola návrhu chybu nezachytila a snímač namontovali presne podľa chybného návrhu." }
-      - { text: "Kapsula Genesis viezla na Zem častice slnečného vetra", why: "Vedci z nich napriek havárii splnili hlavné ciele misie." }
+      - { text: "Spínače padáku v kapsule Genesis boli namontované naopak", why: "Chyba bola už v návrhových výkresoch, takže nezabrali ani hlavný, ani záložný padák." }
+      - { text: "Kapsula Genesis viezla na Zem častice slnečného vetra", why: "Vedci zachránili aspoň časť vzoriek, hoci sa po dopade rozlomili na tisíce úlomkov." }
       - { text: "Modul Schiaparelli zapol „pristávacie“ systémy, keď bol ešte 3,7 km nad Marsom", why: "Brzdiace motory horeli asi 3 sekundy namiesto 30." }
       - { text: "Schiaparelli bol spoločnou misiou Európy a Ruska", why: "Patril do programu ExoMars agentúr ESA a Roskosmos." }
-      - { text: "Mariner 1 mal ako prvá americká sonda preletieť okolo Venuše", why: "Riadiaci dôstojník ho však musel krátko po štarte zničiť." }
+      - { text: "Mariner 1 mal ako prvá americká sonda preletieť okolo Venuše", why: "Spolu s nosnou raketou ho z bezpečnostných dôvodov zničili krátko po štarte." }
     wrong:
-      - { text: "Kapsula Genesis dopadla do oceánu", why: "Narazila do púšte vo vojenskom priestore Dugway v Utahu." }
+      - { text: "Kapsula Genesis dopadla do oceánu", why: "Narazila do púšte v Utahu." }
       - { text: "Schiaparelli zničil neotvorený padák", why: "Padák sa otvoril, zlyhal až výpočet výšky." }
       - { text: "Mariner 1 havaroval na Mesiaci", why: "Zničili ho krátko po štarte z Floridy." }
       - { text: "Kapsula Genesis viezla vzorky hornín z Marsu", why: "Zbierala častice slnečného vetra." }
@@ -333,12 +332,12 @@ questions:
     unit: rok
     difficulty: 2
     tags: [história]
-    source: "https://en.wikipedia.org/wiki/Vasa_(ship) https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940) https://en.wikipedia.org/wiki/Hughes_H-4_Hercules https://en.wikipedia.org/wiki/Edsel https://en.wikipedia.org/wiki/Mariner_1"
+    source: "https://www.vasamuseet.se/en/explore/vasa-history/disaster; https://www.wsdot.wa.gov/tnbhistory/collapse.htm; https://www.evergreenmuseum.org/exhibit/the-spruce-goose/; https://www.motorcities.org/story-of-the-week/2015/the-rise-and-fall-of-the-1960-edsel-ford; https://science.nasa.gov/mission/mariner-1/; https://en.wikipedia.org/wiki/Vasa_(ship)"
     items:
       - { text: "Potopenie lode Vasa", value: 1628, why: "10. augusta, na prvej plavbe, ešte v štokholmskom prístave." }
-      - { text: "Zrútenie mosta Tacoma Narrows", value: 1940, why: "Zrútil sa 7. novembra vo vetre okolo 64 km/h." }
-      - { text: "Jediný let obrieho lietadla Spruce Goose", value: 1947, why: "2. novembra, trval 26 sekúnd." }
-      - { text: "Uvedenie automobilovej značky Edsel", value: 1957, why: "Ford ju uviedol 4. septembra, v deň nazvaný E Day." }
+      - { text: "Zrútenie mosta Tacoma Narrows", value: 1940, why: "Zrútil sa 7. novembra vo vetre okolo 68 km/h." }
+      - { text: "Jediný let obrieho lietadla Spruce Goose", value: 1947, why: "2. novembra, vo vzduchu bol necelú minútu." }
+      - { text: "Uvedenie automobilovej značky Edsel", value: 1957, why: "Ford ju uviedol v septembri 1957 a v novembri 1959 ju zrušil." }
       - { text: "Zničenie sondy Mariner 1", value: 1962, why: "22. júla, krátko po štarte k Venuši." }
 
   - id: preslapy-rok-novsie
@@ -348,13 +347,13 @@ questions:
     unit: rok
     difficulty: 2
     tags: [história]
-    source: "https://en.wikipedia.org/wiki/Lake_Peigneur https://en.wikipedia.org/wiki/Gimli_Glider https://en.wikipedia.org/wiki/New_Coke https://en.wikipedia.org/wiki/Hubble_Space_Telescope https://en.wikipedia.org/wiki/Ariane_flight_V88 https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
+    source: "https://www.futura-sciences.com/en/in-1980-a-texaco-crew-drilling-in-louisianas-lake-peigneur-punched-into-a-salt-mine-below-within-hours-the-whole-lake-drained-into-it-and-all-55-miners-got-out-alive_903751/; https://code7700.com/case_study_air_canada_143.htm; https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever; https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/; https://www-users.cse.umn.edu/~arnold/disasters/ariane5rep.html; https://www.latimes.com/archives/la-xpm-1999-oct-01-mn-17288-story.html; https://en.wikipedia.org/wiki/Lake_Peigneur"
     items:
       - { text: "Jazero Peigneur vytečie do soľnej bane", value: 1980, why: "20. novembra 1980 v Louisiane." }
-      - { text: "Boeingu 767 dôjde palivo vo výške 12 km", value: 1983, why: "23. júla; lietadlo doplachtilo na bývalú leteckú základňu v Gimli." }
+      - { text: "Boeingu 767 dôjde palivo vo výške okolo 11 km", value: 1983, why: "23. júla; lietadlo doplachtilo na bývalú leteckú základňu pri Gimli." }
       - { text: "Coca-Cola uvedie New Coke", value: 1985, why: "23. apríla, rok pred storočnicou nápoja." }
       - { text: "Štart Hubblovho teleskopu s chybným zrkadlom", value: 1990, why: "24. apríla na palube raketoplánu Discovery." }
-      - { text: "Výbuch rakety Ariane 5 pri prvom lete", value: 1996, why: "4. júna, 37 sekúnd po štarte." }
+      - { text: "Výbuch rakety Ariane 5 pri prvom lete", value: 1996, why: "4. júna 1996, asi pol minúty po štarte." }
       - { text: "Strata sondy Mars Climate Orbiter", value: 1999, why: "23. septembra pri navádzaní na obežnú dráhu Marsu." }
 
   - id: preslapy-meskanie
@@ -364,12 +363,11 @@ questions:
     unit: rokov
     difficulty: 3
     tags: [stavby]
-    source: "https://en.wikipedia.org/wiki/S-80_Plus-class_submarine https://en.wikipedia.org/wiki/Sydney_Opera_House https://en.wikipedia.org/wiki/Berlin_Brandenburg_Airport https://en.wikipedia.org/wiki/Elbphilharmonie https://en.wikipedia.org/wiki/Scottish_Parliament_Building"
+    source: "https://www.abc.net.au/news/2013-10-20/40-years-of-the-sydney-opera-house/5025816; https://www.airport-technology.com/features/berlin-brandenburg-construction-timeline/; https://www.luxuo.com/culture/design/elbphilharmonie-opens-in-hamburg-germany-dazzling-concert-hall-takes-its-bow-after-6-year-delay.html; https://www.archdaily.com/111869/ad-classics-the-scottish-parliament-enric-miralles; https://en.wikipedia.org/wiki/Sydney_Opera_House"
     items:
-      - { text: "Prvá španielska ponorka S-80", value: 12, why: "Do služby mala vstúpiť v roku 2011, vstúpila v roku 2023." }
       - { text: "Opera v Sydney", value: 10, why: "Mala byť hotová na Deň Austrálie 1963, otvorili ju v októbri 1973." }
       - { text: "Berlínske letisko BER", value: 9, why: "Plán počítal s rokom 2011, otvorili ho v októbri 2020." }
-      - { text: "Elbphilharmonie v Hamburgu", value: 7, why: "Mala byť hotová v roku 2010, otvorili ju v januári 2017." }
+      - { text: "Elbphilharmonie v Hamburgu", value: 6, why: "Podľa AFP prišla viac než šesť rokov po termíne a za desaťnásobok pôvodného rozpočtu; otvorili ju v januári 2017." }
       - { text: "Budova škótskeho parlamentu", value: 3, why: "Mala sa otvoriť v roku 2001, otvorili ju v roku 2004." }
 
   - id: preslapy-naklady
@@ -398,7 +396,7 @@ questions:
     why: "Stavať začali v roku 2006, otvorili 31. októbra 2020 – pôvodne malo byť hotové za päť rokov."
     difficulty: 2
     tags: [letiská, nemecko]
-    source: https://en.wikipedia.org/wiki/Berlin_Brandenburg_Airport
+    source: "https://www.airport-technology.com/features/berlin-brandenburg-construction-timeline/; https://www.bundesregierung.de/breg-en/service/archive/ber-opens-1806626; https://en.wikipedia.org/wiki/Berlin_Brandenburg_Airport"
 
   - id: preslapy-vasa-metre
     type: number
@@ -410,7 +408,7 @@ questions:
     why: "Asi 1 300 metrov; potopila sa ešte v štokholmskom prístave pár minút po prvom silnejšom poryve vetra."
     difficulty: 2
     tags: [lode, história]
-    source: https://en.wikipedia.org/wiki/Vasa_(ship)
+    source: "https://www.vasamuseet.se/en/explore/vasa-history/timeline; https://en.wikipedia.org/wiki/Vasa_(ship)"
 
   - id: preslapy-pisa-roky
     type: number
@@ -419,10 +417,10 @@ questions:
     unit: rokov
     scale: log
     tolerance: 0.15
-    why: "Základy položili v roku 1173, zvonicu na vrchu dokončili v roku 1372; stavba stála takmer storočie pre vojny s Janovom, Luccou a Florenciou."
+    why: "Základy položili v roku 1173, zvonicu na vrchu dokončili v roku 1372; stavba mala dlhé prestávky."
     difficulty: 2
     tags: [stavby, taliansko]
-    source: https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa
+    source: "https://pisa.guide/en/leaning-tower-of-pisa-history-and-facts/; https://www.cnn.com/2001/WORLD/europe/12/15/pisa.tower/; https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
 
   - id: preslapy-kodak-sekundy
     type: number
@@ -431,10 +429,10 @@ questions:
     unit: s
     scale: log
     tolerance: 0.3
-    why: "Snímku so 100 × 100 pixelmi zapisoval 23 sekúnd na audiokazetu; prístroj vážil 3,6 kg."
+    why: "Snímku so 100 × 100 pixelmi zapisoval 23 sekúnd na minikazetu."
     difficulty: 3
     tags: [technika, fotografia]
-    source: https://en.wikipedia.org/wiki/Steven_Sasson
+    source: "https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-digital-revolution/1975-the-invention/; https://en.wikipedia.org/wiki/Steven_Sasson"
 
   - id: preslapy-pepsi-body
     type: number
@@ -443,10 +441,10 @@ questions:
     unit: bodov
     scale: log
     tolerance: 0.3
-    why: "7 miliónov; keďže sa body dali dokúpiť po 10 centoch, stíhačka za vyše 37 miliónov dolárov by vyšla na 700 000 dolárov."
+    why: "7 miliónov; keďže sa body dali dokúpiť po 10 centoch, stíhačka by vyšla na 700 000 dolárov."
     difficulty: 2
     tags: [reklama, súd]
-    source: https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc.
+    source: "https://www.cbsnews.com/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet/; https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc."
 
   # ---------------------------------------------------------------- CHOICE
   - id: preslapy-mco-jednotky
@@ -454,11 +452,11 @@ questions:
     prompt: "Aká zámena zničila v roku 1999 sondu Mars Climate Orbiter?"
     difficulty: 2
     tags: [vesmír, jednotky]
-    source: https://en.wikipedia.org/wiki/Mars_Climate_Orbiter
+    source: "https://www.latimes.com/archives/la-xpm-1999-oct-01-mn-17288-story.html; https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
     correct: { text: "Libry-sila krát sekunda namiesto newtonsekúnd", why: "Pozemný program dodávateľa počítal impulz motorov v amerických jednotkách, druhý čakal metrické – chyba 4,45-násobná. NASA priznala, že chýbala kontrola." }
     wrong:
       - { text: "Míle namiesto kilometrov", why: "Vzdialenosti boli v poriadku, zle bol prepočítaný impulz zážihov motorov." }
-      - { text: "Stupne Fahrenheita namiesto Celzia", why: "Teplota s nehodou nesúvisela; sonda sa priblížila k Marsu na 57 km namiesto plánovaných 226." }
+      - { text: "Stupne Fahrenheita namiesto Celzia", why: "Teplota s nehodou nesúvisela; sonda sa k Marsu priblížila oveľa nižšie, než plánovali." }
       - { text: "Stopy namiesto metrov", why: "Nízka výška bola len dôsledok – príčinou bol zle prepočítaný impulz motorov." }
 
   - id: preslapy-decca
@@ -466,20 +464,20 @@ questions:
     prompt: "Koho podpísalo vydavateľstvo Decca v roku 1962 namiesto Beatles?"
     difficulty: 2
     tags: [hudba]
-    source: "https://en.wikipedia.org/wiki/Decca_audition https://en.wikipedia.org/wiki/The_Rolling_Stones https://en.wikipedia.org/wiki/Gerry_and_the_Pacemakers https://en.wikipedia.org/wiki/The_Shadows"
-    correct: { text: "Brian Poole and the Tremeloes", why: "Mali konkurz v ten istý deň a boli miestni, takže vychádzali lacnejšie na cestovné." }
+    source: "https://www.beatlesbible.com/1962/01/01/recording-decca-audition/; https://en.wikipedia.org/wiki/Decca_audition; https://en.wikipedia.org/wiki/Gerry_and_the_Pacemakers; https://en.wikipedia.org/wiki/The_Shadows"
+    correct: { text: "Brian Poole and the Tremeloes", why: "Mali konkurz v ten istý deň a pochádzali z Dagenhamu, takže sa s nimi dalo ľahšie spolupracovať." }
     wrong:
       - { text: "The Rolling Stones", why: "Tých Decca podpísala až neskôr – po tom, čo odmietla Beatles." }
       - { text: "Gerry and the Pacemakers", why: "Rovnako ako Beatles ich viedol Brian Epstein a nahrávali pre Columbiu, ďalšiu značku EMI." }
-      - { text: "The Shadows", why: "Sprievodná kapela Cliffa Richarda; do roku 2007 piaty najúspešnejší interpret britskej hitparády." }
+      - { text: "The Shadows", why: "Sprievodná kapela Cliffa Richarda, nie nový objav Decca." }
 
   - id: preslapy-ariane
     type: choice
     prompt: "Prečo explodovala raketa Ariane 5 pri svojom prvom lete v roku 1996?"
     difficulty: 1
     tags: [vesmír, technika]
-    source: https://en.wikipedia.org/wiki/Ariane_flight_V88
-    correct: { text: "Číslo v softvéri sa nezmestilo do premennej", why: "64-bitové číslo sa nezmestilo do 16-bitovej premennej v kóde prevzatom z Ariane 4; navigácia sa vypla a raketa sa zničila." }
+    source: "https://www-users.cse.umn.edu/~arnold/disasters/ariane5rep.html; https://www.esa.int/media-advisories/news-media/media/media-advisories/n-33-1996-ariane-501-presentation-of-inquiry-board-report; https://en.wikipedia.org/wiki/Ariane_flight_V88"
+    correct: { text: "Číslo v softvéri sa nezmestilo do premennej", why: "64-bitové číslo sa nezmestilo do 16-bitovej premennej v kóde prevzatom z Ariane 4; navigačný systém sa vypol a raketa sa zničila." }
     wrong:
       - { text: "Do rakety udrel blesk", why: "Vyšetrovanie našlo príčinu v softvéri navigačného systému." }
       - { text: "Z nádrže unikol kyslík", why: "Príčinou bolo zlyhanie navigačného softvéru; raketu potom zničil jej vlastný samodeštrukčný systém." }
@@ -490,30 +488,30 @@ questions:
     prompt: "Z akého materiálu bolo hlavne postavené obrie lietadlo Spruce Goose (Smreková hus)?"
     difficulty: 1
     tags: [letectvo]
-    source: https://en.wikipedia.org/wiki/Hughes_H-4_Hercules
-    correct: { text: "Z brezového dreva", why: "Napriek prezývke bolo takmer celé z brezy, lisovanej technikou Duramold." }
+    source: "https://www.evergreenmuseum.org/exhibit/the-spruce-goose/; https://www.history.com/this-day-in-history/november-2/spruce-goose-flies; https://en.wikipedia.org/wiki/Hughes_H-4_Hercules"
+    correct: { text: "Z brezového dreva", why: "Napriek prezývke bolo hlavne z brezy; smrek sa použil len pridružene." }
     wrong:
-      - { text: "Zo smrekového dreva", why: "Smrek je len v prezývke, ktorú lietadlu dali kritici." }
-      - { text: "Z hliníka", why: "Hliník počas vojny šetrili, preto stavali z dreva." }
-      - { text: "Z ocele", why: "Bolo z drevených dýh; až do roku 2019 malo najväčšie rozpätie krídel zo všetkých lietadiel, ktoré kedy vzlietli." }
+      - { text: "Zo smrekového dreva", why: "Smrek bol len pridružený materiál; prezývku vymysleli kritici." }
+      - { text: "Z hliníka", why: "Hliník bol vo vojne obmedzený, preto stavali z dreva." }
+      - { text: "Z ocele", why: "Bolo drevené – oceľ a hliník boli vo vojne obmedzené." }
 
   - id: preslapy-schabowski
     type: pick
     prompt: "Ktoré tvrdenia o tlačovke z 9. novembra 1989, po ktorej padol berlínsky múr, sú pravdivé?"
     difficulty: 1
     tags: [história, tlačová konferencia]
-    source: "https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
+    source: "https://www.ostseewelle.de/programm/podcasts/Der-Mann-der-die-Mauer-%C3%B6ffnete-id773188.html; https://www.deutschlandfunk.de/film-bornholmer-strasse-vom-oberstleutnant-der-keinen-100.html; https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
     correct:
-      - { text: "Text o nových pravidlách cestovania dostal Schabowski krátko pred tlačovkou", why: "Podal mu ho Egon Krenz; text mal byť zverejnený až na druhý deň ráno." }
+      - { text: "Schabowski prehliadol upozornenie, že nové pravidlá cestovania sa majú zverejniť až nasledujúci deň", why: "Preto sa o nich Berlínčania dozvedeli ešte v ten večer." }
       - { text: "Na otázku, odkedy pravidlá platia, odpovedal „okamžite, bezodkladne“", why: "Z textu usúdil, že platia hneď; hovorca východonemeckého vedenia sa pomýlil." }
-      - { text: "Pri rozhovore vedenia o tom texte Schabowski nebol", why: "Nebol ani pri tom, keď text čítal Krenz niekoľkým členom politbyra." }
-      - { text: "Východní Nemci sa o tom dozvedeli aj zo západonemeckej televízie", why: "Večerné správy ZDF a ARD správu odvysielali o 19:17 a 20:00 a západonemeckú televíziu sledovala väčšina NDR." }
-      - { text: "Prvý hraničný priechod otvoril dôstojník Stasi Harald Jäger", why: "Okolo 23:30 na Bornholmer Straße, keď dav vysoko prevýšil počet hraničiarov." }
+      - { text: "Nové pravidlá cestovania ohlásil v priamom prenose východonemeckej televízie", why: "Už po pár minútach sa pri hraničných priechodoch objavili prví ľudia s otázkou, či môžu ísť na Západ." }
+      - { text: "Prvý hraničný priechod otvoril Harald Jäger, dôstojník rezortu štátnej bezpečnosti", why: "Na priechode Bornholmer Straße dal proti rozkazom zastaviť kontroly a otvoriť závoru." }
+      - { text: "Schabowski bol členom politbyra vládnucej strany", why: "Politbyro bolo najvyšším orgánom strany SED." }
     wrong:
-      - { text: "Schabowski čítal poznámku hneď na začiatku tlačovky", why: "Prečítal ju až na jej konci." }
+      - { text: "Schabowski prečítal oznámenie o cestovaní hneď na začiatku tlačovky", why: "Prečítal ho až ku koncu tlačovky." }
       - { text: "Text o cestovaní sa podľa plánu zverejnil až ráno nasledujúceho dňa", why: "Mal byť zverejnený ráno, ale Schabowski ho prečítal už večer." }
       - { text: "Hlavou štátu a strany bol vtedy stále Erich Honecker", why: "V októbri 1989 ho politbyro prinútilo odstúpiť a nahradil ho Egon Krenz." }
-      - { text: "Hranicu otvorili na pokyn vedenia strany", why: "Rozhodol sa veliteľ priechodu Jäger, keď dav prevýšil hraničiarov." }
+      - { text: "Hranicu otvorili na pokyn vedenia strany", why: "Rozhodol sa veliteľ priechodu Jäger, keď sa mu nedostali jasné rozkazy." }
       - { text: "Schabowski bol v tom čase predsedom vlády NDR", why: "Bol straníckym funkcionárom a neoficiálnym hovorcom vedenia." }
 
   - id: preslapy-ever-given
@@ -521,19 +519,18 @@ questions:
     prompt: "Ktoré tvrdenia o lodi Ever Given, ktorá v marci 2021 zablokovala Suezský prieplav, sú pravdivé?"
     difficulty: 1
     tags: [doprava, lode]
-    source: "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction https://en.wikipedia.org/wiki/Ever_Given"
+    source: "https://porteconomicsmanagement.org/pemp/contents/part10/port-resilience/suez-canal-blockage-2021/; https://seaowlgroup.com/suez-canal-blockage/; https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction; https://en.wikipedia.org/wiki/Ever_Given"
     correct:
-      - { text: "Loď je dlhá 400 metrov", why: "Preto sa zaklinila naprieč prieplavom a jej prova aj korma uviazli na opačných brehoch." }
-      - { text: "Prieplav bol zablokovaný šesť dní", why: "Od 23. do 29. marca 2021, kým loď uvoľnilo štrnásť remorkérov." }
-      - { text: "Pri nehode hral rolu silný vietor a piesočná búrka", why: "Vietor dosahoval vyše 40 uzlov (asi 74 km/h), egyptské úrady však pripustili aj technické alebo ľudské chyby." }
-      - { text: "Loď pomohol uvoľniť vysoký príliv", why: "Remorkéry sa pustili do práce počas prílivu pri superúplnku." }
-      - { text: "Egypt loď po uvoľnení zadržal pre požiadavku na odškodné", why: "Prieplavový úrad žiadal vyše 900 miliónov dolárov; loď odišla až v júli 2021, po vyše troch mesiacoch." }
+      - { text: "Loď je dlhá 400 metrov", why: "Zaklinila sa v prieplave s jedným pruhom a zablokovala všetku dopravu." }
+      - { text: "Prieplav bol zablokovaný šesť dní", why: "Od 23. do 29. marca 2021, kým loď uvoľnili remorkéry a bagre." }
+      - { text: "Pri nehode hral rolu silný vietor a piesočná búrka", why: "Loď kvôli nim stratila manévrovateľnosť; presnú príčinu vyšetrovali ďalej." }
+      - { text: "Egypt loď po uvoľnení zadržal pre požiadavku na odškodné", why: "Zadržali ju 13. apríla; majitelia sa s prieplavovým úradom dohodli na prepustení až koncom júna 2021." }
       - { text: "Loď prevádzkovala spoločnosť Evergreen z Taiwanu", why: "Vlastnila ju japonská firma Shoei Kisen Kaisha." }
     wrong:
       - { text: "Loď museli pred uvoľnením vyložiť", why: "Vyloženie kontajnerov bolo len záložný plán; loď uvoľnili bez neho." }
       - { text: "Pri nehode boli zranení členovia posádky", why: "Nikto sa nezranil." }
       - { text: "Loď bola registrovaná v Egypte", why: "Plávala pod vlajkou Panamy." }
-      - { text: "Loď plávala do Singapuru", why: "Smerovala z Malajzie do Rotterdamu." }
+      - { text: "Prieplav bol zablokovaný vyše mesiaca", why: "Blokáda trvala od 23. do 29. marca 2021." }
       - { text: "Prieplav sa po uvoľnení lode musel týždne opravovať", why: "Po kontrole ho vyhlásili za nepoškodený a plavba pokračovala ešte v ten deň." }
 
   - id: preslapy-note7
@@ -541,28 +538,27 @@ questions:
     prompt: "Ktoré tvrdenia o telefóne Samsung Galaxy Note 7 z roku 2016 sú pravdivé?"
     difficulty: 1
     tags: [výrobky, technika]
-    source: "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_7"
+    source: "https://www.pcworld.com/article/410652/samsung-discontinues-galaxy-note7-after-battery-debacle.html; https://www.techtimes.com/articles/193928/20170123/samsung-releases-official-results-of-galaxy-note-7-explosions-investigation-two-kinds-of-batteries-two-different-flaws.htm; https://news.samsung.com/global/infographic-galaxy-note7-what-we-discovered; https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_7"
     correct:
-      - { text: "Samsung preskočil označenie Note 6", why: "Z Note 5 skočil na 7, aby sa číslo zhodovalo s radom Galaxy S7." }
-      - { text: "Prvé požiare spôsobila chyba v dizajne batérie", why: "Elektródy v batérii od Samsung SDI sa dali ľahko zohnúť a došlo ku skratu." }
-      - { text: "Aj náhradné telefóny začali horieť", why: "Aj batérie od iného dodávateľa mali chybu pri zváraní, takže Samsung musel telefón stiahnuť úplne." }
-      - { text: "Samsung telefón natrvalo ukončil v októbri 2016", why: "Teda len asi sedem týždňov po začiatku predaja 19. augusta." }
-      - { text: "Americký úrad FAA zakázal Note 7 na palube lietadiel, aj keď bol vypnutý", why: "Zákaz vyhlásili 14. októbra 2016; podobné zákazy vydali aj iné krajiny a aerolinky." }
-      - { text: "Samsung časť zásob neskôr predával ako Galaxy Note FE", why: "Upravená verzia s menšou batériou vyšla v roku 2017." }
+      - { text: "Prvé požiare spôsobila chyba pri výrobe batérií od Samsung SDI", why: "Záporná elektróda sa v rohu batérie ohýbala a mohlo dôjsť ku skratu." }
+      - { text: "Aj náhradné telefóny začali horieť", why: "Batérie od druhého dodávateľa, firmy Amperex, mali chyby pri zváraní, takže Samsung musel telefón stiahnuť úplne." }
+      - { text: "Samsung telefón natrvalo ukončil v októbri 2016", why: "Výrobu zastavil 11. októbra, necelé dva mesiace po uvedení v auguste." }
+      - { text: "Americké ministerstvo dopravy zakázalo Note 7 na palube lietadiel", why: "Zákaz vyhlásili 14. októbra 2016 a vzťahoval sa aj na prepravu v batožine." }
+      - { text: "Samsung nakoniec označil za príčinu batérie, nie softvér ani samotný dizajn telefónu", why: "Potvrdili to aj tri nezávislé odborné organizácie." }
     wrong:
       - { text: "Požiare spôsobil softvér, ktorý batériu prebíjal", why: "Samsung našiel príčinu vo výrobných chybách batérií." }
       - { text: "Telefón stiahli po viac než roku predaja", why: "Skončil po približne siedmich týždňoch." }
       - { text: "Samsung po výmene telefónov problém uzavrel", why: "Výmenou dostal ďalšie požiare a musel produkt úplne zrušiť." }
-      - { text: "Analytici Credit Suisse odhadli stratu tržieb na niekoľko miliónov dolárov", why: "Odhadovali najmenej 17 miliárd dolárov." }
-      - { text: "Telefón stiahli z predaja len v Južnej Kórei", why: "Stiahnutie sa týkalo celého sveta; v USA ho stiahol aj úrad CPSC." }
+      - { text: "Samsung po úpravách predával telefón ďalej pod názvom Note 7", why: "Natrvalo ho stiahol z predaja." }
+      - { text: "Telefón stiahli z predaja len v Južnej Kórei", why: "Stiahnutie sa týkalo celého sveta; riešili ho aj americkí operátori a úrady." }
 
   - id: preslapy-pentium
     type: choice
     prompt: "V ktorej operácii sa v roku 1994 mýlil procesor Intel Pentium, takže ho Intel nakoniec stiahol?"
     difficulty: 2
     tags: [technika, počítače]
-    source: "https://en.wikipedia.org/wiki/Pentium_FDIV_bug"
-    correct: { text: "V delení desatinných čísel", why: "Chýbali hodnoty v tabuľke pre delenie. Chybu našiel matematik Thomas Nicely pri počítaní prvočíselných dvojíc; Intel nakoniec zaúčtoval náklady 475 miliónov dolárov na výmenu a odpis procesorov." }
+    source: "http://boole.stanford.edu/pentium.html; https://en.wikipedia.org/wiki/Pentium_FDIV_bug"
+    correct: { text: "V delení desatinných čísel", why: "V tabuľke pre delenie bolo omylom päť hodnôt nulových. Na chybu upozornil matematik Thomas Nicely; výmena procesorov stála Intel 475 miliónov dolárov." }
     wrong:
       - { text: "V sčítaní", why: "Chyba bola v tabuľke algoritmu pre delenie, nie v sčítaní." }
       - { text: "V násobení", why: "Násobenie fungovalo správne; mýlilo sa delenie." }
@@ -575,9 +571,9 @@ questions:
     unit: dní
     scale: linear
     tolerance: 1
-    why: "Od 23. do 29. marca 2021; loď bola dlhá 400 metrov a zaklinila sa naprieč prieplavom."
+    why: "Od 23. do 29. marca 2021; loď bola dlhá 400 metrov a zaklinila sa v prieplave."
     difficulty: 1
-    source: "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
+    source: "https://porteconomicsmanagement.org/pemp/contents/part10/port-resilience/suez-canal-blockage-2021/; https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
     tags: [doprava]
 
   - id: preslapy-rok-moderne
@@ -587,9 +583,9 @@ questions:
     unit: rok
     difficulty: 1
     tags: [história]
-    source: "https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski https://en.wikipedia.org/wiki/Pentium_FDIV_bug https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_7 https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
+    source: "https://www.ostseewelle.de/programm/podcasts/Der-Mann-der-die-Mauer-%C3%B6ffnete-id773188.html; http://boole.stanford.edu/pentium.html; https://www.pcworld.com/article/410652/samsung-discontinues-galaxy-note7-after-battery-debacle.html; https://porteconomicsmanagement.org/pemp/contents/part10/port-resilience/suez-canal-blockage-2021/; https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
     items:
       - { text: "Omyl na tlačovke, po ktorom padol berlínsky múr", value: 1989, why: "9. novembra 1989." }
-      - { text: "Chyba v delení procesora Pentium", value: 1994, why: "Objavená v roku 1994, Intel procesory stiahol v decembri." }
+      - { text: "Chyba v delení procesora Pentium", value: 1994, why: "Pozornosť na ňu 30. októbra 1994 upútal matematik Thomas Nicely." }
       - { text: "Stiahnutie horiaceho telefónu Galaxy Note 7", value: 2016, why: "Samsung ho natrvalo ukončil v októbri 2016." }
       - { text: "Zablokovanie Suezského prieplavu", value: 2021, why: "Od 23. do 29. marca 2021." }
