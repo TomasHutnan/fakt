@@ -23,8 +23,8 @@ questions:
       - { text: Profesor Pipík – Gilderoy Lockhart, why: "Rozdáva vlastné knihy, napríklad Hybnosť telies, a po kúzle stratí pamäť." }
       - { text: Ľudo Kolman – Severus Snape, why: "Prísny profesor, ktorý chce chlapcov za trest oholiť a hrá Travian." }
       - { text: Paťo Synek – bazilisk, why: "Had, ktorý sa skrýva pod školou a vraždí študentov Rokfortu." }
-      - { text: Ctibor – Ginny Weasleyová, why: "Pederova sestra, ktorú unesú do Tajomnej komnaty." }
-      - { text: Braňo Mojsej – Lucius Malfoy, why: "Stanov otec; na konci sa vyhlási za Jankovho pána, kým Janko nedostane ponožku." }
+      - { text: Ctibor – Ginny Weasleyová, why: "Sestra ryšavého kamaráta, ktorú unesú do Tajomnej komnaty." }
+      - { text: Braňo Mojsej – Lucius Malfoy, why: "Otec Danovho školského nepriateľa; na konci sa vyhlási za pána škriatka, kým ten nedostane ponožku." }
     wrong:
       - { text: Starý Jano – Severus Snape, why: "Starý Jano je riaditeľ, teda Dumbledore." }
       - { text: Ľudo Kolman – Albus Dumbledore, why: "Kolman je Snape; riaditeľom je Starý Jano." }
@@ -44,11 +44,11 @@ questions:
       - { text: Chvostnatý Gábor – Viktor Krum, why: "Hviezda maďarského tímu zo Stredy nad Bodrogom, fanúšikovia mu skandujú „Gábor!“." }
       - { text: Zuzana de Merde – Fleur Delacourová, why: "Súťažiaca z francúzskej dedinky Chevance." }
       - { text: Šaňo Fekete – Cedric Diggory, why: "Súťažiaci, ktorý zomrie na konci labyrintu a dlží Danovi 16 eur." }
-      - { text: Jozef Šlota – Alastor Moody, why: "Nový profesor zákerných kúziel; jeho podobu si požičal Jerguš Gombit." }
-      - { text: Jerguš Gombit – Barty Crouch mladší, why: "Prezlečený za Šlotu celý čas pomáhal Mekymu. „Kde je pravý Jozef Šlota?“" }
+      - { text: Jozef Šlota – Alastor Moody, why: "Nový profesor zákerných kúziel; jeho podobu si požičal podvodník." }
+      - { text: Jerguš Gombit – Barty Crouch mladší, why: "Prezlečený za profesora zákerných kúziel celý čas pomáhal hlavnému záporákovi." }
       - { text: Vajcomíra Gombitová – Rita Skeeterová, why: "Novinárka bulvárneho denníka Nota bene, kde si „všetko prekrútia“." }
-      - { text: Robo Kazík – Sirius Black, why: "Zjaví sa Danovi v krbe a varuje ho pred Žbirkom." }
-      - { text: MUDr. Igor Patkaň – Peter Pettigrew, why: "Mekyho verný pomocník; patkaň je potkan, ako Červochvost." }
+      - { text: Robo Kazík – Sirius Black, why: "Zjaví sa Danovi v krbe a varuje ho pred hlavným záporákom." }
+      - { text: MUDr. Igor Patkaň – Peter Pettigrew, why: "Verný pomocník hlavného záporáka; jeho priezvisko znamená potkan." }
       - { text: Madam Brigitte de Fecalie – madam Maximová, why: "Vedie francúzsku výpravu a s Poslušným si vymieňajú lahôdky." }
     wrong:
       - { text: Meky Žbirka – Albus Dumbledore, why: "Riaditeľom je stále Starý Jano; Meky je ten, ktorý sa vracia." }
@@ -92,7 +92,7 @@ questions:
       - { text: Rudolf a Michal, why: "Stanovi kumpáni, na ktorých sa Dano s Pedrom premenia lekvárom." }
       - { text: Ondrej Golonka, why: "Priateľ Starého Jana, ktorý rozpráva o olympiáde v Grenobli, 01:39:05." }
       - { text: profesorka Nogeranča, why: "Učí presádzať „malé svine, čo hnusne kvília“, 00:31:32." }
-      - { text: DiskoMiňo, why: "Sárosimin bývalý frajer a hlavný záporák filmu." }
+      - { text: DiskoMiňo, why: "Bývalý frajer jedného z duchov a hlavný záporák filmu." }
     wrong:
       - { text: Robo Kazík, why: "Zjaví sa v krbe až v Turnaji Mekyho Žbirku." }
       - { text: Šaňo Fekete, why: "Súťažiaci z Turnaja Mekyho Žbirku." }
@@ -184,14 +184,14 @@ questions:
     difficulty: 2
     source: "https://refresher.cz/33400-Peter-Popluhar-alias-Dano-Drevo-Mainstream-krajiny-nemusim-radsej-pojdem-do-Malawi-Rozhovor; https://www.hithit.com/en/project/1943/dano-drevo-a-turnaj-mekyho-zbirku-dokoncenie-filmu; https://www.startitup.sk/_peter-popluhar-slovensky-youtuber-ktory-chce-zabavat-cely-svet/; https://cs.wikipedia.org/wiki/Peter_Popluh%C3%A1r"
     correct:
-      - { text: Hlavným autorom je Peter Popluhár, why: "Na Hithite vystupuje ako autor projektu a známy je aj ako PPPeter." }
+      - { text: Hlavným autorom je Peter Popluhár, why: "Je uvedený ako autor projektu a známy je aj ako PPPeter." }
       - { text: Prvý diel paroduje Tajomnú komnatu, why: "„Prvý part Dana Dreva bol z Tajomnej komnaty a bolo to naozaj otrasne.“" }
-      - { text: Na začiatku dabovali traja kamaráti, why: "Peter a dvaja kamaráti nadabovali prvé štyri minúty filmu." }
-      - { text: Tvorcovia mali na začiatku 14 rokov, why: "„Mali sme vtedy štrnásť,“ hovorí Popluhár pre Refresher." }
+      - { text: Na začiatku dabovali traja kamaráti, why: "Autor a dvaja kamaráti nadabovali prvé štyri minúty filmu." }
+      - { text: Tvorcovia mali na začiatku 14 rokov, why: "„Mali sme vtedy štrnásť,“ hovorí autor pre Refresher." }
       - { text: Pôvodne bol určený pre asi 30 spolužiakov, why: "„Dano Drevo bol pôvodne projekt určený len pre 30 ľudí z mojej triedy.“" }
-      - { text: Dabovalo sa doma v obývačke, why: "U Petra doma, a jeho mama bola neďaleko." }
-      - { text: Dokončenie druhého filmu sa financovalo cez Hithit, why: "Kampaň v roku 2015 vyzbierala viac ako dvojnásobok cieľa." }
-      - { text: Posledný diel vyšiel v máji 2016, why: "Uvádza to česká Wikipédia o Petrovi Popluhárovi." }
+      - { text: Dabovalo sa doma v obývačke, why: "U autora doma, a jeho mama bola neďaleko." }
+      - { text: Dokončenie druhého filmu sa financovalo cez Hithit, why: "Peniaze od fanúšikov sa zbierali koncom roka 2015." }
+      - { text: Posledný diel vyšiel v máji 2016, why: "Uvádza to česká Wikipédia o autorovi." }
     wrong:
       - { text: Prvý diel paroduje Ohnivú čašu, why: "Ohnivá čaša prišla na rad až v Turnaji Mekyho Žbirku." }
       - { text: Začínali ako dvadsaťroční vysokoškoláci, why: "Mali štrnásť rokov." }
@@ -204,20 +204,19 @@ questions:
     type: pick
     prompt: Čo platí o Petrovi Popluhárovi, autorovi Dana Dreva?
     difficulty: 3
-    source: https://cs.wikipedia.org/wiki/Peter_Popluh%C3%A1r
+    source: "https://refresher.cz/33400-Peter-Popluhar-alias-Dano-Drevo-Mainstream-krajiny-nemusim-radsej-pojdem-do-Malawi-Rozhovor; https://www.noviny.sk/slovensko/389857-kde-vsade-som-ne-zomrel-autor-videi-dano-drevo-pppiter-prezil-malariu-aj-otravu-jedlom; https://www.startitup.sk/videa/boli-sme-na-okraji-smrti-vedel-som-ze-to-prezijeme-vdaka-wim-hofovej-dychacej-metode-vravi-pppiter/; https://www.databazeknih.cz/knihy/kde-vsade-som-ne-zomrel-391271; https://cs.wikipedia.org/wiki/Peter_Popluh%C3%A1r"
     correct:
-      - { text: Narodil sa v roku 1993 v Bratislave, why: "Uvádza to česká Wikipédia." }
-      - { text: Na YouTube ho poznajú aj ako PPPeter, why: "Kanál dnes pod týmto názvom založil v októbri 2015." }
-      - { text: Napísal knihu Kde všade som (ne)zomrel, why: "Autobiografia z roku 2018." }
-      - { text: Napísal knihu Ako (ne)prežiť mladosť, why: "Zbierka poviedok z roku 2021." }
-      - { text: Natočil reláciu PPPíter v Afrike pre RTVS, why: "Rok 2018; pôvodne ju mala vysielať iná televízia." }
-      - { text: Vyšiel na Kilimandžáro za necelých 25 hodín, why: "Video zverejnil v auguste 2021; výstup trval 24 hodín a 42 minút." }
+      - { text: Vyrastal v Bratislave, why: "„Vyrastal som v Bratislave, aj keď toto mesto moc nemusím,“ hovorí pre Refresher." }
+      - { text: Na YouTube ho poznajú aj ako PPPeter, why: "Pod touto prezývkou ho pozná aj internet mimo filmov o Danovi Drevovi." }
+      - { text: Napísal knihu Kde všade som (ne)zomrel, why: "Tragikomické cestopisné poviedky z roku 2018, v ktorých sa lúči so životom aj pri malárii." }
+      - { text: Študoval na Masarykovej univerzite v Brne, why: "V rozhovore pre Refresher hovorí, že v Brne žije a je tam v piatom ročníku ekonomicko-správnej fakulty." }
+      - { text: Vlogy robí po anglicky, why: "Noviny.sk v roku 2018 uvádzali, že jeho videá sú v angličtine." }
+      - { text: S kamarátmi zdolal Gilmanov bod na Kilimandžáre za 24 hodín a 30 minút, why: "Pred výstupom ich podľa neho povzbudil aj Wim Hof; rok 2021." }
     wrong:
       - { text: Vydal kuchárku Zavárame na chalupe, why: "To je výhra z Turnaja Mekyho Žbirku, nie jeho kniha." }
       - { text: Nadaboval oficiálnu slovenskú verziu Harryho Pottera, why: "Dabing robil len do vlastnej paródie." }
-      - { text: Kanál PPPeter je v maďarčine, why: "Kanál PPPeter je zameraný na anglicky hovoriacich divákov." }
-      - { text: Narodil sa v Brne, why: "Narodil sa v Bratislave; v Brne podľa Refresheru neskôr žil." }
-      - { text: Kanál PPPíter založil už v roku 2010, why: "Kanál PPPíter pre česko-slovenských divákov vznikol až v decembri 2017." }
+      - { text: Kanál PPPeter je v maďarčine, why: "Vlogy robí po anglicky." }
+      - { text: Vyrastal v Brne, why: "Vyrastal v Bratislave; v Brne iba študoval." }
 
   - id: dd-synek-fakty
     type: pick
@@ -247,10 +246,10 @@ questions:
     source: "Dano Drevo a tajomná komnata (titulky, 00:40:33, 00:51:40, 01:03:20, 01:36:04, 02:26:51); Dano Drevo a turnaj Mekyho Žbirku (titulky, 00:00:09–00:00:27, 01:24:37)"
     correct:
       - { text: "Hovorí o sebe, že je kôň", why: "„Ja viem, že som kôň!“ Na konci je z nej anglický teplokrovník." }
-      - { text: Postihne ju ilorexia a mení sa na robota Ile, why: "Choroba, ktorá vraj postihuje najmä kone." }
+      - { text: Postihne ju ilorexia a mení sa na robota Ile, why: "Choroba z knihy o vírusových chorobách, ktorá vraj postihuje najmä zvieratá s kopytami." }
       - { text: Uvarí lekvár na premenu chlapcov, why: "Paródia mnoholičového elixíru; prísada sú chlpy Rudolfa a Michala." }
       - { text: Operuje ju profesor Pipík, why: "Nožom, ktorým si predtým natieral horčicu na chlieb." }
-      - { text: Spadne z rebríka na hrable v Hrochoti, why: "Pri brigáde si nabodne hrdlo; operácia trvá 260 hodín." }
+      - { text: Spadne z rebríka na hrable v Hrochoti, why: "Pri brigáde si nabodne hrdlo." }
       - { text: Má doživotne poškodené hlasivky, why: "Preto jej všetci v Turnaji nadávajú do „rockerov“." }
       - { text: Začne brať mužské hormóny, why: "„Bude zo mňa Štefan.“ Dano jej na konci povie „Jasné, Števko“." }
     wrong:
@@ -267,7 +266,7 @@ questions:
     source: "Dano Drevo a tajomná komnata (titulky, 00:17:09–00:17:14, 00:40:05, 00:40:49–00:40:55, 01:08:10, 01:39:32, 01:54:45, 02:01:33)"
     correct:
       - { text: Vyhral triatlon bez obličiek, why: "„Ja som v tvojom veku vyhral triatlon bez obličiek.“" }
-      - { text: Vyhral slalom bez nohy, why: "Hneď po triatlone, Dano ho nazve multitalentom." }
+      - { text: Vyhral slalom bez nohy, why: "Hneď po prvom hrdinskom výkone; Dano ho nazve multitalentom." }
       - { text: Vyhral súťaž vo vzpieraní so zlomenými kosťami, why: "So zlomenými vretennými kosťami." }
       - { text: Získal Stanley Cup ochrnutý, why: "Tak utešuje Kim, ktorú Stano nazval koňom." }
       - { text: Za jeho čias hľadali slimákov kvôli hladu, why: "Utešuje tak grcajúceho Pedra." }
@@ -291,7 +290,7 @@ questions:
       - { text: Pri Kiminej operácii jej v čreve zabudne zrkadlo, why: "Zrkadlo ostalo v jej tenkom čreve." }
       - { text: Chce utiecť do Mozambiku kvôli ebole, why: "Potom tvrdí, že ho potrebuje Nigéria, Ázia aj Austrália." }
       - { text: Po kúzle začne hovoriť po nemecky, why: "„Guten Tag.“ Peder si myslí, že po španielsky." }
-      - { text: Vyhlasuje sa za Güntera Schweinsteigera, why: "Preto nemôže dokončiť Kiminu operáciu." }
+      - { text: Vyhlasuje sa za Güntera Schweinsteigera, why: "Preto nemôže dokončiť začatý zákrok." }
     wrong:
       - { text: Je riaditeľom Rokfortu, why: "Riaditeľom je Starý Jano." }
       - { text: Býva v chatrči pri škole, why: "V chatrči býva Poslušný." }
@@ -346,7 +345,7 @@ questions:
       - { text: Bravčová kosť ohlodaná Ivanou Christovou, why: "Paródia kosti otca." }
       - { text: Ruka plastického chirurga, why: "Paródia mäsa sluhu; plastickým chirurgom je Mekyho pomocník Igor Patkaň." }
       - { text: "Krv krásavca, ktorého tvár si Meky privlastní", why: "Tou je, samozrejme, Dano." }
-      - { text: Gulášový kotol, why: "Do neho sa krv vykvapká." }
+      - { text: Gulášový kotol, why: "Do neho sa vykvapká jedna z prísad." }
     wrong:
       - { text: Chlpy Rudolfa a Michala, why: "To bola prísada do Kiminho lekváru v prvom filme." }
       - { text: Vrabcove slzy smútku, why: "Tie Dana liečia v prvom filme." }
