@@ -13,20 +13,20 @@ questions:
     prompt: Ktoré z týchto telies sú mesiace planét Slnečnej sústavy?
     difficulty: 2
     tags: [vesmír]
-    source: https://en.wikipedia.org/wiki/List_of_natural_satellites
+    source: "https://science.nasa.gov/saturn/moons/titan/; https://science.nasa.gov/jupiter/jupiter-moons/ganymede/; https://science.nasa.gov/jupiter/moons/europa/; https://science.nasa.gov/jupiter/moons/io/; https://science.nasa.gov/mars/moons/phobos/; https://science.nasa.gov/neptune/moons/triton/; https://science.nasa.gov/dwarf-planets/pluto/moons/; https://science.nasa.gov/dwarf-planets/eris/; https://science.nasa.gov/dwarf-planets/haumea/; https://science.nasa.gov/dwarf-planets/ceres/; https://en.wikipedia.org/wiki/List_of_natural_satellites"
     correct:
       - text: Titan
-        why: Mesiac Saturnu, druhý najväčší mesiac v Slnečnej sústave.
+        why: Najväčší mesiac Saturnu a jediný mesiac v Slnečnej sústave s výraznou atmosférou.
       - text: Europa
-        why: Jeden z galileovských mesiacov Jupitera.
+        why: Jeden z najväčších mesiacov Jupitera, šiesty najbližší k planéte.
       - text: Phobos
-        why: Mesiac Marsu.
+        why: Väčší z dvoch mesiacov Marsu, planétu obehne trikrát za deň.
       - text: Ganymedes
-        why: Mesiac Jupitera, najväčší a najhmotnejší mesiac v Slnečnej sústave.
+        why: Najväčší mesiac v Slnečnej sústave, väčší než planéta Merkúr.
       - text: Triton
-        why: Mesiac Neptúna s retrográdnou, teda opačnou dráhou.
+        why: Jediný veľký mesiac Slnečnej sústavy, ktorý obieha opačným smerom, než sa otáča jeho planéta.
       - text: Io
-        why: Jeden z galileovských mesiacov Jupitera.
+        why: Najvulkanickejšie aktívny svet Slnečnej sústavy, má stovky sopiek.
     wrong:
       - text: Pluto
         why: Trpasličia planéta, ktorá má sama päť mesiacov, vrátane Charona.
@@ -37,7 +37,7 @@ questions:
       - text: Haumea
         why: Trpasličia planéta s mesiacmi Hiʻiaka a Namaka.
       - text: Sedna
-        why: Samostatné teleso, nie mesiac planéty; nemá známy mesiac.
+        why: Samostatné vzdialené teleso, nie mesiac planéty.
 
   - id: astronauti-na-mesiaci
     type: pick
@@ -45,7 +45,7 @@ questions:
     difficulty: 2
     tags: [vesmír, história]
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_Apollo_astronauts
+    source: "https://science.nasa.gov/moon/moon-walkers; https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_14a_Summary.htm; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059A; https://en.wikipedia.org/wiki/List_of_Apollo_astronauts"
     correct:
       - text: Neil Armstrong
         why: Veliteľ Apolla 11, jeden z dvanástich ľudí, ktorí kráčali po Mesiaci.
@@ -82,51 +82,51 @@ questions:
     prompt: Ktoré z týchto vesmírnych misií mali na palube ľudskú posádku?
     difficulty: 3
     tags: [vesmír]
-    source: https://en.wikipedia.org/wiki/List_of_human_spaceflights
+    source: "https://www.nasa.gov/image-article/april-1961-first-human-entered-space/; https://www.britannica.com/event/Voskhod-2; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1965-043A; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059A; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1970-029A; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1973-032A; https://www.teraz.sk/magazin/prvy-slovensky-kozmonaut-ivan-bella-pr/379347-clanok.html; https://en.wikipedia.org/wiki/List_of_human_spaceflights"
     correct:
       - text: Vostok 1
-        why: Je na zozname letov s ľudskou posádkou z rokov 1961 až 1970.
+        why: Loď, v ktorej Jurij Gagarin v roku 1961 ako prvý človek obletel Zem.
       - text: Voschod 2
-        why: Je na zozname letov s ľudskou posádkou z rokov 1961 až 1970.
+        why: V roku 1965 z nej Alexej Leonov ako prvý človek vystúpil do voľného vesmíru.
       - text: Gemini 4
-        why: Je na zozname letov s ľudskou posádkou z rokov 1961 až 1970.
+        why: Letela na nej dvojica James McDivitt a Edward White, ktorý vystúpil do vesmíru.
       - text: Apollo 11
-        why: Je na zozname letov s ľudskou posádkou z rokov 1961 až 1970.
+        why: Posádka Armstrong, Aldrin a Collins; dvaja z nich pristáli na Mesiaci.
       - text: Apollo 13
-        why: Je na zozname letov s ľudskou posádkou z rokov 1961 až 1970.
+        why: Posádka Lovell, Swigert a Haise; poškodenú loď museli vrátiť na Zem bez pristátia.
       - text: Skylab 2
-        why: Je na zozname letov s ľudskou posádkou z rokov 1971 až 1980.
+        why: Prvá trojčlenná posádka vyslaná k americkej stanici Skylab v roku 1973.
       - text: Sojuz TM-29
-        why: Let s ľudskou posádkou z roku 1999; letel na ňom aj Ivan Bella.
+        why: Loď, ktorou 20. februára 1999 vyštartoval k stanici Mir aj Ivan Bella.
     wrong:
       - text: Sputnik 1
-        why: Nie je na zozname letov s ľudskou posádkou.
+        why: Prvá umelá družica Zeme z roku 1957, bez posádky.
       - text: Luna 2
-        why: Nie je na zozname letov s ľudskou posádkou.
+        why: Bezpilotná sovietska sonda, ktorá v roku 1959 dopadla na Mesiac.
       - text: Voyager 1
-        why: Nie je na zozname letov s ľudskou posádkou.
+        why: Bezpilotná sonda vypustená v roku 1977.
       - text: Viking 1
-        why: Nie je na zozname letov s ľudskou posádkou.
+        why: Bezpilotná sonda k Marsu s pristávacím modulom.
       - text: Cassini
-        why: Nie je na zozname letov s ľudskou posádkou.
+        why: Bezpilotná sonda k Saturnu.
       - text: Rosetta
-        why: Nie je na zozname letov s ľudskou posádkou.
+        why: Bezpilotná sonda Európskej vesmírnej agentúry ku kométe.
       - text: New Horizons
-        why: Nie je na zozname letov s ľudskou posádkou.
+        why: Bezpilotná sonda vypustená v roku 2006, mierila k vonkajším telesám Slnečnej sústavy.
 
   - id: suhvezdia-oblohy
     type: pick
     prompt: Ktoré z týchto názvov patria medzi 88 oficiálnych súhvezdí nočnej oblohy?
     difficulty: 2
     tags: [vesmír, astronómia]
-    source: https://en.wikipedia.org/wiki/IAU_designated_constellations
+    source: "https://noirlab.edu/public/education/constellations/; https://noirlab.edu/public/education/constellations/ursa-major/; https://science.nasa.gov/solar-system/what-are-asterisms/; https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/; https://en.wikipedia.org/wiki/IAU_designated_constellations"
     correct:
       - text: Orión
         why: Je na zozname 88 súhvezdí.
       - text: Kasiopeja
         why: Je na zozname 88 súhvezdí.
       - text: Veľká medvedica
-        why: Je na zozname 88 súhvezdí; jej súčasťou je Veľký voz.
+        why: Je na zozname 88 súhvezdí a patrí medzi pôvodných 48 súhvezdí z Ptolemaiovho zoznamu.
       - text: Škorpión
         why: Je na zozname 88 súhvezdí.
       - text: Labuť
@@ -156,42 +156,42 @@ questions:
     prompt: Ktoré z týchto častí ľudského tela sú skutočné kosti?
     difficulty: 2
     tags: [ľudské telo, anatómia]
-    source: https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton
+    source: "https://my.clevelandclinic.org/health/body/25176-bones; https://my.clevelandclinic.org/health/body/ossicles; https://my.clevelandclinic.org/health/body/22344-axial-skeleton; https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton"
     correct:
       - text: strmienok
-        why: Je na zozname kostí, medzi kostičkami stredného ucha.
+        why: Najmenšia kosť ľudského tela, dlhá asi 3,5 mm.
       - text: kladivko
-        why: Je na zozname kostí, medzi kostičkami stredného ucha.
+        why: Sluchová kostička stredného ucha (latinsky malleus).
       - text: nákovka
-        why: Je na zozname kostí, medzi kostičkami stredného ucha.
+        why: Sluchová kostička stredného ucha (latinsky incus).
       - text: jabĺčko
-        why: Je na zozname kostí ako kolenná čiapočka (patella).
+        why: Kolenná čiapočka (patella) je kosť zasadená do šľachy.
       - text: lopatka
-        why: Je na zozname kostí v pletenci ramenného kĺbu.
+        why: Lopatka (scapula) je kosť ramenného pletenca.
       - text: sánka
-        why: Je na zozname kostí medzi kosťami tváre.
+        why: Dolná čeľusť (mandibula) je jednou zo 14 kostí tváre.
       - text: rebro
-        why: Je na zozname kostí; hrudný kôš má 12 párov rebier.
+        why: Väčšina ľudí má 12 párov rebier, teda 24.
     wrong:
       - text: meniskus
-        why: Nie je na zozname kostí.
+        why: Chrupkový útvar v kolene, nie kosť.
       - text: Achillova šľacha
-        why: Nie je na zozname kostí.
+        why: Šľacha, nie kosť.
       - text: bránica
-        why: Nie je na zozname kostí.
+        why: Dýchací sval pod pľúcami, nie kosť.
       - text: ušný bubienok
-        why: Nie je na zozname kostí.
+        why: Tenká blana, ktorá sa chveje od zvuku; kosti sú až za ňou.
       - text: slezina
-        why: Nie je na zozname kostí.
+        why: Mäkký orgán lymfatickej sústavy, nie kosť.
       - text: priedušnica
-        why: Nie je na zozname kostí.
+        why: Dýchacia trubica vystužená chrupavkou, nie kosť.
 
   - id: telo-travenie
     type: pick
     prompt: Ktoré z týchto orgánov patria do tráviacej sústavy človeka?
     difficulty: 1
     tags: [ľudské telo, anatómia]
-    source: https://en.wikipedia.org/wiki/Human_digestive_system
+    source: "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works; https://my.clevelandclinic.org/health/body/7041-digestive-system; https://en.wikipedia.org/wiki/Human_digestive_system"
     correct:
       - text: žalúdok
         why: Súčasť tráviacej rúry.
@@ -202,29 +202,29 @@ questions:
       - text: hrubé črevo
         why: Súčasť tráviacej rúry.
       - text: pečeň
-        why: Pridružený orgán tráviacej sústavy.
+        why: Pridružený orgán tráviacej sústavy, vyrába žlč.
       - text: žlčník
-        why: Pridružený orgán tráviacej sústavy.
+        why: Pridružený orgán tráviacej sústavy, ukladá žlč.
       - text: pankreas
-        why: Pridružený orgán tráviacej sústavy (podžalúdková žľaza).
+        why: Pridružený orgán tráviacej sústavy (podžalúdková žľaza), vyrába tráviace šťavy.
     wrong:
       - text: slezina
-        why: Podľa zdroja ju medicína zaraďuje iba do lymfatickej sústavy.
+        why: Patrí do lymfatickej sústavy; v zozname orgánov tráviacej sústavy podľa NIDDK nie je.
       - text: pľúca
-        why: Nie sú súčasťou tráviacej sústavy.
+        why: Patria do dýchacej sústavy.
       - text: priedušnica
         why: Hrtanová príklopka pri prehĺtaní chráni priedušnicu pred potravou; nie je tráviacim orgánom.
       - text: oblička
-        why: Nie je na zozname orgánov tráviacej sústavy.
+        why: Patrí do močovej sústavy.
       - text: štítna žľaza
-        why: Nie je na zozname orgánov tráviacej sústavy.
+        why: Žľaza s vnútorným vylučovaním na krku, netrávi potravu.
 
   - id: chemia-znacky-pismeno
     type: pick
     prompt: Ktoré z týchto prvkov majú v periodickej tabuľke značku začínajúcu rovnakým písmenom ako ich slovenský názov?
     difficulty: 1
     tags: [chémia]
-    source: https://en.wikipedia.org/wiki/List_of_chemical_elements
+    source: "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON (symbols: B, F, He, Li, Ne, S, Zn, C, H, O, N, Fe, Au, Hg); https://en.wikipedia.org/wiki/List_of_chemical_elements"
     correct:
       - text: bór
         why: Značka B.
@@ -261,7 +261,7 @@ questions:
     prompt: Ktoré z týchto chemických prvkov sú pri izbovej teplote (20 °C) a bežnom tlaku plynné?
     difficulty: 2
     tags: [chémia]
-    source: https://en.wikipedia.org/wiki/Boiling_points_of_the_elements_(data_page)
+    source: "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON (boiling and melting points in kelvins, converted to degrees Celsius); https://en.wikipedia.org/wiki/Boiling_points_of_the_elements_(data_page)"
     correct:
       - text: vodík
         why: Teplota varu je asi −253 °C, takže pri 20 °C je plyn.
@@ -291,14 +291,14 @@ questions:
       - text: fosfor
         why: Biely fosfor sa topí pri asi 44 °C, takže pri 20 °C je pevný.
       - text: uhlík
-        why: Grafit sa za bežného tlaku netopí, sublimuje až pri asi 4 000 °C.
+        why: Pri 20 °C je pevná látka a ostáva ňou až do teplôt vyše 3 500 °C.
 
   - id: fyzika-jednotky-vedci
     type: pick
     prompt: Ktoré z týchto fyzikálnych jednotiek sú pomenované po konkrétnych ľuďoch?
     difficulty: 2
     tags: [fyzika]
-    source: https://en.wikipedia.org/wiki/List_of_scientific_units_named_after_people
+    source: "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf (section 5.2: unit symbols are capitalised when derived from a proper name); https://en.wikipedia.org/wiki/List_of_scientific_units_named_after_people"
     correct:
       - text: watt
         why: Pomenovaný po Jamesovi Wattovi.
@@ -318,27 +318,27 @@ questions:
         why: Pomenovaná po Nikolovi Teslovi.
     wrong:
       - text: kandela
-        why: Nie je na zozname jednotiek pomenovaných po ľuďoch.
+        why: Značka cd sa píše malými písmenami, teda nepochádza z vlastného mena.
       - text: mól
-        why: Nie je na zozname jednotiek pomenovaných po ľuďoch.
+        why: Značka mol sa píše malými písmenami, teda nepochádza z vlastného mena.
       - text: lumen
-        why: Nie je na zozname jednotiek pomenovaných po ľuďoch.
+        why: Značka lm sa píše malými písmenami, teda nepochádza z vlastného mena.
       - text: lux
-        why: Nie je na zozname jednotiek pomenovaných po ľuďoch.
+        why: Značka lx sa píše malými písmenami, teda nepochádza z vlastného mena.
       - text: bar
-        why: Nie je na zozname jednotiek pomenovaných po ľuďoch.
+        why: Značka bar sa píše malými písmenami, názov nepochádza z mena človeka.
       - text: dioptria
-        why: Nie je na zozname jednotiek pomenovaných po ľuďoch.
+        why: Názov nepochádza z mena človeka.
 
   - id: vedci-nobelova-cena
     type: pick
     prompt: Ktorí z týchto slávnych vedcov a vynálezcov získali Nobelovu cenu?
     difficulty: 2
     tags: [vedci, história]
-    source: https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics
+    source: "https://www.nobelprize.org/prizes/physics/1921/summary/; https://www.nobelprize.org/prizes/physics/1903/summary/; https://www.nobelprize.org/prizes/chemistry/1911/summary/; https://www.nobelprize.org/prizes/medicine/1945/summary/; https://www.nobelprize.org/prizes/physics/1922/summary/; https://www.nobelprize.org/prizes/physics/1918/summary/; https://www.nobelprize.org/prizes/physics/1901/summary/; https://www.nobelprize.org/prizes/chemistry/1959/summary/; https://www.nobelprize.org/prizes/physics/1915/summary/; https://www.nobelprize.org/prizes/chemistry/1906/summary/; https://www.nobelprize.org/nomination/archive/show.php?id=2037; https://api.nobelprize.org/2.1/laureates?name=Tesla (no laureate of that name; same for Edison and Mendeleev); https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics"
     correct:
       - text: Albert Einstein
-        why: Cena za fyziku (1921) za zákon fotoelektrického javu.
+        why: Cena za fyziku za rok 1921 (odovzdaná 1922) za zákon fotoelektrického javu.
       - text: Marie Curie-Skłodowska
         why: Cena za fyziku (1903) spolu s Pierrom Curiem a Henrim Becquerelom a samostatne za chémiu (1911).
       - text: Alexander Fleming
@@ -346,18 +346,18 @@ questions:
       - text: Niels Bohr
         why: Cena za fyziku (1922) za výskum štruktúry atómov a ich žiarenia.
       - text: Max Planck
-        why: Cena za fyziku (1918) za objav energetických kvánt.
+        why: Cena za fyziku za rok 1918 (odovzdaná 1919) za objav energetických kvánt.
       - text: Wilhelm Röntgen
         why: Cena za fyziku (1901) za objav röntgenového žiarenia.
       - text: Jaroslav Heyrovský
         why: Cena za chémiu (1959) za vynález polarografie.
     wrong:
       - text: Dmitrij Mendelejev
-        why: Cenu nikdy nezískal; v roku 1906 ho tesne obišli a o rok neskôr zomrel.
+        why: Cenu nezískal; v roku 1906 ho navrhli na cenu za chémiu, no tú dostal Henri Moissan.
       - text: Nikola Tesla
-        why: Cenu nezískal; zvesti o jeho cene z roku 1915 boli nepodložené, fyziku vtedy získali Braggovci.
+        why: Cenu nezískal; fyziku v roku 1915 dostali William Henry a William Lawrence Bragg.
       - text: Thomas Edison
-        why: Cenu nezískal; zvesti o jeho cene z roku 1915 boli nepodložené, fyziku vtedy získali Braggovci.
+        why: Cenu nezískal; v roku 1915 ho navrhli na cenu za fyziku, no tú dostali William Henry a William Lawrence Bragg.
 
   # ---------------------------------------------------------------- order
   - id: kovy-teplota-topenia
@@ -367,7 +367,7 @@ questions:
     unit: °C
     difficulty: 3
     tags: [chémia, fyzika]
-    source: https://en.wikipedia.org/wiki/Melting_points_of_the_elements_(data_page)
+    source: "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON (melting points in kelvins, converted to degrees Celsius); https://en.wikipedia.org/wiki/Melting_points_of_the_elements_(data_page)"
     items:
       - text: volfrám
         value: 3422
@@ -396,10 +396,10 @@ questions:
     unit: rok
     scale: linear
     tolerance: 1
-    why: Letel od 20. do 28. februára 1999 v lodi Sojuz TM-29 na stanicu Mir.
+    why: Vyštartoval 20. februára 1999 na lodi Sojuz TM-29 k stanici Mir a pristál 28. februára.
     difficulty: 1
     tags: [vesmír, Slovensko]
-    source: https://sk.wikipedia.org/wiki/Ivan_Bella
+    source: "https://www.teraz.sk/magazin/prvy-slovensky-kozmonaut-ivan-bella-pr/379347-clanok.html; https://sk.wikipedia.org/wiki/Ivan_Bella"
 
   - id: kosti-dospely-clovek
     type: number
@@ -408,10 +408,10 @@ questions:
     unit: kostí
     scale: linear
     tolerance: 5
-    why: Dospelá kostra sa bežne uvádza ako 206 kostí, presný počet závisí od spôsobu počítania.
+    why: Dospelý človek má štandardne 206 kostí; podľa Cleveland Clinic ich môže byť 206 až 213.
     difficulty: 1
     tags: [ľudské telo, anatómia]
-    source: https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton
+    source: "https://my.clevelandclinic.org/health/body/25176-bones; https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton"
 
   - id: prvky-tabulka-pocet
     type: number
@@ -421,30 +421,30 @@ questions:
     scale: linear
     tolerance: 2
     asOf: "2026-11"
-    why: Únia IUPAC oficiálne identifikovala a pomenovala 118 chemických prvkov.
+    why: Únia IUPAC oficiálne pomenovala aj posledné štyri prvky (113, 115, 117 a 118) v roku 2016, spolu je ich 118.
     difficulty: 2
     tags: [chémia]
-    source: https://en.wikipedia.org/wiki/List_of_chemical_elements
+    source: "https://iupac.org/wp-content/uploads/2016/11/Press-Release_Names-Four-New-Elements_30November2016.pdf; https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON (118 elements); https://en.wikipedia.org/wiki/List_of_chemical_elements"
 
   - id: slovenski-vynalezci
     type: pick
     prompt: Ktorí z týchto vedcov a vynálezcov sa narodili na území dnešného Slovenska?
     difficulty: 3
     tags: [vedci, Slovensko]
-    source: https://en.wikipedia.org/wiki/Aurel_Stodola
+    source: "https://vedanadosah.cvtisr.sk/wp-content/uploads/2020/12/Svetove-objavy-slovenskych-vedcov.pdf; https://vedanadosah.cvtisr.sk/ine/jan-bahyl-vynalez-vrtulnika/; https://vedanadosah.cvtisr.sk/priroda/fyzika/dionyz-ilkovic-zalozil-odbor-fyziky-na-slovensku/; https://www.nobelprize.org/prizes/chemistry/1959/heyrovsky/facts/; https://en.wikipedia.org/wiki/Aurel_Stodola"
     correct:
       - text: Aurel Stodola
         why: Narodil sa vo Vrbici-Huštáku, dnes časť Liptovského Mikuláša; odborník na parné turbíny.
       - text: Jozef Murgaš
         why: Narodil sa v Tajove; priekopník bezdrôtovej telegrafie.
       - text: Štefan Banič
-        why: Narodil sa v dnešnej Smolenickej Novej Vsi; v USA získal patent na padák.
+        why: Narodil sa v Neštichu, dnes časť Smoleníc; v USA získal patent na padák.
       - text: Ján Bahýľ
-        why: Narodil sa vo Zvolenskej Slatine; v roku 1895 získal patent na vrtuľník.
+        why: Narodil sa vo Zvolenskej Slatine; 13. augusta 1895 získal patent na vrtuľník.
       - text: Dionýz Ilkovič
         why: Narodil sa v Šarišskom Štiavniku; autor Ilkovičovej rovnice v polarografii.
       - text: Jozef Maximilián Petzval
-        why: Narodil sa v Spišskej Belej; v roku 1840 navrhol portrétny objektív.
+        why: Narodil sa v Spišskej Belej; s optikom Voigtländerom vytvoril portrétny objektív.
       - text: Ján Andrej Segner
         why: Narodil sa v Bratislave; zostrojil Segnerovo koleso poháňané reakčnou silou vody.
     wrong:
@@ -737,7 +737,7 @@ questions:
       - text: Ceres
         why: Nachádza sa v hlavnom páse planétok medzi Marsom a Jupiterom.
       - text: Eris
-        why: Trpasličia planéta, ktorá je približne rovnako veľká ako Pluto.
+        why: Má mesiac Dysnomia a jej objav viedol k novému pohľadu na to, čo je planéta.
       - text: Haumea
         why: Jedna z piatich trpasličích planét NASA.
       - text: Makemake
