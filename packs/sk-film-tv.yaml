@@ -9,17 +9,17 @@ questions:
     type: pick
     prompt: Ktoré z týchto filmov režíroval Martin Šulík?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Martin_%C5%A0ul%C3%ADk
+    source: https://dafilms.com/director/681-martin-sulik; https://www.screendaily.com/news/in-profile-the-87-foreign-language-oscar-2019-contenders/5131442.article; https://sk.wikipedia.org/wiki/Martin_%C5%A0ul%C3%ADk
     correct:
       - { text: Záhrada, why: "Rok 1995; bol aj slovenským kandidátom na Oscara." }
       - { text: Orbis Pictus, why: "Šulíkov film z roku 1997, tiež vybraný na Oscara." }
       - { text: Slnečný štát, why: "Film z roku 2005; Slovensko ním kandidovalo na Oscara." }
-      - { text: Cigán, why: "Šulíkov film z roku 2011." }
-      - { text: Všetko čo mám rád, why: "Slovenský kandidát na Oscara z roku 1993." }
+      - { text: Cigán, why: "Šulíkov film z roku 2011, ktorý Slovensko vyslalo na Oscara." }
+      - { text: Všetko čo mám rád, why: "Šulíkov film z prelomu rokov 1992 a 1993, tiež slovenský kandidát na Oscara." }
       - { text: Krajinka, why: "Film z roku 2000, tiež kandidát na Oscara." }
       - { text: Tlmočník, why: "Film z roku 2018, ďalšia Šulíkova kandidatúra na Oscara." }
     wrong:
-      - { text: Slnko v sieti, why: "Je to film Štefana Uhera z roku 1963." }
+      - { text: Slnko v sieti, why: "Je to klasika Štefana Uhra z čias československej novej vlny." }
       - { text: Čiara, why: "Režíroval ju Peter Bebjak." }
       - { text: Koza, why: "Film Ivana Ostrochovského." }
       - { text: Cenzorka, why: "Režíroval ju Péter Kerekes." }
@@ -31,15 +31,15 @@ questions:
     type: pick
     prompt: Ktoré z týchto filmov natočil Juraj Jakubisko?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Juraj_Jakubisko
+    source: https://www.teraz.sk/kultura/odisla-legenda-zomrel-reziser-juraj/696907-clanok.html; https://ct24.ceskatelevize.cz/kultura/3567670-zemrel-fellini-vychodu-juraj-jakubisko; https://sk.wikipedia.org/wiki/Juraj_Jakubisko
     correct:
-      - { text: Kristove roky, why: "Film z roku 1967, za ktorý dostal ceny v Mannheime." }
-      - { text: Zbehovia a pútnici, why: "Film z roku 1968." }
-      - { text: "Vtáčkovia, siroty a blázni", why: "Film z roku 1969." }
+      - { text: Kristove roky, why: "Jakubiskov celovečerný debut z roku 1967." }
+      - { text: Zbehovia a pútnici, why: "Film z roku 1968, ktorý normalizačné úrady zakázali." }
+      - { text: "Vtáčkovia, siroty a blázni", why: "Film z roku 1969, ktorý normalizačné úrady zakázali." }
       - { text: Tisícročná včela, why: "Rok 1983; hral v nej aj Jozef Kroner." }
       - { text: Perinbaba, why: "Vianočná rozprávka z roku 1985." }
       - { text: Sedím na konári a je mi dobre, why: "Film z roku 1989." }
-      - { text: Post coitum, why: "Film z roku 2004." }
+      - { text: Post coitum, why: "Film z roku 2004 s Francom Nerom v hlavnej úlohe." }
       - { text: Bathory, why: "Rok 2008; získal Českého leva za výtvarné riešenie." }
     wrong:
       - { text: "Pacho, hybský zbojník", why: "Režíroval ho Martin Ťapák." }
@@ -54,7 +54,7 @@ questions:
     prompt: Ktoré z týchto filmov Slovensko vybralo ako svojho kandidáta na Oscara za cudzojazyčný film?
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_Slovak_submissions_for_the_Academy_Award_for_Best_International_Feature_Film
+    source: https://www.screendaily.com/news/in-profile-the-87-foreign-language-oscar-2019-contenders/5131442.article; https://www.hollywoodreporter.com/news/oscars-slovakia-selects-line-foreign-language-category-1041836; https://www.ta3.com/clanok/214951/slovenskym-kandidatom-v-boji-o-oscara-je-film-cenzorka-na-ktorom-pracovali-sest-rokov; https://www.teraz.sk/kultura/slovenskym-kandidatom-na-oscara-je-fil/822674-clanok.html; https://www.screendaily.com/news/slovakia-selects-venice-toronto-title-victim-as-oscars-2023-international-feature-entry-exclusive/5174497.article; https://en.wikipedia.org/wiki/List_of_Slovak_submissions_for_the_Academy_Award_for_Best_International_Feature_Film
     correct:
       - { text: Záhrada, why: "Šulíkov film z roku 1995; Šulík má zo všetkých režisérov najviac kandidatúr." }
       - { text: Čiara, why: "Peter Bebjak, výber na 90. ročník Oscarov." }
@@ -67,8 +67,8 @@ questions:
     wrong:
       - { text: Šarlatán, why: "Je to český kandidát od Agnieszky Holland." }
       - { text: Obchod na korze, why: "Oscara získal ako československý film, nie ako slovenský kandidát." }
-      - { text: Slnko v sieti, why: "Film z roku 1963, no na Oscara ho Slovensko nevyslalo." }
-      - { text: Piargy, why: "Najocenenejší film cien Slnko v sieti, no ako kandidát ho zoznam neuvádza." }
+      - { text: Slnko v sieti, why: "Klasika z čias československej novej vlny; na Oscara ju Slovensko nevyslalo." }
+      - { text: Piargy, why: "Na cenách Slnko v sieti za rok 2022 získal najviac sošiek, no ako kandidát ho zoznam neuvádza." }
       - { text: Perinbaba, why: "Rozprávka z roku 1985 nie je v zozname." }
       - { text: Kristove roky, why: "Film z roku 1967 nie je v zozname." }
 
@@ -76,16 +76,16 @@ questions:
     type: pick
     prompt: V ktorých z týchto filmov a seriálov hral Jozef Kroner?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Jozef_Kroner
+    source: https://www.teraz.sk/kultura/pred-100-rokmi-sa-narodila-slovenska-he/782265-clanok.html; https://sfu.sk/novinky/portal-dafilms-sk-prinasa-kolekciu-filmov-pri-prilezitosti-storocnice-jozefa-kronera/; https://sk.wikipedia.org/wiki/Jozef_Kroner
     correct:
-      - { text: Obchod na korze, why: "Zahral Tóna Brtka, stolára." }
+      - { text: Obchod na korze, why: "Zahral postavu Tóna Brtka." }
       - { text: "Pacho, hybský zbojník", why: "V titulnej úlohe Pacha Matrtaja." }
-      - { text: Soľ nad zlato, why: "Hral šaša." }
-      - { text: Popolvár najväčší na svete, why: "Hral sluhu Šablicu." }
+      - { text: Soľ nad zlato, why: "Zahral si v tejto vianočnej rozprávke." }
+      - { text: Popolvár najväčší na svete, why: "Zahral si v tejto rozprávkovej komédii." }
       - { text: Tisícročná včela, why: "Zahral Martina Pichandu." }
-      - { text: Kubo, why: "Titulná rola z roku 1965." }
-      - { text: Sváko Ragan, why: "Titulná rola z roku 1976." }
-      - { text: Slovácko sa nesúdi, why: "Hral Matúša Pagáča." }
+      - { text: Kubo, why: "Televízna dráma z roku 1965 o prostoduchom mládencovi." }
+      - { text: Sváko Ragan, why: "Seriál z roku 1976 s titulnou postavou." }
+      - { text: Slovácko sa nesúdi, why: "Jeden z jeho televíznych seriálov z polovice 70. rokov." }
     wrong:
       - { text: Čiara, why: "Film z roku 2017, Kroner zomrel v roku 1998." }
       - { text: Ema a smrtihlav, why: "Film z roku 2024, vznikol dávno po jeho smrti." }
@@ -98,15 +98,15 @@ questions:
     type: pick
     prompt: Kto z týchto hercov hral vo vianočnej rozprávke Soľ nad zlato (1982)?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/So%C4%BE_nad_zlato_(film)
+    source: https://www.ceskatelevize.cz/porady/21532-sul-nad-zlato/tvurci/; https://spravy.stvr.sk/2021/12/herecky-univerzal-anton-korenci-vynikal-na-divadelnych-doskach-i-televiznych-obrazovkach/; https://sk.wikipedia.org/wiki/So%C4%BE_nad_zlato_(film)
     correct:
-      - { text: Libuše Šafránková, why: "Hrala princeznú Marušku." }
-      - { text: Gábor Nagy, why: "Hral Soľného princa." }
-      - { text: Ladislav Chudík, why: "Hral kráľa podsvetia." }
-      - { text: Juraj Kukura, why: "Hral kráľa Norberta." }
-      - { text: Jozef Kroner, why: "Hral šaša." }
-      - { text: Karol Machata, why: "Hral kráľa Pravoslava." }
-      - { text: Anton Korenči, why: "Hral pokladníka." }
+      - { text: Libuše Šafránková, why: "Česká herečka v hlavnej ženskej úlohe." }
+      - { text: Gábor Nagy, why: "Maďarský herec, ktorý hral Soľného princa." }
+      - { text: Ladislav Chudík, why: "Zahral si jednu z kľúčových úloh príbehu." }
+      - { text: Juraj Kukura, why: "Hral jedného z kráľov v príbehu." }
+      - { text: Jozef Kroner, why: "Patril k hviezdnemu obsadeniu." }
+      - { text: Karol Machata, why: "Hral kráľa, ktorý rozdeľuje vládu medzi dcéry." }
+      - { text: Anton Korenči, why: "Martin Hollý ho obsadil do tejto rozprávky." }
     wrong:
       - { text: Marián Labuda, why: "V uvedenom obsadení nie je." }
       - { text: Emília Vášáryová, why: "V uvedenom obsadení nie je." }
@@ -117,63 +117,61 @@ questions:
 
   - id: film-pacho-herci
     type: pick
-    prompt: Kto z týchto hercov a tvorcov má úlohu v komédii Pacho, hybský zbojník?
+    prompt: Kto z týchto hercov má úlohu v komédii Pacho, hybský zbojník?
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Pacho,_hybsk%C3%BD_zbojn%C3%ADk
+    source: https://sfu.sk/eshop/pacho-hybsky-zbojnik/; https://www.ceskatelevize.cz/porady/10162410548-pacho-hybsky-zbojnik/tvurci/; https://sk.wikipedia.org/wiki/Pacho,_hybsk%C3%BD_zbojn%C3%ADk
     correct:
       - { text: Jozef Kroner, why: "V titulnej úlohe Pacha Matrtaja." }
-      - { text: Marián Labuda, why: "Hral grófa Erdődyho." }
-      - { text: Slávka Budínová, why: "Hrala Máriu Teréziu." }
-      - { text: Juraj Herz, why: "Český režisér tu hral majora Kuntza." }
-      - { text: Karol Čálik, why: "Hral Jana." }
-      - { text: Dušan Blaškovič, why: "Hral Ondra." }
-      - { text: Ida Rapaičová, why: "Hrala grófku Erdődyovú." }
+      - { text: Marián Labuda, why: "Obľúbený komik, ktorý sa v tejto komédii objavil v jednej z úloh." }
+      - { text: Slávka Budínová, why: "Patrí k obsadeniu tejto komédie." }
+      - { text: Karol Čálik, why: "Patrí k hlavnému obsadeniu filmu." }
+      - { text: Dušan Blaškovič, why: "Patrí k hlavnému obsadeniu filmu." }
+      - { text: Ida Rapaičová, why: "Patrí k obsadeniu tejto komédie." }
     wrong:
       - { text: Libuše Šafránková, why: "Hrala v rozprávke Soľ nad zlato." }
       - { text: Ida Kamińska, why: "Hrala v Obchode na korze." }
       - { text: Marián Bielik, why: "Hral vo filme Slnko v sieti." }
       - { text: Eva Vejmělková, why: "Hrala vo filme Fontána pre Zuzanu." }
-      - { text: Gábor Nagy, why: "Hral Soľného princa." }
+      - { text: Gábor Nagy, why: "Zahral si v rozprávke Soľ nad zlato." }
 
   - id: tv-panelak-fakty
     type: pick
     prompt: Ktoré tvrdenia o seriáli Panelák sú pravdivé?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Panel%C3%A1k_(seri%C3%A1l)
+    source: https://dennikn.sk/163742/preco-vydrzal-panelak-rekordnych-1309-dielov/; https://www.joj.sk/panelak/novinky/169046-najkrajsi-darcek-pre-divakov-k-nasmu-15-vyrociu-oblubeny-panelak-sa-vracia-spat; https://sk.wikipedia.org/wiki/Panel%C3%A1k_(seri%C3%A1l)
     correct:
-      - { text: Vysielala ho televízia JOJ, why: "Bol to prvý slovenský denný seriál tejto televízie." }
-      - { text: Začal sa vysielať vo februári 2008, why: "Prvý diel išiel 18. februára 2008." }
-      - { text: Hlavnú úlohu Ivany Schwarzovej hrala Diana Mórová, why: "Ivana sa stala kľúčovou postavou." }
-      - { text: Úvodnú pieseň naspievala skupina Desmod, why: "Znela v úvodnej znelke." }
-      - { text: Vrátil sa po prestávke v roku 2017, why: "Šestnásta séria bežala od marca do augusta 2017." }
-      - { text: Hosťovala v ňom tenistka Daniela Hantuchová, why: "Medzi hosťami boli aj Anastacia a Richard Müller." }
-      - { text: Spoluvytvoril ho Andy Kraus, why: "Bol autorom námetu a producentom seriálu." }
+      - { text: Vysielala ho televízia JOJ, why: "Bol to najdlhšie vysielaný denný seriál na Slovensku." }
+      - { text: Začal sa vysielať vo februári 2008, why: "Prvý diel išiel 18. februára 2008 a videlo ho vyše 700-tisíc ľudí." }
+      - { text: Ivanku z Paneláku hrala Diana Mórová, why: "Ivanka patrila k ústredným postavám seriálu." }
+      - { text: Úvodnú pieseň naspievala skupina Desmod, why: "Znela v úvodnej znelke seriálu." }
+      - { text: Vrátil sa po prestávke v roku 2017, why: "Brány Paneláku sa znova otvorili 29. marca." }
+      - { text: Autorom námetu bol Andy Kraus, why: "Bol aj scenáristom a občasným režisérom seriálu." }
     wrong:
       - { text: Vysielala ho televízia Markíza, why: "Markíza vysielala Susedov." }
-      - { text: Skončil po štyroch sériách, why: "Mal šestnásť sérií." }
-      - { text: Titulnú pieseň spieval Pavol Habera, why: "To je pieseň zo seriálu Susedia." }
-      - { text: Skončil definitívne v roku 2015, why: "Po ohlásenom konci sa v roku 2017 vrátil." }
-      - { text: Hlavnou postavou bol lesník František Stromokocúr, why: "To je hrdina Susedov." }
+      - { text: Skončil po štyroch sériách, why: "Bežal od roku 2008 vyše sedem rokov a v roku 2017 sa ešte vrátil." }
+      - { text: Titulnú pieseň spieval Pavol Habera, why: "V úvodnej znelke spieval Kuly s kapelou Desmod." }
+      - { text: Skončil definitívne v roku 2015, why: "Po tomto konci sa v roku 2017 vrátil." }
+      - { text: Hlavnou postavou bol lesník František Stromokocúr, why: "Stromokocúrovci sú z iného seriálu." }
       - { text: Vysielal sa len raz týždenne, why: "Bol to denný seriál." }
 
   - id: tv-susedia-herci
     type: pick
     prompt: Kto z nich patrí k hlavnej zostave seriálu Susedia?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Susedia_(seri%C3%A1l)
+    source: https://www.markiza.sk/relacie/susedia/obsadenie; https://sk.wikipedia.org/wiki/Susedia_(seri%C3%A1l)
     correct:
-      - { text: Peter Marcin, why: "Hrá lesníka Stromokocúra; postavy vznikli v kabarete Twister." }
-      - { text: Andy Kraus, why: "Hrá Maďara Lászlóa Komároma." }
-      - { text: Zuzana Tlučková, why: "Hrá Zuzanu Stromokocúrovú." }
-      - { text: Viki Ráková, why: "Hrá Ildikó Komárom." }
-      - { text: Marta Sládečková, why: "Hrá susedu Martu Sladkú." }
-      - { text: Kristína Pírová, why: "Hrá dcéru Milku." }
-      - { text: Tomáš Majláth, why: "Hrá syna Gergelyho." }
+      - { text: Peter Marcin, why: "Patrí k obsadeniu seriálu aj v 10. sérii." }
+      - { text: Andy Kraus, why: "Je aj tvorcom Paneláku." }
+      - { text: Zuzana Tlučková, why: "Patrí k obsadeniu seriálu aj v 10. sérii." }
+      - { text: Viki Ráková, why: "Hrala aj v Paneláku." }
+      - { text: Marta Sládečková, why: "Patrí k obsadeniu seriálu aj v 10. sérii." }
+      - { text: Kristína Pírová, why: "Patrí k obsadeniu seriálu aj v 10. sérii." }
+      - { text: Tomáš Majláth, why: "Patrí k obsadeniu seriálu aj v 10. sérii." }
     wrong:
-      - { text: Diana Mórová, why: "Je Ivana z Paneláku." }
-      - { text: Hana Gregorová, why: "Je Jarmila z Paneláku." }
-      - { text: Jakub Prachař, why: "Je Míša z Paneláku." }
-      - { text: Branislav Bystriansky, why: "Je Imro z Paneláku." }
+      - { text: Diana Mórová, why: "Je Ivanka z Paneláku." }
+      - { text: Hana Gregorová, why: "Je Jarmilka z Paneláku." }
+      - { text: Jakub Prachař, why: "V obsadení Susedov nie je." }
+      - { text: Branislav Bystriansky, why: "Je Imriško z Paneláku." }
       - { text: Alexander Bárta, why: "Je Milan Kordiak z Paneláku." }
       - { text: Emília Vášáryová, why: "Hrala vo filme Čiara." }
 
@@ -181,18 +179,18 @@ questions:
     type: pick
     prompt: Kto z nich hral v thrilleri Čiara (2017) z prostredia slovensko-ukrajinskej hranice?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/The_Line_(2017_film)
+    source: https://www.hollywoodreporter.com/movies/movie-reviews/line-ciara-1019041/; https://www.stvr.sk/novinky/tipy-z-programu/240304/ciara-na-jednotke-nezmeskajte-paseracky-triler; https://en.wikipedia.org/wiki/The_Line_(2017_film)
     correct:
-      - { text: Tomáš Maštalír, why: "Hral Adama Krajňáka." }
-      - { text: Zuzana Fialová, why: "Hrala Sašu; v roku 2006 vyhrala aj Let's Dance." }
-      - { text: Emília Vášáryová, why: "Hrala Annu Krajňákovú." }
-      - { text: Stanislav Boklan, why: "Hral Krulla." }
-      - { text: Andrej Hryc, why: "Hral Petra Bernarda." }
+      - { text: Tomáš Maštalír, why: "Hral Adama Krajňáka, šéfa pašeráckeho gangu." }
+      - { text: Zuzana Fialová, why: "Hrala Adamovu manželku; v roku 2006 vyhrala aj Let's Dance." }
+      - { text: Emília Vášáryová, why: "Hrala matku rodiny, prísnu Annu." }
+      - { text: Stanislav Boklan, why: "Ukrajinský herec, ktorý hral mafiána Krulla." }
+      - { text: Andy Hryc, why: "Zahral si v tomto thrilleri aj on." }
     wrong:
       - { text: Alexandra Borbély, why: "Hrala vo filme Ema a smrtihlav." }
       - { text: Nico Klimek, why: "Hral vo filme Ema a smrtihlav." }
       - { text: Ivan Trojan, why: "Hral vo filme Šarlatán." }
-      - { text: Diana Mórová, why: "Je Ivana z Paneláku." }
+      - { text: Diana Mórová, why: "Je Ivanka z Paneláku." }
       - { text: Jozef Kroner, why: "Zomrel v roku 1998." }
       - { text: Libuše Šafránková, why: "Hrala v rozprávke Soľ nad zlato." }
 
@@ -200,15 +198,15 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o filme Šarlatán (2020) sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Charlatan_(2020_film)
+    source: https://variety.com/2020/film/awards/agnieszka-holland-charlatan-czech-republic-oscar-academy-awards-1234802343/; https://www.hollywoodreporter.com/movies/movie-news/oscars-2021-charlatan-wins-czech-lion-best-film-4145427/; https://ceskylev.cz/en/news/charlatan; https://ct24.ceskatelevize.cz/clanek/kultura/agnieszka-hollandova-neni-zadny-sarlatan-zacala-natacet-chystany-film-o-ceskem-leciteli-66542; https://en.wikipedia.org/wiki/Charlatan_(2020_film)
     correct:
-      - { text: Režírovala ho Agnieszka Holland, why: "Poľská režisérka." }
-      - { text: Hlavného hrdinu hral Ivan Trojan, why: "Za rolu získal českého Leva." }
-      - { text: Premiéru mal na festivale Berlinale, why: "Premiéra bola 27. februára 2020." }
-      - { text: Na jeho výrobe sa podieľali aj slovenskí koproducenti, why: "Koprodukcia ČR, Írska, Slovenska a Poľska." }
-      - { text: Získal Českého leva za najlepší film, why: "Zo 14 nominácií vyhral päť sošiek." }
+      - { text: Režírovala ho Agnieszka Holland, why: "Poľská režisérka, ktorá v 60. rokoch študovala na pražskej FAMU." }
+      - { text: Hlavného hrdinu hral Ivan Trojan, why: "Za rolu získal Českého leva; mladého hrdinu hral jeho syn Josef." }
+      - { text: Premiéru mal na festivale Berlinale, why: "Uviedli ho v sekcii Berlinale Special Gala." }
+      - { text: Na jeho výrobe sa podieľali aj slovenskí koproducenti, why: "Ide o česko-írsko-poľsko-slovenskú koprodukciu." }
+      - { text: Získal Českého leva za najlepší film, why: "Vyhral spolu päť Českých levov." }
       - { text: Bol českým kandidátom na Oscara, why: "Dostal sa aj do užšieho výberu." }
-      - { text: Točilo sa aj vo väznici v Mladej Boleslavi, why: "Natáčanie trvalo 36 dní." }
+      - { text: Točilo sa aj vo väznici v Mladej Boleslavi, why: "Prvá klapka padla práve vo väznici." }
       - { text: Vychádza zo života liečiteľa Jana Mikoláška, why: "Bylinkár z prvej polovice 20. storočia." }
     wrong:
       - { text: Bol slovenským kandidátom na Oscara, why: "Bol to český kandidát." }
@@ -216,27 +214,25 @@ questions:
       - { text: Premiéra bola v Cannes, why: "Bola v Berlíne." }
       - { text: Hlavnú úlohu hral Milan Ondrík, why: "Hral ju Ivan Trojan." }
       - { text: Film získal Oscara, why: "Zostal pri užšom výbere." }
-      - { text: Dialógy sú po slovensky, why: "Film je po česky." }
+      - { text: Dialógy sú po slovensky, why: "Film je prevažne po česky." }
 
   - id: film-obchod-na-korze-fakty
     type: pick
     prompt: Ktoré tvrdenia o filme Obchod na korze sú pravdivé?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Obchod_na_korze
+    source: https://www.oscars.org/oscars/ceremonies/1966; https://www.oscars.org/oscars/ceremonies/1967; https://www.teraz.sk/slovensko/pred-60-rokmi-ziskal-obchod-na-korze-ak/956091-clanok.html; https://nfa.cz/en/25768-shop-on-main-street; https://sk.wikipedia.org/wiki/Obchod_na_korze
     correct:
-      - { text: Získal Oscara za najlepší cudzojazyčný film, why: "Ceremónia 1966; bol to prvý československý Oscar." }
-      - { text: Režírovali ho Ján Kadár a Elmar Klos, why: "Spoločne napísali s Grosmanom aj scenár." }
-      - { text: Vychádza z novely Ladislava Grosmana, why: "Grosman napísal predlohu aj scenár." }
-      - { text: Natáčalo sa v Sabinove, why: "Pôvodne mala byť Rožňava, no vedenie mesta odmietlo." }
-      - { text: Hudbu zložil Zdeněk Liška, why: "Hudbu vydali aj na platni v USA." }
+      - { text: Získal Oscara za najlepší cudzojazyčný film, why: "Ceremónia bola 18. apríla 1966 v Santa Monice." }
+      - { text: Režírovali ho Ján Kadár a Elmar Klos, why: "Nakrútili spolu aj ďalšie filmy československej novej vlny." }
+      - { text: Vychádza z predlohy Ladislava Grosmana, why: "Grosman sa podieľal aj na scenári." }
+      - { text: Natáčalo sa v Sabinove, why: "Mesto sa v roku 1964 premenilo na filmový ateliér." }
       - { text: Ida Kamińska bola nominovaná na Oscara za hlavnú rolu, why: "Cenu však získala Elizabeth Taylor." }
-      - { text: Po roku 1969 ho zakázali, why: "Po emigrácii Jána Kadára." }
-      - { text: Získal cenu newyorských filmových kritikov, why: "Dostal ju v roku 1966." }
+      - { text: V Cannes dostali Kamińska aj Kroner zvláštne uznanie za herecké výkony, why: "Obaja hlavní herci tak získali spoločné ocenenie." }
     wrong:
       - { text: Ida Kamińska získala Oscara, why: "Bola len nominovaná." }
-      - { text: Celý sa natáčal v Rožňave, why: "Vedenie mesta Rožňava natáčanie odmietlo." }
+      - { text: Celý sa natáčal v Rožňave, why: "Natáčalo sa v Sabinove a dokrúcalo v Prahe na Barrandove." }
       - { text: Režíroval ho Štefan Uher, why: "Uher natočil Slnko v sieti." }
-      - { text: Získal Zlatú palmu v Cannes, why: "V Cannes dostal len čestné uznanie." }
+      - { text: Získal Zlatú palmu v Cannes, why: "V Cannes dostali len herci zvláštne uznanie." }
       - { text: Hudbu zložil Ilja Zeljenka, why: "Zeljenka skomponoval hudbu k Slnku v sieti." }
       - { text: Hlavný hrdina Tóno Brtko je mäsiar, why: "Je to stolár." }
 
@@ -244,35 +240,34 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o rozprávke Perinbaba (1985) sú pravdivé?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Perinbaba
+    source: https://www.nfa.cz/cs/29831-perinbaba; https://www.ceskatelevize.cz/porady/10162017173-perinbaba/tvurci/; https://sfu.sk/en/films/perinbaba-two-realms/; https://www.teraz.sk/kultura/od-svetovej-premiery-perinbaby-v-benat/498855-clanok.html; https://en.wikipedia.org/wiki/Perinbaba
     correct:
-      - { text: Režíroval ju Juraj Jakubisko, why: "Premiéra bola 1. novembra 1985." }
-      - { text: Perinbabu hrala Giulietta Masina, why: "Jakubisko tvrdí, že ju presvedčil Federico Fellini." }
+      - { text: Režíroval ju Juraj Jakubisko, why: "Je to rozprávka, bez ktorej si mnohí Slováci nevedia predstaviť Vianoce." }
+      - { text: Perinbabu hrala Giulietta Masina, why: "Bol to jej návrat na plátno po dvadsiatich rokoch." }
       - { text: Hudbu zložil Petr Hapka, why: "Český skladateľ." }
-      - { text: Vznikla v koprodukcii s mníchovským štúdiom Omnia Film, why: "Ide o československo-nemeckú koprodukciu." }
-      - { text: Vychádza z rozprávky bratov Grimmovcov Matka Hulda, why: "Scenár upravil Jakubisko s Ľubomírom Feldekom." }
-      - { text: Pokračovanie Perinbaba a dva svety vyšlo v roku 2023, why: "Režíroval ho opäť Jakubisko." }
+      - { text: Vznikla v koprodukcii so západonemeckým partnerom, why: "Vďaka tomu mohli zahraniční herci dostať niektoré roly." }
+      - { text: Vychádza z rozprávky bratov Grimmovcov, why: "Nemci ju tiež spájajú s Vianocami." }
+      - { text: Pokračovanie Perinbaba a dva svety vyšlo v roku 2023, why: "Vznikol takmer štyridsať rokov po pôvodnej rozprávke." }
     wrong:
       - { text: Režíroval ju Martin Hollý, why: "Hollý natočil Soľ nad zlato." }
       - { text: Hudbu zložil Karel Svoboda, why: "Svoboda skomponoval hudbu k Soli nad zlato." }
-      - { text: Perinbabu hrala Libuše Šafránková, why: "Hrala princeznú v Soli nad zlato." }
+      - { text: Perinbabu hrala Libuše Šafránková, why: "Hrala v Soli nad zlato." }
       - { text: Pokračovanie vyšlo v roku 1995, why: "Prišlo až v roku 2023." }
       - { text: Vychádza z rozprávky Pavla Dobšinského, why: "Predlohou je Grimm." }
-      - { text: Bola čisto slovenská bez zahraničnej účasti, why: "Bola to koprodukcia so Západným Nemeckom." }
+      - { text: Bola čisto slovenská bez zahraničnej účasti, why: "Bola to koprodukcia so západonemeckým partnerom." }
 
   - id: film-fontana-fakty
     type: pick
     prompt: Ktoré tvrdenia o hudobnom filme Fontána pre Zuzanu sú pravdivé?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Font%C3%A1na_pre_Zuzanu
+    source: https://www.teraz.sk/kultura/ceskoslovensko-100-rokov-100-hitov/357410-clanok.html; https://www.topky.sk/cl/10/236248/Fontanu-pre-Zuzanu-uvedu-slavnostne-do-prevadzky; https://www.teraz.sk/magazin/eva-vejmelkova-znama-z-filmu-fontan/381465-clanok.html; https://sk.wikipedia.org/wiki/Font%C3%A1na_pre_Zuzanu
     correct:
       - { text: Režíroval ho Dušan Rapoš, why: "Premiéra bola v marci 1986." }
-      - { text: Vychádza z knihy Eleonóry Gašparovej, why: "Scenár napísal Karol Hlávka." }
-      - { text: Hudbu zložil Vašo Patejdl, why: "Zároveň vo filme spevácky účinkuje." }
-      - { text: Zuzanu Petrovú hrala Eva Vejmělková, why: "Olina Zrubca hral Jiří Bábek." }
-      - { text: Fontána z filmu stojí na Kupeckého ulici v Bratislave, why: "Natáčalo sa aj v Uherskom Hradišti." }
-      - { text: Muzikál podľa príbehu mal premiéru v roku 2008, why: "Prišiel v októbri 2008." }
-      - { text: Robo Grigorov v ňom hral aj spieval, why: "Hral postavu Vikiho." }
+      - { text: Vychádza z knihy Eleonóry Gašparovej, why: "Film vznikol podľa jej románu." }
+      - { text: Hudbu zložil Vašo Patejdl, why: "Napísal pesničky aj celú hudbu k filmu." }
+      - { text: Zuzanu hrala Eva Vejmělková, why: "Olina hral Jiří Bábek." }
+      - { text: Fontána z filmu stojí na Kupeckého ulici v Bratislave, why: "Vznikla ako filmová kulisa; v roku 2008 ju slávnostne spustili." }
+      - { text: Muzikál podľa príbehu mal premiéru v roku 2008, why: "Prišiel 10. októbra v Divadle Nová scéna." }
     wrong:
       - { text: Zuzanu hrala Táňa Pauhofová, why: "Zuzanu hrala Eva Vejmělková." }
       - { text: Hudbu zložil Karel Svoboda, why: "Hudbu skomponoval Vašo Patejdl." }
@@ -286,23 +281,23 @@ questions:
     prompt: Kto z nich vyhral slovenskú reláciu Let's Dance alebo SuperStar?
     difficulty: 2
     asOf: "2025"
-    note: "Ďalší zdroj pre SuperStar: https://sk.wikipedia.org/wiki/Slovensko_h%C4%BEad%C3%A1_SuperStar"
-    source: https://en.wikipedia.org/wiki/Let%27s_Dance_(Slovak_TV_series)
+    note: "Víťazi 1. až 10. série Let's Dance podľa SITA; SuperStar podľa Topky (roky pri 2. a 3. sérii sa v zdrojoch rozchádzajú, preto sa neuvádzajú)."
+    source: https://sita.sk/finale-lets-dance-2025-na-parket-sa-vrati-vitaz-7-serie-jan-kolenik-kto-vyhra-jubilejnu-desiatu-foto/; https://www.topky.sk/cl/100313/9479513/Vitazi-SuperStar-po-rokoch--FOTO-Z-tychto-su-velke-hviezdy--na-niektorych-sa-uplne-zabudlo-; https://en.wikipedia.org/wiki/Let%27s_Dance_(Slovak_TV_series)
     correct:
       - { text: Zuzana Fialová, why: "Prvá víťazka Let's Dance v roku 2006." }
       - { text: Nela Pocisková, why: "Vyhrala Let's Dance v roku 2010." }
-      - { text: Ján Koleník, why: "Víťaz Let's Dance 2022." }
+      - { text: Ján Koleník, why: "Víťaz siedmej série v roku 2022." }
       - { text: Jakub Jablonský, why: "Víťaz deviatej série v roku 2024." }
       - { text: Kristián Baran, why: "Víťaz desiatej série v roku 2025." }
-      - { text: Katarína Koščová, why: "Prvá víťazka SuperStar v roku 2005." }
+      - { text: Katarína Koščová, why: "Prvá víťazka SuperStar." }
       - { text: Peter Cmorík, why: "Víťaz druhej série SuperStar." }
-      - { text: Vierka Berkyová, why: "Víťazka tretej série SuperStar z roku 2007." }
+      - { text: Vierka Berkyová, why: "Víťazka tretej série SuperStar." }
     wrong:
-      - { text: Adela Vinczeová, why: "Moderovala Let's Dance aj SuperStar." }
-      - { text: Martin Rausch, why: "Moderoval SuperStar." }
-      - { text: Pavol Habera, why: "Bol porotcom v SuperStar." }
-      - { text: Dara Rolins, why: "Bola porotkyňou v SuperStar." }
-      - { text: Laco Lučenič, why: "Bol porotcom v SuperStar." }
+      - { text: Adela Vinczeová, why: "Známa moderátorka, no ani jednu z týchto šou nevyhrala." }
+      - { text: Martin Rausch, why: "Známy moderátor, no ani jednu z týchto šou nevyhral." }
+      - { text: Pavol Habera, why: "Známy spevák, no ani jednu z týchto šou nevyhral." }
+      - { text: Dara Rolins, why: "Známa speváčka, no ani jednu z týchto šou nevyhrala." }
+      - { text: Laco Lučenič, why: "Známy hudobník, no ani jednu z týchto šou nevyhral." }
 
   - id: film-roky-vydania
     type: order
@@ -310,8 +305,8 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Juraj_Jakubisko
-    note: "Ďalšie zdroje: sk.wikipedia, články Obchod na korze, Perinbaba a Fontána pre Zuzanu."
+    source: https://www.nfa.cz/cs/29831-perinbaba; https://nfa.cz/en/25768-shop-on-main-street; https://www.teraz.sk/kultura/odisla-legenda-zomrel-reziser-juraj/696907-clanok.html; https://www.teraz.sk/kultura/ceskoslovensko-100-rokov-100-hitov/357410-clanok.html; https://www.hollywoodreporter.com/movies/movie-reviews/line-ciara-1019041/
+    note: "Ďalší zdroj: sk.wikipedia, články Obchod na korze, Perinbaba a Fontána pre Zuzanu."
     items:
       - { text: Obchod na korze, value: 1965 }
       - { text: Kristove roky, value: 1967 }
@@ -326,7 +321,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Juraj_Jakubisko
+    source: https://www.teraz.sk/kultura/odisla-legenda-zomrel-reziser-juraj/696907-clanok.html; https://ct24.ceskatelevize.cz/kultura/3567670-zemrel-fellini-vychodu-juraj-jakubisko; https://sk.wikipedia.org/wiki/Juraj_Jakubisko
     items:
       - { text: Kristove roky, value: 1967 }
       - { text: "Vtáčkovia, siroty a blázni", value: 1969 }
@@ -341,7 +336,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Let%27s_Dance_(Slovak_TV_series)
+    source: https://sita.sk/finale-lets-dance-2025-na-parket-sa-vrati-vitaz-7-serie-jan-kolenik-kto-vyhra-jubilejnu-desiatu-foto/; https://en.wikipedia.org/wiki/Let%27s_Dance_(Slovak_TV_series)
     items:
       - { text: Zuzana Fialová, value: 2006 }
       - { text: Michaela Čobejová, value: 2008 }
@@ -356,7 +351,7 @@ questions:
     direction: asc
     unit: rok výberu
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_Slovak_submissions_for_the_Academy_Award_for_Best_International_Feature_Film
+    source: https://kultura.zpravy.idnes.cz/slovensko-na-oscary-vysila-slunecni-stat-f19-/show_oscar.aspx?c=A050929_161148_show_aktual_pei; https://www.screendaily.com/news/in-profile-the-87-foreign-language-oscar-2019-contenders/5131442.article; https://www.hollywoodreporter.com/news/oscars-slovakia-selects-line-foreign-language-category-1041836; https://www.screendaily.com/news/slovakia-selects-venice-toronto-title-victim-as-oscars-2023-international-feature-entry-exclusive/5174497.article; https://en.wikipedia.org/wiki/List_of_Slovak_submissions_for_the_Academy_Award_for_Best_International_Feature_Film
     items:
       - { text: Všetko čo mám rád, value: 1993 }
       - { text: Záhrada, value: 1995 }
@@ -367,14 +362,14 @@ questions:
 
   - id: tv-panelak-diely
     type: number
-    prompt: Koľko dielov (v 16 sériách) mal seriál Panelák?
-    answer: 1351
+    prompt: Koľko dielov mal seriál Panelák do konca svojho pôvodného behu v júni 2015?
+    answer: 1309
     unit: dielov
     scale: log
     tolerance: 0.1
-    why: Bežal s prestávkou od roku 2008 do roku 2017.
+    why: Televízia JOJ ho skončila 17. júna 2015; v roku 2017 sa ešte vrátil s ďalšou sériou.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Panel%C3%A1k_(seri%C3%A1l)
+    source: https://dennikn.sk/163742/preco-vydrzal-panelak-rekordnych-1309-dielov/; https://sk.wikipedia.org/wiki/Panel%C3%A1k_(seri%C3%A1l)
 
   - id: film-fontana-rok
     type: number
@@ -383,9 +378,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 2
-    why: Premiéra bola 20. marca 1986.
+    why: Premiéra bola v marci 1986.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Font%C3%A1na_pre_Zuzanu
+    source: https://www.teraz.sk/kultura/ceskoslovensko-100-rokov-100-hitov/357410-clanok.html; https://sk.wikipedia.org/wiki/Font%C3%A1na_pre_Zuzanu
 
   - id: film-obchod-oscar-rok
     type: number
@@ -394,16 +389,16 @@ questions:
     unit: rok
     scale: linear
     tolerance: 1
-    why: Bol to prvý československý film s touto cenou.
+    why: Ceremónia bola 18. apríla 1966 v Santa Monice.
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Obchod_na_korze
+    source: https://www.oscars.org/oscars/ceremonies/1966; https://sk.wikipedia.org/wiki/Obchod_na_korze
 
   - id: film-slnko-v-sieti-rezia
     type: choice
     prompt: Kto režíroval klasický film Slnko v sieti?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/The_Sun_in_a_Net
-    correct: { text: Štefan Uher, why: "Podľa poviedok Alfonza Bednára; po ňom je pomenovaná aj filmová cena." }
+    source: https://sfu.sk/en/eshop/the-sun-in-a-net/; https://www.teraz.sk/slovensko/stefan-uher-reziser-kultoveho-slnka/890396-clanok.html; https://en.wikipedia.org/wiki/The_Sun_in_a_Net
+    correct: { text: Štefan Uher, why: "Scenár vznikol podľa poviedok Alfonza Bednára; po filme sa volajú aj slovenské filmové ceny Slnko v sieti." }
     wrong:
       - { text: Juraj Jakubisko, why: "Natočil Perinbabu a Tisícročnú včelu." }
       - { text: Martin Ťapák, why: "Natočil Pacha, hybského zbojníka." }
@@ -413,9 +408,9 @@ questions:
     type: choice
     prompt: Kto hral stolára Tóna Brtka v Obchode na korze?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Obchod_na_korze
-    correct: { text: Jozef Kroner, why: "Rolu, ktorá mu priniesla svetovú slávu." }
+    source: https://sfu.sk/novinky/portal-dafilms-sk-prinasa-kolekciu-filmov-pri-prilezitosti-storocnice-jozefa-kronera/; https://www.teraz.sk/slovensko/pred-60-rokmi-ziskal-obchod-na-korze-ak/956091-clanok.html; https://sk.wikipedia.org/wiki/Obchod_na_korze
+    correct: { text: Jozef Kroner, why: "V Cannes za túto rolu dostal zvláštne uznanie." }
     wrong:
-      - { text: Ladislav Chudík, why: "Hral kráľa podsvetia v Soli nad zlato." }
-      - { text: Marián Labuda, why: "Hral grófa v Pachovi." }
-      - { text: Juraj Kukura, why: "Hral kráľa v Soli nad zlato." }
+      - { text: Ladislav Chudík, why: "Hral v rozprávke Soľ nad zlato." }
+      - { text: Marián Labuda, why: "Hral v komédii Pacho, hybský zbojník." }
+      - { text: Juraj Kukura, why: "Hral v rozprávke Soľ nad zlato." }
