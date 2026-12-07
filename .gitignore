@@ -11,3 +11,7 @@ public/packs/
 .env
 docs/.room-shots/
 __pycache__/
+
+# wikidata-gen
+/.cache/
+/drafts/
