@@ -402,15 +402,15 @@ questions:
 
   - id: pocet-hovoriacich
     type: number
-    prompt: "Koľko ľudí na svete má slovenčinu ako materinský jazyk?"
+    prompt: "Približne koľko ľudí na svete hovorí slovensky (väčšina z nich na Slovensku)?"
     answer: 5000000
     unit: ľudí
     scale: log
     tolerance: 0.2
     asOf: "2021"
-    why: "Okolo päť miliónov rodených hovoriacich a dva milióny ďalších, ktorí ju ovládajú ako druhý jazyk."
+    why: "Univerzitné a encyklopedické zdroje uvádzajú okolo päť miliónov, najviac na Slovensku, kde je slovenčina úradným jazykom."
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Slovak_language
+    source: "https://www.langcen.cam.ac.uk/resources/langs/slovak.html; https://www.ebsco.com/research-starters/language-and-linguistics/slovak-language; https://en.wikipedia.org/wiki/Slovak_language"
 
   # ---------- choice ----------
   - id: pismeno-iba-sk

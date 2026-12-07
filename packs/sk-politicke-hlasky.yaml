@@ -458,19 +458,19 @@ questions:
       - { text: "Robert Fico", value: 2006, why: "Prvá vláda od 4. júla 2006." }
       - { text: "Iveta Radičová", value: 2010, why: "Od júla 2010 do apríla 2012." }
       - { text: "Peter Pellegrini", value: 2018, why: "Od marca 2018." }
-      - { text: "Igor Matovič", value: 2020, why: "Od marca 2020 do 1. apríla 2021." }
+      - { text: "Igor Matovič", value: 2020, why: "Od vymenovania 21. marca 2020 do 1. apríla 2021." }
       - { text: "Ľudovít Ódor", value: 2023, why: "Úradnícka vláda od 15. mája do októbra 2023." }
 
   - id: matovic-dni-premierom
     type: number
-    prompt: "Koľko dní bol Igor Matovič predsedom vlády?"
-    answer: 374
+    prompt: "Koľko dní viedol Igor Matovič vládu, počítané od jeho vymenovania do vymenovania jeho nástupcu?"
+    answer: 376
     unit: "dní"
     scale: log
     tolerance: 0.1
-    why: "Noviny.sk napočítali 374 dní; vládu od neho 1. apríla 2021 prevzal Eduard Heger."
+    why: "Od vymenovania vlády 21. 3. 2020 do vymenovania Eduarda Hegera 1. 4. 2021 je to 376 dní (Noviny.sk uvádzali 374)."
     difficulty: 2
-    source: "https://www.noviny.sk/slovensko/597245-matovic-bol-premierom-374-dni-takto-vyzerala-jeho-cesta-za-mocou https://sk.wikipedia.org/wiki/Zoznam_predsedov_vlády_Slovenska"
+    source: "https://archiv.prezident.sk/zuzana-caputova/en/article/prezidentka-vymenovala-vladu-igora-matovica; https://sita.sk/prezidentka-caputova-vymenuje-novu-vladu-premiera-hegera-nazivo/; https://www.noviny.sk/slovensko/597245-matovic-bol-premierom-374-dni-takto-vyzerala-jeho-cesta-za-mocou; https://sk.wikipedia.org/wiki/Zoznam_predsedov_vlády_Slovenska"
 
   - id: schifferova-honorar
     type: number

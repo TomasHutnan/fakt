@@ -407,17 +407,6 @@ questions:
       - text: Zákon čistoty piva vznikol až v 19. storočí
         why: Pochádza z roku 1516.
 
-  - id: pivo-pyramidy-liter
-    type: number
-    prompt: Koľko decilitrov piva dostával denne robotník pri stavbe egyptských pyramíd? (Pivo bolo súčasťou stravy.)
-    answer: 45
-    unit: dl
-    scale: log
-    tolerance: 0.25
-    why: Denná dávka bola štyri až päť litrov, teda asi 45 dl, aj keď to bolo oveľa slabšie pivo než dnešné.
-    difficulty: 2
-    source: https://en.wikipedia.org/wiki/Beer
-
   - id: pivo-cistota-suroviny
     type: choice
     prompt: Ktoré suroviny povoľoval pôvodný bavorský zákon čistoty piva z roku 1516?
