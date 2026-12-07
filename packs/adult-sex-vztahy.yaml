@@ -11,294 +11,280 @@ questions:
   # ---------- PICK ----------
   - id: antikoncepcia-pod-1-percento
     type: pick
-    prompt: Pri ktorých metódach otehotnie pri bežnom (nie dokonalom) používaní menej ako 1 % žien za prvý rok?
+    prompt: "Pri ktorých metódach otehotnie pri bežnom (nie dokonalom) používaní menej ako 1 % žien za prvý rok?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Comparison_of_birth_control_methods
+    source: "https://www.guttmacher.org/fact-sheet/contraceptive-effectiveness-united-states; https://www.fda.gov/consumers/free-publications-women/birth-control; https://en.wikipedia.org/wiki/Comparison_of_birth_control_methods"
     correct:
-      - text: hormonálne vnútromaternicové teliesko
-        why: Zlyhá asi u 0,2 % žien, či ho používajú dokonale alebo nie.
-      - text: medené vnútromaternicové teliesko
-        why: Bežné používanie 0,8 %, takže tesne pod hranicou.
-      - text: podkožný implantát
-        why: Len 0,05 %, najúčinnejšia vratná metóda v tabuľke.
-      - text: vazektómia
-        why: Asi 0,15 % pri bežnom používaní.
-      - text: podviazanie vajíčkovodov
-        why: Približne 0,5 %.
+      - text: "hormonálne vnútromaternicové teliesko"
+        why: "Podľa FDA zlyhá za rok u menej ako 1 zo 100 žien."
+      - text: "medené vnútromaternicové teliesko"
+        why: "Aj pri ňom otehotnie za rok menej ako 1 zo 100 žien."
+      - text: "podkožný implantát"
+        why: "Patrí k najúčinnejším vratným metódam, zlyhá u menej ako 1 % žien za rok."
+      - text: "vazektómia"
+        why: "Podľa FDA otehotnie za rok menej ako 1 zo 100 žien, ktorých partner ju podstúpil."
+      - text: "podviazanie vajíčkovodov"
+        why: "Sterilizácia žien zlyhá u menej ako 1 zo 100 žien za rok."
     wrong:
-      - text: mužský kondóm
-        why: Pri bežnom používaní 13 %, pri dokonalom 2 %.
-      - text: antikoncepčná tabletka
-        why: Dokonale 0,3 %, ale v reálnom živote so zabúdaním 7 %.
-      - text: antikoncepčná náplasť
-        why: Rovnako ako tabletka, bežne 7 %.
-      - text: vaginálny krúžok
-        why: Aj tu bežne 7 %.
-      - text: hormonálna injekcia
-        why: Bežne 4 %, dokonale 0,2 %.
-      - text: prerušovaný styk
-        why: Bežne 20 %, teda každá piata žena za rok.
-      - text: ženský kondóm
-        why: Bežne 21 %.
-      - text: spermicídny gél
-        why: Bežne 21 %, dokonale stále 16 %.
+      - text: "mužský kondóm"
+        why: "Pri bežnom používaní zlyhá asi u 13 % žien za rok, pri dokonalom u 2 % (Guttmacherov inštitút)."
+      - text: "antikoncepčná tabletka"
+        why: "Dokonale menej ako 1 %, ale v reálnom živote so zabúdaním asi 7 %."
+      - text: "antikoncepčná náplasť"
+        why: "Rovnako ako tabletka, bežne asi 7 %."
+      - text: "vaginálny krúžok"
+        why: "Aj tu bežne asi 7 %."
+      - text: "hormonálna injekcia"
+        why: "Bežne až 4 %, dokonale menej ako 1 %."
+      - text: "prerušovaný styk"
+        why: "Patrí k metódam, ktoré pri bežnom používaní zlyhajú u 14 až 27 % žien za rok."
+      - text: "ženský kondóm"
+        why: "Bežne asi 21 %, dokonale 5 %."
+      - text: "spermicídny gél"
+        why: "Spermicídy zlyhajú pri bežnom používaní u 21 až 28 % žien za rok (FDA)."
 
   - id: kondom-historia
     type: pick
-    prompt: Ktoré tvrdenia o histórii kondómov sú pravdivé?
+    prompt: "Ktoré tvrdenia o histórii kondómov sú pravdivé?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/History_of_condoms
+    source: "https://www.historyhit.com/the-history-of-condoms/; https://www.medibank.com.au/livebetter/be-magazine/wellbeing/the-history-of-the-condom/; https://daily.jstor.org/short-history-of-the-condom; https://en.wikipedia.org/wiki/History_of_condoms"
     correct:
-      - text: Gabriele Falloppio opísal plátenné puzdrá v spise o syfilise
-        why: De Morbo Gallico vyšiel v roku 1564; puzdrá sa namáčali v roztoku a uväzovali stužkou.
-      - text: Casanova ich pred použitím nafukoval, aby našiel dierky
-        why: Je to prvá známa kontrola kvality kondómov, zapísaná v jeho pamätiach.
-      - text: Pred 19. storočím sa robili z plátna alebo zo zvieracích čriev
-        why: Napríklad z čriev alebo mechúra.
-      - text: Prvý gumený kondóm vyrobili v roku 1855
-        why: Umožnila to vulkanizácia gumy z rokov 1839 až 1844.
-      - text: Značka Durex začala vyrábať latexové kondómy v roku 1932
-        why: London Rubber Company, latex nahradil hrubú gumu.
-      - text: Prvý lubrikovaný kondóm uviedol Durex v roku 1957
-        why: Dovtedy boli všetky „na sucho“.
+      - text: "Gabriele Falloppio odporúčal plátenné puzdrá ako ochranu pred pohlavnými chorobami"
+        why: "Taliansky lekár ich odporúčal mužom na ochranu pred syfilisom; rok 1564 uvádza Thackrayovo múzeum."
+      - text: "Casanova ich vraj pred použitím nafukoval, aby našiel dierky"
+        why: "Podľa History Hit ide o prvú známu kontrolu kvality, hoci iba „vraj“."
+      - text: "Pred 19. storočím sa robili z plátna alebo zo zvieracích čriev"
+        why: "Najčastejšie z čriev oviec, teliat či kôz (JSTOR Daily)."
+      - text: "Prvý gumený kondóm vyrobili v roku 1855"
+        why: "Po vulkanizácii gumy; veľkovýroba sa rozbehla v 60. rokoch 19. storočia."
+      - text: "Latexové kondómy prišli v 20. rokoch 20. storočia"
+        why: "Latex z gumy rozptýlenej vo vode nahradil hrubú gumu."
+      - text: "Prvý lubrikovaný kondóm uviedol Durex v roku 1957"
+        why: "Továrensky lubrikované kondómy dovtedy neexistovali."
     wrong:
-      - text: Názov má isto po lekárovi menom Condom
-        why: Príbeh o doktorovi Condomovi sa nikdy nepreukázal, pôvod slova je neznámy.
-      - text: Latexové kondómy existovali už v 18. storočí
-        why: Latexové prišli až koncom 20. rokov 20. storočia.
-      - text: Prvý polyuretánový kondóm prišiel v 50. rokoch
-        why: Polyuretánový Avanti uviedli až v 90. rokoch.
-      - text: Falloppio ich odporúčal najmä proti otehotneniu
-        why: Jeho spis bol o syfilise, „francúzskej chorobe“.
-      - text: Prvé gumené kondómy vznikli až po 2. svetovej vojne
-        why: Gumené existovali už od roku 1855.
+      - text: "Názov má isto po lekárovi menom Condom"
+        why: "Pôvod slova je neznámy; jedna z teórií ho odvodzuje z latinského condus, „nádoba“."
+      - text: "Latexové kondómy existovali už v 18. storočí"
+        why: "Latex prišiel až okolo roku 1920."
+      - text: "Prvý polyuretánový kondóm prišiel v 50. rokoch"
+        why: "V 50. rokoch sa kondómy zmenili na tenšie a lubrikované, nie na polyuretánové."
+      - text: "Falloppio ich odporúčal najmä proti otehotneniu"
+        why: "Odporúčal ich proti pohlavným chorobám, nie proti tehotenstvu."
+      - text: "Prvé gumené kondómy vznikli až po 2. svetovej vojne"
+        why: "Gumené kondómy sa vyrábali už od roku 1855."
 
   - id: vibrator-historia
     type: pick
-    prompt: Ktoré tvrdenia o histórii vibrátora sú podložené?
+    prompt: "Ktoré tvrdenia o histórii vibrátora sú podložené?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Vibrator_(sex_toy)
+    source: "https://www.scientificamerican.com/article/the-vibrator/; https://www.snopes.com/news/2020/06/08/vibrators-had-long-history-as-medical-quackery-before-rebranding-as-sex-toys/; https://melmagazine.com/en-us/story/hitachi-magic-wand-origin-story; https://www.refinery29.com/en-gb/sex-and-the-city-rabbit-vibrator-episode; https://en.wikipedia.org/wiki/Vibrator_(sex_toy)"
     correct:
-      - text: Elektrický vibrátor vznikol koncom 19. storočia ako lekársky prístroj proti bolesti
-        why: Za otca elektromechanického vibrátora sa považuje Joseph Mortimer Granville.
-      - text: Na domáce použitie sa inzeroval v časopisoch už okolo roku 1900
-        why: V roku 1918 ho ponúkal aj katalóg obchodného domu Sears.
-      - text: Vibrátor Rabbit dostal meno podľa tvaru pripomínajúceho zajačie uši
-        why: Slávu mu urobila epizóda seriálu Sex v meste z augusta 1998.
-      - text: Magic Wand od Hitachi sa predával ako masážny prístroj na boľavé svaly
-        why: Na trh prišiel koncom 60. rokov, oficiálne bol „osobný masážny prístroj“.
-      - text: Hitachi v roku 2013 stiahla svoje meno z Magic Wand
-        why: Nechcela byť spájaná so sexuálnou hračkou, výrobok pokračoval ako Original Magic Wand.
+      - text: "Elektromechanický vibrátor vznikol začiatkom 80. rokov 19. storočia ako lekársky prístroj proti bolestiam svalov"
+        why: "Joseph Mortimer Granville ho vyvinul na boľavé svaly a ženám ho nepoužíval."
+      - text: "Na domáce použitie sa inzeroval v katalógoch už okolo roku 1900"
+        why: "Okolo prelomu storočia ho ponúkali aj katalógy ručných prác."
+      - text: "Vibrátor Rabbit preslávila epizóda seriálu Sex v meste z roku 1998"
+        why: "Rabbit Pearl od firmy Vibratex sa v nej stal hviezdou, Charlotte si ho obľúbila až príliš."
+      - text: "Magic Wand od Hitachi sa predával ako masér na boľavý chrbát"
+        why: "Oficiálne to bol obyčajný masážny prístroj."
+      - text: "Hitachi už nechce svoje meno na Magic Wand"
+        why: "Prístroj stále vyrába, no meno s ním nespája; distribuuje ho Vibratex."
     wrong:
-      - text: Je dokázané, že viktoriánski lekári vynašli vibrátor na liečbu hystérie orgazmom
-        why: Je to len hypotéza Rachel Maines; historici Lieberman a Schatzberg ju v roku 2018 spochybnili.
-      - text: Vibrátory sa začali predávať domácnostiam až po 2. svetovej vojne
-        why: Inzeráty pre domácnosti sa objavili už okolo roku 1900.
-      - text: Magic Wand vznikol až v 90. rokoch
-        why: Hitachi ho registrovala v USA v apríli 1968.
-      - text: Rabbit sa prvýkrát objavil v televízii až po roku 2010
-        why: V Sexe v meste bol už v roku 1998.
-      - text: Hitachi dodnes hrdo tlačí svoje logo na Magic Wand
-        why: Od roku 2013 sa predáva bez mena Hitachi.
+      - text: "Je dokázané, že viktoriánski lekári vynašli vibrátor na liečbu hystérie orgazmom"
+        why: "Je to len hypotéza historičky Rachel Maines; Granville ho ženám nepoužíval a iní historici ju spochybňujú."
+      - text: "Vibrátory sa začali predávať domácnostiam až po 2. svetovej vojne"
+        why: "Reklamy pre domácnosti sa objavili už okolo roku 1900."
+      - text: "Magic Wand vznikol až v 90. rokoch"
+        why: "Hitachi ho predávala už v roku 1968."
+      - text: "Rabbit sa prvýkrát objavil v televízii až po roku 2010"
+        why: "V Sexe v meste bol už v roku 1998."
+      - text: "Hitachi dodnes hrdo tlačí svoje logo na Magic Wand"
+        why: "Meno Hitachi na ňom už nefiguruje."
 
   - id: dildo-historia
     type: pick
-    prompt: Ktoré tvrdenia o dejinách dilda sú pravdivé?
+    prompt: "Ktoré tvrdenia o dejinách dilda sú pravdivé?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Dildo
+    source: "https://abcnews.go.com/Technology/story?id=982283; https://www.historyfiles.co.uk/FeaturesEurope/PrehistoryHohleFels01.htm; https://en.wikipedia.org/wiki/Dildo"
     correct:
-      - text: V nemeckej jaskyni Hohle Fels našli kamenný falus starý asi 30 000 rokov
-        why: Meria 20 cm a vedci predpokladajú, že mohol slúžiť ako dildo.
-      - text: Starovekí Gréci mu hovorili olisbos
-        why: Zvyčajne bol z kože.
-      - text: Spomína ho Aristofanova komédia Lysistrata
-        why: Hra z roku 411 pred n. l. o ženách, ktoré štrajkujú v posteli.
-      - text: V Taliansku 15. storočia sa vyrábali z kože, dreva alebo kameňa
-        why: Plasty a silikón prišli o pár storočí neskôr.
-      - text: Zobrazujú ho aj egyptské maľby spred asi 5 000 rokov
-        why: Datujú sa okolo roku 3000 pred n. l.
-      - text: Gréci poznali aj olisbokollikes, chlebové tyčinky v tvare dilda
-        why: Slovo poznáme z antických gréckych textov; išlo o pečivo v tvare dilda.
+      - text: "V nemeckej jaskyni Hohle Fels našli kamenný falus starý asi 28 000 rokov"
+        why: "Meria asi 20 cm, je z prachovca a vedci predpokladajú, že mohol slúžiť aj ako sexuálna pomôcka."
+      - text: "Starovekí Gréci mu hovorili olisbos"
+        why: "Slovo je grécke a označuje práve takúto pomôcku."
+      - text: "Spomína ho Aristofanova komédia Lysistrata"
+        why: "Hra z roku 411 pred n. l. o ženách, ktoré štrajkujú v posteli."
+      - text: "V Taliansku 15. storočia sa vyrábali z kože, dreva alebo kameňa"
+        why: "Plasty a silikón prišli o pár storočí neskôr."
+      - text: "Falus z Hohle Fels našli rozlámaný na úlomky"
+        why: "Archeológovia ich poskladali dokopy; kus po kuse sa potvrdilo, čo to je."
     wrong:
-      - text: Slovo dildo je isto z talianskeho diletto (potešenie)
-        why: Je to len jedna z teórií; Oxfordský slovník v roku 2018 skôr odkazuje na nezmyselné slabiky z balád.
-      - text: Najstarší známy nález pochádza zo stredoveku
-        why: Hohle Fels je z doby kamennej, asi 30 000 rokov starý.
-      - text: Kamenný falus z Hohle Fels je vyrezaný z mamutej kosti
-        why: Je z prachovca, teda z kameňa.
-      - text: Grécky olisbos sa vyrábal zo skla
-        why: Typicky bol kožený.
+      - text: "Slovo dildo je isto z talianskeho diletto (potešenie)"
+        why: "Je to len jedna z teórií o pôvode slova."
+      - text: "Najstarší známy nález pochádza zo stredoveku"
+        why: "Hohle Fels je z doby kamennej, asi 28 000 rokov starý."
+      - text: "Falus z Hohle Fels je vyrezaný z mamutej kosti"
+        why: "Je z prachovca, teda z kameňa."
+      - text: "Falus z Hohle Fels je z dreva"
+        why: "Je z prachovca, teda z kameňa; drevo by sa tak dlho nezachovalo."
+      - text: "Grécky olisbos sa vyrábal zo skla"
+        why: "Typicky bol kožený."
 
   - id: tabletka-historia
     type: pick
-    prompt: Ktoré tvrdenia o antikoncepčnej tabletke a jej histórii sú pravdivé?
+    prompt: "Ktoré tvrdenia o antikoncepčnej tabletke a jej histórii sú pravdivé?"
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/History_of_birth_control
-    note: Účinnosť a počet užívateliek – https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill
+    source: "https://www.pbs.org/wgbh/americanexperience/features/pill-us-food-and-drug-administration-approves-pill; https://embryo.asu.edu/pages/enovid-first-hormonal-birth-control-pill-1957-1988; https://www.guttmacher.org/fact-sheet/contraceptive-effectiveness-united-states; https://en.wikipedia.org/wiki/History_of_birth_control"
+    note: "Účinnosť – https://www.nhs.uk/conditions/contraception/combined-contraceptive-pill/; Sanger a klinika – https://sanger.hosting.nyu.edu/aboutms/msbio/; Griswold – https://billofrightsinstitute.org/essays/the-birth-control-pill"
     correct:
-      - text: V USA ju schválili na antikoncepciu v roku 1960
-        why: Prvé povolenie na antikoncepciu prišlo práve v USA.
-      - text: Vyvinuli ju Gregory Pincus a John Rock
-        why: Pracovali na nej v 50. rokoch.
-      - text: Klinicky ju testovali v Portoriku
-        why: Testy prebehli v roku 1956.
-      - text: Pojem birth control spopularizovala Margaret Sanger
-        why: Spolu s Ottom Bobseinom v roku 1914.
-      - text: Pri dokonalom užívaní zlyhá asi u 0,3 % žien ročne
-        why: Pri bežnom užívaní je to však asi 7 až 9 %.
-      - text: Užíva ju viac ako 100 miliónov žien na svete
-        why: Podľa Wikipédie (stav 2026), z toho asi 9 miliónov v USA.
+      - text: "V USA ju schválili na antikoncepciu v roku 1960"
+        why: "FDA schválenie oznámila 11. mája 1960."
+      - text: "Vyvinuli ju Gregory Pincus a John Rock"
+        why: "Pracovali na nej v 50. rokoch."
+      - text: "Klinicky ju testovali v Portoriku"
+        why: "Skúšky tam začali v roku 1956."
+      - text: "Pojem birth control vymyslela Margaret Sanger"
+        why: "PBS ju uvádza ako autorku tohto slovného spojenia."
+      - text: "Pri dokonalom užívaní zlyhá menej ako 1 % žien ročne"
+        why: "Podľa Guttmacherovho inštitútu je to pri dokonalom užívaní menej ako 1 %."
     wrong:
-      - text: Vyvinul ju Pfizer ako liek na srdce
-        why: To je príbeh Viagry, nie tabletky.
-      - text: V USA ju schválili až v roku 1975
-        why: Na antikoncepciu ju schválili v roku 1960.
-      - text: Pri bežnom užívaní je spoľahlivá na 100 %
-        why: Zabudnuté tabletky robia svoje, bežne zlyhá asi 7 až 9 %.
-      - text: Prvá klinika Margaret Sanger fungovala desaťročia bez problémov
-        why: Otvorila ju v roku 1916 a po deviatich dňoch ju zavreli.
-      - text: Antikoncepcia bola v USA legálna pre manželov vždy
-        why: Až v roku 1965 Najvyšší súd zrušil zákaz v Connecticute (Griswold v. Connecticut).
+      - text: "Vyvinul ju Pfizer ako liek na srdce"
+        why: "To je príbeh Viagry, nie tabletky."
+      - text: "V USA ju schválili až v roku 1975"
+        why: "Na antikoncepciu ju schválili v roku 1960."
+      - text: "Pri bežnom užívaní je spoľahlivá na 100 %"
+        why: "Zabudnuté tabletky robia svoje, bežne zlyhá asi 7 až 9 % žien ročne."
+      - text: "Prvá klinika Margaret Sanger fungovala desaťročia bez problémov"
+        why: "Otvorila ju 16. októbra 1916 a polícia ju po deviatich dňoch zavrela."
+      - text: "Antikoncepcia bola v USA legálna pre manželov vždy"
+        why: "Až v roku 1965 Najvyšší súd zrušil zákaz v Connecticute (Griswold v. Connecticut)."
 
   - id: myty
     type: pick
-    prompt: Ktoré z týchto rozšírených predstáv sú mýty?
+    prompt: "Ktoré z týchto rozšírených predstáv sú mýty?"
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Hymen
-    note: Ďalšie zdroje – https://en.wikipedia.org/wiki/Menstrual_synchrony, https://en.wikipedia.org/wiki/Human_penis_size, https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/, https://en.wikipedia.org/wiki/Withdrawal_method, https://en.wikipedia.org/wiki/Spermatozoon, https://en.wikipedia.org/wiki/Clitoris, https://en.wikipedia.org/wiki/Baculum
+    source: "https://www.who.int/news/item/17-10-2018-interagency-statement-calls-for-the-elimination-of-virginity-testing; https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/; https://en.wikipedia.org/wiki/Hymen"
+    note: "Ďalšie zdroje – https://pubmed.ncbi.nlm.nih.gov/26181612/, https://pubmed.ncbi.nlm.nih.gov/12230622/, https://pubmed.ncbi.nlm.nih.gov/21155689/, https://pubmed.ncbi.nlm.nih.gov/7477165/, https://www.guttmacher.org/fact-sheet/contraceptive-effectiveness-united-states, https://my.clevelandclinic.org/health/articles/22823-clitoris, https://www.scientificamerican.com/article/why-humans-have-no-penis-bone/"
     correct:
-      - text: Muži myslia na sex každých sedem sekúnd
-        why: To by bolo vyše 8 000 myšlienok denne; v štúdii z Ohio State mali mladí muži medián asi 19.
-      - text: Podľa panenskej blany sa dá spoľahlivo určiť panenstvo
-        why: Stav hymenu nie je spoľahlivý ukazovateľ; testy panenstva OSN a WHO odsudzujú.
-      - text: Pri prvom styku krváca každá žena
-        why: V jednej medzikultúrnej štúdii krvácanie uviedla len o niečo viac ako polovica žien.
-      - text: Ženám, ktoré bývajú spolu, sa zosynchronizuje menštruácia
-        why: Prehľady z rokov 2006 a 2013 došli k tomu, že synchronizácia zrejme neexistuje.
-      - text: Podľa veľkosti topánok sa dá odhadnúť veľkosť penisu
-        why: Štúdia z roku 2002 nenašla medzi nimi žiadnu súvislosť.
-      - text: Predejakulát nikdy neobsahuje spermie
-        why: V štúdii z roku 2011 ich malo 11 z 27 mužov.
-      - text: Spermie prežijú v tele ženy najviac pár hodín
-        why: Môžu prežiť aj vyše 5 dní.
+      - text: "Muži myslia na sex každých sedem sekúnd"
+        why: "To by bolo vyše 8 000 myšlienok denne; v štúdii z Ohio State mali mladí muži medián asi 19."
+      - text: "Podľa panenskej blany sa dá spoľahlivo určiť panenstvo"
+        why: "WHO, OHCHR a UN Women: „testovanie panenstva“ nemá vedecký ani klinický základ."
+      - text: "Pri prvom styku krváca každá žena"
+        why: "Mnohé ženy pri prvom styku nekrvácajú."
+      - text: "Ženám, ktoré bývajú spolu, sa zosynchronizuje menštruácia"
+        why: "Štúdia z roku 2006 so 186 čínskymi študentkami v internátoch synchronizáciu nenašla."
+      - text: "Podľa veľkosti topánok sa dá odhadnúť veľkosť penisu"
+        why: "Štúdia zo 104 mužov (2002) nenašla medzi nimi žiadnu súvislosť."
+      - text: "Predejakulát nikdy neobsahuje spermie"
+        why: "V štúdii z roku 2011 ich malo 11 z 27 mužov."
+      - text: "Spermie prežijú v tele ženy najviac pár hodín"
+        why: "Pri styku až 5 dní pred ovuláciou môže ešte dôjsť k otehotneniu."
     wrong:
-      - text: Ľudský penis nemá kosť, hoci šimpanz ju má
-        why: Pravda, človek patrí k nemnohým primátom bez penisovej kosti.
-      - text: Jedinou známou funkciou klitorisu je potešenie
-        why: Pravda, nič iné o ňom veda nevie.
-      - text: Väčšina žien potrebuje na orgazmus priamu stimuláciu klitorisu
-        why: Pravda, týka sa to 70 až 80 % žien.
-      - text: Prerušovaný styk zlyhá pri bežnom používaní asi u každej piatej ženy ročne
-        why: Pravda, okolo 20 %.
-      - text: Ženy myslia na sex v priemere menej často ako muži
-        why: Pravda, v štúdii z Ohio State mali ženy medián asi 10 myšlienok denne, muži 19.
+      - text: "Väčšina primátov má v penise kosť, človek nie"
+        why: "Pravda, ľudia sú medzi primátmi výnimka."
+      - text: "Klitoris slúži na sexuálne potešenie"
+        why: "Pravda, Cleveland Clinic ho označuje za centrum ženskej sexuálnej slasti."
+      - text: "Prerušovaný styk je pri bežnom používaní nespoľahlivý"
+        why: "Pravda, patrí k metódam so 14 až 27 % zlyhaní za rok."
+      - text: "Ženy myslia na sex v priemere menej často ako muži"
+        why: "Pravda, v štúdii z Ohio State mali ženy medián asi 10 myšlienok denne, muži 19."
 
   - id: anatomia
     type: pick
-    prompt: Ktoré tvrdenia o ľudskej sexuálnej anatómii sú pravdivé?
+    prompt: "Ktoré tvrdenia o ľudskej sexuálnej anatómii sú pravdivé?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Clitoris
-    note: Ďalšie zdroje – https://www.technologynetworks.com/neuroscience/news/human-clitoris-has-at-least-10281-nerve-fibers-367267 (tlačová správa OHSU z 27. 10. 2022), https://en.wikipedia.org/wiki/Spermatozoon, https://en.wikipedia.org/wiki/Baculum, https://en.wikipedia.org/wiki/Human_penis_size
+    source: "https://www.medicalnewstoday.com/articles/why-is-the-clit-so-sensitive-thanks-to-over-10000-nerves-first-real-count-finds; https://pubmed.ncbi.nlm.nih.gov/25727497/; https://my.clevelandclinic.org/health/articles/22823-clitoris; https://en.wikipedia.org/wiki/Clitoris"
+    note: "Ďalšie zdroje – https://www.scientificamerican.com/article/why-humans-have-no-penis-bone/, https://embryo.asu.edu/pages/spermism"
     correct:
-      - text: Hlavný citlivý nerv klitorisu má vyše 10 000 nervových vlákien
-        why: OHSU v roku 2022 napočítala asi 10 281; staršie číslo 8 000 pochádzalo zo štúdie na kravách.
-      - text: Klitoris aj s vnútornými ramenami môže merať 10 cm a viac
-        why: Viditeľná je len malá časť, väčšina je skrytá v tele.
-      - text: Klitoris je vývojovo obdobou penisu
-        why: Jeho žaluď zodpovedá žaluďu penisu a telo telu penisu.
-      - text: Človek nemá v penise kosť
-        why: Na rozdiel od väčšiny primátov, napríklad goríl a šimpanzov.
-      - text: Bičík ľudskej spermie meria asi 0,05 mm
-        why: Hlavička má len asi 5 mikrometrov.
-      - text: Spermia pláva rýchlosťou asi 1 až 3 mm za minútu
-        why: Na svoju veľkosť slušný výkon, v absolútnych číslach slimák.
+      - text: "Klitoris má vyše 10 000 nervových vlákien"
+        why: "OHSU (2022) napočítala v priemere 10 281 vlákien; staršie číslo 8 000 pochádzalo zo štúdie na kravách."
+      - text: "Celý klitoris meria okolo 9 až 11 cm"
+        why: "Prehľad Clinical Anatomy (2015) uvádza 9 až 11 cm."
+      - text: "Klitoris je vývojovo obdobou penisu"
+        why: "Embryologicky sú homologické."
+      - text: "Väčšina klitorisu je ukrytá v tele"
+        why: "Zvonka je len malá časť, vnútorná sa rozvetvuje okolo pošvy."
+      - text: "Človek nemá v penise kosť"
+        why: "Väčšina samcov primátov ju má, ľudia ju v evolúcii stratili."
     wrong:
-      - text: Klitoris má len pár stoviek nervových zakončení
-        why: Len v jeho dorzálnom nerve je vyše 10 000 vlákien (OHSU, 2022).
-      - text: Ľudský penis má malú kosť ako väčšina cicavcov
-        why: Človek, kone a hovädzí dobytok kosť v penise nemajú.
-      - text: Spermia pláva rýchlosťou asi 1 cm za sekundu
-        why: Je to len 1 až 3 mm za minútu.
-      - text: Spermie objavili až v 20. storočí
-        why: Antonie van Leeuwenhoek ich videl mikroskopom už v roku 1677.
-      - text: Dĺžka penisu silno súvisí s výškou muža
-        why: Súvislosť je len veľmi slabá.
+      - text: "Klitoris má len pár stoviek nervových zakončení"
+        why: "Podľa OHSU (2022) má vyše 10 000 nervových vlákien."
+      - text: "Ľudský penis má malú kosť ako väčšina cicavcov"
+        why: "Človek ju nemá, na rozdiel od väčšiny primátov."
+      - text: "Spermie objavili až v 20. storočí"
+        why: "Antonie van Leeuwenhoek spolu s Johanom Hamom ich videl pod mikroskopom už v roku 1677."
+      - text: "Klitoris je len malý hrbolček a nič viac"
+        why: "Hrbolček je len jeho vonkajšia časť."
+      - text: "Klitoris a penis sa vyvíjajú z úplne odlišných štruktúr"
+        why: "Sú vývojovo homologické."
 
   - id: zvierata
     type: pick
-    prompt: Ktoré tvrdenia o sexe v ríši zvierat sú pravdivé?
+    prompt: "Ktoré tvrdenia o sexe v ríši zvierat sú pravdivé?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Animal_sexual_behaviour
-    note: Ďalšie zdroje – https://en.wikipedia.org/wiki/Walrus, https://oiseaux.net/birds/lake.duck.html (slovenský názov), https://en.wikipedia.org/wiki/Lake_duck, https://en.wikipedia.org/wiki/Barnacle, https://en.wikipedia.org/wiki/Baculum
+    source: "https://www.guinnessworldrecords.com/world-records/largest-reproductive-organ-for-a-bird; https://www.pbs.org/wgbh/nova/nature/barnacle-penis.html; https://digimorph.geo.utexas.edu/specimens/Odobenus_rosmarus/adult/; https://www.sciencefocus.com/nature/duck-penis-corkscrew; https://www.nature.com/articles/s41559-019-1019-7; https://en.wikipedia.org/wiki/Animal_sexual_behaviour"
+    note: "Ďalšie zdroje – https://www.nature.com/articles/35093160, https://phys.org/news/2008-02-barnacles-great-lengths-sex.html, https://www.guinnessworldrecords.com/world-records/100681-longest-baculum"
     correct:
-      - text: Potápnica argentínska má rekordný penis dlhý 42,5 cm
-        why: Zapísaný v Guinnessovej knihe; v erekcii môže byť dlhý ako celý vták, bežne asi ako jeho polovica.
-      - text: Svijonožce majú penis až osemkrát dlhší ako telo
-        why: Najväčší pomer penisu k telu zo známych živočíchov; sú prirastené, tak to musia doháňať.
-      - text: Penisová kosť mroža môže merať vyše pol metra
-        why: Až 63 cm; Inupiati jej hovoria oosik a robia z nej rukoväte nožov.
-      - text: Kačice majú penis v tvare vývrtky a samice pošvu zatočenú opačne
-        why: Evolučné preťahovanie sa medzi pohlaviami.
-      - text: U samíc bonobov je až 75 % sexuálnej aktivity nereprodukčnej
-        why: Trenie genitálií je ich najtypickejšie sexuálne správanie.
-      - text: Rovnakopohlavné správanie je opísané u stoviek druhov
-        why: Do roku 1999 ho literatúra opísala aspoň u 471 voľne žijúcich druhov.
+      - text: "Potápnica argentínska má rekordný penis dlhý 42,5 cm"
+        why: "Guinness: odmeraný po úplnom rozvinutí na exemplári z Córdoby."
+      - text: "Svijonožce majú penis až osemkrát dlhší ako telo"
+        why: "Sú prirastené na skale, tak si to musia vynahradiť dĺžkou."
+      - text: "Penisová kosť mroža môže merať vyše pol metra"
+        why: "UT Austin uvádza asi 63 cm, Guinness až 75 cm."
+      - text: "Mnohé kačice majú penis v tvare vývrtky a samice pošvu zatočenú opačným smerom"
+        why: "Samičia pošva je bludisko so slepými vreckami, ktoré bráni nechceným samcom."
+      - text: "Rovnakopohlavné správanie je opísané u vyše 1 500 druhov"
+        why: "Nature Ecology & Evolution (2019) ho zaznamenáva naprieč väčšinou hlavných vývojových vetiev."
     wrong:
-      - text: Hyeny majú penisovú kosť ako ostatné šelmy
-        why: Všetky šelmy ju majú, okrem hyen.
-      - text: Kone majú v penise kosť
-        why: Kopytníky, teda aj kone, ju nemajú.
-      - text: Väčšina sociálne monogamných spevavcov je aj sexuálne verná
-        why: Podľa jedného odhadu len asi 10 % zo 180 skúmaných druhov.
-      - text: Rovnakopohlavné správanie poznáme len u ľudí a delfínov
-        why: Je opísané aspoň u 471 druhov.
-      - text: Najdlhší penis vzhľadom na telo má slon
-        why: Rekord vzhľadom na telo patrí svijonožcom.
+      - text: "Penis potápnice argentínskej meria len asi 4 cm"
+        why: "Guinness uvádza 42,5 cm."
+      - text: "Samice kačíc majú pošvu zatočenú rovnakým smerom ako penis samca"
+        why: "Zatočená je opačným smerom."
+      - text: "Kone majú v penise kosť"
+        why: "Kopytníky, teda aj kone, ju nemajú."
+      - text: "Rovnakopohlavné správanie poznáme len u ľudí a delfínov"
+        why: "Je opísané u vyše 1 500 druhov."
+      - text: "Najdlhší penis vzhľadom na telo má slon"
+        why: "Rekord vzhľadom na telo patrí svijonožcom."
 
   - id: fetise-pojmy
     type: pick
-    prompt: Ktoré odborné názvy fetišov sú správne vysvetlené?
+    prompt: "Ktoré odborné názvy fetišov sú správne vysvetlené?"
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/List_of_paraphilias
+    source: "https://www.livescience.com/28379-unusual-sexual-fixations-paraphilias.html; https://en.wikipedia.org/wiki/List_of_paraphilias"
     correct:
-      - text: podofília – chodidlá
-        why: Najznámejší fetiš na časť tela, z gréckeho pous, noha.
-      - text: agalmatofília – sochy a figuríny
-        why: Z gréckeho agalma, socha.
-      - text: plyšofília – plyšové hračky
-        why: Áno, aj to má odborný názov.
-      - text: knizmolagnia – šteklenie
-        why: Vzrušenie zo šteklenia.
-      - text: katoptronofília – zrkadlá
-        why: Vzrušenie zo zrkadiel.
-      - text: maschalagnia – podpazušie
-        why: Fetiš na podpazušie.
-      - text: trichofília – vlasy
-        why: Z gréckeho thrix, vlas.
-      - text: dakryfília – slzy a plač
-        why: Z gréckeho dakry, slza.
+      - text: "podofília – chodidlá"
+        why: "Podľa Live Science jeden z najčastejších fetišov na časť tela, z gréckeho pous, noha."
+      - text: "plyšofília – plyšové hračky"
+        why: "Áno, aj to má odborný názov."
+      - text: "maschalagnia – podpazušie"
+        why: "Fetiš na podpazušie."
+      - text: "trichofília – vlasy"
+        why: "Live Science ju píše aj ako tricophilia."
+      - text: "dakryfília – slzy a plač"
+        why: "Podľa štúdie z roku 2011 vôňa sĺz znižuje u mužov testosterón aj sexuálnu túžbu."
     wrong:
-      - text: pygofília – chodidlá
-        why: Pygofília je zadok, chodidlá sú podofília.
-      - text: mazofília – vlasy
-        why: Mazofília sú prsia.
-      - text: odaxelagnia – šteklenie
-        why: Odaxelagnia je hryzenie, šteklenie je knizmolagnia.
-      - text: sténolagnia – sochy
-        why: Sténolagnia sú svaly a prejavy sily.
-      - text: mechanofília – plyšové hračky
-        why: Mechanofília sú autá a iné stroje.
-      - text: xenofília – strach z cudzincov
-        why: Je to príťažlivosť k cudzím ľuďom a kultúram, nie strach.
-      - text: hybristofília – hrubé slová
-        why: Je to príťažlivosť k zločincom.
+      - text: "pygofília – chodidlá"
+        why: "Pygofília je záľuba v zadku, chodidlá sú podofília."
+      - text: "mazofília – vlasy"
+        why: "Mazofília sú prsia."
+      - text: "odaxelagnia – šteklenie"
+        why: "Odaxelagnia je hryzenie, šteklenie je knizmolagnia."
+      - text: "sténolagnia – sochy"
+        why: "Sténolagnia sú svaly a prejavy sily."
+      - text: "mechanofília – plyšové hračky"
+        why: "Mechanofília sú autá a iné stroje."
+      - text: "xenofília – strach z cudzincov"
+        why: "Je to príťažlivosť k cudzím ľuďom a kultúram, nie strach."
+      - text: "hybristofília – hrubé slová"
+        why: "Je to príťažlivosť k zločincom."
 
   - id: bdsm
     type: pick
     prompt: Ktoré tvrdenia o BDSM sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/BDSM
+    source: "https://journals.ub.uni-koeln.de/index.php/genderforum/article/view/2440; https://en.wikipedia.org/wiki/BDSM"
     correct:
       - text: Skratka spája bondáž a disciplínu, dominanciu a submisiu, sadizmus a masochizmus
         why: B/D, D/s a S/M v jednom.
@@ -326,91 +312,91 @@ questions:
 
   - id: padesat-odtienov
     type: pick
-    prompt: Ktoré tvrdenia o knihe Päťdesiat odtieňov sivej sú pravdivé?
+    prompt: "Ktoré tvrdenia o knihe Päťdesiat odtieňov sivej sú pravdivé?"
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Fifty_Shades_of_Grey
+    source: "https://www.penguinrandomhouse.com/books/222129/fifty-shades-of-grey-by-e-l-james/9780385363129/; https://www.cbsnews.com/news/fifty-shades-of-grey-trilogy-sales-reach-100-million/; https://www.boxofficemojo.com/release/rl3071641089; https://en.wikipedia.org/wiki/Fifty_Shades_of_Grey"
     correct:
-      - text: Napísala ju Britka E. L. James
-        why: Vlastným nákladom ju vydala v júni 2011.
-      - text: Začala ako fanfikcia na Twilight
-        why: Volala sa Master of the Universe a hrdinami boli Edward a Bella.
-      - text: Séria sa predala vo viac ako 150 miliónoch kusov
-        why: Toľko to bolo do októbra 2017.
-      - text: Preložili ju do vyše 50 jazykov
-        why: Konkrétne do 52.
-      - text: Film mal premiéru tesne pred Valentínom 2015
-        why: 13. februára 2015.
+      - text: "Napísala ju Britka E. L. James"
+        why: "Podľa vydavateľa žije v západnom Londýne."
+      - text: "Začala ako fanfikcia na Twilight"
+        why: "Podľa CBS News vznikli knihy ako fanfikcia na túto upírsku ságu."
+      - text: "Séria sa predala vo viac ako 150 miliónoch kusov"
+        why: "Tak to uvádza vydavateľ Penguin Random House."
+      - text: "Preložili ju do približne 50 jazykov"
+        why: "Vydavateľ uvádza päťdesiat jazykov."
+      - text: "Film mal premiéru tesne pred Valentínom 2015"
+        why: "Americké kiná ho začali premietať 12. až 13. februára 2015."
     wrong:
-      - text: Začala ako fanfikcia na Harryho Pottera
-        why: Bola to fanfikcia na Twilight.
-      - text: Prvýkrát vyšla v 90. rokoch
-        why: Vyšla v roku 2011.
-      - text: Napísala ju Američanka, autorka ságy Twilight
-        why: Autorkou je Britka E. L. James, Twilight jej bol len predlohou.
-      - text: Film natočili až v roku 2020
-        why: Premiéru mal vo februári 2015.
-      - text: Séria sa predala v asi 5 miliónoch kusov
-        why: Bolo ich vyše 150 miliónov.
+      - text: "Začala ako fanfikcia na Harryho Pottera"
+        why: "Bola to fanfikcia na Twilight."
+      - text: "Prvýkrát vyšla v 90. rokoch"
+        why: "Do bestsellerových rebríčkov sa dostala až po vydaní vo Vintage v roku 2012."
+      - text: "Napísala ju Američanka, autorka ságy Twilight"
+        why: "Autorkou je Britka E. L. James, Twilight jej bol len predlohou."
+      - text: "Film natočili až v roku 2020"
+        why: "Premiéru mal vo februári 2015."
+      - text: "Séria sa predala v asi 5 miliónoch kusov"
+        why: "Bolo ich vyše 150 miliónov."
 
   - id: kamasutra
     type: pick
-    prompt: Ktoré tvrdenia o Kámasútre sú pravdivé?
+    prompt: "Ktoré tvrdenia o Kámasútre sú pravdivé?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Kama_Sutra
+    source: "https://www.gutenberg.org/cache/epub/27827/pg27827-images.html; https://en.wikipedia.org/wiki/Kama_Sutra"
     correct:
-      - text: Pripisuje sa Vátsjájanovi
-        why: O autorovi sa vie len veľmi málo.
-      - text: Je napísaná v sanskrte
-        why: Mieša prózu a verše.
-      - text: Má sedem kníh
-        why: A podľa vlastného obsahu 36 kapitol.
-      - text: Jedna kniha je o tom, ako získať manželku
-        why: Kniha 3, polohy sú hlavne v knihe 2.
-      - text: Jedna kniha je venovaná kurtizánam
-        why: Kniha 6.
-      - text: Do angličtiny ju v roku 1883 vydal Richard Burton
-        why: Súkromne, preklad upravil pre viktoriánskych čitateľov.
+      - text: "Pripisuje sa Vátsjájanovi"
+        why: "O autorovi sa vie len veľmi málo."
+      - text: "Je napísaná v sanskrte"
+        why: "Písaná v próze aj vo veršoch."
+      - text: "Má sedem častí"
+        why: "A spolu 36 kapitol."
+      - text: "Jedna časť je o tom, ako získať manželku"
+        why: "Tretia; o telesnom spojení je druhá časť."
+      - text: "Jedna časť je venovaná kurtizánam"
+        why: "Šiesta časť."
+      - text: "Do angličtiny ju v roku 1883 vydal Richard Burton"
+        why: "Súkromne, pre Kama Shastra Society."
     wrong:
-      - text: Je to v podstate len zoznam sexuálnych polôh
-        why: Polohy sú len časť; je to príručka o láske, manželstve aj živote.
-      - text: Je napísaná v hindčine
-        why: Je v sanskrte.
-      - text: Má 64 kníh
-        why: Má 7 kníh; číslo 64 sa v nej objavuje pri „umeniach“.
-      - text: Prvý anglický preklad vyšiel až v 60. rokoch 20. storočia
-        why: Burtonovo vydanie je z roku 1883.
-      - text: Vznikla v stredovekom Japonsku
-        why: Je to staroindický text, asi z 3. storočia n. l.
+      - text: "Je to v podstate len zoznam sexuálnych polôh"
+        why: "Polohy sú len časť druhej časti; ostatné sú o manželstve, kurtizánach či získavaní lásky."
+      - text: "Je napísaná v hindčine"
+        why: "Je v sanskrte."
+      - text: "Má 64 kníh"
+        why: "Má sedem častí."
+      - text: "Prvý anglický preklad vyšiel až v 60. rokoch 20. storočia"
+        why: "Burtonovo vydanie je z roku 1883."
+      - text: "Vznikla v stredovekom Japonsku"
+        why: "Je to staroindický text."
 
   - id: kinsey
     type: pick
-    prompt: Ktoré tvrdenia o Kinseyho správach sú pravdivé?
+    prompt: "Ktoré tvrdenia o Kinseyho správach sú pravdivé?"
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Kinsey_Reports
+    source: "https://kinseyinstitute.org/research/publications/kinsey-scale.php; https://pmc.ncbi.nlm.nih.gov/articles/PMC1447861; https://www.ebsco.com/research-starters/social-sciences-and-humanities/kinsey-report; https://en.wikipedia.org/wiki/Kinsey_Reports"
     correct:
-      - text: Správa o mužoch vyšla v roku 1948
-        why: Sexual Behavior in the Human Male.
-      - text: Správa o ženách vyšla v roku 1953
-        why: Sexual Behavior in the Human Female.
-      - text: Kinseyho škála má stupne od 0 do 6
-        why: 0 je výlučne heterosexuálny, 6 výlučne homosexuálny.
-      - text: Písmeno X na škále označuje ľudí bez sexuálnych kontaktov a reakcií
-        why: Dnes sa spája s asexualitou.
-      - text: Asi 37 % mužov uviedlo aspoň jednu homosexuálnu skúsenosť
-        why: Na rok 1948 šokujúce číslo.
-      - text: Vzorky neboli náhodné a metodiku kritizovali
-        why: Išlo o dobrovoľníkov a aj väzňov.
+      - text: "Správa o mužoch vyšla v roku 1948"
+        why: "Sexual Behavior in the Human Male."
+      - text: "Správa o ženách vyšla v roku 1953"
+        why: "Sexual Behavior in the Human Female."
+      - text: "Kinseyho škála má stupne od 0 do 6"
+        why: "Kinsey ňou opísal orientáciu ako plynulú škálu, nie dve škatuľky."
+      - text: "Písmeno X na škále označuje ľudí bez sexuálnych kontaktov a reakcií"
+        why: "V pôvodných štúdiách išlo o ľudí bez „socio-sexuálnych“ kontaktov alebo reakcií."
+      - text: "Asi 37 % mužov malo aspoň nejakú homosexuálnu skúsenosť až do orgazmu"
+        why: "Správa sama píše o „viac než každom treťom mužovi“, čo bolo na rok 1948 šokujúce."
+      - text: "Vzorky neboli náhodné a metodiku kritizovali"
+        why: "Išlo o dobrovoľníkov a nadmerne boli zastúpení študenti, obyvatelia Indiany a väzni."
     wrong:
-      - text: Kinseyho škála ide od 1 do 10
-        why: Ide od 0 do 6, plus X.
-      - text: Na škále 0 znamená výlučne homosexuálny
-        why: Naopak, 0 je výlučne heterosexuálny.
-      - text: Prvá vyšla správa o ženách
-        why: Prvá bola o mužoch (1948), o ženách až v roku 1953.
-      - text: Kinsey mal dokonale reprezentatívnu náhodnú vzorku
-        why: Práve to mu kritici vyčítajú.
-      - text: Správy vychádzali len z asi sto rozhovorov
-        why: Celkovo išlo asi o 18 000 rozhovorov.
+      - text: "Kinseyho škála ide od 1 do 10"
+        why: "Ide od 0 do 6, plus X."
+      - text: "Na škále 0 znamená výlučne homosexuálny"
+        why: "Naopak, 0 je výlučne heterosexuálny."
+      - text: "Prvá vyšla správa o ženách"
+        why: "Prvá bola o mužoch (1948), o ženách až v roku 1953."
+      - text: "Kinsey mal dokonale reprezentatívnu náhodnú vzorku"
+        why: "Práve to mu kritici vyčítajú."
+      - text: "Správy vychádzali len z asi sto rozhovorov"
+        why: "Išlo o tisíce rozhovorov."
 
   - id: slovenske-sobase
     type: pick
@@ -426,7 +412,7 @@ questions:
       - text: Najviac rozvodov na 100 sobášov bolo v roku 2006
         why: Vtedy 49, do roku 2018 to kleslo na 31.
       - text: Svadby majú vrchol neskoro na jar (apríl až jún) a v septembri
-        why: Tak to uvádza ŠÚ SR; najmenej ich je v decembri, januári a marci, aj kvôli adventu a pôstu.
+        why: Tak to uvádza ŠÚ SR.
       - text: Od roku 1996 sa priemerný vek pri sobáši zvýšil o vyše 7 rokov
         why: O 7,4 roka u mužov aj žien.
     wrong:
@@ -443,107 +429,101 @@ questions:
 
   - id: sex-v-cislach
     type: pick
-    prompt: Ktoré tvrdenia o sexe v číslach sú pravdivé?
+    prompt: "Ktoré tvrdenia o sexe v číslach sú pravdivé?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Orgasm
-    note: Ďalšie zdroje – https://en.wikipedia.org/wiki/Sexual_intercourse, https://en.wikipedia.org/wiki/Human_sexual_activity
+    source: "https://www.psu.edu/news/research/story/good-sexual-intercourse-lasts-minutes-not-hours-therapists-say; https://www.sciencedaily.com/releases/2017/03/170307112903.htm; https://pubmed.ncbi.nlm.nih.gov/28265779/; https://en.wikipedia.org/wiki/Human_sexual_activity"
     correct:
-      - text: Ženský orgazmus trvá v priemere asi 20 sekúnd
-        why: Podľa odhadov, môže byť o niečo dlhší ako mužský.
-      - text: Sexuálni terapeuti považujú styk 3 až 7 minút za primeraný
-        why: Prieskum terapeutov z USA a Kanady z roku 2008; 7 až 13 minút je „žiaduce“.
-      - text: Páry mávajú sex v priemere raz až dvakrát týždenne
-        why: Teda asi šesť až sedemkrát mesačne.
-      - text: Ľudia s partnerom vo veku 18 až 29 rokov mávajú sex asi 112-krát ročne
-        why: Podľa Kinseyho inštitútu; vo veku 40 až 49 rokov je to asi 69-krát.
-      - text: Asi polovica žien uvádza, že niekedy predstierala orgazmus
-        why: Aj preto, že pri samotnej penetrácii ho zažívajú menej spoľahlivo.
+      - text: "Sexuálni terapeuti považujú styk 3 až 7 minút za primeraný"
+        why: "Prieskum členov Society for Sex Therapy and Research z roku 2008; meralo sa od vniknutia po ejakuláciu."
+      - text: "Terapeuti označili 7 až 13 minút za žiaduce"
+        why: "Ide o kvartilové rozpätie ich odpovedí."
+      - text: "Za príliš krátky styk považovali terapeuti 1 až 2 minúty"
+        why: "Predohra sa nepočítala."
+      - text: "Za príliš dlhý styk považovali terapeuti 10 až 30 minút"
+        why: "Aj tu ide o čas od vniknutia po ejakuláciu."
+      - text: "Dospelí Američania mali v rokoch 2010 až 2014 sex asi o 9-krát ročne menej ako koncom 90. rokov"
+        why: "Hlavne preto, že pribudlo ľudí bez partnera."
     wrong:
-      - text: Terapeuti považujú za žiaduci styk dlhší ako pol hodiny
-        why: 10 až 30 minút už hodnotili ako príliš dlho.
-      - text: Priemerný orgazmus trvá asi dve minúty
-        why: Ženský v priemere asi 20 sekúnd.
-      - text: Frekvencia sexu s vekom zvyčajne rastie
-        why: Zvyčajne s vekom klesá.
-      - text: Väčšina žien dosiahne orgazmus samotnou penetráciou bez stimulácie klitorisu
-        why: 70 až 80 % žien potrebuje priamu stimuláciu klitorisu.
-      - text: Podľa Kinseyho výskumníkov väčšina mužov vydržala pri styku vyše 10 minút
-        why: Naopak, 75 % mužov ejakulovalo do dvoch minút od penetrácie.
+      - text: "Terapeuti považujú za žiaduci styk dlhší ako pol hodiny"
+        why: "Za príliš dlhý označili už 10 až 30 minút."
+      - text: "Frekvencia sexu v USA od 90. rokov stúpa"
+        why: "Klesá, hoci sa o sexe hovorí otvorenejšie."
+      - text: "Páry žijúce spolu mali sex v rokoch 2010 až 2014 častejšie než v rokoch 2000 až 2004"
+        why: "Mali ho o 16-krát ročne menej."
+      - text: "V 90. rokoch mali viac sexu slobodní ako ženatí"
+        why: "Naopak, ženatí; obrátilo sa to až v polovici 2000-tych rokov."
+      - text: "Terapeuti považujú za primeraný styk 30 až 60 minút"
+        why: "Za primeraný označili 3 až 7 minút."
 
   # ---------- ORDER ----------
   - id: antikoncepcia-zlyhanie
     type: order
-    prompt: Zoraď metódy podľa toho, koľko žien za prvý rok bežného používania otehotnie, od najviac.
+    prompt: "Zoraď metódy podľa toho, koľko žien za prvý rok bežného používania otehotnie, od najviac."
     direction: desc
     unit: "%"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Comparison_of_birth_control_methods
+    source: "https://www.guttmacher.org/fact-sheet/contraceptive-effectiveness-united-states; https://www.fda.gov/consumers/free-publications-women/birth-control; https://pmc.ncbi.nlm.nih.gov/articles/PMC3638200/; https://en.wikipedia.org/wiki/Comparison_of_birth_control_methods"
     items:
-      - { text: Bez ochrany, value: 85, why: Bez akejkoľvek ochrany otehotnie 85 % žien za rok. }
-      - { text: Prerušovaný styk, value: 20, why: Pri bežnom používaní asi 20 %. }
-      - { text: Mužský kondóm, value: 13, why: Pri dokonalom používaní len 2 %. }
-      - { text: "Antikoncepčná tabletka", value: 7, why: "Dokonale 0,3 %, rozdiel robí zabúdanie." }
-      - { text: Hormonálna injekcia, value: 4, why: Bežne asi 4 %. }
-      - { text: Podkožný implantát, value: 0.05, why: Najspoľahlivejšia metóda v tabuľke. }
+      - { text: "Bez ochrany", value: 85, why: "Podľa FDA otehotnie bez ochrany asi 85 zo 100 žien za rok." }
+      - { text: "Ženský kondóm", value: 21, why: "Pri dokonalom používaní 5 %." }
+      - { text: "Mužský kondóm", value: 13, why: "Pri dokonalom používaní len 2 %." }
+      - { text: "Antikoncepčná tabletka", value: 7, why: "Dokonale menej ako 1 %, rozdiel robí zabúdanie." }
+      - { text: "Hormonálna injekcia", value: 4, why: "Bežne asi 4 %." }
+      - { text: "Podkožný implantát", value: 0.05, why: "Najspoľahlivejšia metóda v tabuľke z Trussellovho prehľadu." }
 
   - id: antikoncepcia-chronologia
     type: order
-    prompt: Zoraď míľniky antikoncepcie od najstaršieho.
+    prompt: "Zoraď míľniky antikoncepcie od najstaršieho."
     direction: asc
-    unit: rok
+    unit: "rok"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/History_of_condoms
-    note: Tabletka – https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill
+    source: "https://www.medibank.com.au/livebetter/be-magazine/wellbeing/the-history-of-the-condom/; https://www.historyhit.com/the-history-of-condoms/; https://www.pbs.org/wgbh/americanexperience/features/pill-us-food-and-drug-administration-approves-pill; https://en.wikipedia.org/wiki/History_of_condoms"
     items:
-      - { text: Falloppio opísal plátenné puzdrá, value: 1564, why: V spise De Morbo Gallico o syfilise. }
-      - { text: Prvý gumený kondóm, value: 1855, why: Vďaka vulkanizácii gumy. }
-      - { text: Durex začal vyrábať latexové kondómy, value: 1932, why: London Rubber Company. }
-      - { text: Prvý lubrikovaný kondóm, value: 1957, why: Opäť Durex. }
-      - { text: Tabletku schválili v USA na antikoncepciu, value: 1960, why: Na antikoncepciu ju schválili ako prvé USA. }
+      - { text: "Falloppio opísal plátenné puzdrá", value: 1564, why: "Ako ochranu pred syfilisom." }
+      - { text: "Prvý gumený kondóm", value: 1855, why: "Vďaka vulkanizácii gumy." }
+      - { text: "Prvé latexové kondómy", value: 1920, why: "Latex nahradil hrubú gumu." }
+      - { text: "Prvý lubrikovaný kondóm", value: 1957, why: "Uviedol ho Durex." }
+      - { text: "Tabletku schválili v USA na antikoncepciu", value: 1960, why: "FDA oznámila schválenie v máji 1960." }
 
   - id: kultura-chronologia
     type: order
-    prompt: Zoraď udalosti z dejín sexu od najstaršej.
+    prompt: "Zoraď udalosti z dejín sexu od najstaršej."
     direction: asc
-    unit: rok
+    unit: "rok"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Kinsey_Reports
-    note: Ďalšie zdroje – https://en.wikipedia.org/wiki/Dildo, https://en.wikipedia.org/wiki/Kama_Sutra, https://en.wikipedia.org/wiki/Sexual_fetishism, https://en.wikipedia.org/wiki/Hitachi_Magic_Wand, https://en.wikipedia.org/wiki/Sildenafil, https://en.wikipedia.org/wiki/Fifty_Shades_of_Grey
+    source: "https://www.gutenberg.org/cache/epub/27827/pg27827-images.html; https://kinseyinstitute.org/research/publications/kinsey-scale.php; https://www.pbs.org/wgbh/americanexperience/features/pill-us-food-and-drug-administration-approves-pill; https://melmagazine.com/en-us/story/hitachi-magic-wand-origin-story; https://www.history.com/this-day-in-history/march-27/fda-approves-viagra; https://en.wikipedia.org/wiki/Kinsey_Reports"
     items:
-      - { text: Aristofanova Lysistrata spomína dildá, value: -411, why: Komédia z roku 411 pred n. l. }
-      - { text: Burtonov anglický preklad Kámasútry, value: 1883, why: Vydaný súkromne pre viktoriánov. }
-      - { text: Alfred Binet použil slovo fetišizmus v sexuálnom zmysle, value: 1887, why: Predtým fetiš znamenal posvätný predmet. }
-      - { text: Kinseyho správa o mužoch, value: 1948, why: O ženách nasledovala v roku 1953. }
-      - { text: Hitachi registrovala v USA Magic Wand, value: 1968, why: Ako masážny prístroj. }
-      - { text: Viagra schválená v USA, value: 1998, why: 27. marca 1998. }
-      - { text: Vyšlo Päťdesiat odtieňov sivej, value: 2011, why: Najprv vlastným nákladom. }
+      - { text: "Burtonov anglický preklad Kámasútry", value: 1883, why: "Vydaný súkromne pre Kama Shastra Society." }
+      - { text: "Kinseyho správa o mužoch", value: 1948, why: "O ženách nasledovala v roku 1953." }
+      - { text: "Antikoncepčnú tabletku schválili v USA", value: 1960, why: "FDA oznámila schválenie v máji 1960." }
+      - { text: "Hitachi začala predávať Magic Wand", value: 1968, why: "Ako masážny prístroj." }
+      - { text: "Viagra schválená v USA", value: 1998, why: "27. marca 1998." }
 
   - id: dlzky
     type: order
-    prompt: Zoraď tieto falické dĺžky v centimetroch od najdlhšej.
+    prompt: "Zoraď tieto falické dĺžky v centimetroch od najdlhšej."
     direction: desc
-    unit: cm
+    unit: "cm"
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Human_penis_size
-    note: Ďalšie zdroje – https://en.wikipedia.org/wiki/Baculum, https://en.wikipedia.org/wiki/Lake_duck, https://en.wikipedia.org/wiki/Dildo
+    source: "https://digimorph.geo.utexas.edu/specimens/Odobenus_rosmarus/adult/; https://www.guinnessworldrecords.com/world-records/largest-reproductive-organ-for-a-bird; https://www.historyfiles.co.uk/FeaturesEurope/PrehistoryHohleFels01.htm; https://pmc.ncbi.nlm.nih.gov/articles/PMC4558040; https://pubmed.ncbi.nlm.nih.gov/25487360/; https://en.wikipedia.org/wiki/Human_penis_size"
     items:
-      - { text: "Penisová kosť mroža", value: 56, why: "Exemplár na obrázku vo Wikipédii má asi 56 cm, najdlhšie až 63 cm." }
-      - { text: Rekordný penis potápnice argentínskej, value: 42.5, why: Zapísaný v Guinnessovej knihe. }
-      - { text: Kamenný falus z Hohle Fels, value: 20, why: Starý asi 30 000 rokov. }
-      - { text: "Penis, ktorý si ženy v štúdii vybrali pre dlhodobý vzťah", value: 16, why: "Štúdia Prause a kol. (2015) s 3D modelmi." }
-      - { text: "Priemerný ľudský penis v erekcii", value: 13.1, why: "13,12 cm podľa merania vyše 15 000 mužov." }
+      - { text: "Penisová kosť mroža", value: 63, why: "UT Austin uvádza asi 63 cm, Guinness až 75 cm." }
+      - { text: "Rekordný penis potápnice argentínskej", value: 42.5, why: "Zapísaný v Guinnessovej knihe po rozvinutí." }
+      - { text: "Kamenný falus z Hohle Fels", value: 20, why: "Starý asi 28 000 rokov." }
+      - { text: "Penis, ktorý si ženy v štúdii vybrali pre dlhodobý vzťah", value: 16, why: "Štúdia Prause a kol. (2015) s 3D modelmi: 16,0 cm." }
+      - { text: "Priemerný ľudský penis v erekcii", value: 13.1, why: "13,12 cm podľa systematického prehľadu (Veale a kol., 2015)." }
 
   # ---------- NUMBER ----------
   - id: priemerna-dlzka
     type: number
-    prompt: Koľko centimetrov meria priemerný ľudský penis v erekcii?
+    prompt: "Koľko centimetrov meria priemerný ľudský penis v erekcii?"
     answer: 13.1
-    unit: cm
+    unit: "cm"
     scale: linear
     tolerance: 1
-    why: Prehľad Veale a kol. (2015) s až 15 521 mužmi meranými zdravotníkmi dal 13,12 cm.
+    why: "Systematický prehľad Veale a kol. (2015) z meraní zdravotníkmi dal pri erekcii priemer 13,12 cm."
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Human_penis_size
+    source: "https://pubmed.ncbi.nlm.nih.gov/25487360/; https://www.medicalnewstoday.com/amp/articles/290226; https://en.wikipedia.org/wiki/Human_penis_size"
 
   - id: myslienky-na-sex
     type: number
@@ -558,14 +538,14 @@ questions:
 
   - id: viagra-rok
     type: number
-    prompt: V ktorom roku schválili v USA Viagru na poruchy erekcie?
+    prompt: "V ktorom roku schválili v USA Viagru na poruchy erekcie?"
     answer: 1998
-    unit: rok
+    unit: "rok"
     scale: linear
     tolerance: 2
-    why: 27. marca 1998; pôvodne ju Pfizer skúmal ako liek na srdce.
+    why: "27. marca 1998; pôvodne ju Pfizer skúmal ako liek na tlak a srdce."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Sildenafil
+    source: "https://www.history.com/this-day-in-history/march-27/fda-approves-viagra; https://en.wikipedia.org/wiki/Sildenafil"
 
   - id: vek-nevesty
     type: number
@@ -593,67 +573,67 @@ questions:
 
   - id: spermie-objav
     type: number
-    prompt: V ktorom roku prvýkrát niekto uvidel spermie pod mikroskopom?
+    prompt: "V ktorom roku prvýkrát niekto uvidel spermie pod mikroskopom?"
     answer: 1677
-    unit: rok
+    unit: "rok"
     scale: linear
     tolerance: 20
-    why: Bol to Antonie van Leeuwenhoek.
+    why: "Objav sa pripisuje Antoniemu van Leeuwenhoekovi spolu s Johanom Hamom."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Spermatozoon
+    source: "https://embryo.asu.edu/pages/spermism; https://en.wikipedia.org/wiki/Spermatozoon"
 
   - id: hohle-fels-vek
     type: number
-    prompt: Koľko rokov je starý kamenný falus z nemeckej jaskyne Hohle Fels, možno najstaršie dildo?
-    answer: 30000
-    unit: rokov
+    prompt: "Koľko rokov je starý kamenný falus z nemeckej jaskyne Hohle Fels, možno najstaršie dildo?"
+    answer: 28000
+    unit: "rokov"
     scale: log
     tolerance: 0.2
-    why: Je z mladšieho paleolitu, z prachovca a meria 20 cm.
+    why: "Kameň sa nedá datovať rádiokarbónom, vek vychádza z vrstvy sedimentu; je z prachovca a meria asi 20 cm."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Dildo
+    source: "https://abcnews.go.com/Technology/story?id=982283; https://www.historyfiles.co.uk/FeaturesEurope/PrehistoryHohleFels01.htm; https://en.wikipedia.org/wiki/Dildo"
 
   # ---------- CHOICE ----------
   - id: viagra-povod
     type: choice
-    prompt: Na čo pôvodne Pfizer skúmal sildenafil, neskôr známy ako Viagra?
+    prompt: "Na čo pôvodne Pfizer skúmal sildenafil, neskôr známy ako Viagra?"
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Sildenafil
-    correct: { text: Na vysoký tlak a angínu pektoris, why: Vedľajší účinok sa ukázal zaujímavejší; syntetizovali ho v roku 1989 v anglickom Sandwichi. }
+    source: "https://www.history.com/this-day-in-history/march-27/fda-approves-viagra; https://ch.ic.ac.uk/local/projects/p_hazel/index.html; https://en.wikipedia.org/wiki/Sildenafil"
+    correct: { text: "Na vysoký tlak a angínu pektoris", why: "Vedľajší účinok sa ukázal zaujímavejší; sildenafil syntetizovali v roku 1989 v anglickom Sandwichi." }
     wrong:
-      - { text: Na plešatosť, why: Skúmali ho na srdce a tlak. }
-      - { text: Na depresiu, why: Skúmali ho na srdce a tlak. }
-      - { text: Na nespavosť, why: Skúmali ho na srdce a tlak; dnes sa ním pod názvom Revatio lieči pľúcna hypertenzia. }
+      - { text: "Na plešatosť", why: "Skúmali ho na srdce a tlak." }
+      - { text: "Na depresiu", why: "Skúmali ho na srdce a tlak." }
+      - { text: "Na nespavosť", why: "Skúmali ho na srdce a tlak." }
 
   - id: silfium
     type: choice
-    prompt: Ktorá rastlina sa v antike používala na antikoncepciu a dnes je vyhynutá?
+    prompt: "Ktorá rastlina sa v antike používala na antikoncepciu a dnes je vyhynutá?"
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/History_of_birth_control
-    correct: { text: Silfium, why: Rástlo len pri Kyréne v dnešnej Líbyi a v neskorej antike úplne vyhynulo. }
+    source: "https://www.livius.org/articles/objects/silphium; https://en.wikipedia.org/wiki/History_of_birth_control"
+    correct: { text: "Silfium", why: "Rástlo v okolí Kyrény v dnešnej Líbyi; Plínius Starší ho označoval za výbornú antikoncepciu." }
     wrong:
-      - { text: Šafran, why: Šafran sa pestuje dodnes. }
-      - { text: Mandragora, why: Mandragora rastie dodnes. }
-      - { text: Myrta, why: Myrta rastie dodnes. }
+      - { text: "Šafran", why: "Šafran sa pestuje dodnes." }
+      - { text: "Mandragora", why: "Mandragora rastie dodnes." }
+      - { text: "Myrta", why: "Myrta rastie dodnes." }
 
   - id: fetis-casti-tela
     type: choice
-    prompt: Ktorá časť tela mala najviac internetových diskusných skupín o fetišoch v štúdii Scorolli a kol. (2007)?
+    prompt: "Čo bolo v štúdii Scorolli a kol. (2007) najčastejším cieľom fetišov v internetových diskusných skupinách?"
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Sexual_fetishism
-    correct: { text: Chodidlá, why: Až 47 % skupín o častiach tela bolo o chodidlách. }
+    source: "https://pubmed.ncbi.nlm.nih.gov/17304204/; https://en.wikipedia.org/wiki/Sexual_fetishism"
+    correct: { text: "Chodidlá", why: "Chodidlá a predmety s nimi spojené boli najčastejším cieľom." }
     wrong:
-      - { text: Vlasy, why: Chodidlá so 47 % jasne vyhrali. }
-      - { text: Podpazušie, why: Chodidlá so 47 % jasne vyhrali. }
-      - { text: Svaly, why: Chodidlá so 47 % jasne vyhrali. }
+      - { text: "Vlasy", why: "Najčastejším cieľom boli chodidlá." }
+      - { text: "Podpazušie", why: "Najčastejším cieľom boli chodidlá." }
+      - { text: "Svaly", why: "Najčastejším cieľom boli chodidlá." }
 
   - id: online-manzelstva
     type: choice
-    prompt: Čo zistil prieskum medzi 19 131 Američanmi, ktorí sa vzali v rokoch 2005 až 2012, o manželstvách, ktoré začali online?
+    prompt: "Čo zistil prieskum medzi 19 131 Američanmi, ktorí sa vzali v rokoch 2005 až 2012, o manželstvách, ktoré začali online?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Online_dating
-    correct: { text: Končia rozchodom o niečo menej často, why: A manželia boli v priemere o niečo spokojnejší. }
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3690854; https://en.wikipedia.org/wiki/Online_dating"
+    correct: { text: "Končia rozchodom o niečo menej často", why: "Rozchodom skončilo 5,96 % takých manželstiev oproti 7,67 % pri tých, čo sa začali offline; manželia boli o niečo spokojnejší." }
     wrong:
       - { text: "Končia rozvodom dvakrát častejšie", why: "Bolo to naopak, o niečo menej často." }
-      - { text: Polovica sa rozpadne do dvoch rokov, why: Nič také prieskum nezistil. }
-      - { text: Sú takmer všetky bezdetné, why: Nič také prieskum nezistil. }
+      - { text: "Polovica sa rozpadne do dvoch rokov", why: "Nič také prieskum nezistil." }
+      - { text: "Sú takmer všetky bezdetné", why: "Nič také prieskum nezistil." }

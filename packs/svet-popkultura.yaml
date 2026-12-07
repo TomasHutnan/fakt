@@ -11,7 +11,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto filmov režíroval Steven Spielberg?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Steven_Spielberg
+    source: https://www.cbsnews.com/pictures/the-films-of-steven-spielberg; https://sk.wikipedia.org/wiki/Steven_Spielberg
     correct:
       - text: Čeľuste
         why: Film z roku 1975 je v zozname Spielbergových réžií.
@@ -47,18 +47,18 @@ questions:
     type: pick
     prompt: Ktoré z týchto filmov režíroval Quentin Tarantino?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Quentin_Tarantino_filmography
+    source: https://www.biography.com/movies-tv/quentin-tarantino; https://en.wikipedia.org/wiki/Quentin_Tarantino_filmography
     correct:
       - text: Gauneri (Reservoir Dogs)
-        why: Tarantinov režisérsky debut z januára 1992.
+        why: Tarantinov režisérsky debut z roku 1992.
       - text: "Pulp Fiction: Historky z podsvetia"
         why: Film z roku 1994 získal Zlatú palmu v Cannes a Oscara za pôvodný scenár.
       - text: Jackie Brownová
-        why: Film z roku 1997 podľa románu Rum Punch od Elmorea Leonarda.
+        why: Film z roku 1997 je v zozname Tarantinových réžií.
       - text: Kill Bill
         why: Vyšiel ako dva filmy, Kill Bill 1 v roku 2003 a Kill Bill 2 v roku 2004.
       - text: Nehanební bastardi
-        why: Film z roku 2009, za ktorý dostal Christoph Waltz Oscara za vedľajšiu rolu.
+        why: Film z roku 2009 je v zozname Tarantinových réžií.
       - text: Divoký Django
         why: Film z roku 2012 priniesol Tarantinovi druhého Oscara za pôvodný scenár.
       - text: Vtedy v Hollywoode
@@ -81,7 +81,7 @@ questions:
     type: pick
     prompt: Ktorí z týchto hercov si zahrali v pôvodnej osemfilmovej sérii Harry Potter (2001 – 2011)?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_Harry_Potter_(film_series)_cast_members
+    source: https://www.harrypotter.com/features/actors-of-the-wizarding-world-part-three-the-household-names; https://www.harrypotter.com/features/actors-of-the-wizarding-world-part-one-the-stars-that-rose; https://www.harrypotter.com/features/13-moments-from-harry-potter-twentieth-anniversary-return-to-hogwarts; https://en.wikipedia.org/wiki/List_of_Harry_Potter_(film_series)_cast_members
     correct:
       - text: Alan Rickman
         why: Hral profesora Snapea.
@@ -117,7 +117,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto postáv sa objavili v pôvodnej trilógii Star Wars (Epizódy IV – VI, 1977 – 1983)?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Hviezdne_vojny_(film)
+    source: https://www.starwars.com/databank/boba-fett; https://www.starwars.com/databank/yoda; https://www.starwars.com/databank/grogu; https://www.starwars.com/databank/padme-amidala; https://sk.wikipedia.org/wiki/Hviezdne_vojny_(film)
     correct:
       - text: Darth Vader
         why: Vystupuje už v prvom filme z roku 1977.
@@ -152,7 +152,7 @@ questions:
     prompt: Ktoré z týchto komiksových filmov patria priamo do Marvel Cinematic Universe (MCU)?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films
+    source: https://www.tomsguide.com/news/marvel-movies-in-order; https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films
     correct:
       - text: Iron Man (2008)
         why: Patrí do prvej fázy MCU.
@@ -189,22 +189,22 @@ questions:
     prompt: Ktoré z týchto filmov získali Oscara za najlepší film (Best Picture)?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture
+    source: https://abc7.com/post/oscar-best-picture-winners-list-heres-every-movie-win/15874643/; https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture
     correct:
       - text: Krstný otec (1972)
-        why: Vyhral na 45. ročníku udeľovania Oscarov.
+        why: Film z roku 1972 je na zozname víťazov Oscara za najlepší film.
       - text: Forrest Gump (1994)
-        why: Vyhral na 67. ročníku udeľovania Oscarov.
+        why: Film z roku 1994 je na zozname víťazov Oscara za najlepší film.
       - text: Titanic (1997)
-        why: Vyhral na 70. ročníku udeľovania Oscarov.
+        why: Film z roku 1997 je na zozname víťazov Oscara za najlepší film.
       - text: Gladiátor (2000)
-        why: Vyhral na 73. ročníku udeľovania Oscarov.
+        why: Film z roku 2000 je na zozname víťazov Oscara za najlepší film.
       - text: "Pán prsteňov: Návrat kráľa (2003)"
-        why: Vyhral na 76. ročníku udeľovania Oscarov.
+        why: Film z roku 2003 je na zozname víťazov Oscara za najlepší film.
       - text: Parazit (2019)
         why: Stal sa prvým víťazom, ktorý nie je v angličtine.
       - text: Oppenheimer (2023)
-        why: Je medzi víťazmi Oscara za najlepší film.
+        why: Film z roku 2023 je na zozname víťazov Oscara za najlepší film.
     wrong:
       - text: Vykúpenie z väznice Shawshank (1994)
         why: Bol len nominovaný; vyhral Forrest Gump.
@@ -219,7 +219,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto animovaných filmov vytvorilo štúdio Pixar?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/List_of_Pixar_films
+    source: https://www.pixar.com/feature-films; https://www.pixar.com/our-story; https://www.guinnessworldrecords.com/news/2026/2/pixar-animation-studios-celebrate-40-years-of-filmmaking-and-record-breaking; https://en.wikipedia.org/wiki/List_of_Pixar_films
     correct:
       - text: Toy Story
         why: Film z roku 1995, ktorý sa považuje za prvý celovečerný film vytvorený celý počítačovou animáciou.
@@ -255,12 +255,12 @@ questions:
     type: pick
     prompt: Ktoré z týchto kreslených postáv patria do série Looney Tunes od štúdia Warner Bros.?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters
+    source: https://www.avclub.com/looney-tunes-best-characters-ranked-1850290213; https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters
     correct:
       - text: Bugs Bunny
         why: Je v zozname postáv Looney Tunes; debutoval v roku 1940 v krátkom filme A Wild Hare.
       - text: Daffy Duck
-        why: Je v zozname postáv Looney Tunes; debutoval v roku 1937.
+        why: Je v zozname postáv Looney Tunes; patrí k hlavným hviezdam série.
       - text: Porky Pig
         why: Je v zozname postáv Looney Tunes.
       - text: Sylvester
@@ -289,10 +289,10 @@ questions:
     type: pick
     prompt: Ktoré z týchto slávnych hudobných skupín pochádzajú zo Spojeného kráľovstva (Veľkej Británie)?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/The_Beatles
+    source: https://www.rockhall.com/inductees/beatles; https://www.vam.ac.uk/mused/music/7-fabulous-facts-about-queen/; https://www.biography.com/musicians/a70011206/rolling-stones-origin-story; https://archive.pinkfloyd.com/history/biography; https://artsandculture.google.com/story/hAWB13UlX5S1Jw; https://www.vam.ac.uk/mused/music/oasis-all-you-need-to-know; https://planetradio.co.uk/absolute-radio/music/news/coldplay-career; https://en.wikipedia.org/wiki/The_Beatles
     correct:
       - text: The Beatles
-        why: Vznikli v roku 1960 v Liverpoole.
+        why: Štvorica pochádzajúca z Liverpoolu.
       - text: Queen
         why: Vznikli v roku 1970 v Londýne.
       - text: The Rolling Stones
@@ -300,9 +300,9 @@ questions:
       - text: Pink Floyd
         why: Vznikli v roku 1965 v Londýne.
       - text: Depeche Mode
-        why: Vznikli v roku 1980 v anglickom Basildone.
+        why: Vznikli v anglickom Basildone, prvý spoločný koncert odohrali v roku 1980.
       - text: Coldplay
-        why: Vznikli v roku 1997 v Londýne.
+        why: Vznikli v Londýne, kde sa členovia zoznámili na univerzite UCL (v roku 1996).
       - text: Oasis
         why: Vznikli v roku 1991 v Manchestri.
     wrong:
@@ -325,20 +325,20 @@ questions:
     type: pick
     prompt: Ktoré z týchto svetových hitov vyšli pôvodne ako singel v 90. rokoch (1990 – 1999)?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit
+    source: https://www.officialcharts.com/songs/nirvana-smells-like-teen-spirit/; https://www.officialcharts.com/songs/oasis-wonderwall/; https://www.officialcharts.com/songs/spice-girls-wannabe/; https://www.officialcharts.com/songs/aqua-barbie-girl/; https://www.officialcharts.com/songs/cher-believe/; https://www.billboard.com/music/rock/nirvana-smells-like-teen-spirit-25th-anniversary-7503611/; https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit
     correct:
       - text: Nirvana – Smells Like Teen Spirit
         why: Vyšla ako singel 10. septembra 1991.
       - text: R.E.M. – Losing My Religion
-        why: Vyšla ako singel 19. februára 1991.
+        why: Vyšla na začiatku roka 1991 (v britskom rebríčku sa objavila v marci 1991).
       - text: Oasis – Wonderwall
-        why: Vyšla ako singel 30. októbra 1995.
+        why: Vyšla v roku 1995 a v Británii dosiahla 2. miesto.
       - text: Spice Girls – Wannabe
-        why: Debutový singel Spice Girls vyšiel v roku 1996.
+        why: Debutový singel Spice Girls vyšiel v roku 1996 a v Británii sedem týždňov viedol rebríček.
       - text: Aqua – Barbie Girl
         why: Vyšla v apríli 1997.
       - text: Cher – Believe
-        why: Vyšla 19. októbra 1998.
+        why: Vyšla v roku 1998 a bola najpredávanejším singlom roka v Británii.
     wrong:
       - text: Eminem – Stan
         why: Vyšla až 20. novembra 2000.
@@ -358,7 +358,7 @@ questions:
     prompt: Ktoré z týchto krajín už aspoň raz vyhrali pesničkovú súťaž Eurovízia (Eurovision Song Contest)?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_Eurovision_Song_Contest_winners
+    source: https://www.officialcharts.com/chart-news/every-winner-of-the-eurovision-song-contest/; https://www.guinnessworldrecords.com/world-records/74217-most-successful-eurovision-country; https://www.rte.ie/entertainment/2026/0516/1573733-bulgaria-wins-eurovision-song-contest-in-vienna/; https://en.wikipedia.org/wiki/List_of_Eurovision_Song_Contest_winners
     correct:
       - text: Švédsko
         why: Vyhralo sedemkrát (1974 až 2023).
@@ -394,20 +394,20 @@ questions:
     type: pick
     prompt: Ktoré z týchto slávnych videohier alebo herných sérií vznikli ešte v 80. rokoch 20. storočia (1980 – 1989)?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Pac-Man
+    source: https://www.historyhit.com/gaming/1980s-pre-playstation-state-of-play/; https://news.ubisoft.com/en-gb/article/6yLrRf7b0U1MBYxmlxE225/prince-of-persia-35th-anniversary---a-look-back-at-the-original-game; https://en.wikipedia.org/wiki/Pac-Man
     correct:
       - text: Pac-Man
-        why: V Japonsku vyšiel 22. mája 1980.
+        why: Arkádu od Namca vydali v roku 1980.
       - text: Donkey Kong
         why: Arkáda z roku 1981, v ktorej sa prvýkrát objavil Mario.
       - text: Super Mario Bros.
-        why: V Japonsku vyšla 13. septembra 1985 na konzole Famicom.
+        why: V Japonsku vyšla v roku 1985 na konzole Famicom.
       - text: Tetris
-        why: Vytvoril ho sovietsky programátor Alexej Pažitnov, v Sovietskom zväze vyšiel v roku 1985.
+        why: Vytvoril ho sovietsky programátor Alexej Pažitnov v polovici 80. rokov (1984 – 1985).
       - text: The Legend of Zelda
-        why: V Japonsku vyšla 21. februára 1986.
+        why: V Japonsku vyšla v roku 1986 na Famicome.
       - text: Final Fantasy
-        why: V Japonsku vyšla 18. decembra 1987.
+        why: V Japonsku vyšla v roku 1987.
       - text: Prince of Persia
         why: V Severnej Amerike vyšla 3. októbra 1989 na počítači Apple II.
     wrong:
@@ -430,7 +430,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto zariadení sú vreckové herné konzoly (handheldy) určené primárne na hranie do ruky?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Handheld_game_console
+    source: https://www.denofgeek.com/games/the-evolution-of-handheld-video-gaming-in-17-consoles/; https://en.wikipedia.org/wiki/Handheld_game_console
     correct:
       - text: Game Boy
         why: Vyšiel v roku 1989.
@@ -462,27 +462,27 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/History_of_video_game_consoles
+    source: https://press.nintendo.com/en-CA/CompanyHistory; https://www.history.com/this-day-in-history/december-3/sony-playstation-released; https://computinghistory.org.uk/det/71805/Atari%20launches%20the%20VCS/2600%20console; https://www.pen-and-sword.co.uk/anniversary/700/Sega-Mega-Drive-released; https://windowscentral.com/xbox-360-10-years-old-today-while-xbox-one-celebrates-its-2nd-birthday; https://en.wikipedia.org/wiki/History_of_video_game_consoles
     note: Mega Drive – https://en.wikipedia.org/wiki/Sega_Genesis
     items:
       - text: Atari 2600
         value: 1977
-        why: Patrí do druhej generácie konzol, vyšla v roku 1977.
+        why: Pod názvom Atari VCS vyšla v roku 1977, meno Atari 2600 dostala až v roku 1982.
       - text: NES (Famicom)
         value: 1983
         why: V Japonsku vyšla v roku 1983 ako Famicom, v Severnej Amerike v roku 1985 ako NES.
       - text: PlayStation
         value: 1994
-        why: Patrí do piatej generácie konzol, vyšiel v roku 1994.
+        why: V Japonsku vyšiel 3. decembra 1994.
       - text: Sega Mega Drive
         value: 1988
         why: V Japonsku vyšla v októbri 1988, v Európe až v roku 1990.
       - text: Xbox 360
         value: 2005
-        why: Patrí do siedmej generácie konzol, vyšiel v roku 2005.
+        why: Vyšiel 22. novembra 2005.
       - text: Nintendo Wii
         value: 2006
-        why: Patrí do siedmej generácie konzol, vyšlo v roku 2006.
+        why: Vyšlo v novembri 2006.
 
   - id: order-filmy-trzby
     type: order
@@ -491,7 +491,7 @@ questions:
     unit: mld. USD
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_highest-grossing_films
+    source: https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/; https://en.wikipedia.org/wiki/List_of_highest-grossing_films
     items:
       - text: Avatar (2009)
         value: 2.92
@@ -500,7 +500,7 @@ questions:
       - text: Titanic (1997)
         value: 2.26
         label: "2,26 mld. USD"
-        why: Tržby približne 2 257 900 000 dolárov.
+        why: Tržby približne 2 264 800 000 dolárov.
       - text: V hlave 2 (2024)
         value: 1.7
         label: "1,70 mld. USD"
@@ -516,7 +516,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/The_Simpsons
+    source: https://www.historyhit.com/culture/first-episode-simpsons-airs/; https://www.history.com/this-day-in-history/september-22/friends-debuts; https://interviews.televisionacademy.com/shows/how-i-met-your-mother; https://blog.sitcomsonline.com/2007/09/cbs-fall-pilot-review-big-bang-theory.html; https://www.hollywoodreporter.com/news/breaking-bad-first-episode-thrs-815936; https://cordcuttersnews.com/14-years-ago-today-game-of-thrones-premieres-on-hbo/; https://en.wikipedia.org/wiki/The_Simpsons
     items:
       - text: Simpsonovci
         value: 1989
@@ -544,9 +544,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 2
-    why: Film mal premiéru 25. mája 1977; podtitul Epizóda IV – Nová nádej pribudol až pri uvedení v roku 1981.
+    why: Film mal premiéru 25. mája 1977; podtitul Epizóda IV – Nová nádej pribudol až pri neskoršom uvedení.
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Hviezdne_vojny_(film)
+    source: https://www.starwars.com/films/star-wars-episode-iv-a-new-hope; https://sk.wikipedia.org/wiki/Hviezdne_vojny_(film)
 
   - id: pocet-epizod-priatelia
     type: number
@@ -555,9 +555,9 @@ questions:
     unit: epizód
     scale: linear
     tolerance: 10
-    why: Seriál mal v rokoch 1994 až 2004 desať sérií a 236 epizód (séria 10 mala 18 epizód).
+    why: Seriál mal v rokoch 1994 až 2004 desať sérií a 236 epizód.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_Friends_episodes
+    source: https://www.looper.com/1366545/friends-how-many-episodes-total/; https://en.wikipedia.org/wiki/List_of_Friends_episodes
 
   - id: pocet-pokemonov-prva-generacia
     type: number
@@ -568,7 +568,7 @@ questions:
     tolerance: 5
     why: Prvá generácia má 151 druhov, od Bulbasaura (č. 1) po Mewa (č. 151).
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/List_of_generation_I_Pok%C3%A9mon
+    source: https://www.serebii.net/pokemon/gen1pokemon.shtml; https://pokemondb.net/pokedex/game/red-blue-yellow; https://en.wikipedia.org/wiki/List_of_generation_I_Pok%C3%A9mon
 
   - id: predaje-playstation-2
     type: number
@@ -580,16 +580,16 @@ questions:
     asOf: "2026-11"
     why: Údaj 160 miliónov kusov Sony potvrdilo v novembri 2024 na webe k 30. výročiu PlayStationu.
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/PlayStation_2
+    source: https://digitaltrends.com/gaming/playstation-ps2-sales-numbers-160-million; https://en.wikipedia.org/wiki/PlayStation_2
 
   - id: priatelia-kaviaren
     type: choice
     prompt: Ako sa volá newyorská kaviareň, v ktorej sa pravidelne stretáva partia zo seriálu Priatelia?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Friends
+    source: https://www.hollywoodreporter.com/lifestyle/real-estate/friends-tv-series-filming-locations-1234959673/; https://en.wikipedia.org/wiki/Friends
     correct:
       text: Central Perk
-      why: Kaviareň, v ktorej Rachel pracuje ako čašníčka.
+      why: Kaviareň, kde sa partia pravidelne stretávala; jej set dnes možno vidieť na Warner Bros. Studio Tour.
     wrong:
       - text: Central Park Café
         why: Takto sa kaviareň v seriáli nevolá.
@@ -602,10 +602,10 @@ questions:
     type: choice
     prompt: Pod akým menom sa postava Maria prvýkrát objavila v arkádovej hre Donkey Kong z roku 1981?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)
+    source: https://www.mentalfloss.com/fun/video-games/13-things-you-might-not-know-about-donkey-kong; https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)
     correct:
       text: Jumpman
-      why: V pôvodnej arkáde mal meno Jumpman; meno Mario dostal podľa Maria Segaleho, prenajímateľa skladu Nintenda of America.
+      why: V pôvodnej arkáde mal meno Jumpman; meno Mario dostal podľa Maria Segaleho, prenajímateľa Nintenda of America.
     wrong:
       - text: Plumber Joe
         why: Takto sa postava nevolala; v hre Donkey Kong bola navyše tesárom.

@@ -11,18 +11,18 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat naozaj lietajú, a nielen plachtia vzduchom?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Flying_and_gliding_animals
+    source: "https://animals.sandiegozoo.org/animals/bat; https://en.wikipedia.org/wiki/Flying_and_gliding_animals"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Bat, /Hummingbird, /Dragonfly, /Flying_fish, /Flying_squirrel, /Colugo, /Sugar_glider"
     tags: [lietanie]
     correct:
       - text: netopier
         why: "Netopiere sú jediné cicavce, ktoré vedia vytrvalo lietať."
       - text: kaloň
-        why: "Kaloň je veľký netopier, takže mávajúce krídla má aj on."
+        why: "Plodožravý letec, ktorému v angličtine hovoria „lietajúca líška“."
       - text: kolibrík
         why: "Najmenšie vtáky sveta žijú len v Amerike."
       - text: vážka
-        why: "Krídla poháňané svalmi majú zo živočíchov len hmyz, vtáky a netopiere."
+        why: "Hmyz so štyrmi priehľadnými krídlami a obrovskými očami."
       - text: lienka
         why: "Pod tvrdými krovkami má schované blanité krídla."
       - text: komár
@@ -47,26 +47,26 @@ questions:
     type: pick
     prompt: Ktoré z týchto vtákov nevedia lietať?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Flightless_bird
+    source: "https://animals.sandiegozoo.org/animals/ostrich; https://animals.sandiegozoo.org/animals/kiwi; https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/; https://en.wikipedia.org/wiki/Flightless_bird"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Common_ostrich, /Kākāpō, /Takahē, /Rhea_(bird), /Cassowary, /Wild_turkey, /Mute_swan, /Flamingo, /Andean_condor"
     tags: [lietanie, vtaky]
     correct:
       - text: pštros
-        why: "Lietať nevie, ale beží rýchlosťou vyše 70 km/h."
+        why: "Lietať nevie, ale beží rýchlosťou až 70 km/h."
       - text: emu
         why: "Najvyšší pôvodný vták Austrálie."
       - text: kivi
-        why: "Novozélandský symbol; na obrovskom vajci sedí samec, u niektorých druhov striedavo so samicou."
+        why: "Novozélandský symbol; na obrovskom vajci často sedí samec, aj 75 až 85 dní."
       - text: tučniak
         why: "Krídla mu slúžia ako plutvy pod vodou."
       - text: kazuár
-        why: "Jeho vajcia sú po pštrosích a emu najväčšie zo všetkých vtákov."
+        why: "Na hlave nosí rohovitú „prilbu“ a v pralese je lepšie nechať ho na pokoji."
       - text: nandu
-        why: "Juhoamerický príbuzný pštrosa."
+        why: "Vysoký bežec juhoamerických pampy."
       - text: kakapo
-        why: "Novozélandský papagáj – jediný papagáj na svete, ktorý nelieta."
+        why: "Veľký nočný papagáj z Nového Zélandu, ktorý nelieta."
       - text: takahe
-        why: "Novozélandský vták, ktorého mali za vyhynutého, kým ho v roku 1948 znovu neobjavili."
+        why: "Novozélandský vták, ktorého mali za vyhynutého, kým ho v roku 1948 znovu neobjavili po takmer 50 rokoch."
     wrong:
       - text: páv
         why: "Lieta, dlhá vlečka pier mu v tom nebráni."
@@ -79,20 +79,20 @@ questions:
       - text: pelikán
         why: "Ťažký vták s obrovským zobákom, a predsa lieta."
       - text: kondor veľký
-        why: "Rozpätie krídel má až 3,3 metra."
+        why: "Rozpätie krídel má až 3,2 metra."
 
   - id: zv-hmyz
     type: pick
     prompt: Ktoré z týchto živočíchov sú hmyz?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Insect
+    source: "https://australian.museum/learn/animals/insects/; https://australian.museum/learn/animals/spiders/; https://en.wikipedia.org/wiki/Insect"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Spider, /Tick, /Scorpion, /Centipede, /Millipede, /Woodlouse"
     tags: [nohy]
     correct:
       - text: mravec
         why: "Ako každý hmyz má tri páry nôh."
       - text: termit
-        why: "Napriek prezývke „biele mravce“ je bližšie príbuzný švábom."
+        why: "Stavia mohutné hniezda zo zeme a slín, aj niekoľko metrov vysoké."
       - text: šváb
         why: "Šesť nôh a tykadlá – učebnicový hmyz."
       - text: blcha
@@ -119,16 +119,16 @@ questions:
     type: pick
     prompt: Ktoré z týchto morských tvorov sú naozaj ryby?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Fish
+    source: "https://oceanservice.noaa.gov/facts/seahorse.html; https://oceanservice.noaa.gov/facts/starfish.html; https://oceanservice.noaa.gov/facts/dolphin.html; https://oceanservice.noaa.gov/facts/jellyfish.html; https://en.wikipedia.org/wiki/Fish"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Seahorse, /Shark, /Flying_fish, /Starfish, /Cuttlefish, /Manatee, /Sea_cucumber"
     tags: [more]
     correct:
       - text: morský koník
-        why: "Vyzerá ako šachová figúrka, ale je to ryba so žiabrami a plutvami."
+        why: "Vyzerá ako šachová figúrka, ale je to ryba; samec dokonca nosí vajíčka vo vaku."
       - text: žralok
         why: "Ryba, ktorej kostra je z chrupky, nie z kostí."
       - text: raja
-        why: "Plochá príbuzná žralokov."
+        why: "Plochá ryba, ktorá pláva mávaním obrovských prsných plutiev."
       - text: lietajúca ryba
         why: "Ryba, ktorá vie na plutvách plachtiť nad hladinou."
       - text: úhor
@@ -139,7 +139,7 @@ questions:
       - text: hviezdica
         why: "Ostnokožec bez chrbtice, príbuzný ježoviek."
       - text: medúza
-        why: "Pŕhlivec bez mozgu, srdca aj kostí."
+        why: "Pŕhlivec bez mozgu, krvi aj srdca."
       - text: sépia
         why: "Hlavonožec, príbuzný chobotnice."
       - text: delfín
@@ -147,13 +147,13 @@ questions:
       - text: lamantín
         why: "Morský cicavec, ktorého volajú aj morská krava."
       - text: morská uhorka
-        why: "Ostnokožec ako hviezdica, nie ryba ani zelenina."
+        why: "Ostnokožec rovnako ako hviezdica, nie ryba ani zelenina."
 
   - id: zv-len-amerika
     type: pick
     prompt: Ktoré z týchto zvierat žijú vo voľnej prírode pôvodne len v Amerike?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Armadillo
+    source: "https://animals.sandiegozoo.org/animals/armadillo; https://animals.sandiegozoo.org/animals/hummingbird; https://animals.sandiegozoo.org/animals/jaguar; https://animals.sandiegozoo.org/animals/condor; https://animals.sandiegozoo.org/animals/opossum; https://en.wikipedia.org/wiki/Armadillo"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Sloth, /Giant_anteater, /Hummingbird, /Capybara, /Jaguar, /Andean_condor, /Opossum, /Tapir, /Chinese_alligator"
     tags: [kde-zije]
     correct:
@@ -162,17 +162,17 @@ questions:
       - text: leňoch
         why: "Žije v pralesoch Strednej a Južnej Ameriky."
       - text: mravčiar veľký
-        why: "Žije v Strednej a Južnej Amerike, od Hondurasu po severnú Argentínu."
+        why: "Dlhým lepkavým jazykom loví mravce a termity."
       - text: kolibrík
         why: "Kolibríky žijú len na americkom kontinente."
       - text: kapybara
-        why: "Najväčší hlodavec sveta žije vo všetkých krajinách Južnej Ameriky okrem Čile."
+        why: "Najväčší hlodavec sveta, ktorý rád trávi čas vo vode."
       - text: jaguár
         why: "Najväčšia mačkovitá šelma Ameriky, tretia najväčšia na svete."
       - text: kondor veľký
-        why: "Žije v Andách a na pobreží západnej Južnej Ameriky."
+        why: "Národný vták Bolívie, Kolumbie, Čile a Ekvádoru."
       - text: vačica
-        why: "Vačice sú vačkovce, ktoré žijú len v Amerike, nie v Austrálii."
+        why: "Americký vačkovec; vo voľnej prírode ho v Austrálii nenájdete."
     wrong:
       - text: tapír
         why: "Žije v Južnej Amerike, ale aj v juhovýchodnej Ázii."
@@ -189,7 +189,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat žijú vo voľnej prírode v Austrálii?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Fauna_of_Australia
+    source: "https://australian.museum/learn/animals/birds/emu/; https://australian.museum/learn/animals/mammals/dingo/; https://animals.sandiegozoo.org/animals/cockatoo; https://en.wikipedia.org/wiki/Fauna_of_Australia"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Kangaroo, /Emu, /Dingo, /Cockatoo, /Tasmanian_devil, /Wombat, /Kiwi_(bird), /Opossum"
     tags: [kde-zije]
     correct:
@@ -198,13 +198,13 @@ questions:
       - text: emu
         why: "Najvyšší pôvodný vták Austrálie."
       - text: dingo
-        why: "Divoký pes Austrálie."
+        why: "Divoký pes Austrálie, ktorý tam podľa múzea dorazil asi pred 4 000 rokmi."
       - text: kakadu
         why: "Papagáje kakadu žijú v Austrálii, na Novej Guinei a okolitých ostrovoch."
       - text: diabol tasmánsky
         why: "Vo voľnej prírode žije takmer len na Tasmánii, ktorá patrí Austrálii."
       - text: vombat
-        why: "Podsaditý austrálsky vačkovec, ktorý si hrabe nory."
+        why: "Podsaditý austrálsky vačkovec a majster v hrabaní tunelov."
     wrong:
       - text: kivi
         why: "Žije len na Novom Zélande, nie v Austrálii."
@@ -221,22 +221,22 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat žijú v Arktíde?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Arctic
+    source: "https://kids.nationalgeographic.com/animals/mammals/facts/walrus; https://kids.nationalgeographic.com/animals/mammals/facts/narwhal; https://kids.nationalgeographic.com/animals/mammals/facts/beluga-whale; https://kids.nationalgeographic.com/animals/mammals/facts/arctic-fox; https://www.audubon.org/field-guide/bird/snowy-owl; https://en.wikipedia.org/wiki/Arctic"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Walrus, /Muskox, /Arctic_fox, /Narwhal, /Beluga_whale, /Snowy_owl, /Reindeer, /Orca, /Emperor_penguin, /Weddell_seal, /Leopard_seal, /Snowy_albatross, /Penguin"
     tags: [kde-zije]
     correct:
       - text: mrož
-        why: "Ako jediný plutvonožec dojčí mláďatá aj vo vode."
+        why: "Dlhými tesákmi si pomáha vytiahnuť obrovské telo z vody na ľad."
       - text: pižmoň
         why: "Huňatý bylinožravec arktickej tundry."
       - text: líška polárna
-        why: "V zime má biely kožuch."
+        why: "V zime je zahalená do hustého bieleho kožucha, v ktorom ju v snehu nenájdete."
       - text: narval
-        why: "Veľryba s dlhým klom je pôvodná len v Arktíde."
+        why: "Veľryba s dlhým špirálovitým klom v arktických vodách."
       - text: bieluha
-        why: "Biela veľryba arktických a subarktických morí."
+        why: "Biela veľryba s nezvykle pohyblivým krkom."
       - text: belaňa tundrová
-        why: "Snežná sova z arktickej tundry."
+        why: "Veľká biela sova z arktickej tundry."
       - text: sob
         why: "Žije okolo celého severného pólu."
       - text: kosatka
@@ -255,18 +255,18 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat žijú vo voľnej prírode len na Madagaskare?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Ring-tailed_lemur
+    source: "https://lemur.duke.edu/discover/meet-the-lemurs/ring-tailed-lemur/; https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye/; https://lemur.duke.edu/discover/meet-the-lemurs/coquerels-sifaka/; https://animals.sandiegozoo.org/animals/fossa; https://en.wikipedia.org/wiki/Ring-tailed_lemur"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Sifaka, /Aye-aye, /Fossa_(animal), /Galago, /Chimpanzee, /Meerkat, /Mandrill, /Okapi"
     tags: [kde-zije]
     correct:
       - text: lemur kata
-        why: "Ako všetky lemury pochádza len z Madagaskaru."
+        why: "Žije v suchých lesoch juhozápadného Madagaskaru a je to najznámejší z celej skupiny."
       - text: sifaka
-        why: "Lemur, ktorého všetky druhy sú ohrozené."
+        why: "Zvláštne poskakuje po stromoch vo vzpriamenej polohe, len silou zadných nôh."
       - text: aj-aj
-        why: "Lemur s dlhým prstom a zubami, ktoré mu stále rastú ako hlodavcovi."
+        why: "Nočný primát s dlhým kostnatým prstom a rezákmi, ktoré mu rastú celý život."
       - text: fosa
-        why: "Šelma podobná mačke, no príbuzná skôr mangustám; živí sa najmä lemurmi."
+        why: "Šelma podobná mačke, no príbuzná skôr mangustám; najväčšia dravá šelma ostrova."
     wrong:
       - text: galago
         why: "Vyzerá ako malý lemur, ale žije na africkej pevnine."
@@ -285,7 +285,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat žijú vo voľnej prírode len v Afrike?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Zebra
+    source: "https://animals.sandiegozoo.org/animals/zebra; https://animals.sandiegozoo.org/animals/okapi; https://animals.sandiegozoo.org/animals/chimpanzee; https://animals.sandiegozoo.org/animals/meerkat; https://animals.sandiegozoo.org/animals/gorilla; https://en.wikipedia.org/wiki/Zebra"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Gorilla, /Chimpanzee, /Okapi, /Meerkat, /Wildebeest, /Asiatic_lion, /Asiatic_cheetah, /Leopard, /Rhinoceros, /Striped_hyena"
     tags: [kde-zije]
     correct:
@@ -294,9 +294,9 @@ questions:
       - text: gorila
         why: "Žije len v pralesoch rovníkovej Afriky."
       - text: šimpanz
-        why: "Žije v lesoch a savanách rovníkovej Afriky."
+        why: "Žije v dažďových a horských lesoch západnej a strednej Afriky."
       - text: okapia
-        why: "Lesná príbuzná žirafy z Konga."
+        why: "Jediný blízky žijúci príbuzný žirafy, ukrytý v lesoch Konga."
       - text: surikata
         why: "Mangusta z púští a polopúští juhu Afriky."
       - text: pakôň
@@ -317,27 +317,27 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat už úplne vyhynuli?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Dodo
+    source: "https://publicdomainreview.org/collection/extinct-animals/; https://www.lindahall.org/about/news/scientist-of-the-day/martha-the-pigeon/; https://www.livescience.com/animals/extinct-species/it-was-clearly-a-human-assault-on-the-species-the-fate-of-the-great-auk; https://www.ascleiden.nl/news/quaggas-and-diamonds-possible-relationship-between-diamond-mining-and-species-extinction; https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html; https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/; https://en.wikipedia.org/wiki/Dodo"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Passenger_pigeon, /Thylacine, /Great_auk, /Aurochs, /Quagga, /Coelacanth, /Takahē, /Przewalski's_horse, /Kākāpō"
     tags: [vyhynute]
     correct:
       - text: dodo
-        why: "Nelietavý vták z Maurícia, naposledy spoľahlivo videný v roku 1662."
+        why: "Nelietavý vták z Maurícia, ktorého oficiálny koniec sa datuje rokom 1662."
       - text: holub sťahovavý
-        why: "Kedysi najpočetnejší vták Severnej Ameriky, odhadom 3 miliardy jedincov."
+        why: "Kedysi najpočetnejší vták Severnej Ameriky, odhadom 3 až 5 miliárd jedincov."
       - text: vakovlk
-        why: "Tasmánsky tiger, dravý vačkovec; posledný uhynul v zoo v Hobarte."
+        why: "Tasmánsky tiger, dravý vačkovec; posledný známy jedinec uhynul v zoo v Hobarte."
       - text: alka veľká
-        why: "Nelietavý morský vták severného Atlantiku; posledný pár zabili v roku 1844."
+        why: "Nelietavý morský vták severného Atlantiku; posledný hniezdiaci pár zabili pri Islande v roku 1844."
       - text: tur
         why: "Divý predok dobytka; posledná krava uhynula v roku 1627 v Poľsku."
       - text: kvaga
         why: "Juhoafrická zebra pruhovaná len spredu; posledná uhynula v Amsterdame."
     wrong:
       - text: latiméria
-        why: "Ryba, ktorú mali za vyhynutú 66 miliónov rokov, kým ju v roku 1938 nechytili."
+        why: "Ryba, ktorú mali za vyhynutú 70 miliónov rokov, kým ju v roku 1938 nechytili."
       - text: takahe
-        why: "Znovuobjavený v roku 1948 na Novom Zélande."
+        why: "Znovuobjavený v roku 1948 na Novom Zélande, po takmer 50 rokoch."
       - text: kôň Przewalského
         why: "Vo voľnej prírode vyhynul, ale zo zoo ho vrátili do Mongolska."
       - text: kakapo
@@ -349,14 +349,14 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o tele zvierat sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Cervical_vertebrae
+    source: "https://animals.sandiegozoo.org/animals/giraffe; https://polarbearsinternational.org/polar-bears/polar-bear-facts/adaptations-characteristics/; https://animals.sandiegozoo.org/animals/flamingo; https://www.fisheries.noaa.gov/national/outreach-and-education/fun-facts-about-shocking-sharks; https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses; https://animals.sandiegozoo.org/animals/kiwi; https://en.wikipedia.org/wiki/Cervical_vertebrae"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Polar_bear, /Flamingo, /Shark, /Horse, /Kiwi_(bird), /Camel, /Goldfish, /Bat, /Hippopotamus, /Octopus"
     tags: [telo]
     correct:
       - text: Žirafa má v krku sedem stavcov, rovnako ako človek
-        why: "Krk má dlhý vďaka dlhým stavcom, každý meria vyše 28 cm."
+        why: "Krk má dlhý vďaka dlhým stavcom, každý môže mať vyše 25 cm."
       - text: Ľadový medveď má čiernu kožu
-        why: "Biela je len srsť; čierna koža vrátane nosa pohlcuje teplo."
+        why: "Chlpy sú priehľadné dutinky, ktoré sa len zdajú biele; pod nimi je čierna koža."
       - text: Plameniaky sú ružové vďaka potrave
         why: "Farbu im dávajú karotenoidy z planktónu, ktorý jedia."
       - text: Kostra žraloka je z chrupky, nie z kostí
@@ -364,16 +364,16 @@ questions:
       - text: Kone nevedia vracať
         why: "Preto sú pre ne tráviace problémy také nebezpečné."
       - text: Vajce kivi môže vážiť až pätinu hmotnosti samice
-        why: "V pomere k telu patrí medzi najväčšie vtáčie vajcia."
+        why: "Vajce môže vážiť až 20 % hmotnosti samice, čo je v pomere k telu obrovské."
     wrong:
       - text: Ťava má v hrboch zásobu vody
         why: "Hrby sú zásobárne tuku, nie vody."
       - text: Zlatá rybka si pamätá len tri sekundy
         why: "Pamätá si aspoň tri mesiace a rozlišuje tvary, farby aj zvuky."
       - text: Netopiere sú slepé
-        why: "Žiadny druh netopiera nie je naozaj slepý."
+        why: "Vidia dobre; kaloňom pri hľadaní potravy pomáha výborný zrak."
       - text: Hroch sa potí krvou
-        why: "Vylučuje červenkastý prirodzený opaľovací krém, ktorý nie je ani krv, ani pot."
+        why: "Vylučuje červenkastý hlien, ktorý chráni jeho kožu; ani krv, ani skutočný pot."
       - text: Chobotnica má desať ramien
         why: "Má osem ramien; sépie a kalamáre majú osem ramien a dve chápadlá."
 
@@ -381,14 +381,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat kladú vajcia?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Monotreme
+    source: "https://animals.sandiegozoo.org/animals/platypus; https://animals.sandiegozoo.org/animals/echidna; https://animals.sandiegozoo.org/animals/python; https://animals.sandiegozoo.org/animals/anaconda; https://en.wikipedia.org/wiki/Monotreme"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Platypus, /Echidna, /Pythonidae, /Green_anaconda, /Common_slow_worm"
     tags: [rozmnozovanie]
     correct:
       - text: vtákopysk
         why: "Cicavec, ktorý znáša vajcia, a samec má navyše jedovatú ostrohu."
       - text: ježura
-        why: "Druhý cicavec kladúci vajcia, príbuzná vtákopyska."
+        why: "Cicavec s ostňami, ktorý kladie jedno vajce veľké ako hrozno do kapsy na bruchu."
       - text: pytón
         why: "Samica vajcia aj sama zahrieva, kým sa nevyliahnu."
       - text: krokodíl
@@ -397,7 +397,7 @@ questions:
         why: "Na znášku sa vracia na piesočné pláže."
     wrong:
       - text: anakonda zelená
-        why: "Rodí živé mláďatá, často 20 až 40 naraz."
+        why: "Boa, ktorá nekladie vajcia, ale rodí živé mláďatá."
       - text: slepúch
         why: "Mláďatá sa liahnu z tenkého obalu hneď pri pôrode."
       - text: delfín
@@ -411,27 +411,27 @@ questions:
     type: pick
     prompt: Pri ktorých z týchto zvierat sa o vajcia alebo mladé stará hlavne samec?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Seahorse
+    source: "https://oceanservice.noaa.gov/facts/seahorse.html; https://kids.nationalgeographic.com/animals/birds/facts/emperor-penguin; https://animals.sandiegozoo.org/animals/emu; https://animals.sandiegozoo.org/animals/cassowary; https://animals.sandiegozoo.org/animals/kiwi; https://animals.sandiegozoo.org/animals/giant-panda; https://en.wikipedia.org/wiki/Seahorse"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Emperor_penguin, /Emu, /Rhea_(bird), /Cassowary, /Kiwi_(bird), /Common_cuckoo, /Giant_panda, /Polar_bear, /Sumatran_orangutan"
     tags: [rozmnozovanie]
     correct:
       - text: morský koník
-        why: "Samica naklade až 1 500 vajíčok do vaku samca a ten ich nosí až do „pôrodu“."
+        why: "Samica prenesie vajíčka do vaku samca a ten ich nosí niekoľko týždňov až do „pôrodu“."
       - text: tučniak obrovský
-        why: "Samec zahrieva vajce vyše dvoch mesiacov, kým samica loví v mori."
+        why: "Samec drží vajce na nohách asi 65 dní, kým samica loví v mori."
       - text: emu
-        why: "Samec sedí na vajciach a takmer neje ani nepije."
+        why: "Samec sedí na vajciach asi osem týždňov a takmer neje."
       - text: nandu
         why: "Samec zahrieva aj desiatky vajec od viacerých samíc."
       - text: kazuár
-        why: "Samec zahrieva vajcia asi 50 dní a potom stráži mláďatá."
+        why: "Samec zahrieva vajcia asi 50 dní a potom mláďatá vedie aj niekoľko mesiacov."
       - text: kivi hnedý
         why: "Na obrovskom vajci sedí samec."
     wrong:
       - text: kukučka
         why: "O vajcia sa nestará ani samec, ani samica – podhodia ich iným vtákom."
       - text: panda veľká
-        why: "Otec sa na výchove mláďaťa vôbec nepodieľa."
+        why: "Mláďatá vychováva samica sama."
       - text: ľadový medveď
         why: "Mláďatá zostávajú až dva a pol roka s matkou."
       - text: orangutan
@@ -441,18 +441,18 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat sú plazy?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Reptile
+    source: "https://australian.museum/learn/animals/reptiles/; https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/; https://animals.sandiegozoo.org/animals/chameleon; https://en.wikipedia.org/wiki/Reptile"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Tuatara, /Gharial, /Common_slow_worm, /Caecilian, /Olm"
     tags: [triedy]
     correct:
       - text: krokodíl
         why: "Najbližšími žijúcimi príbuznými krokodílov sú vtáky."
       - text: korytnačka
-        why: "Plaz s pancierom zrasteným s chrbticou."
+        why: "Plaz, ktorý nosí vlastný kostený dom."
       - text: hatéria
-        why: "Novozélandský plaz, ktorý vyzerá ako jašterica, ale je posledným z inej vývojovej línie."
+        why: "Novozélandský plaz, posledný žijúci zástupca celého radu z čias dinosaurov."
       - text: gaviál
-        why: "Indický krokodíl s úzkymi čeľusťami na ryby."
+        why: "Plaz z indických riek s dlhým úzkym rypákom na lov rýb."
       - text: chameleón
         why: "Jašterica, ktorá loví lepkavým jazykom."
       - text: slepúch
@@ -473,7 +473,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat sú naozaj medvede?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Bear
+    source: "https://animals.sandiegozoo.org/animals/sun-bear; https://animals.sandiegozoo.org/animals/sloth-bear; https://animals.sandiegozoo.org/animals/koala; https://animals.sandiegozoo.org/animals/red-panda; https://en.wikipedia.org/wiki/Bear"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Giant_panda, /Red_panda, /Raccoon, /Tardigrade, /Koala"
     tags: [mena-klamu]
     correct:
@@ -482,7 +482,7 @@ questions:
       - text: medveď malajský
         why: "Najmenší medveď, žije v juhovýchodnej Ázii."
       - text: medveď pyskatý
-        why: "Indický medveď, ktorý vysáva termity."
+        why: "Žije v južnej Ázii a vysáva termity."
       - text: medveď okuliarnatý
         why: "Jediný žijúci medveď Južnej Ameriky."
       - text: grizly
@@ -493,7 +493,7 @@ questions:
       - text: koala
         why: "Hovorí sa jej „koala medveď“, ale je to vačkovec."
       - text: panda červená
-        why: "S pandou veľkou nie je blízko príbuzná; bližšie má k mývalom a lasicovitým."
+        why: "S pandou veľkou nie je blízko príbuzná; patrí do vlastnej čeľade."
       - text: medvedík čistotný
         why: "Napriek menu to nie je medveď, ale šelma z čeľade medvedíkovitých."
       - text: pomalka
@@ -503,12 +503,12 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat sú primáty, teda príbuzní opíc a ľudí?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Primate
+    source: "https://www.sciencedaily.com/releases/2007/11/071101145003.htm; https://animals.sandiegozoo.org/animals/mandrill; https://animals.sandiegozoo.org/animals/orangutan; https://animals.sandiegozoo.org/animals/kinkajou; https://en.wikipedia.org/wiki/Primate"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Ring-tailed_lemur, /Galago, /Gibbon, /Mandrill, /Marmoset, /Colugo, /Treeshrew, /Kinkajou"
     tags: [triedy]
     correct:
       - text: lemur kata
-        why: "Lemury sú primáty z Madagaskaru."
+        why: "Primát z Madagaskaru s pruhovaným chvostom."
       - text: galago
         why: "Malý africký nočný primát."
       - text: gibon
@@ -535,7 +535,7 @@ questions:
     type: pick
     prompt: Ktoré z týchto zvierat sú vačkovce?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Marsupial
+    source: "https://animals.sandiegozoo.org/animals/koala; https://animals.sandiegozoo.org/animals/wombat; https://animals.sandiegozoo.org/animals/opossum; https://australian.museum/learn/animals/mammals/red-kangaroo/; https://en.wikipedia.org/wiki/Marsupial"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Kangaroo, /Koala, /Wombat, /Tasmanian_devil, /Opossum, /Common_brushtail_possum, /Sugar_glider, /Platypus, /Echidna"
     tags: [triedy]
     correct:
@@ -571,16 +571,16 @@ questions:
     prompt: Zoraď vyhynuté zvieratá podľa roku, keď posledného jedinca naposledy spoľahlivo videli živého (od najdávnejšieho).
     direction: asc
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Steller%27s_sea_cow
+    source: "https://publicdomainreview.org/collection/extinct-animals/; https://www.livescience.com/animals/extinct-species/it-was-clearly-a-human-assault-on-the-species-the-fate-of-the-great-auk; https://www.ascleiden.nl/news/quaggas-and-diamonds-possible-relationship-between-diamond-mining-and-species-extinction; https://www.scientificamerican.com/blog/history-of-geology/september-7-1936-the-last-thylacine/; https://worldanimalrescuenetwork.org/wildlife-guides/extinct-animals/pyrenean-ibex/; https://en.wikipedia.org/wiki/Steller%27s_sea_cow"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Aurochs, /Dodo, /Great_auk, /Quagga, /Thylacine, /Pyrenean_ibex"
     tags: [vyhynute]
     items:
       - { text: tur, value: 1627, why: "Posledná krava uhynula v lese Jaktorów v Poľsku." }
       - { text: dodo, value: 1662, why: "Posledné spoľahlivé pozorovanie na Maurícii." }
-      - { text: morská krava Stellerova, value: 1768, why: "Vyhubili ju 27 rokov po tom, čo ju Európania objavili." }
-      - { text: alka veľká, value: 1844, why: "Posledný pár zabili na islandskom ostrove Eldey." }
-      - { text: kvaga, value: 1883, why: "Posledná uhynula v zoo v Amsterdame." }
-      - { text: vakovlk, value: 1936, why: "Posledný uhynul v zoo v Hobarte 59 dní po tom, čo ho vyhlásili za chránený." }
+      - { text: morská krava Stellerova, value: 1768, why: "Oficiálne vyhynula 27 rokov po tom, čo ju objavil Steller." }
+      - { text: alka veľká, value: 1844, why: "Posledný hniezdiaci pár zabili rybári pri pobreží Islandu." }
+      - { text: kvaga, value: 1883, why: "Posledná uhynula v zoo Artis v Amsterdame." }
+      - { text: vakovlk, value: 1936, why: "Posledný známy jedinec uhynul v zoo v Hobarte." }
       - { text: kozorožec pyrenejský, value: 2000, why: "Poslednú samicu Celiu zabil padajúci strom." }
 
   - id: zv-poradie-dozitie
@@ -643,11 +643,11 @@ questions:
     direction: desc
     unit: nôh
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Decapoda
+    source: "https://www.fisheries.noaa.gov/species/american-lobster; https://australian.museum/learn/animals/spiders/; https://australian.museum/learn/animals/insects/; https://en.wikipedia.org/wiki/Decapoda"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Spider, /Insect"
     tags: [nohy]
     items:
-      - { text: homár, value: 10, why: "Desaťnožec – klepetá sú prvý pár nôh." }
+      - { text: homár, value: 10, why: "Desať nôh, z nich dve sú veľké klepetá." }
       - { text: pavúk, value: 8, why: "Štyri páry nôh má každý pavúkovec." }
       - { text: mravec, value: 6, why: "Tri páry nôh, ako všetok hmyz." }
       - { text: pes, value: 4, why: "Štvornožec ako väčšina cicavcov." }
@@ -663,7 +663,7 @@ questions:
     tolerance: 0.15
     why: "Našli ju v roku 2020 v austrálskom vrte 60 metrov pod zemou; prvá mnohonôžka, ktorá má naozaj viac ako tisíc nôh."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Eumillipes
+    source: "https://www.nature.com/articles/s41598-021-02447-0; https://en.wikipedia.org/wiki/Eumillipes"
     tags: [nohy]
 
   - id: zv-martha
@@ -675,19 +675,19 @@ questions:
     tolerance: 10
     why: "1. septembra 1914 – z druhu, ktorý mal kedysi miliardy jedincov."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Martha_(passenger_pigeon)
+    source: "https://www.lindahall.org/about/news/scientist-of-the-day/martha-the-pigeon/; https://en.wikipedia.org/wiki/Martha_(passenger_pigeon)"
     tags: [vyhynute]
 
   - id: zv-rybar-km
     type: number
-    prompt: Koľko kilometrov preletia v priemere za rok rybáre dlhochvosté z Islandu a Grónska na ceste do Antarktídy a späť?
-    answer: 70900
+    prompt: Koľko kilometrov preletia za rok rybáre dlhochvosté z Grónska na zigzagovej ceste do Antarktídy a späť?
+    answer: 71000
     unit: km
     scale: log
     tolerance: 0.2
-    why: "Rybár dlhochvostý zažije každý rok dve letá; jeden vták preletel za desať mesiacov až 96 000 km."
+    why: "Rybár dlhochvostý zažije každý rok dve letá; jeden sledovaný vták v roku 2016 nalietal 96 000 km."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Arctic_tern
+    source: "https://www.nationalgeographic.com/animals/article/100111-worlds-longest-migration-arctic-tern-bird; https://www.nwf.org/Educational-Resources/Wildlife-Guide/Birds/Arctic-Tern; https://en.wikipedia.org/wiki/Arctic_tern"
     tags: [stahovanie]
 
   - id: zv-panda-mlada
@@ -697,9 +697,9 @@ questions:
     unit: g
     scale: log
     tolerance: 0.25
-    why: "Iba 90 až 130 gramov, asi osemstotinu hmotnosti matky – je ružové, slepé a bez zubov."
+    why: "Iba 85 až 142 gramov, asi ako tyčinka masla – je ružové, pokryté krátkou bielou srsťou a bezmocné."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Giant_panda
+    source: "https://animals.sandiegozoo.org/animals/giant-panda; https://en.wikipedia.org/wiki/Giant_panda"
     tags: [rozmnozovanie]
 
   - id: zv-latimeria-rok
@@ -709,9 +709,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 10
-    why: "22. decembra 1938; dovtedy ju poznali len z fosílií."
+    why: "22. decembra 1938; dovtedy ju mali za vyhynutú asi 70 miliónov rokov."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Coelacanth
+    source: "https://www.lindahall.org/about/news/scientist-of-the-day/marjorie-courtenay-latimer/; https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html; https://en.wikipedia.org/wiki/Coelacanth"
     tags: [vyhynute]
 
   # ---------------------------------------------------------------- CHOICE
@@ -719,7 +719,7 @@ questions:
     type: choice
     prompt: Koľko sŕdc má chobotnica?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Octopus
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6899024/; https://en.wikipedia.org/wiki/Octopus"
     tags: [telo]
     correct: { text: tri, why: "Jedno poháňa krv telom a dve ju pumpujú cez žiabre." }
     wrong:
@@ -731,7 +731,7 @@ questions:
     type: choice
     prompt: Ktoré zvieratá sú najbližšími žijúcimi príbuznými hrocha?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Hippopotamus
+    source: "https://www.rom.on.ca/blogs/hippos-and-whales-unlikely-cousins; https://www.abc.net.au/science/articles/2005/01/25/1288325.htm; https://en.wikipedia.org/wiki/Hippopotamus"
     tags: [pribuzni]
     correct: { text: veľryby a delfíny, why: "Potvrdzujú to gény aj fosílie." }
     wrong:
@@ -743,20 +743,20 @@ questions:
     type: choice
     prompt: Na ktorom z týchto kontinentov žijú vo voľnej prírode tučniaky?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/African_penguin
+    source: "https://animals.sandiegozoo.org/animals/african-penguin; https://en.wikipedia.org/wiki/African_penguin"
     note: "Ďalší zdroj: en.wikipedia.org/wiki/Penguin"
     tags: [kde-zije]
-    correct: { text: Afrika, why: "Tučniak africký hniezdi na pobreží Južnej Afriky a Namíbie." }
+    correct: { text: Afrika, why: "Tučniak africký žije pri skalnatom pobreží Južnej Afriky." }
     wrong:
       - { text: Európa, why: "Tučniaky žijú takmer výhradne na južnej pologuli." }
       - { text: Ázia, why: "Do Ázie sa tučniaky nedostali." }
-      - { text: Severná Amerika, why: "Najsevernejšie žije tučniak galapágsky, tesne za rovníkom." }
+      - { text: Severná Amerika, why: "Najsevernejší tučniak, galapágsky, žije na Galapágach pri rovníku." }
 
   - id: zv-stonozka-100
     type: choice
     prompt: Koľko nôh nemôže mať žiadna stonožka?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Centipede
+    source: "https://australian.museum/learn/animals/centipedes/; https://en.wikipedia.org/wiki/Centipede"
     tags: [nohy]
     correct: { text: "100", why: "Párov nôh má stonožka vždy nepárny počet, takže presne 100 nôh nemá žiadna." }
     wrong:

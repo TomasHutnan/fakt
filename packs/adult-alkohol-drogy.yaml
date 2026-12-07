@@ -12,20 +12,20 @@ questions:
     type: pick
     prompt: Ktoré z týchto nápojov vznikajú destiláciou, teda sú to pálenky či liehoviny?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Destilát
+    source: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0787; https://www.crt.org.mx/?p=4715; https://www.nippon.com/en/guide-to-japan/gu002002/; https://sk.wikipedia.org/wiki/Destilát"
     correct:
       - text: borovička
         why: Je to destilát z plodov borievky obyčajnej.
       - text: slivovica
-        why: Destilát zo skvasených sliviek, pitná sila 40 až 55 %.
+        why: Destilát zo skvasených sliviek.
       - text: tequila
-        why: Destiluje sa z modrého agáve.
+        why: Destiluje sa zo skvasenej šťavy modrého agáve.
       - text: vodka
         why: Najčastejšie sa destiluje z obilia alebo zemiakov.
       - text: rum
-        why: Destiluje sa z cukrovej trstiny alebo z melasy.
+        why: Destiluje sa z melasy, z cukrovej trstiny alebo z jej šťavy.
       - text: whisky
-        why: Destilát zo sladu a obilnín, dozrieva v sudoch.
+        why: Destilát z obilného kvasu, v EÚ musí dozrievať aspoň tri roky v drevených sudoch.
       - text: gin
         why: Destilát ochutený hlavne borievkou.
     wrong:
@@ -47,12 +47,12 @@ questions:
     prompt: V ktorých krajinách je zákonný vek na kúpu alkoholu 18 rokov?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Legal_drinking_age
+    source: "https://vinepair.com/articles/legal-drinking-age-world-map/; https://en.wikipedia.org/wiki/Legal_drinking_age"
     correct:
       - text: Slovensko
         why: Alkohol môžeš legálne kúpiť od 18.
       - text: Česko
-        why: Kúpiť od 18; samotné pitie zákon vekom neobmedzuje.
+        why: Kúpiť ho môžeš od 18.
       - text: Taliansko
         why: Aj tu 18 rokov.
       - text: Rusko
@@ -62,14 +62,14 @@ questions:
       - text: Spojené kráľovstvo
         why: V Anglicku, Walese, Škótsku aj Severnom Írsku je to 18.
       - text: Brazília
-        why: Predaj alkoholu mladším je trestný čin.
+        why: Aj tam sa alkohol predáva od 18.
       - text: Mexiko
         why: Tequila legálne od 18.
     wrong:
       - text: USA
         why: Vo všetkých štátoch je to 21 rokov.
       - text: Japonsko
-        why: Vek plnoletosti sa v roku 2022 znížil na 18, ale alkohol zostal od 20.
+        why: Alkohol je tam až od 20 rokov.
       - text: Island
         why: Kúpiť alkohol môžeš až od 20.
       - text: Thajsko
@@ -77,30 +77,30 @@ questions:
       - text: Kazachstan
         why: Tu je hranica 21 rokov.
       - text: Južná Kórea
-        why: Vek 19 rokov, počíta sa podľa roku narodenia, nie dňa.
+        why: Zákonný vek je 19 rokov.
 
   - id: konope-legalne
     type: pick
     prompt: Kde je podľa zákona rekreačná konopa pre dospelých výslovne legálna (držba alebo pestovanie)?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Legality_of_cannabis_by_country
+    source: "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/cannabis-legalisierung-2213640; https://police.public.lu/en/actualites/2023/07/semaine-30/dispositions-cannabis-en.html; https://www.expats.cz/czech-news/article/inside-czechia-s-2026-cannabis-laws-how-much-can-you-legally-grow-and-possess; https://www.euronews.com/2021/12/14/malta-set-to-be-first-eu-country-to-legalise-cannabis-for-personal-use; https://www.canada.ca/en/health-canada/news/2018/10/canada-legalizes-and-strictly-regulates-cannabis.html; https://www.gub.uy/presidencia/institucional/normativa/ley-n-19172-fecha-20122013-regulacion-control-del-cannabis; https://www.government.nl/topics/drugs/toleration-policy-regarding-soft-drugs-and-coffee-shops; https://en.wikipedia.org/wiki/Legality_of_cannabis_by_country"
     correct:
       - text: Nemecko
         why: Od 1. apríla 2024 smú dospelí držať a pestovať obmedzené množstvo.
       - text: Malta
         why: V EÚ prvá, od decembra 2021.
       - text: Luxembursko
-        why: Legalizované od júla 2023, predaj v obchodoch však nikdy nezačal.
+        why: Od júla 2023 smú dospelí doma pestovať až štyri rastliny, nákup ani verejné držanie zákon nepovoľuje.
       - text: Česko
         why: Od 1. januára 2026 pre dospelých 21+, vrátane domáceho pestovania.
       - text: Kanada
         why: Od 17. októbra 2018, v celej krajine.
       - text: Uruguaj
-        why: Prvá krajina sveta, od decembra 2013.
+        why: Prvá krajina sveta, zákon je z decembra 2013.
     wrong:
       - text: Holandsko
-        why: Technicky je to stále nelegálne, coffeeshopy len tolerujú.
+        why: Držba aj predaj sú stále protizákonné, coffeeshopy len tolerujú.
       - text: Francúzsko
         why: Nelegálne, bežne sa dáva pokuta 200 eur.
       - text: Maďarsko
@@ -114,12 +114,12 @@ questions:
     type: pick
     prompt: Ktoré z týchto názvov sú oficiálne slovenské vinohradnícke oblasti?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Slovak_wine
+    source: "https://static.slov-lex.sk/static/SK/ZZ/2005/237/vyhlasene_znenie.html; https://en.wikipedia.org/wiki/Slovak_wine"
     correct:
       - text: Malokarpatská
-        why: Najbližšie k Bratislave, pod Malými Karpatmi.
+        why: Rozkladá sa pod Malými Karpatmi.
       - text: Južnoslovenská
-        why: Z juhu pochádza väčšina slovenského vína.
+        why: Leží na juhu Slovenska pri hraniciach s Maďarskom.
       - text: Nitrianska
         why: Jedna zo šiestich oficiálnych oblastí.
       - text: Stredoslovenská
@@ -130,7 +130,7 @@ questions:
         why: Najznámejšia vo svete, sladké botrytické vína.
     wrong:
       - text: Záhorská
-        why: Samostatná vinohradnícka oblasť to nie je.
+        why: Záhorský rajón patrí do Malokarpatskej oblasti, samostatná oblasť to nie je.
       - text: Tatranská
         why: V Tatrách vinič nerastie, taká oblasť neexistuje.
       - text: Považská
@@ -144,23 +144,23 @@ questions:
       - text: Gemerská
         why: Také členenie vinohradov neexistuje.
       - text: Bratislavská
-        why: Bratislavské vinice patria do Malokarpatskej oblasti.
+        why: Bratislavský rajón patrí do Malokarpatskej oblasti.
 
   - id: pivovary-mesta
     type: pick
     prompt: Ktoré dvojice slovenskej pivovarskej značky a mesta, kde sa pivo varí, sú správne?
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Beer_in_Slovakia
+    source: "https://zlatybazant.sk/en/brewery/history; https://www.startitup.sk/?p=239802; https://urpiner.eu/en/about-us/; https://www.startitup.sk/banskej-stiavnici-dal-unikat/; https://en.wikipedia.org/wiki/Beer_in_Slovakia"
     correct:
       - text: Zlatý Bažant – Hurbanovo
-        why: Pivovar vznikol v 60. rokoch, od 1995 patrí Heinekenu.
+        why: Pivovar dokončili v roku 1969, od 1995 patrí Heinekenu.
       - text: Šariš – Veľký Šariš
-        why: Pivovar pri Prešove vznikol v roku 1964, prvé pivo uvarili v roku 1967.
+        why: Prvú várku tu uvarili 26. mája 1967.
       - text: Urpiner – Banská Bystrica
-        why: Pivárske tradície tu siahajú až do roku 1501.
+        why: Pivovarská tradícia tu trvá viac než päťsto rokov.
       - text: ERB – Banská Štiavnica
-        why: Remeselný pivovar banského inžiniera Eduarda Radu z roku 2010.
+        why: Remeselný pivovar banského inžiniera Eduarda Radu, v prevádzke od leta 2010.
     wrong:
       - text: Šariš – Prešov
         why: Pivovar je v neďalekom Veľkom Šariši.
@@ -183,92 +183,86 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o absinte sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Absinthe
+    source: "https://www.swissinfo.ch/eng/once-banned-absinthe-retains-mythical-appeal/28487096; https://www.aboutswitzerland.eda.admin.ch/en/absinthe-swiss-local-product-leaves-behind-its-shady-past; https://www.ttb.gov/public-information/industry-circulars/archives/2007/07-05; https://sciencehistory.org/distillations/article/devil-little-green-bottle-history-absinthe; https://en.wikipedia.org/wiki/Absinthe"
     correct:
       - text: Švajčiarsko ho zakázalo v roku 1910
-        why: Po vražde rodiny Lanfrayovcov a referende z roku 1908.
+        why: Po referende z roku 1908 v ňom od 7. októbra 1910 platil zákaz.
       - text: Vo Švajčiarsku je opäť legálny od 1. marca 2005
-        why: Zákaz tam bol dokonca zapísaný v ústave.
-      - text: Historicky mal 45 až 74 % alkoholu
-        why: Niektoré českého typu majú až 89,9 %.
+        why: Takmer sto rokov sa tam vyrábal potajomky, hlavne v údolí Val-de-Travers.
       - text: Prezývali ho zelená víla
         why: Francúzi mu hovorili la fée verte.
       - text: Správne destilovaný obsahuje len stopy thujónu
-        why: Thujón sa obviňoval z halucinácií, no tie spôsobovali skôr prímesi a lacný lieh.
-      - text: Podpaľovanie cukru vymysleli české firmy v 90. rokoch
-        why: S tradičným francúzskym rituálom nemá nič spoločné.
-      - text: Tradične sa riedi 3 až 5 dielmi vody
-        why: Pri riedení sa pravý absint zakalí.
-      - text: Český absint sa po pridaní vody nezakalí
-        why: Je to skôr palinový bitter bez anízu.
+        why: Thujón sa kedysi považoval za nebezpečný, no v absinte ho je veľmi málo.
+      - text: Tradične sa riedi vodou, pričom sa zakalí
+        why: Tomuto javu sa hovorí louche.
+      - text: USA ho od roku 2007 opäť povolili
+        why: Zákaz platil od roku 1912; úrad TTB v roku 2007 povolil absint s menej než 10 ppm thujónu.
     wrong:
       - text: Spôsobuje halucinácie vďaka thujónu
-        why: Priame dôkazy o halucinogénnom účinku chýbajú.
+        why: Dôkazy o halucinogénnom účinku chýbajú.
       - text: Podpaľovanie cukru je pôvodný francúzsky rituál z 19. storočia
-        why: Je to novodobý vynález z 90. rokov.
+        why: Je to novodobý vynález, tradičná príprava cukor nepodpaľuje.
       - text: Vo Švajčiarsku je zakázaný dodnes
         why: Zákaz padol v roku 2005.
       - text: USA ho zakázali v roku 2007
         why: Zakázaný bol od 1912, v roku 2007 ho naopak povolili.
       - text: Belgicko ho zakázalo a zákaz platí dodnes
-        why: Belgicko zákaz z roku 1906 zrušilo k 1. januáru 2005.
-      - text: Typický absint má okolo 20 % alkoholu
-        why: Bežne má dvoj- až trojnásobok.
+        why: Belgicko zákaz zrušilo k 1. januáru 2005.
 
   - id: opica-mytus
     type: pick
     prompt: Ktoré tvrdenia o opici (kocovine) sú podľa dostupných štúdií pravdivé?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Hangover
+    source: "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers; https://www.livescience.com/health/091218-hangover-bourbon-vodka.html; https://en.wikipedia.org/wiki/Hangover"
     correct:
       - text: Tmavé destiláty bývajú pre opicu horšie než vodka
         why: Bourbon má asi 37-krát viac kongenerov než vodka.
       - text: Poradie nápojov nehrá rolu
-        why: Pri rovnakej hladine alkoholu je opica rovnaká, či už pivo pred vínom, alebo naopak.
+        why: Opica závisí od celkového množstva alkoholu, nie od toho, čo pijete prvé.
       - text: Káva opicu nelieči
-        why: Kofeín môže spomaliť rehydratáciu.
+        why: Ani káva, ani sprcha jej priebeh nezrýchlia.
       - text: Opica môže trvať aj vyše 24 hodín
         why: Najhoršia býva, keď alkohol v krvi klesne k nule.
       - text: Voda môže zmierniť smäd a bolesť hlavy
-        why: Opicu však výrazne neskráti.
+        why: Mierna dehydratácia k nim prispieva, opicu však nevylieči.
       - text: Ďalší drink ráno opicu len odloží
-        why: Pitie „klin klinom“ symptómy len oddiali.
+        why: Pitie „klin klinom“ symptómy môže dočasne zmierniť, ale malátnosť predĺži.
       - text: Neexistuje overený liek na opicu
         why: Jediná spoľahlivá prevencia je nepiť alebo piť málo.
     wrong:
       - text: Pivo pred vínom, opica nebude
         why: Rozhoduje celkové množstvo alkoholu, nie poradie.
       - text: Silná káva opicu spoľahlivo vylieči
-        why: Podľa štúdií nie, môže ju dokonca zhoršiť.
+        why: Podľa NIAAA opicu nevylieči káva, ani sprcha, len čas.
       - text: Tmavé destiláty sú pre opicu šetrnejšie než vodka
         why: Je to opačne, obsahujú viac kongenerov.
       - text: Sauna opicu vypotí
-        why: Je to dokonca potenciálne nebezpečné.
+        why: Zrýchliť zotavenie mozgu sa nedá, pomôže len čas.
       - text: Vitamín B6 spoľahlivo zabráni opici
-        why: Štúdie nepreukázali významný účinok.
+        why: Žiadny liek ani doplnok nebol vedecky dokázaný ako účinný.
       - text: Opica vždy zmizne do ôsmich hodín
         why: Môže trvať aj vyše 24 hodín.
       - text: Ďalšia dávka ráno opicu vylieči
-        why: Len odsunie problémy a môže viesť k závislosti.
+        why: Môže príznaky dočasne zakryť, no opicu predĺži.
 
   - id: slovenske-napoje
     type: pick
     prompt: Ktoré z týchto nápojov sú slovenské?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Tatratea
+    source: "https://www.startitup.sk/jan-semanak-chcel-ozivit-zabudnutu-slovensku-tradiciu-vytvoril-produkt-svetovych-rozmerov/; https://www.demanovka.sk; https://webgate.ec.europa.eu/eambrosia-api/api/v1/attachments/66132; https://eur-lex.europa.eu/eli/reg_impl/2024/1311/oj; https://zlatybazant.sk/en/brewery/history; https://www.startitup.sk/?p=239802; https://sk.wikipedia.org/wiki/Tatratea"
     correct:
       - text: Tatratea
-        why: Vyrába ju Karloff v Kežmarku, veľkovýroba sa začala začiatkom roka 2003, od 17 do 72 % alkoholu.
+        why: Vyrába ju Karloff v Kežmarku, v ponuke je veľa variantov, od 22 do 72 % alkoholu.
       - text: Demänovka
-        why: Bylinný likér, bitter má 38 %, sladká 33 %.
+        why: Bylinný likér z Liptova, Bitter má 38 %, Honey 33 %.
       - text: Spišská borovička
-        why: Chránené zemepisné označenie zo Starej Ľubovne.
-      - text: Inovecká borovička
-        why: Jeden z piatich chránených názvov borovičky.
-      - text: Liptovská borovička
-        why: Tiež chránený názov slovenskej borovičky.
-      - text: Slovenská borovička Juniperus
-        why: Piaty chránený názov v EÚ.
+        why: Má chránené zemepisné označenie EÚ pre liehoviny.
+      - text: Trenčianska borovička Juniperus
+        why: Do registra zemepisných označení EÚ pre liehoviny ju zapísali v máji 2024.
+      - text: Zlatý Bažant
+        why: Pivo z Hurbanova, ktoré sa dostalo až na obežnú dráhu v plechovke.
+      - text: Šariš
+        why: Pivo z pivovaru vo Veľkom Šariši pri Prešove.
     wrong:
       - text: Becherovka
         why: Bylinný likér z Karlových Varov v Česku.
@@ -280,28 +274,28 @@ questions:
         why: Taliansky bitter z Milána.
       - text: Metaxa
         why: Grécka brandy.
+      - text: Jameson
+        why: Írska whiskey z Dublinu.
+      - text: Ouzo
+        why: Grécky anízový destilát.
 
   - id: prohibicia-usa
     type: pick
     prompt: Ktoré tvrdenia o prohibícii v USA sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Prohibition_in_the_United_States
+    source: "https://www.history.com/this-day-in-history/January-16/prohibition-ratified; https://www.history.com/this-day-in-history/December-5/prohibition-ends; https://constitutioncenter.org/blog/the-constitutional-origins-of-national-beer-day/; https://www.law.cornell.edu/supremecourt/text/272/581; https://www.archives.nyc/blog/2019/3/8/prohibition; https://www.govinfo.gov/content/pkg/HMAN-110/html/HMAN-110-pg106.htm; https://en.wikipedia.org/wiki/Prohibition_in_the_United_States"
     correct:
       - text: Celoštátne sa začala 17. januára 1920
-        why: Vtedy vstúpil do platnosti Volsteadov zákon.
+        why: Rok a deň po ratifikácii 18. dodatku ústavy.
       - text: Skončila 21. dodatkom z 5. decembra 1933
         why: Je to jediný dodatok ústavy, ktorý zrušil iný dodatok.
       - text: Volsteadov zákon prešiel napriek vetu prezidenta Wilsona
         why: Kongres veto prelomil v októbri 1919.
       - text: Lekári mohli predpisovať alkohol
-        why: Jeden doktor vraj napísal 475 receptov na whisky za deň.
-      - text: Omšové víno bolo povolené
-        why: Náboženské použitie zákon pripúšťal.
-      - text: Dodatok ratifikovalo 46 zo 48 štátov
-        why: Pridať sa nechceli Connecticut a Rhode Island.
+        why: Lekár s povolením smel predpísať najviac pintu liehoviny naraz.
       - text: Pivo s 3,2 % sa vrátilo v apríli 1933
-        why: Cullen–Harrisonov zákon podpísaný v marci 1933 vrátil pivo do predaja od 7. apríla, ešte pred úplným zrušením prohibície.
-      - text: V New Yorku boli okolo roku 1925 desaťtisíce podzemných barov (speakeasy)
+        why: Cullen–Harrisonov zákon podpísaný 22. marca 1933 vrátil pivo do predaja od 7. apríla, ešte pred úplným zrušením prohibície.
+      - text: V New Yorku boli v 20. rokoch desaťtisíce podzemných barov (speakeasy)
         why: Odhady sa pohybujú od 30 000 do 100 000.
     wrong:
       - text: Zrušil ju krach burzy v roku 1929
@@ -313,7 +307,7 @@ questions:
       - text: Trvala 33 rokov
         why: Od 1920 do 1933, teda 13 rokov.
       - text: Ratifikovali ju všetky štáty
-        why: Connecticut a Rhode Island ju odmietli.
+        why: Rhode Island ju odmietol.
       - text: Rozhodol o nej prezidentský dekrét
         why: Ústavný dodatok prešiel Kongresom a štátmi.
 
@@ -321,20 +315,18 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o stupňovitosti piva (10°, 12°) sú pravdivé?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Beer_in_Slovakia
+    source: "https://www.arecenze.cz/clanky/dvanactku-od-desitky-odlisuje-epm/; https://www.denik.cz/veda/pivo-desitka-dvanactka-rozdily/; https://en.wikipedia.org/wiki/Beer_in_Slovakia"
     correct:
       - text: Meria sa v stupňoch Plato
-        why: Ide o množstvo rozpustených látok pred kvasením.
+        why: Ide o údaj o množstve rozpustených látok.
       - text: Desiatka nemá 10 % alkoholu
-        why: Väčšina slovenských pív má 3,8 až 5 %.
-      - text: Stupne nehovoria nič o farbe piva
-        why: Tmavá desiatka aj svetlá dvanástka existujú.
-      - text: Dvanástka má pôvodnú hustotu približne 1048
-        why: Desiatka okolo 1040.
+        why: Je to častý omyl, stupeň nie je percento alkoholu.
       - text: Stupne naznačujú, koľko alkoholu pivo približne bude mať
-        why: Viac extraktu pred kvasením, viac alkoholu po ňom.
-      - text: Väčšina slovenských pív má 3,8 až 5 % alkoholu
-        why: Vyššie stupne neznamenajú rovnaké percentá.
+        why: Viac extraktu dáva viac alkoholu, no záleží aj na prekvasení.
+      - text: Vyššie stupne zvyčajne znamenajú plnšie pivo
+        why: Plnosť chuti sa odvíja od množstva extraktu.
+      - text: Stupne sa počítajú z pôvodnej mladiny, teda ešte pred kvasením
+        why: Ide o cukry, z ktorých kvasením vzniká alkohol.
     wrong:
       - text: Dvanástka má 12 % alkoholu
         why: Má okolo 5 %.
@@ -343,9 +335,9 @@ questions:
       - text: Desiatka je vždy svetlá, dvanástka vždy tmavá
         why: Farba s číslom nesúvisí.
       - text: Stupne udávajú teplotu, pri ktorej sa pivo čapuje
-        why: Udávajú extrakt pôvodnej mladiny.
+        why: Udávajú množstvo extraktu v mladine, nie teplotu.
       - text: Slovenské pivá majú bežne 8 až 10 % alkoholu
-        why: Typicky 3,8 až 5 %.
+        why: Bežné pivá majú okolo 4 až 5 %.
       - text: Stupne sú na pive len marketingový údaj
         why: Je to normovaná veličina.
 
@@ -353,22 +345,22 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o pive sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Pilsner_Urquell
+    source: "https://beerandbrewing.com/dictionary/Z78QwKUrib/pilsner-urquell/; https://www.prazdroj.cz/en/our-story; https://www.guinness.com/en-ie/our-beers/guinness-draught; https://zlatybazant.sk/en/brewery/history; https://www.guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607.html; https://www.muenchen.de/en/events/oktoberfest/numbers-records; https://en.wikipedia.org/wiki/Pilsner_Urquell"
     correct:
       - text: Prvý Pilsner Urquell sa čapoval 11. novembra 1842
-        why: Na Martinských trhoch v Plzni.
+        why: Na Martinských trhoch.
       - text: Uvaril ho bavorský sládok Josef Groll
-        why: Plzenskí mešťania si ho najali, lebo ich pivo bolo zlé.
-      - text: Pilsner Urquell bol prvý svetlý ležiak
-        why: Zlatá farba a čistota boli vtedy novinkou.
-      - text: Guinness Draught má okolo 4,1 až 4,3 %
+        why: Z Bavorska ho priviezli, lebo vedel variť nový studeno kvasený ležiak.
+      - text: Pilsner Urquell bol prvé skutočne svetlé pivo v strednej Európe
+        why: Bavorské ležiaky mali vtedy hnedú farbu, zlatá bola novinka.
+      - text: Guinness Draught má okolo 4,2 %
         why: Je to slabšie než väčšina ľudí čaká.
-      - text: Zlatý Bažant bol prvé plechovkové pivo vo východnej Európe
-        why: V plechovkách sa plnil od roku 1971.
+      - text: Zlatý Bažant mal prvú linku na plnenie do plechoviek vo východnom bloku
+        why: Plechovky sa tu začali plniť v roku 1971.
       - text: Mass na Oktoberfeste je jeden liter
         why: Je to ťažký pohár s ušami.
-      - text: Guinness World Records vznikli ako marketing Guinnessu
-        why: Nápad mal šéf pivovaru Hugh Beaver.
+      - text: Guinness World Records vznikli z nápadu šéfa pivovaru Guinness
+        why: Hugh Beaver sa na love pohádal o najrýchlejšieho lovného vtáka.
     wrong:
       - text: Pilsner Urquell sa prvýkrát uvaril v Budějoviciach
         why: V Plzni, Budějovice majú Budvar.
@@ -377,7 +369,7 @@ questions:
       - text: Guinness Draught má okolo 10 % alkoholu
         why: Má štyri celé niečo.
       - text: Zlatý Bažant vznikol v 19. storočí
-        why: Pivovar v Hurbanove začal variť v roku 1969.
+        why: Pivovar v Hurbanove dokončili v roku 1969.
       - text: Josef Groll bol plzenský rodák
         why: Bol to Bavor.
       - text: Mass na Oktoberfeste má pol litra
@@ -391,48 +383,35 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o pive sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Beer
+    source: "https://www.nationalgeographic.com/history/article/giza-pyramids; https://etcsl.orinst.ox.ac.uk/section4/tr4231.htm; https://blogs.loc.gov/law/2016/04/500-year-anniversary-of-the-bavarian-beer-purity-law-of-1516-reinheitsgebot/; https://en.wikipedia.org/wiki/Beer"
     correct:
-      - text: Robotníci stavajúci egyptské pyramídy dostávali denne štyri až päť litrov piva
-        why: Pivo bolo zároveň jedlom aj občerstvením.
-      - text: Mezopotámska báseň Hymnus na Ninkasi obsahuje recept na pivo
-        why: Patrí k najstarším písomným zmienkam o pive.
+      - text: Robotníci stavajúci egyptské pyramídy dostávali pivo ako súčasť každodennej stravy
+        why: Chlieb a pivo patrili k ich základnej strave.
+      - text: Mezopotámska báseň Hymnus na Ninkasi opisuje postup varenia piva
+        why: Spomína pečenie pivného chleba, namáčanie sladu aj cezenie hotového piva.
       - text: Bavorský zákon čistoty piva pochádza z roku 1516
-        why: Vydal ho vojvoda Viliam IV.
+        why: Jeho 500. výročie sa pripomínalo v roku 2016.
       - text: Zákon čistoty z roku 1516 nespomína kvasnice
-        why: Povoľoval vodu, chmeľ a jačmeň; kvasnice sa používali, hoci o nich ešte nevedeli.
-      - text: Pivo je najrozšírenejší alkoholický nápoj na svete
-        why: Vypije sa ho viac než vína či liehovín.
+        why: Do zoznamu povolených surovín sa dostali až v roku 1906.
     wrong:
       - text: Egyptskí robotníci dostávali pivo len počas sviatkov
-        why: Dostávali ho denne, ako súčasť stravy.
+        why: Pivo patrilo k ich každodennej strave.
       - text: Zákon čistoty piva vydal Napoleon
-        why: Vydal ho bavorský vojvoda Viliam IV. v roku 1516.
+        why: Vydali ho bavorskí vojvodovia Viliam IV. a Ľudovít X. v roku 1516.
       - text: Zákon čistoty z roku 1516 povoľoval do piva aj cukor a korenie
         why: Povoľoval len vodu, chmeľ a jačmeň.
+      - text: Zákon čistoty z roku 1516 povoľoval aj pšenicu
+        why: Povoľoval len jačmeň, chmeľ a vodu.
       - text: Najstaršia známa pivná báseň pochádza z Írska
         why: Hymnus na Ninkasi je z Mezopotámie.
-      - text: Najrozšírenejší alkoholický nápoj na svete je víno
-        why: Pivo ho predbieha.
       - text: Zákon čistoty piva vznikol až v 19. storočí
         why: Pochádza z roku 1516.
-
-  - id: pivo-pyramidy-liter
-    type: number
-    prompt: Koľko decilitrov piva dostával denne robotník pri stavbe egyptských pyramíd? (Pivo bolo súčasťou stravy.)
-    answer: 45
-    unit: dl
-    scale: log
-    tolerance: 0.25
-    why: Denná dávka bola štyri až päť litrov, teda asi 45 dl, aj keď to bolo oveľa slabšie pivo než dnešné.
-    difficulty: 2
-    source: https://en.wikipedia.org/wiki/Beer
 
   - id: pivo-cistota-suroviny
     type: choice
     prompt: Ktoré suroviny povoľoval pôvodný bavorský zákon čistoty piva z roku 1516?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Reinheitsgebot
+    source: "https://blogs.loc.gov/law/2016/04/500-year-anniversary-of-the-bavarian-beer-purity-law-of-1516-reinheitsgebot/; https://en.wikipedia.org/wiki/Reinheitsgebot"
     correct: { text: "voda, chmeľ a jačmeň", why: "Presne tri suroviny; kvasnice zákon nespomínal." }
     wrong:
       - { text: "voda, chmeľ a cukor", why: "Cukor zákon nepovoľoval." }
@@ -443,95 +422,81 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o borovičke sú pravdivé?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Borovička_(destilát)
+    source: "https://webgate.ec.europa.eu/eambrosia-api/api/v1/attachments/66132; https://eur-lex.europa.eu/eli/reg_impl/2024/1311/oj; https://sk.wikipedia.org/wiki/Borovička_(destilát)"
     correct:
       - text: Vyrába sa z plodov borievky obyčajnej
-        why: Nie z borovice, ako napovedá názov.
-      - text: Typicky má 37,5 % alkoholu
-        why: Je to bežná sila pálenky.
+        why: Plody borievky dávajú nápoju typickú vôňu.
+      - text: Spišská borovička má 40 % alkoholu
+        why: Taká je sila podľa špecifikácie EÚ.
       - text: Spišská borovička má chránené zemepisné označenie
-        why: Spojené so Starou Ľubovňou.
-      - text: Inovecká borovička je chránený názov
-        why: Jeden z piatich v EÚ.
-      - text: Liptovská borovička je chránený názov
-        why: Tiež jeden z piatich.
-      - text: Borovičkári pochádzali z Trenčianska a Bielych Karpát
-        why: Boli to obchodníci s borovičkou.
-      - text: Medzinárodný deň borovičky je 24. júna
-        why: Aj taký sviatok existuje.
+        why: Je to označenie EÚ pre liehoviny z oblasti Spiša.
+      - text: Trenčianska borovička Juniperus je v EÚ chránený názov
+        why: Zapísali ju do registra v máji 2024.
     wrong:
       - text: Vyrába sa z borovicových šišiek
         why: Slovo „borovička“ môže byť aj šiška, nápoj je však z borievky.
-      - text: Názov Slovenská borovička môže použiť aj česká pálenica
-        why: Len výrobky zo Slovenska.
       - text: Typicky má okolo 60 % alkoholu
-        why: Okolo 37,5 %.
+        why: Je to okolo 40 %.
       - text: Spišská borovička sa vyrába v Bratislave
-        why: Spája sa so Spišom a Starou Ľubovňou.
-      - text: Tatranská borovička je chránený názov
-        why: Chránených je päť iných.
+        why: Spája sa so Spišom.
       - text: Vyrába sa z ihličia borovice lesnej
         why: Z plodov borievky.
+      - text: Typicky má okolo 20 % alkoholu
+        why: Je to liehovina so silou okolo 40 %.
+      - text: Chuť jej dáva chmeľ ako pivu
+        why: Typická vôňa pochádza z borievky, nie z chmeľu.
 
   - id: slivovica-pravda
     type: pick
     prompt: Ktoré tvrdenia o slivovici sú pravdivé?
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Slivovica
+    source: "https://www.diffordsguide.com/encyclopedia/137/bws/slivovitz-plum-brandy; https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0787; https://sk.wikipedia.org/wiki/Slivovica"
     correct:
-      - text: Prvý zakalený destilát sa volá luter
-        why: Opakovaným pálením sa zahusťuje a čistí.
-      - text: Niektoré pálenice ju vypália na 60 až 75 % a riedia vodou
-        why: Na pitných 40 až 55 %.
-      - text: Najlepšia dozrieva v dubových alebo nerezových sudoch
-        why: Staršia je lepšia.
-      - text: Vyrába sa aj v Rakúsku, Česku a bývalej Juhoslávii
+      - text: Pálí sa zvyčajne dvakrát
+        why: Pri pálení sa oddeľuje začiatok a koniec destilátu, ktoré majú nežiaduce látky a zlú chuť.
+      - text: Často dozrieva v drevených sudoch z dubu, agátu či moruše
+        why: Zrenie jej zjemní chuť a dá jantárovú farbu.
+      - text: Vyrába sa aj v Srbsku, Česku a Chorvátsku
         why: Nie je to len slovenský nápoj.
       - text: Zmes liehu a esencie sa nemá volať slivovica
-        why: Pravá musí byť z fermentovaných sliviek.
-      - text: Vo výrobe sa niekedy používajú dovezené slivky
-        why: Sú sladšie a lacnejšie.
+        why: Pravá musí vzniknúť len kvasením a destiláciou sliviek.
+      - text: Niektoré sa pália aj s kôstkami
+        why: Kôstky dodávajú pálenke mandľovú horkastú chuť.
+      - text: Pitná sila býva zvyčajne 40 až 50 %
+        why: Pálenka sa pred plnením riedi na pitnú silu.
     wrong:
       - text: Vyrába sa z jabĺk
         why: Z jabĺk je calvados.
       - text: Pije sa neriedená, približne 75 %
-        why: Riedi sa na 40 až 55 %.
+        why: Pitná sila je okolo 40 až 50 %.
       - text: Vyrába sa len v Srbsku
-        why: Vyrába sa aj inde.
-      - text: Luter je číry 96 % lieh
-        why: Je zakalený a slabší.
-      - text: Čím mladšia, tým lepšia
-        why: Staršia je cenenejšia.
+        why: Vyrába sa aj v Česku, na Slovensku a inde.
       - text: Typicky má okolo 20 %
-        why: Pitná sila 40 až 55 %.
+        why: Pitná sila je okolo 40 až 50 %.
 
   - id: pripitky
     type: pick
     prompt: Ktoré tvrdenia o prípitkoch sú pravdivé?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Toast_(honor)
+    source: "https://www.cbsnews.com/minnesota/news/what-does-skol-actually-mean; https://punchdrink.com/articles/around-the-world-in-a-dozen-toasts/; https://www.dwds.de/wb/prost; https://www.roadscholar.org/blog/toasting-traditions-around-the-world/; https://rna-norwich.org.uk/2022/10/21-october-trafalgar-night/; https://www.teanglann.ie/en/fgb/sl%C3%A1inte; https://en.wikipedia.org/wiki/Toast_(honor)"
     correct:
       - text: Škandinávske skål doslova znamená miska
         why: Odkazuje na staršie pitné nádoby.
-      - text: Taliansky cin cin napodobňuje zvuk pohárov
-        why: Je to onomatopoja.
       - text: Japonské kanpai doslova znamená vypi do dna
-        why: Skoro ako náš „do dna“.
+        why: Doslova „suchý pohár“, skoro ako náš „do dna“.
       - text: Nemecké prost pochádza z latinského prosit
         why: Znamená „nech to prospeje“.
       - text: V Nemecku sa pri prípitku pozerá do očí
-        why: Inak vraj hrozí sedem rokov smoly.
+        why: Inak vraj hrozí sedem rokov smoly v posteli.
       - text: V Royal Navy sa nikdy nepripíja vodou
-        why: Oslávenec by vraj skončil vo vodnom hrobe.
+        why: Oslávenec by vraj skončil utopený.
       - text: Írske sláinte znamená zdravie
         why: Podobne ako naše na zdravie.
     wrong:
-      - text: Cinkanie vzniklo, aby sa pri otrave zmiešali nápoje
-        why: Skutočný dôkaz tohto pôvodu neexistuje.
       - text: Kanpai znamená dlhý život
         why: Je to vypi do dna.
-      - text: Salud je taliansky prípitok
-        why: Je španielsky, taliansky je cin cin.
+      - text: Salud je nemecký prípitok
+        why: Je španielsky, Nemci vravia prost.
       - text: Prost je pôvodom ruské slovo
         why: Z latinského prosit.
       - text: V Royal Navy sa najradšej pripíja vodou
@@ -544,13 +509,12 @@ questions:
     direction: desc
     unit: "% alk."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Absinthe
+    source: "https://pallini.com/en/prodotti-pallini/hapsburg-xc-original/; https://www.tatratea.sk/; https://www.demanovka.sk; https://uk.asahibeer.co.uk/products/pilsner-urquell"
     items:
-      - { text: Český absint (najsilnejšie kúsky), value: 89.9 }
-      - { text: Tatratea (najsilnejší variant), value: 72 }
-      - { text: Demänovka bitter, value: 38 }
-      - { text: Demänovka sladká, value: 33 }
-      - { text: Víno (typicky), value: 13.5 }
+      - { text: Absint Hapsburg XC Original (extra silný), value: 89.9 }
+      - { text: Tatratea Zbojnícky, value: 72 }
+      - { text: Demänovka Bitter, value: 38 }
+      - { text: Demänovka Honey, value: 33 }
       - { text: Pilsner Urquell, value: 4.4 }
 
   - id: order-roky-pivo
@@ -559,7 +523,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Prohibition_in_the_United_States
+    source: "https://www.guinness-storehouse.com/en/discover/story-of-guinness; https://www.muenchen.de/en/events/oktoberfest/history-oktoberfest-munich; https://www.prazdroj.cz/en/our-story; https://www.swissinfo.ch/eng/once-banned-absinthe-retains-mythical-appeal/28487096; https://www.history.com/this-day-in-history/December-5/prohibition-ends; https://en.wikipedia.org/wiki/Prohibition_in_the_United_States"
     items:
       - { text: Arthur Guinness si prenajíma pivovar v Dubline, value: 1759 }
       - { text: Prvý Oktoberfest, value: 1810 }
@@ -590,8 +554,8 @@ questions:
     unit: l/rok
     difficulty: 3
     asOf: "2019"
-    note: Údaje WHO, trojročný priemer 2017 až 2019.
-    source: https://en.wikipedia.org/wiki/List_of_countries_by_alcohol_consumption_per_capita
+    note: Údaje WHO (Our World in Data), rok 2019.
+    source: "https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol; https://en.wikipedia.org/wiki/List_of_countries_by_alcohol_consumption_per_capita"
     items:
       - { text: Rumunsko, value: 17.0 }
       - { text: Česko, value: 13.3 }
@@ -609,7 +573,7 @@ questions:
     tolerance: 0.15
     why: Nájom stál 45 libier ročne a podpísal sa 31. decembra 1759.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Guinness
+    source: "https://www.guinness-storehouse.com/en/discover/story-of-guinness; https://en.wikipedia.org/wiki/Guinness"
 
   - id: absint-legalny-ch
     type: number
@@ -620,31 +584,31 @@ questions:
     tolerance: 1
     why: Zákaz platil od 1910, od 1. marca 2005 sa smie opäť vyrábať.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Absinthe
+    source: "https://www.swissinfo.ch/eng/-green-fairy--comes-out-of-hiding/4384894; https://en.wikipedia.org/wiki/Absinthe"
 
   - id: cesko-pivo-na-hlavu
     type: number
     prompt: Koľko litrov piva ročne vypije priemerný Čech?
-    answer: 126
+    answer: 149
     unit: litrov
     scale: log
     tolerance: 0.1
     asOf: "2024"
-    why: Česko je dlhodobo svetová jednotka v pití piva na hlavu.
+    why: Česko je podľa Kirin Holdings svetová jednotka v pití piva na hlavu už 32. rok po sebe (148,8 litra).
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_countries_by_beer_consumption_per_capita
+    source: "https://www.kirinholdings.com/en/newsroom/release/2025/1222_01.html; https://en.wikipedia.org/wiki/List_of_countries_by_beer_consumption_per_capita"
 
   - id: oktoberfest-litre
     type: number
     prompt: Koľko litrov piva sa vypilo na mníchovskom Oktoberfeste v roku 2023?
-    answer: 7400000
+    answer: 6500000
     unit: litrov
     scale: log
     tolerance: 0.2
     asOf: "2023"
-    why: Prišlo rekordných 7,2 milióna ľudí.
+    why: Prišlo rekordných 7,2 milióna ľudí, no piva sa vypilo menej než pred pandémiou (v roku 2019 to bolo 7,3 milióna litrov).
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Oktoberfest
+    source: "https://www.oktoberfest.de/en/magazine/oktoberfest-news/preliminary-final-report; https://en.wikipedia.org/wiki/Oktoberfest"
 
   # ---------- CHOICE ----------
   - id: nemecko-vek-pivo
@@ -652,10 +616,10 @@ questions:
     prompt: Od koľkých rokov si v Nemecku môže mladý človek sám kúpiť pivo a víno?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Legal_drinking_age
+    source: "https://www.gesetze-im-internet.de/juschg/__9.html; https://en.wikipedia.org/wiki/Legal_drinking_age"
     correct:
       text: "16"
-      why: Pivo, víno a cider od 16, destiláty od 18; v sprievode rodiča už od 14.
+      why: Pivo, víno a cider od 16, ostatný alkohol od 18; v sprievode rodiča už skôr.
     wrong:
       - { text: "14", why: Platí len v sprievode rodiča alebo opatrovníka. }
       - { text: "18", why: To je hranica pre destiláty. }
@@ -666,7 +630,7 @@ questions:
     prompt: Ktorá krajina mala podľa WHO najvyššiu spotrebu čistého alkoholu na obyvateľa?
     difficulty: 3
     asOf: "2019"
-    source: https://en.wikipedia.org/wiki/List_of_countries_by_alcohol_consumption_per_capita
+    source: "https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol; https://en.wikipedia.org/wiki/List_of_countries_by_alcohol_consumption_per_capita"
     correct:
       text: Rumunsko
       why: 17 litrov čistého alkoholu ročne na človeka nad 15 rokov.

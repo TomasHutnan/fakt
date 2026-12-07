@@ -10,11 +10,11 @@ questions:
     type: pick
     prompt: Ktoré z týchto disciplín boli niekedy súčasťou olympijskej atletiky?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Athletics_at_the_Summer_Olympics
+    source: "https://www.olympedia.org/sports/TOW; https://www.olympedia.org/editions/3/sports/ATH; https://www.olympedia.org/editions/6/sports/ATH; https://en.wikipedia.org/wiki/Athletics_at_the_Summer_Olympics"
     tags: [olympiáda, história]
     correct:
       - text: preťahovanie lanom
-        why: V rokoch 1900–1920 sa počítalo do olympijskej atletiky, dnes ho za atletiku nikto nepovažuje.
+        why: Na hrách 1900–1920 patrilo do atletického programu, dnes ho za atletiku nikto nepovažuje.
       - text: skok do výšky z miesta
         why: Bez rozbehu, z oboch nôh; na hrách bol od roku 1900 do 1912.
       - text: skok do diaľky z miesta
@@ -24,13 +24,13 @@ questions:
       - text: beh na 200 m cez prekážky
         why: Nízke prekážky, olympijský len v rokoch 1900 a 1904.
       - text: hod 56-librovým závažím
-        why: Takmer 25,4 kg železa, hádzalo sa v rokoch 1904 a 1920.
+        why: Asi 25,4 kg železa, hádzalo sa v rokoch 1904 a 1920.
       - text: beh na 60 m
         why: Dnes len halová disciplína, no na hrách 1900 a 1904 sa bežal vonku.
       - text: vrh guľou obojručne
-        why: Raz, v Štokholme 1912; výsledok bol súčet najlepšieho pokusu pravou a najlepšieho ľavou rukou.
+        why: Raz, v Štokholme 1912; hádzalo sa pravou aj ľavou rukou.
       - text: hod oštepom voľným štýlom
-        why: Len v Londýne 1908, oštep sa mohol chytiť kdekoľvek.
+        why: Na oficiálnych hrách len v Londýne 1908, oštep sa mohol chytiť kdekoľvek.
       - text: cezpoľný beh
         why: Na hrách 1912, 1920 a 1924, potom zmizol a odvtedy sa nevrátil.
     wrong:
@@ -49,13 +49,13 @@ questions:
     type: pick
     prompt: Ktoré z týchto disciplín boli v programe atletiky na olympiáde v Paríži 2024?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics
+    source: "https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://www.olympedia.org/editions/63/sports/ATH; https://worldathletics.org/competitions/olympic-games/la28/news/article/los-angeles-28-olympics-athletics-schedule; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics"
     tags: [olympiáda, Paríž 2024]
     correct:
       - text: chôdza na 20 km
-        why: Chodci súťažili pri moste Pont d'Iéna, kúsok od Eiffelovej veže.
+        why: Chodci súťažili na Trocadéru, oproti Eiffelovej veži.
       - text: zmiešaná štafeta v chôdzi na maratónskej trati
-        why: Muž a žena sa striedali na trati dlhej ako maratón; v tejto podobe len raz, v Paríži.
+        why: Muž a žena sa striedali v štyroch úsekoch; v tejto podobe súťaž pozná len Paríž.
       - text: zmiešaná štafeta 4 × 400 m
         why: Na hrách od Tokia 2020.
       - text: beh na 3000 m prekážok žien
@@ -82,7 +82,7 @@ questions:
       - text: cezpoľný beh
         why: Na hrách naposledy v roku 1924.
       - text: chôdza na polmaratónskej trati
-        why: Nahradí 20 km chôdzu až v Los Angeles 2028.
+        why: Polmaratónska chôdza príde až na hry v Los Angeles 2028.
       - text: ženský desaťboj
         why: Ženy na hrách súťažia v sedemboji, desaťboj je len mužský.
       - text: beh na 200 m cez prekážky
@@ -92,7 +92,7 @@ questions:
     type: pick
     prompt: Ktoré disciplíny patria do desaťboja?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Decathlon
+    source: "https://athletics.lv/file/download/59046; https://worldathletics.org/disciplines/combined-events/decathlon; https://en.wikipedia.org/wiki/Decathlon"
     tags: [viacboj]
     correct:
       - text: beh na 100 m
@@ -114,7 +114,7 @@ questions:
       - text: hod oštepom
         why: Predposledná disciplína.
       - text: beh na 1500 m
-        why: Záverečná disciplína, po ktorej ide celé pole spolu čestné kolo.
+        why: Záverečná disciplína desaťboja.
     wrong:
       - text: trojskok
         why: Do desaťboja nepatrí; zo skokov sú tam diaľka, výška a žrď.
@@ -135,7 +135,7 @@ questions:
     type: pick
     prompt: Ktoré disciplíny patria do ženského sedemboja?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Heptathlon
+    source: "https://athletics.lv/file/download/59046; https://worldathletics.org/disciplines/combined-events/heptathlon; https://en.wikipedia.org/wiki/Heptathlon"
     tags: [viacboj]
     correct:
       - text: beh na 100 m prekážok
@@ -145,11 +145,11 @@ questions:
       - text: vrh guľou
         why: Tretia disciplína prvého dňa.
       - text: beh na 200 m
-        why: Uzatvára prvý deň; pribudol, keď sedemboj nahradil päťboj.
+        why: Uzatvára prvý deň sedemboja.
       - text: skok do diaľky
         why: Otvára druhý deň.
       - text: hod oštepom
-        why: Spolu s 200 m pribudol pri prechode z päťboja na sedemboj.
+        why: Druhá disciplína druhého dňa.
       - text: beh na 800 m
         why: Záverečný beh sedemboja.
     wrong:
@@ -172,30 +172,30 @@ questions:
     type: pick
     prompt: Ktoré disciplíny sa súťažia na halových majstrovstvách sveta?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/2025_World_Athletics_Indoor_Championships
+    source: "https://worldathletics.org/competitions/world-athletics-indoor-championships/nanjing25/timetable; https://athletics.lv/file/download/59046; https://www.olympedia.org/editions/21/sports/ATH; https://en.wikipedia.org/wiki/2025_World_Athletics_Indoor_Championships"
     tags: [hala]
     correct:
       - text: beh na 60 m
-        why: Halová náhrada stovky.
+        why: Halový šprint.
       - text: beh na 60 m prekážok
-        why: Len päť prekážok namiesto desiatich.
+        why: Prekážkový šprint, ktorý sa do haly zmestí.
       - text: beh na 400 m
         why: V hale sú to dve kolá po 200 m.
       - text: beh na 3000 m
         why: Najdlhší halový beh; na olympiáde ho bežali len ženy v rokoch 1984–1992.
       - text: štafeta 4 × 400 m
-        why: V programe od roku 1991.
+        why: Mužská aj ženská štafeta patrí do programu halových MS.
       - text: trojskok
-        why: Ženy ho mali v hale skôr ako vonku na olympiáde.
+        why: Rozbeh aj pieskovisko sa do haly zmestia.
       - text: vrh guľou
         why: Jediný hod, ktorý sa do haly bezpečne zmestí.
       - text: päťboj žien
-        why: Halová verzia sedemboja; oštep sa pod strechu nezmestí.
+        why: Halový ženský viacboj, ktorý sa zmestí pod strechu.
       - text: sedemboj mužov
         why: Halový viacboj mužov, končí behom na 1000 m.
     wrong:
       - text: beh na 200 m
-        why: Zrušený po roku 2004, lebo na úzkych zákrutách mali šancu len vonkajšie dráhy.
+        why: V programe halových MS 2025 nebol.
       - text: beh na 100 m
         why: V hale sa beží 60 m.
       - text: beh na 110 m prekážok
@@ -211,54 +211,54 @@ questions:
       - text: desaťboj
         why: Muži majú v hale sedemboj.
       - text: chôdza
-        why: Z halových MS zmizla po roku 1993.
+        why: V programe halových MS 2025 chôdza nebola.
 
   - id: pravidla-behy
     type: pick
     prompt: Ktoré tvrdenia o pravidlách bežeckých disciplín sú pravdivé?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/False_start
+    source: "https://athletics.lv/file/download/59046; https://athletics.lv/file/download/129377; https://worldathletics.org/disciplines/sprints/100-metres; https://worldathletics.org/disciplines/steeplechase/3000-metres-steeplechase; https://worldathletics.org/news/iaaf-news/competition-rule-amendments-june-2018; https://en.wikipedia.org/wiki/False_start"
     tags: [pravidlá, beh]
     correct:
       - text: Na olympiáde vylučuje šprintéra už prvý chybný štart
         why: Na to doplatil aj Usain Bolt vo finále stovky na MS 2011 v Tegu.
       - text: Pohyb skôr ako 0,1 s po výstrele sa počíta ako chybný štart
         why: Rýchlejšie podľa pravidiel človek na výstrel zareagovať nevie.
-      - text: Prekážkar, ktorý nechtiac zhodí prekážku, nie je diskvalifikovaný
-        why: Zhodenie prekážky stojí len čas, nie diskvalifikáciu.
+      - text: Samotné zhodenie prekážky pri behu cez prekážky nie je dôvod na diskvalifikáciu
+        why: Zhodená prekážka stojí čas; diskvalifikuje až zhodenie rukou, telom či hornou stranou prednej nohy, alebo rušenie súpera.
       - text: Na prekážku v behu na 3000 m prekážok sa smie stúpiť
-        why: Prekážky sú pevné, nepadajú a pravidlá dovoľujú prekonať ich akýmkoľvek spôsobom.
+        why: Prekážky sú pevné, takže sa na ne dá stúpiť a odraziť sa.
       - text: Odovzdávkové územie v štafete 4 × 100 m má 30 m
-        why: Od novembra 2017; predtým 20 m plus 10 m na rozbeh.
+        why: Od zlúčenia zón v rokoch 2017–18; predtým mala odovzdávka samostatný rozbehový úsek.
       - text: Pád kolíka sám osebe neznamená diskvalifikáciu štafety
         why: Stojí veľa času, ale sám osebe štafetu nevylúči.
       - text: Bežci na 800 m sa po prvej zákrute zbiehajú do jednej dráhy
-        why: Je to najkratší beh, v ktorom sa bežci stretnú pri vnútornom okraji.
+        why: Beží sa v dráhach len po čiaru, od ktorej môžu zísť k vnútornému okraju.
       - text: Rekord na 100 m neplatí, ak fúka vietor v chrbát nad 2,0 m/s
         why: Preto Tyson Gay 9,68 s pri vetre 4,1 m/s nie je rekord.
     wrong:
       - text: Za prvý chybný štart dostane šprintér na olympiáde len varovanie
         why: Tolerancia skončila; už prvý chybný štart znamená vylúčenie.
       - text: Kto zhodí tri prekážky, je diskvalifikovaný
-        why: Nechtiac zhodených prekážok môže byť koľkokoľvek, trestá sa len úmysel.
+        why: Zhodenie prekážok samo o sebe diskvalifikáciu neprináša, nech ich je koľkokoľvek.
       - text: Prekážky v behu na 3000 m prekážok sa musia preskočiť bez dotyku
         why: Mnohí bežci na prekážku normálne stúpia, najmä pri vodnej priekope.
       - text: Odovzdávkové územie v štafete 4 × 100 m má 20 m
-        why: Tak to bolo do roku 2017, dnes má 30 m.
+        why: Tak to bolo pred zlúčením zón (2017–18), dnes má 30 m.
       - text: Ak bežcovi spadne kolík, štafeta je automaticky vylúčená
         why: Pád kolíka sa netrestá, len stojí veľa času.
       - text: Rekord na 400 m neplatí pri vetre v chrbát nad 2,0 m/s
-        why: Veterný limit platí len pre 100 m, 200 m, krátke prekážky, diaľku a trojskok.
+        why: Veterný limit platí len pre behy do 200 m vrátane a pre diaľku a trojskok.
       - text: Beh na 800 m sa beží celý v dráhach
         why: V dráhach je len do konca prvej zákruty.
       - text: Vodná priekopa v behu na 3000 m prekážok je hlboká vyše metra
-        why: Najhlbšie miesto je hneď za prekážkou a má menej ako meter; smerom dopredu sa zvažuje.
+        why: Pri prekážke má voda len asi 50 cm a dno smerom von stúpa.
 
   - id: pravidla-technicke
     type: pick
     prompt: Ktoré tvrdenia o pravidlách skokov a hodov sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/High_jump
+    source: "https://athletics.lv/file/download/59046; https://worldathletics.org/disciplines/jumps/high-jump; https://worldathletics.org/disciplines/throws/shot-put; https://athleticsweekly.com/news/world-athletics-drop-long-jump-take-off-zone-idea-1040009037/; https://en.wikipedia.org/wiki/High_jump"
     tags: [pravidlá, skoky, hody]
     correct:
       - text: Výškar vypadne po troch neúspešných pokusoch za sebou
@@ -266,22 +266,22 @@ questions:
       - text: Výškar smie niektorú výšku vynechať
         why: Vynechanie šetrí sily, ale riskuje, že na vyššej laťke neuspeje.
       - text: Pri rovnosti na prvom mieste vo výške si skokani môžu zlato podeliť
-        why: Pravidlo z roku 2009; v Tokiu 2020 si tak zlato rozdelili Barshim a Tamberi.
+        why: Rozoskakovanie nie je povinné; v Tokiu 2020 si tak zlato rozdelili Barshim a Tamberi.
       - text: Vo finále hodov dostane po troch sériách najlepších osem ďalšie tri pokusy
         why: Ostatní finalisti po tretej sérii končia.
       - text: Guľa sa musí vrhať jednou rukou
-        why: Vypúšťa sa jednou rukou nad úrovňou ramena; obojručne sa vrhalo len na hrách 1912.
+        why: Drží sa pri krku alebo brade a vrhá sa z ramena.
       - text: Mužská guľa a mužské kladivo vážia rovnako
         why: Oboje 7,26 kg, teda 16 libier.
       - text: Skok do diaľky sa meria k najbližšej stope v piesku
         why: Kto si sadne dozadu, prichádza o centimetre.
       - text: Výsek pre vrh guľou má necelých 35 stupňov
-        why: Presne 34,92°; od roku 2004 ho kvôli bezpečnosti zúžili zo 40°.
+        why: Presne 34,92°; rovnaký výsek platí pre disk a kladivo.
     wrong:
       - text: Výškar vypadne, len ak trikrát neprekoná tú istú výšku
         why: Stačia tri neúspechy za sebou na akýchkoľvek výškach.
       - text: Pri rovnosti vo výške musí o víťazovi vždy rozhodnúť rozoskakovanie
-        why: Od roku 2009 je rozoskakovanie dobrovoľné.
+        why: Rozoskakovanie sa dá vynechať, ak si skokani zlato rozdelia.
       - text: Od roku 2026 sa skok do diaľky skáče zo 40-centimetrovej odrazovej zóny
         why: Zónu skúšali, no v decembri 2025 od reformy upustili.
       - text: Guľu možno vrhať obojručne, ak to pretekár vopred ohlási
@@ -291,7 +291,7 @@ questions:
       - text: Každý finalista vo vrhu guľou má šesť pokusov
         why: Štvrtý až šiesty pokus dostane len najlepších osem.
       - text: Rekord v hode oštepom neplatí pri vetre v chrbát nad 2,0 m/s
-        why: Veterný limit platí len pre šprinty, krátke prekážky, diaľku a trojskok.
+        why: Veterný limit platí len pre behy do 200 m vrátane a pre diaľku a trojskok.
       - text: Diaľka sa meria od miesta, kde sa skokan skutočne odrazil
         why: Meria sa od čiary brvna, takže každý centimeter pred ňou je stratený.
 
@@ -299,28 +299,28 @@ questions:
     type: pick
     prompt: V ktorých disciplínach neplatí rekord, ak fúka vietor v chrbát rýchlejšie ako 2,0 m/s?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Wind_assistance
+    source: "https://athletics.lv/file/download/129377; https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/gay-runs-windy-968-fastest-100m-ever-in-any; https://worldathletics.org/athletes/_/2029; https://en.wikipedia.org/wiki/Wind_assistance"
     tags: [pravidlá, rekordy]
     correct:
       - text: beh na 100 m
-        why: Tyson Gay zabehol 9,68 s, ale pri vetre 4,1 m/s, takže to rekord nie je.
+        why: Tyson Gay zabehol v roku 2008 9,68 s, ale pri vetre 4,1 m/s, takže to rekord nie je.
       - text: beh na 200 m
-        why: Leroy Burrell zabehol v roku 1990 19,61 s pri vetre 4,0 m/s, rekord z toho nebol.
+        why: Pri behoch do 200 m sa vietor meria a pri priemere nad 2 m/s sa výkon neratifikuje.
       - text: beh na 100 m prekážok
         why: Krátke prekážky sa bežia po rovinke, takže vietor pomáha celou silou.
       - text: beh na 110 m prekážok
-        why: Renaldo Nehemiah mal 12,91 s pri vetre 3,5 m/s, a tak to nebolo uznané.
+        why: Renaldo Nehemiah zabehol v roku 1979 12,91 s pri vetre 3,5 m/s, a tak to nebolo uznané.
       - text: skok do diaľky
         why: Rozbeh je šprint, vietor v chrbát pomáha.
       - text: trojskok
-        why: Rovnako ako diaľka, rozbeh po rovinke.
+        why: Rozbeh po rovinke, preto vietor v chrbát pomáha aj tu.
     wrong:
       - text: beh na 400 m
         why: Kolo dookola štadióna, vietor raz pomáha a raz brzdí; limit tu neplatí.
       - text: beh na 400 m prekážok
         why: Tiež celé kolo, veterný limit sa naň nevzťahuje.
       - text: beh na 800 m
-        why: Vietor sa tu pri rekordoch nemeria.
+        why: Pri rekordoch sa tu vietor nemeria.
       - text: skok do výšky
         why: Veterný limit pre výšku nie je.
       - text: skok o žrdi
@@ -336,20 +336,20 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o prémiách v atletike sú pravdivé?
     difficulty: 3
-    source: https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/press-releases/tdk-world-record-programme-wch-tokyo-25
+    source: "https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/press-releases/tdk-world-record-programme-wch-tokyo-25; https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/world-athletics-introduces-prize-money-for-olympic-gold-medallists; https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/feature/five-things-to-know-ultimate-championship"
     asOf: "2026-11"
     tags: [peniaze]
     correct:
-      - text: World Athletics vyplatila každému olympijskému víťazovi v Paríži 2024 50 000 dolárov
-        why: Bola to prvá medzinárodná federácia, ktorá platila prémie za olympijské zlato.
+      - text: World Athletics vyplatila v Paríži 2024 za olympijské zlato v každej disciplíne 50 000 dolárov
+        why: Bola to prvá medzinárodná federácia, ktorá platila prémie za olympijské zlato; štafety si sumu delili.
       - text: Majster sveta v individuálnej disciplíne dostal v Tokiu 2025 70 000 dolárov
-        why: Strieborní dostali 35 000 a bronzoví 22 000 dolárov.
+        why: Suma platí za individuálnu disciplínu.
       - text: Za svetový rekord na MS v Tokiu 2025 bola prémia 100 000 dolárov
         why: Bonus ponúkli TDK a World Athletics popri prémii za umiestnenie.
       - text: Víťazná štafeta na MS v Tokiu 2025 dostala 80 000 dolárov
         why: Suma je na celý tím, nie na každého bežca.
-      - text: Víťaz Ultimate Championship 2026 dostal 150 000 dolárov
-        why: Viac ako dvojnásobok prémie majstra sveta 2025.
+      - text: Víťaz individuálnej disciplíny na Ultimate Championship 2026 dostal 150 000 dolárov
+        why: Je to suma za titul v individuálnej disciplíne.
       - text: Celková dotácia Ultimate Championship 2026 bola 10 miliónov dolárov
         why: V programe bolo 28 disciplín.
     wrong:
@@ -362,15 +362,15 @@ questions:
       - text: Bronz na MS v Tokiu 2025 bol ohodnotený 35 000 dolármi
         why: 35 000 dostali strieborní, bronzoví 22 000.
       - text: Víťazi Ultimate Championship 2026 dostali zlaté medaily
-        why: Víťazi dostali trofej, medaily sa oficiálne neudeľovali.
-      - text: Víťaz Ultimate Championship 2026 dostal 1 milión dolárov
+        why: Víťazi mali dostať trofej, medaily sa neudeľovali.
+      - text: Víťaz individuálnej disciplíny na Ultimate Championship 2026 dostal 1 milión dolárov
         why: Víťaz dostal 150 000 dolárov, milión nie.
 
   - id: anticky-patboj
     type: pick
     prompt: Ktoré disciplíny patrili do päťboja na antických olympijských hrách?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Decathlon
+    source: "https://worldathletics.org/disciplines/combined-events/decathlon; https://worldathletics.org/disciplines/combined-events/heptathlon; https://en.wikipedia.org/wiki/Decathlon"
     tags: [história]
     correct:
       - text: skok do diaľky
@@ -403,7 +403,7 @@ questions:
     type: pick
     prompt: Ktoré disciplíny patria do halového sedemboja mužov?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Heptathlon
+    source: "https://worldathletics.org/competitions/world-athletics-indoor-championships/nanjing25/timetable; https://athletics.lv/file/download/59046; https://en.wikipedia.org/wiki/Heptathlon"
     tags: [viacboj, hala]
     correct:
       - text: beh na 60 m
@@ -417,9 +417,9 @@ questions:
       - text: beh na 60 m prekážok
         why: Otvára druhý deň.
       - text: skok o žrdi
-        why: Žrď sa do haly zmestí, oštep nie.
+        why: Žrď sa s rozbehom do haly zmestí.
       - text: beh na 1000 m
-        why: Záverečný beh, ktorý v inom viacboji nenájdete.
+        why: Záverečný beh halového sedemboja.
     wrong:
       - text: beh na 400 m
         why: Patrí do desaťboja.
@@ -440,7 +440,7 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o maratóne sú pravdivé?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Marathon
+    source: "https://worldathletics.org/disciplines/road-running/marathon; https://www.baa.org/races/boston-marathon/history; https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://athletics.lv/file/download/59046; https://en.wikipedia.org/wiki/Marathon"
     tags: [maratón, história]
     correct:
       - text: Presnú dĺžku maratónu ustanovili až v roku 1921
@@ -450,16 +450,16 @@ questions:
       - text: Ženy bežia olympijský maratón od roku 1984
         why: Prvou víťazkou bola Joan Benoit z USA.
       - text: V Paríži 2024 bol ženský maratón poslednou atletickou disciplínou hier
-        why: Prvýkrát od roku 1984 bežali ženy maratón v posledný deň.
+        why: Zavŕšil celý atletický program aj posledný deň hier.
       - text: Trať maratónu môže byť o kúsok dlhšia, ale nie kratšia
-        why: Tolerancia 42 m je len smerom nahor.
-      - text: Maratón je jediný cestný beh na olympiáde aj na MS
-        why: Ostatné cestné disciplíny sú chôdze.
+        why: Trať nesmie byť kratšia, nepresnosť merania môže byť najviac 42 m.
+      - text: Maratón bol v Paríži 2024 jediným cestným behom atletického programu
+        why: Ostatné cestné disciplíny boli chôdze.
       - text: Prvý Bostonský maratón sa bežal až po prvom olympijskom maratóne
         why: Boston 1897 sa inšpiroval olympijským maratónom v Aténach 1896.
     wrong:
       - text: Na prvej olympiáde v roku 1896 sa bežalo presne 42,195 km
-        why: Dĺžku zjednotili až v roku 1921.
+        why: Prvý maratón mal asi 40 km; dĺžku zjednotili až v roku 1921.
       - text: Ženy bežia olympijský maratón od roku 1960
         why: Ženský maratón pribudol až v Los Angeles 1984.
       - text: Bostonský maratón je starší ako olympijský maratón
@@ -475,30 +475,30 @@ questions:
     type: pick
     prompt: V ktorých disciplínach mali bežci v Paríži 2024 druhú šancu cez opravný beh (repasáž)?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics
+    source: "https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://www.olympedia.org/editions/63/sports/ATH; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics"
     tags: [olympiáda, Paríž 2024]
     correct:
       - text: beh na 200 m
-        why: Repasáž platila pre všetky individuálne behy od 200 do 1500 m.
+        why: Opravný beh bol v Paríži historická novinka.
       - text: beh na 400 m
         why: Kto neprešiel z rozbehu, dostal ďalšiu šancu.
       - text: beh na 800 m
-        why: Tiež v rozsahu od 200 do 1500 m.
+        why: Aj stredné trate dostali druhú šancu.
       - text: beh na 1500 m
-        why: Najdlhší beh s repasážou.
+        why: Aj tu mali bežci opravný beh.
       - text: beh na 110 m prekážok
-        why: Repasáž mali všetky prekážkové behy.
+        why: Aj prekážkari mali opravný beh.
       - text: beh na 100 m prekážok
-        why: Ženské krátke prekážky tiež.
+        why: Ženy tiež mali opravný beh.
       - text: beh na 400 m prekážok
         why: Muži aj ženy.
     wrong:
       - text: beh na 100 m
-        why: Stovka mala namiesto repasáže predkolo.
+        why: Stovka repasáž nemala; predkolo bolo len pre univerzálne miesta.
       - text: beh na 5000 m
         why: Pre dlhé trate repasáž nebola.
       - text: beh na 10 000 m
-        why: Rovno finále, bez rozbehov.
+        why: Bežalo sa rovno finále.
       - text: beh na 3000 m prekážok
         why: Prekážkový beh na 3000 m do repasáže nepatril.
       - text: štafeta 4 × 100 m
@@ -513,16 +513,16 @@ questions:
     direction: desc
     unit: kg
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Shot_put
+    source: "https://athletics.lv/file/download/59046; https://www.olympedia.org/editions/3/sports/ATH; https://worldathletics.org/disciplines/throws/discus-throw; https://worldathletics.org/disciplines/throws/javelin-throw; https://en.wikipedia.org/wiki/Shot_put"
     tags: [hody, náčinie]
     items:
       - { text: olympijské závažie 56 libier (1904 a 1920), value: 25.4, label: "25,4 kg", why: "Historický hod, 56 libier je asi 25,4 kg." }
       - { text: guľa mužov, value: 7.26, label: "7,26 kg", why: "16 libier, rovnako ako mužské kladivo." }
       - { text: guľa žien, value: 4, label: "4 kg", why: "Rovnako ťažká ako ženské kladivo." }
-      - { text: disk mužov, value: 2, label: "2 kg", why: "Platí pre dospelých mužov do 49 rokov." }
+      - { text: disk mužov, value: 2, label: "2 kg", why: "Platí pre mužov seniorov; mladšie kategórie hádžu ľahší disk." }
       - { text: disk žien, value: 1, label: "1 kg", why: "Polovica mužského disku." }
-      - { text: oštep mužov, value: 0.8, label: "800 g", why: "Od roku 1986 nový tvar, ktorý skrátil hody a zabránil plochým dopadom." }
-      - { text: oštep žien, value: 0.6, label: "600 g", why: "Ženský oštep upravili v roku 1999." }
+      - { text: oštep mužov, value: 0.8, label: "800 g", why: "Takto ťažký je pre mužov od kategórie U20." }
+      - { text: oštep žien, value: 0.6, label: "600 g", why: "Ženy hádžu ľahší oštep ako muži." }
 
   - id: prekazky-vyska
     type: order
@@ -530,7 +530,7 @@ questions:
     direction: desc
     unit: cm
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Hurdling
+    source: "https://athletics.lv/file/download/59046; https://worldathletics.org/disciplines/hurdles/110-metres-hurdles; https://worldathletics.org/disciplines/hurdles/100-metres-hurdles; https://worldathletics.org/disciplines/hurdles/400-metres-hurdles; https://en.wikipedia.org/wiki/Hurdling"
     tags: [prekážky]
     items:
       - { text: 110 m prekážok mužov, value: 106.7, label: "106,7 cm", why: "42 palcov, najvyššia poloha prekážky." }
@@ -544,7 +544,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Athletics_at_the_Summer_Olympics
+    source: "https://www.olympedia.org/editions/9/sports/ATH; https://www.olympedia.org/editions/12/sports/ATH; https://www.olympedia.org/editions/18/sports/ATH; https://www.olympedia.org/editions/21/sports/ATH; https://www.olympedia.org/editions/24/sports/ATH; https://www.olympedia.org/editions/25/sports/ATH; https://www.olympedia.org/editions/53/sports/ATH; https://en.wikipedia.org/wiki/Athletics_at_the_Summer_Olympics"
     tags: [olympiáda, história]
     items:
       - { text: beh na 100 m, value: 1928, why: "Ženy vstúpili do olympijskej atletiky v Amsterdame 1928." }
@@ -561,16 +561,16 @@ questions:
     direction: desc
     unit: USD
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/World_Athletics_Ultimate_Championship
+    source: "https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/feature/five-things-to-know-ultimate-championship; https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/press-releases/tdk-world-record-programme-wch-tokyo-25; https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/world-athletics-introduces-prize-money-for-olympic-gold-medallists; https://en.wikipedia.org/wiki/World_Athletics_Ultimate_Championship"
     asOf: "2026-11"
     tags: [peniaze]
     items:
-      - { text: víťaz Ultimate Championship 2026, value: 150000, label: "150 000 $", why: "Viac ako dvojnásobok prémie majstra sveta." }
+      - { text: víťaz individuálnej disciplíny na Ultimate Championship 2026, value: 150000, label: "150 000 $", why: "Najvyššia prémia v tomto zozname; platí za individuálny titul." }
       - { text: svetový rekord na MS 2025 v Tokiu, value: 100000, label: "100 000 $", why: "Bonus k prémii za umiestnenie." }
       - { text: víťazná štafeta na MS 2025 v Tokiu, value: 80000, label: "80 000 $", why: "Na celý tím." }
-      - { text: majster sveta 2025 v Tokiu, value: 70000, label: "70 000 $", why: "Individuálna disciplína." }
-      - { text: olympijský víťaz v Paríži 2024, value: 50000, label: "50 000 $", why: "Platila World Athletics, nie MOV." }
-      - { text: bronz na MS 2025 v Tokiu, value: 22000, label: "22 000 $", why: "Strieborní dostali 35 000 $." }
+      - { text: individuálny majster sveta 2025 v Tokiu, value: 70000, label: "70 000 $", why: "Individuálna disciplína." }
+      - { text: olympijský víťaz individuálnej disciplíny v Paríži 2024, value: 50000, label: "50 000 $", why: "Platila World Athletics, nie MOV; štafety si ju delili." }
+      - { text: individuálny bronz na MS 2025 v Tokiu, value: 22000, label: "22 000 $", why: "Najnižšia suma v zozname." }
 
   # -------------------------------------------------------------- NUMBER
   - id: maraton-dlzka
@@ -582,7 +582,7 @@ questions:
     tolerance: 0.5
     why: Presne 42,195 km, dĺžka je zjednotená od roku 1921 a pochádza z olympijskej trate v Londýne 1908.
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Marathon
+    source: "https://worldathletics.org/disciplines/road-running/marathon; https://en.wikipedia.org/wiki/Marathon"
     tags: [maratón]
 
   - id: steeplechase-prekazky
@@ -594,7 +594,7 @@ questions:
     tolerance: 3
     why: 28 bežných prekážok a 7 vodných priekop; v každom zo siedmich kôl štyri prekážky a jedna priekopa.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/3000_metres_steeplechase
+    source: "https://worldathletics.org/disciplines/steeplechase/3000-metres-steeplechase; https://athletics.lv/file/download/59046; https://en.wikipedia.org/wiki/3000_metres_steeplechase"
     tags: [prekážky]
 
   - id: pariz-2024-pocet-disciplin
@@ -604,20 +604,20 @@ questions:
     unit: disciplín
     scale: linear
     tolerance: 3
-    why: 23 mužských, 23 ženských a 2 zmiešané; prvýkrát mali muži a ženy rovnaký počet disciplín.
+    why: 23 mužských, 23 ženských a 2 zmiešané disciplíny.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics
+    source: "https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://assets.aws.worldathletics.org/document/63a1742ced7e871d1a269206.pdf; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics"
     tags: [olympiáda, Paríž 2024]
 
   - id: olympijska-premia-pariz
     type: number
-    prompt: Koľko amerických dolárov vyplatila World Athletics každému olympijskému víťazovi v Paríži 2024?
+    prompt: Koľko amerických dolárov vyplatila World Athletics v Paríži 2024 za olympijské zlato v jednej disciplíne?
     answer: 50000
     unit: USD
     scale: log
     tolerance: 0.15
     asOf: "2024"
-    why: 50 000 dolárov; World Athletics sa tak stala prvou federáciou, ktorá platila prémie za olympijské zlato.
+    why: 50 000 dolárov; World Athletics sa tak stala prvou federáciou, ktorá platila prémie za olympijské zlato. Štafety si sumu delili.
     difficulty: 2
     source: https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/world-athletics-introduces-prize-money-for-olympic-gold-medallists
     tags: [peniaze, Paríž 2024]
@@ -630,9 +630,9 @@ questions:
     scale: linear
     tolerance: 0.05
     asOf: "2024"
-    why: Presne 10,00 s; rovnaký limit platil aj pre MS 2025 v Tokiu. Ženy potrebovali 11,07 s.
+    why: Presne 10,00 s. Ženy potrebovali 11,07 s.
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Qualification
+    source: "https://assets.aws.worldathletics.org/document/63a1742ced7e871d1a269206.pdf; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Qualification"
     tags: [kvalifikácia, Paríž 2024]
 
   # -------------------------------------------------------------- CHOICE
@@ -641,14 +641,14 @@ questions:
     prompt: Koľko najviac športovcov z jednej krajiny mohlo v Paríži 2024 štartovať v jednej individuálnej atletickej disciplíne?
     correct:
       text: "3"
-      why: Ak ich splnilo kvalifikáciu viac, krajina si vybrala, napríklad USA podľa svojej nominačnej súťaže.
+      why: Ak limit splnilo viac atlétov, krajina si vybrala, ktorí traja pôjdu.
     wrong:
       - { text: "2", why: "Dvaja by boli málo; limit je traja." }
       - { text: "4", why: "Štvrtý by musel zostať doma, aj keby mal limit." }
-      - { text: bez obmedzenia, why: "Bez obmedzenia je to až na Ultimate Championship, olympiáda pustí troch." }
+      - { text: bez obmedzenia, why: "Olympiáda pustí z jednej krajiny najviac troch." }
     difficulty: 2
     asOf: "2024"
-    source: https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Qualification
+    source: "https://assets.aws.worldathletics.org/document/63a1742ced7e871d1a269206.pdf; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Qualification"
     tags: [kvalifikácia, Paríž 2024]
 
   - id: nahrada-50km-chodze
@@ -656,13 +656,13 @@ questions:
     prompt: Ktorá disciplína nahradila v Paríži 2024 chôdzu na 50 km?
     correct:
       text: zmiešaná štafeta v chôdzi na maratónskej trati
-      why: Dvojica muž a žena sa striedala v štyroch úsekoch; súťaž sa v tejto podobe konala len raz.
+      why: Dvojica muž a žena sa striedala v štyroch úsekoch; súťaž sa v tejto podobe konala len v Paríži.
     wrong:
       - { text: chôdza na 35 km, why: "Tá je na majstrovstvách sveta, na olympiáde nie." }
       - { text: zmiešaná štafeta 4 × 100 m, why: "Tá príde až v Los Angeles 2028." }
       - { text: ženská chôdza na 50 km, why: "Na olympiáde nikdy nebola." }
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics
+    source: "https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://assets.aws.worldathletics.org/document/63a1742ced7e871d1a269206.pdf; https://www.olympedia.org/editions/63/sports/ATH; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics"
     tags: [olympiáda, chôdza]
 
   - id: ultimate-2026-mesto
@@ -673,9 +673,9 @@ questions:
       why: 11.–13. septembra 2026 na štadióne, kde boli aj MS 2023.
     wrong:
       - { text: Tokio, why: "Tam boli MS 2025." }
-      - { text: Brusel, why: "Tam bolo týždeň predtým finále Diamantovej ligy." }
-      - { text: Zürich, why: "Zürich sa s Bruselom strieda pri finále Diamantovej ligy." }
+      - { text: Brusel, why: "Tam sa pretekalo v rámci Diamantovej ligy, nie na Ultimate Championship." }
+      - { text: Zürich, why: "Aj Zürich patrí k Diamantovej lige, nie k Ultimate Championship." }
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/2026_World_Athletics_Ultimate_Championship
+    source: "https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/feature/world-athletics-ultimate-championship-in-numbers; https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/news/ultimate-championship-redefine-athletics-record-prize-fund; https://en.wikipedia.org/wiki/2026_World_Athletics_Ultimate_Championship"
     tags: [Ultimate Championship]

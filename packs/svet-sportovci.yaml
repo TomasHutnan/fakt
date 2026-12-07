@@ -11,7 +11,7 @@ questions:
     prompt: Kto z týchto pretekárov sa stal majstrom sveta Formuly 1?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions
+    source: "https://www.formula1.com/en/drivers/hall-of-fame; https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/2026_Formula_One_World_Championship, /Stirling_Moss, /Felipe_Massa, /Gilles_Villeneuve, /Rubens_Barrichello"
     tags: [formula-1]
     correct:
@@ -30,7 +30,7 @@ questions:
       - text: Nico Rosberg
         why: "Titul v roku 2016; jeho otec Keke bol majstrom sveta v roku 1982."
       - text: Lando Norris
-        why: "Majster sveta 2025, rok pred Antonellim."
+        why: "Prvý titul majstra sveta získal v roku 2025."
       - text: Kimi Antonelli
         why: "Titul v roku 2026 s Mercedesom ako najmladší majster sveta v histórii."
       - text: Juan Manuel Fangio
@@ -52,7 +52,7 @@ questions:
     prompt: Kto z týchto futbalistov vyhral Zlatú loptu (Ballon d'Or)?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Ballon_d%27Or
+    source: "https://www.francefootball.fr/ballon-d-or/palmares/; https://en.wikipedia.org/wiki/Ballon_d%27Or"
     tags: [futbal, zlata-lopta]
     correct:
       - text: Zinedine Zidane
@@ -62,7 +62,7 @@ questions:
       - text: Kaká
         why: "Vyhral ju v roku 2007 ako hráč AC Miláno."
       - text: Pavel Nedvěd
-        why: "Čech z Juventusu ju vyhral v roku 2003, Henry bol druhý."
+        why: "Čech z Juventusu ju vyhral v roku 2003."
       - text: Andrij Ševčenko
         why: "Ukrajinský útočník, víťaz v roku 2004."
       - text: Fabio Cannavaro
@@ -74,9 +74,9 @@ questions:
       - text: Ousmane Dembélé
         why: "Zlatá lopta 2025 ako hráč Paríža Saint-Germain."
       - text: Harry Kane
-        why: "Vyhral jej 70. ročník v roku 2026."
+        why: "Zlatá lopta 2026, piaty Angličan, ktorému sa to podarilo."
       - text: Roberto Baggio
-        why: "Taliansky „božský cop“ ju vyhral v roku 1993."
+        why: "Taliansky útočník, víťaz v roku 1993."
       - text: Michael Owen
         why: "Anglický útočník Liverpoolu, víťaz v roku 2001."
     wrong:
@@ -100,12 +100,12 @@ questions:
     prompt: Kto z týchto tenistov a tenistiek vyhral Wimbledon vo dvojhre?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen%27s_singles_champions
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/List_of_Wimbledon_ladies%27_singles_champions, /2026_Wimbledon_Championships, /Gustavo_Kuerten, /Gabriela_Sabatini"
+    source: "https://www.wimbledon.com/en_GB/about/history/1990s; https://www.espn.com/tennis/story/_/id/39364315/who-won-most-grand-slams-tennis-history; https://www.aljazeera.com/sports/2026/7/12/sinner-beats-zverev-to-defend-wimbledon-mens-singles-tennis-title; https://www.aljazeera.com/sports/2026/7/11/noskova-defeats-muchova-in-wimbledon-final-to-record-first-grand-slam-title; https://www.wtatennis.com/news/4310066/swiatek-storms-past-anisimova-to-first-wimbledon-title; https://www.wtatennis.com/news/3591946/vondrousova-defeats-jabeur-at-wimbledon-wins-first-grand-slam-title; https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen%27s_singles_champions"
+    note: "Ďalšie zdroje: en.wikipedia.org/wiki/List_of_Wimbledon_ladies%27_singles_champions, /2026_Wimbledon_Championships"
     tags: [tenis]
     correct:
       - text: Roger Federer
-        why: "Rekordných osem titulov, posledný v roku 2017."
+        why: "Osem titulov, rekord medzi mužmi, posledný v roku 2017."
       - text: Pete Sampras
         why: "Sedem titulov v rokoch 1993 až 2000."
       - text: Boris Becker
@@ -113,13 +113,13 @@ questions:
       - text: Goran Ivanišević
         why: "Trikrát prehral finále, až na štvrtý pokus v roku 2001 vyhral."
       - text: Andre Agassi
-        why: "Vyhral v roku 1992 vo finále proti Ivaniševićovi."
+        why: "Vyhral v roku 1992 po päťsetovej bitke vo finále."
       - text: Jannik Sinner
-        why: "Vyhral v rokoch 2025 a 2026, druhýkrát vo finále proti Zverevovi."
+        why: "Vyhral v rokoch 2025 a 2026 a získal svoj piaty grandslam."
       - text: Steffi Grafová
         why: "Sedem titulov z Wimbledonu."
       - text: Martina Hingisová
-        why: "Vyhrala v roku 1997, keď vo finále zdolala Janu Novotnú."
+        why: "Vyhrala v roku 1997 ako 16-ročná, najmladšia šampiónka od roku 1887."
       - text: Jana Novotná
         why: "Dve finále prehrala, v roku 1998 konečne vyhrala."
       - text: Maria Šarapovová
@@ -127,7 +127,7 @@ questions:
       - text: Petra Kvitová
         why: "Česká ľaváčka vyhrala v rokoch 2011 a 2014."
       - text: Linda Nosková
-        why: "Vyhrala v roku 2026 v čisto českom finále proti Muchovej."
+        why: "Vyhrala v roku 2026 svoj prvý grandslam v čisto českom finále."
     wrong:
       - text: Ivan Lendl
         why: "Osem grandslamov, no vo Wimbledone prehral finále v rokoch 1986 aj 1987."
@@ -135,10 +135,8 @@ questions:
         why: "Finále 2026 prehral so Sinnerom po vyhratom prvom sete."
       - text: Gustavo Kuerten
         why: "Brazílčan trikrát vyhral Roland Garros, nie Wimbledon."
-      - text: Gabriela Sabatiniová
-        why: "Argentínčanka vyhrala US Open 1990, vo Wimbledone bola len vo finále."
       - text: Ons Jabeurová
-        why: "Tunisanka prehrala finále 2023 s Markétou Vondroušovou."
+        why: "Tunisanka prehrala finále 2023 a rok predtým aj finále 2022."
       - text: Karolína Muchová
         why: "Finále 2026 prehrala s krajankou Noskovou v troch setoch."
       - text: Amanda Anisimovová
@@ -148,33 +146,29 @@ questions:
     type: pick
     prompt: Ktoré prezývky patria správnemu športovcovi?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Michael_Jordan
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Diego_Maradona, /Franz_Beckenbauer, /Eddy_Merckx, /Mike_Tyson, /Ronnie_O%27Sullivan, /Jack_Nicklaus, /Kobe_Bryant, /Roberto_Baggio, /Kimi_R%C3%A4ikk%C3%B6nen, /Gerd_M%C3%BCller, /Bernard_Hinault, /Evander_Holyfield, /Tyson_Fury"
+    source: "https://www.foxsports.com/stories/other/what-100-best-athlete-nicknames-all-time; https://www.skysports.com/football/news/13044245/franz-beckenbauer-germany-football-legend-dies-aged-78; https://www.domestiquecycling.com/en/features/from-the-cannibal-to-the-manx-missile-the-top-10-rider-nicknames-in-cycling-history/; https://worldsnooker.com/ronnie-osullivan; https://sports.yahoo.com/articles/jack-nicklaus-nickname-explained-golden-090002511.html; https://www.cnn.com/2020/11/25/football/diego-maradona-death-argentina-spt-intl/index.html; https://www.formula1.com/en/information/drivers-hall-of-fame-kimi-raikkonen.4Ykdt9U76gWO40cNbjaMXf; https://en.wikipedia.org/wiki/Michael_Jordan"
+    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Bernard_Hinault, /Muhammad_Ali, /Tiger_Woods, /Lennox_Lewis"
     tags: [prezyvky]
     correct:
       - text: "Air Jordan – Michael Jordan"
-        why: "Za smeče od čiary trestného hodu; volali ho aj His Airness."
+        why: "Nike mu v roku 1984 vyrobila vlastnú topánku."
       - text: "El Pibe de Oro – Diego Maradona"
-        why: "Zlatý chlapec, jeden z dvoch najlepších hráčov 20. storočia podľa FIFA."
+        why: "Prezývku dostal už v tínedžerských rokoch."
       - text: "Der Kaiser – Franz Beckenbauer"
         why: "Cisár vyhral MS ako hráč v roku 1974 aj ako tréner v roku 1990."
       - text: "Kanibal – Eddy Merckx"
-        why: "Chcel vyhrať všetko, preto Le Cannibale."
+        why: "Nenechal ostatným ani omrvinky, preto Le Cannibale."
       - text: "Iron Mike – Mike Tyson"
-        why: "Volali ho aj Kid Dynamite a Najhorší chlap na planéte."
+        why: "Najmladší majster sveta v ťažkej váhe."
       - text: "The Rocket – Ronnie O'Sullivan"
-        why: "Raketa pre neuveriteľne rýchlu hru."
+        why: "Siedmykrát majster sveta, čo zdieľa s jedným rekordérom z éry moderného snookeru."
       - text: "Zlatý medveď – Jack Nicklaus"
-        why: "The Golden Bear, rekordér so šiestimi titulmi z Masters."
+        why: "Šesť zelených sakiet z Masters, čo je rekord."
       - text: "Black Mamba – Kobe Bryant"
-        why: "Celú kariéru odohral za Lakers."
-      - text: "Il Divin Codino – Roberto Baggio"
-        why: "Božský cop, podľa jeho charakteristického vrkoča."
+        why: "Prezývku si vraj vybral sám."
       - text: "Iceman – Kimi Räikkönen"
         why: "Ľadový muž pre svoj chladný pokoj, majster sveta F1 2007."
     wrong:
-      - text: "Der Kaiser – Gerd Müller"
-        why: "Müller bol Der Bomber; cisárom bol Beckenbauer."
       - text: "Iron Mike – Muhammad Ali"
         why: "Ali o sebe hovoril ako o Najväčšom, Iron Mike je Tyson."
       - text: "Zlatý medveď – Tiger Woods"
@@ -183,16 +177,14 @@ questions:
         why: "Hinault bol Le Blaireau, Jazvec, a tiež Le Patron."
       - text: "The Real Deal – Lennox Lewis"
         why: "The Real Deal je Evander Holyfield, jediný štvornásobný majster sveta v ťažkej váhe."
-      - text: "The Gypsy King – Vladimir Kličko"
-        why: "Cigánsky kráľ je Tyson Fury."
 
   - id: stanley-cup-hviezdy
     type: pick
     prompt: Ktoré z týchto hokejových hviezd vyhrali Stanleyho pohár?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions
-    note: "Ďalšie zdroje: hráčske stránky na en.wikipedia.org (Wayne_Gretzky, Mario_Lemieux, Sidney_Crosby, Alexander_Ovechkin, Jaromír_Jágr, Dominik_Hašek, Bobby_Orr, Teemu_Selänne, Marcel_Dionne, Henrik_Lundqvist, Mats_Sundin, Pavel_Bure, Eric_Lindros, Connor_McDavid)"
+    source: "https://www.hockey-reference.com/playoffs/; https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions"
+    note: "Ďalšie zdroje: hráčske stránky na hockey-reference.com/players a en.wikipedia.org (Wayne_Gretzky, Mario_Lemieux, Sidney_Crosby, Alexander_Ovechkin, Jaromír_Jágr, Dominik_Hašek, Bobby_Orr, Teemu_Selänne, Marcel_Dionne, Henrik_Lundqvist, Mats_Sundin, Pavel_Bure, Eric_Lindros, Connor_McDavid)"
     tags: [hokej, nhl]
     correct:
       - text: Wayne Gretzky
@@ -200,20 +192,20 @@ questions:
       - text: Mario Lemieux
         why: "Penguins doviedol k titulom v rokoch 1991 a 1992."
       - text: Sidney Crosby
-        why: "Prvý pohár v roku 2009 v siedmom zápase finále."
+        why: "Prvý pohár v roku 2009 s Pittsburghom, odvtedy ďalšie dva."
       - text: Alexander Ovečkin
         why: "V roku 2018 prvý titul v histórii Washingtonu a k tomu Conn Smythe Trophy."
       - text: Jaromír Jágr
         why: "Ako mladík s Pittsburghom v rokoch 1991 a 1992."
       - text: Dominik Hašek
-        why: "V roku 2002 s Detroitom, kde hral spolu s Brettom Hullom."
+        why: "V roku 2002 s Detroitom, dvakrát vyhral Stanleyho pohár."
       - text: Bobby Orr
-        why: "Boston doviedol k titulom 1970 a 1972 a v oboch finále strelil rozhodujúci gól."
+        why: "Boston doviedol k titulom 1970 a 1972, v oboch play-off bol najužitočnejším hráčom."
       - text: Teemu Selänne
-        why: "Fínsky rekordér nováčikov vyhral v roku 2007 s Anaheimom."
+        why: "Fín vyhral pohár v roku 2007 s Anaheimom."
     wrong:
       - text: Marcel Dionne
-        why: "731 gólov, najviac zo všetkých hráčov, ktorí sa nikdy nedostali do finále."
+        why: "Veľký strelec, ktorý Stanleyho pohár nikdy nezdvihol."
       - text: Henrik Lundqvist
         why: "Celú kariéru v NHL odchytal za Rangers, tí od roku 1994 nevyhrali."
       - text: Mats Sundin
@@ -230,12 +222,12 @@ questions:
     prompt: Kto z týchto cyklistov vyhral Tour de France?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_Tour_de_France_general_classification_winners
+    source: "https://www.cyclingweekly.com/racing/tour-de-france/tour-de-france-list-winners-128885; https://www.skysports.com/more-sports/cycling/news/15264/13567235/tour-de-france-2026-tadej-pogacar-wins-record-equalling-fifth-title-and-third-in-a-row-after-race-completed-in-paris; https://en.wikipedia.org/wiki/List_of_Tour_de_France_general_classification_winners"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Mark_Cavendish, /Raymond_Poulidor, /Primož_Roglič, /Wout_van_Aert, /Fabian_Cancellara, /Remco_Evenepoel"
     tags: [cyklistika]
     correct:
       - text: Eddy Merckx
-        why: "Kanibal má päť víťazstiev, rovnako ako Anquetil, Hinault, Induráin a Pogačar."
+        why: "Päť víťazstiev, prvé už v roku 1969."
       - text: Miguel Induráin
         why: "Päťkrát za sebou, v rokoch 1991 až 1995."
       - text: Bernard Hinault
@@ -256,11 +248,11 @@ questions:
         why: "V roku 2026 piaty titul a vyrovnaný rekord."
     wrong:
       - text: Mark Cavendish
-        why: "Rekordných 35 etáp a zelený dres, celkové poradie nikdy."
+        why: "Rekordných 35 etáp, celkové poradie nikdy nevyhral."
       - text: Raymond Poulidor
         why: "Večný druhý: trikrát druhý a päťkrát tretí, žltý dres nikdy neobliekol."
       - text: Remco Evenepoel
-        why: "V roku 2026 druhý, za Pogačarom 6 minút a 26 sekúnd."
+        why: "V roku 2026 skončil na Tour druhý."
       - text: Primož Roglič
         why: "Bývalý skokan na lyžiach vyhral Vueltu, Tour nie."
       - text: Wout van Aert
@@ -273,7 +265,7 @@ questions:
     prompt: Kto z týchto basketbalistov bol vyhlásený za najužitočnejšieho hráča (MVP) finále NBA?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Bill_Russell_NBA_Finals_Most_Valuable_Player_Award
+    source: "https://www.nba.com/news/history-finals-mvp-winners; https://en.wikipedia.org/wiki/Bill_Russell_NBA_Finals_Most_Valuable_Player_Award"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Karl_Malone, /John_Stockton, /Scottie_Pippen, /Dennis_Rodman, /Charles_Barkley, /Patrick_Ewing, /Allen_Iverson, /Steve_Nash, /Luka_Dončić"
     tags: [basketbal, nba]
     correct:
@@ -319,7 +311,7 @@ questions:
     type: pick
     prompt: Za ktoré z týchto klubov hral Zlatan Ibrahimović?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87
+    source: "https://www.aljazeera.com/sports/2023/6/5/ac-milan-striker-zlatan-ibrahimovic-retires-from-football-at-41; https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
     tags: [futbal, kluby]
     correct:
       - text: Malmö FF
@@ -329,7 +321,7 @@ questions:
       - text: Juventus
         why: "Prvé pôsobenie v Taliansku."
       - text: Inter Miláno
-        why: "Do Interu prišiel z Juventusu."
+        why: "Taliansky klub v modro-čiernych dresoch."
       - text: FC Barcelona
         why: "Jediný španielsky klub jeho kariéry."
       - text: AC Miláno
@@ -357,7 +349,7 @@ questions:
     prompt: Za ktoré z týchto klubov hral Cristiano Ronaldo?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Cristiano_Ronaldo
+    source: "https://foxsports.com/articles/soccer/a-clubbyclub-look-at-cristiano-ronaldos-glittering-career; https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
     tags: [futbal, kluby]
     correct:
       - text: Sporting Lisabon
@@ -365,11 +357,11 @@ questions:
       - text: Manchester United
         why: "Hral tu dvakrát."
       - text: Real Madrid
-        why: "Do Madridu prišiel z Manchestru United."
+        why: "Podpísal za vtedy svetový rekord 80 miliónov libier a hral tu deväť rokov."
       - text: Juventus
-        why: "Z Madridu odišiel do Turína."
+        why: "Prestúpil sem v roku 2018 za 112 miliónov eur."
       - text: Al-Nassr
-        why: "Saudskoarabský klub, kam odišiel po druhom pôsobení v Manchestri."
+        why: "Saudskoarabský klub, kam prestúpil v roku 2023."
     wrong:
       - text: FC Barcelona
         why: "V Španielsku hral iba za Real Madrid."
@@ -388,37 +380,37 @@ questions:
     type: pick
     prompt: Kto z týchto boxerov bol majstrom sveta v ťažkej váhe?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/List_of_world_heavyweight_boxing_champions
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Floyd_Mayweather_Jr., /Manny_Pacquiao, /Canelo_Álvarez, /Oscar_De_La_Hoya, /Marvelous_Marvin_Hagler a stránky jednotlivých boxerov"
+    source: "https://www.dazn.com/en-US/news/boxing/undisputed-heavyweight-boxing-champions/1bp95jwm5r3tl182kyg5kfbwoi; https://history.com/this-day-in-history/mike-tyson-becomes-the-youngest-heavyweight-champ-in-history; https://www.guinnessworldrecords.com/world-records/64525-oldest-heavyweight-boxing-world-champion; https://www.topendsports.com/athletes/boxing/holyfield-evander.htm; https://www.guinnessworldrecords.com/world-records/most-boxing-world-titles-in-different-weight-divisions/; https://www.bostonglobe.com/sports/2015/11/28/log/UljsuiLz8RjudiyJbL4xfP/story.html; https://www.olympedia.org/athletes/122655; https://www.olympedia.org/athletes/1202; https://en.wikipedia.org/wiki/List_of_world_heavyweight_boxing_champions"
+    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Floyd_Mayweather_Jr., /Canelo_Álvarez, /Oscar_De_La_Hoya, /Marvelous_Marvin_Hagler"
     tags: [box]
     correct:
       - text: Muhammad Ali
-        why: "Ešte ako Cassius Clay vyhral olympijské zlato v Ríme 1960 v poloťažkej váhe."
+        why: "Titul v ťažkej váhe získal celkovo trikrát."
       - text: Mike Tyson
         why: "Najmladší majster sveta v ťažkej váhe, mal 20 rokov."
       - text: George Foreman
         why: "Aj najstarší majster sveta v ťažkej váhe."
       - text: Joe Frazier
-        why: "V roku 1971 porazil Aliho v Zápase storočia."
+        why: "Majstrom sveta WBC a WBA sa stal v roku 1970."
       - text: Evander Holyfield
         why: "Jediný štvornásobný majster sveta v ťažkej váhe."
       - text: Lennox Lewis
         why: "Olympijské zlato v roku 1988 získal ešte za Kanadu."
-      - text: Vitalij Kličko
-        why: "Po kariére sa stal starostom Kyjeva."
+      - text: Wladimir Kličko
+        why: "Vládol v ťažkej váhe takmer desať rokov, až do roku 2015."
       - text: Tyson Fury
-        why: "Britský Cigánsky kráľ."
+        why: "V roku 2015 získal pásy WBA, IBF a WBO."
       - text: Anthony Joshua
         why: "Olympijský víťaz z Londýna 2012."
       - text: Oleksandr Usyk
-        why: "Absolútny šampión v krížovej aj ťažkej váhe."
+        why: "V máji 2024 sa stal prvým nesporným majstrom sveta v ťažkej váhe vo štvorpásovej ére."
       - text: Rocky Marciano
-        why: "Jediný majster sveta v ťažkej váhe, ktorý skončil kariéru bez prehry."
+        why: "Majstrom sveta v ťažkej váhe bol od roku 1952 do roku 1956."
     wrong:
       - text: Floyd Mayweather
         why: "Neporazený 50 – 0, ale v oveľa ľahších kategóriách."
       - text: Manny Pacquiao
-        why: "Jediný majster sveta v ôsmich váhových kategóriách, ťažká medzi nimi nie je; neskôr filipínsky senátor."
+        why: "Rekordných osem titulov vo váhových kategóriách, ťažká medzi nimi nie je."
       - text: Canelo Álvarez
         why: "Majster sveta v štyroch kategóriách, najvyššie v poloťažkej."
       - text: Oscar De La Hoya
@@ -431,30 +423,30 @@ questions:
     prompt: Kto z týchto šachistov bol majstrom sveta?
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/World_Chess_Championship
+    source: "https://www.chess.com/article/view/world-chess-champions; https://www.chess.com/news/view/fide-world-chess-championship-2024-game-14; https://en.wikipedia.org/wiki/World_Chess_Championship"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Judit_Polgár, /Hikaru_Nakamura"
     tags: [sach]
     correct:
       - text: Garri Kasparov
-        why: "V roku 1985 vzal titul Karpovovi."
+        why: "Majstrom sveta sa stal v roku 1985 a titul držal do roku 2000."
       - text: Anatolij Karpov
-        why: "Titul obhájil proti Korčnému v rokoch 1978 a 1981."
+        why: "Majstrom sveta sa stal v roku 1975 bez zápasu a titul obhájil v rokoch 1978 a 1981."
       - text: Bobby Fischer
-        why: "V roku 1972 vyzval Spasského a vzal mu titul."
+        why: "Majstrom sveta sa stal v roku 1972, titul však už nikdy neobhájil."
       - text: Magnus Carlsen
         why: "Nór sa titulu dobrovoľne vzdal a v roku 2023 ho neobhajoval."
       - text: Viswanathan Anand
-        why: "V roku 1995 ešte prehral s Kasparovom, neskôr sa majstrom sveta stal."
+        why: "O titul bojoval už v roku 1995, neskôr sa majstrom sveta stal."
       - text: Vladimir Kramnik
-        why: "V roku 2000 porazil Kasparova."
+        why: "Majster sveta v rokoch 2000 až 2007."
       - text: Michail Tal
         why: "Majster sveta v rokoch 1960 – 1961."
       - text: Boris Spasskij
-        why: "Majster sveta od roku 1969, v roku 1972 prišiel o titul v zápase s Fischerom."
+        why: "Majster sveta v rokoch 1969 až 1972."
       - text: Ding Liren
-        why: "V roku 2023 porazil Nepomňaščieho."
+        why: "Majster sveta od roku 2023 do roku 2024."
       - text: Gukesh Dommaraju
-        why: "Úradujúci majster sveta, v roku 2024 porazil Dinga."
+        why: "Majster sveta od decembra 2024, ako 18-ročný najmladší v histórii."
     wrong:
       - text: Viktor Korčnoj
         why: "Dvakrát prehral zápas o titul s Karpovom, v rokoch 1978 a 1981."
@@ -474,7 +466,7 @@ questions:
     prompt: Kto z týchto lyžiarov vyhral aspoň raz celkový Svetový pohár v alpskom lyžovaní?
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_FIS_Alpine_Ski_World_Cup_men%27s_champions
+    source: "https://www.fis-ski.com/alpine-skiing/news/2025-26/-another-amazing-season-cements-odermatt-s-status-as-all-time-great; https://www.olympics.com/en/news/hirscher-record-eighth-consecutive-world-cup-overall; https://www.nbcnewyork.com/news/sports/mikaela-shiffrin-wins-record-world-cup-skiing-title/6481217/; https://en.wikipedia.org/wiki/List_of_FIS_Alpine_Ski_World_Cup_men%27s_champions"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/List_of_FIS_Alpine_Ski_World_Cup_women%27s_champions, /Franz_Klammer, /Didier_Cuche, /Ted_Ligety, /Sofia_Goggia, /Deborah_Compagnoni, /Henrik_Kristoffersen"
     tags: [lyzovanie]
     correct:
@@ -483,7 +475,7 @@ questions:
       - text: Marco Odermatt
         why: "Švajčiar má päť celkových víťazstiev."
       - text: Hermann Maier
-        why: "Rakúšan vyhral celkový pohár štyrikrát."
+        why: "Rakúšan, štvornásobný celkový víťaz."
       - text: Ingemar Stenmark
         why: "Trikrát celkovo, a k tomu 86 víťazstiev v pretekoch."
       - text: Alberto Tomba
@@ -491,7 +483,7 @@ questions:
       - text: Aksel Lund Svindal
         why: "Nór vyhral celkovo dvakrát."
       - text: Mikaela Shiffrinová
-        why: "Celkový Svetový pohár vyhrala viackrát ako takmer každá lyžiarka v histórii."
+        why: "Celkový Svetový pohár vyhrala aspoň šesťkrát, čím vyrovnala rekord Rakúšanky Moserovej-Pröllovej."
       - text: Lindsey Vonnová
         why: "Štyri celkové tituly."
       - text: Janica Kostelićová
@@ -516,20 +508,20 @@ questions:
     type: pick
     prompt: Kto z týchto olympijských hviezd získal medailu v plávaní (skoky do vody sa nerátajú)?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Mark_Spitz
+    source: "https://www.olympedia.org/athletes/93860; https://www.olympedia.org/athletes/51572; https://www.olympedia.org/athletes/126653; https://www.olympedia.org/athletes/93280; https://www.olympedia.org/athletes/142925; https://www.olympedia.org/athletes/103271; https://www.olympedia.org/athletes/134063; https://www.olympedia.org/athletes/51611; https://www.olympedia.org/athletes/51429; https://www.olympedia.org/athletes/51468; https://en.wikipedia.org/wiki/Mark_Spitz"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Michael_Phelps, /Ian_Thorpe, /Katie_Ledecky, /Léon_Marchand, /Federica_Pellegrini, /Adam_Peaty, /Johnny_Weissmuller, /Duke_Kahanamoku, /Greg_Louganis, /Tom_Daley, /Fu_Mingxia, /Apolo_Ohno, /Katarina_Witt"
     tags: [plavanie, olympiada]
     correct:
       - text: Mark Spitz
-        why: "Najúspešnejší športovec OH v Mníchove 1972."
+        why: "Sedem zlatých na jedných hrách, v Mníchove 1972."
       - text: Michael Phelps
         why: "28 olympijských medailí, najviac v histórii."
       - text: Ian Thorpe
         why: "Päť olympijských zlatých pre Austráliu."
       - text: Katie Ledecká
-        why: "Najúspešnejšia plavkyňa histórie, deväť olympijských zlatých."
+        why: "Deväť olympijských zlatých, viac ako ktorákoľvek iná plavkyňa."
       - text: Léon Marchand
-        why: "V Paríži 2024 štyri individuálne zlatá, prezývajú ho moderný Phelps."
+        why: "V Paríži 2024 získal štyri individuálne zlatá."
       - text: Federica Pellegriniová
         why: "Zlato na 200 m voľným spôsobom v Pekingu 2008."
       - text: Adam Peaty
@@ -537,14 +529,14 @@ questions:
       - text: Johnny Weissmuller
         why: "Päť olympijských zlatých, potom si zahral Tarzana v dvanástich filmoch."
       - text: Duke Kahanamoku
-        why: "Havajčan vyhral 100 m voľným spôsobom v Štokholme 1912 a spopularizoval surfovanie."
+        why: "Havajčan vyhral 100 m voľným spôsobom v Štokholme 1912 a ako prvý vstúpil do siení slávy plávania aj surfovania."
     wrong:
       - text: Greg Louganis
         why: "Skokan do vody, štyri zlatá na OH 1984 a 1988."
       - text: Tom Daley
         why: "Skokan do vody, olympijský víťaz v synchronizovaných skokoch z 10 m."
       - text: Fu Ming-sia
-        why: "Čínska skokanka do vody, majsterka sveta už ako 12-ročná."
+        why: "Čínska skokanka do vody, olympijská víťazka z rokov 1992 a 1996."
       - text: Apolo Ohno
         why: "Americký rýchlokorčuliar na krátkej dráhe."
       - text: Katarina Wittová
@@ -555,7 +547,7 @@ questions:
     prompt: Kto z týchto futbalistov sa stal majstrom sveta?
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers
+    source: "https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026; https://www.skysports.com/football/news/13044245/franz-beckenbauer-germany-football-legend-dies-aged-78; https://www.espn.com/story/_/id/49397462; https://www.foxsports.com/stories/soccer/frances-kylian-mbappe-wins-golden-boot-world-cups-top-goalscorer; https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"
     note: "Medaily z MS podľa hráčskych stránok na en.wikipedia.org (Zinedine_Zidane, Pelé, Lionel_Messi, Ronaldo_(Brazilian_footballer), Gianluigi_Buffon, Andrés_Iniesta, Kylian_Mbappé, Franz_Beckenbauer, Diego_Maradona, Lamine_Yamal, Johan_Cruyff, Ferenc_Puskás, Eusébio, Michel_Platini, Luka_Modrić, Roberto_Baggio, Cristiano_Ronaldo) a /2026_FIFA_World_Cup"
     tags: [futbal, majstrovstva-sveta]
     correct:
@@ -599,12 +591,12 @@ questions:
     type: pick
     prompt: Kto z týchto športovcov je Brazílčan?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions
+    source: "https://www.formula1.com/en/drivers/hall-of-fame; https://www.espn.com/tennis/story/_/id/39364315/who-won-most-grand-slams-tennis-history; https://www.francefootball.fr/ballon-d-or/palmares/; https://www.espn.com/olympics/story/_/id/17355404/neymar-gives-brazil-soccer-gold-penalty-shootout; https://www.cfpublic.org/2022-12-21/marta-is-back-marta-vieira-da-silva-returns-to-orlando-pride; https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Kaká, /Neymar, /Gustavo_Kuerten, /Marta_(footballer), /Ronaldinho, /Gabriela_Sabatini, /Juan_Pablo_Montoya, /Carlos_Valderrama, /Diego_Maradona"
     tags: [krajiny]
     correct:
       - text: Ayrton Senna
-        why: "Trojnásobný majster sveta F1."
+        why: "Trojnásobný majster sveta F1, tituly z rokov 1988, 1990 a 1991."
       - text: Nelson Piquet
         why: "Aj on má tri tituly v F1."
       - text: Emerson Fittipaldi
@@ -612,11 +604,11 @@ questions:
       - text: Gustavo Kuerten
         why: "Guga trikrát vyhral Roland Garros."
       - text: Marta
-        why: "Šesťkrát najlepšia futbalistka sveta podľa FIFA."
+        why: "Jedna z najocenenejších futbalistiek sveta."
       - text: Kaká
         why: "Zlatá lopta 2007."
       - text: Neymar
-        why: "V roku 2017 prestúpil z Barcelony do PSG za rekordných 222 miliónov eur."
+        why: "Ako kapitán priviedol Brazíliu k prvému olympijskému zlatu vo futbale, Rio 2016."
       - text: Ronaldinho
         why: "Zlatá lopta 2005."
     wrong:
@@ -635,22 +627,22 @@ questions:
     type: pick
     prompt: Kto z týchto severských športovcov je Švéd?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg
+    source: "https://www.tennisfame.com/hall-of-famers/inductees/bjorn-borg; https://www.tennisfame.com/hall-of-famers/inductees/stefan-edberg; https://www.hockey-reference.com/players/l/lidstni01.html; https://www.hockey-reference.com/players/f/forsbpe01.html; https://www.espn.com/golfonline/tours/s/2001/0316/1156481.html; https://www.nbcsports.com/olympics/news/ingemar-stenmark-marcel-hirscher-world-cup-wins-record; https://www.formula1.com/en/information/drivers-hall-of-fame-kimi-raikkonen.4Ykdt9U76gWO40cNbjaMXf; https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Ingemar_Stenmark, /Peter_Forsberg, /Nicklas_Lidström, /Annika_Sörenstam, /Stefan_Edberg, /Kimi_Räikkönen, /Mika_Häkkinen, /Caroline_Wozniacki, /Peter_Schmeichel, /Aksel_Lund_Svindal, /Magnus_Carlsen, /Erling_Haaland, /Teemu_Selänne"
     tags: [krajiny]
     correct:
       - text: Björn Borg
-        why: "Päť Wimbledonov za sebou, kariéru ukončil ako 25-ročný."
+        why: "Päť titulov z Wimbledonu."
       - text: Stefan Edberg
-        why: "Majster hry servis – volej, dva tituly z Wimbledonu."
+        why: "Majster hry servis – volej, Wimbledon vyhral v rokoch 1988 a 1990."
       - text: Ingemar Stenmark
         why: "86 víťazstiev v pretekoch Svetového pohára."
       - text: Peter Forsberg
-        why: "Jeho rozhodujúci nájazd vo finále OH 1994 sa dostal na poštovú známku."
+        why: "Narodil sa v roku 1973 v Örnsköldsviku."
       - text: Nicklas Lidström
-        why: "Sedemkrát najlepší obranca NHL, štyri Stanleyho poháre s Detroitom."
+        why: "Štyri Stanleyho poháre v NHL."
       - text: Annika Sörenstamová
-        why: "Jediná golfistka, ktorá v súťaži zahrala kolo za 59 úderov."
+        why: "Ako prvá žena zahrala v súťaži kolo za 59 úderov (2001)."
     wrong:
       - text: Teemu Selänne
         why: "Fín, ako nováčik NHL strelil rekordných 76 gólov."
@@ -672,7 +664,7 @@ questions:
     prompt: Ktoré tvrdenia o prvenstvách a rekordoch sú pravdivé?
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci
+    source: "https://www.olympedia.org/athletes/28995; https://www.francefootball.fr/ballon-d-or/palmares/; https://www.foxsports.com/stories/soccer/frances-kylian-mbappe-wins-golden-boot-world-cups-top-goalscorer; https://www.cbsnews.com/newyork/news/lee-westwood-goes-to-no-1-overtakes-woods/; https://www.olympics.com/en/news/hirscher-record-eighth-consecutive-world-cup-overall; https://sports.yahoo.com/articles/masters-winners-player-won-most-220105952.html; https://www.formula1.com/en/latest/article/from-surviving-setbacks-to-making-history-antonellis-incredible-journey-to-his-maiden-f1-title.7as9Pn0nJF9dFsCv2F6Uis; https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Ballon_d%27Or, /List_of_FIFA_World_Cup_top_goalscorers, /Lee_Westwood, /List_of_FIS_Alpine_Ski_World_Cup_men%27s_champions, /2026_Formula_One_World_Championship, /List_of_Wimbledon_gentlemen%27s_singles_champions, /List_of_Masters_Tournament_champions, /List_of_Tour_de_France_general_classification_winners"
     tags: [rekordy]
     correct:
@@ -698,7 +690,7 @@ questions:
       - text: Ingemar Stenmark vyhral celkový Svetový pohár osemkrát
         why: "Celkovo vyhral trikrát; osem titulov má Hirscher."
       - text: Roger Federer vyhral Wimbledon desaťkrát
-        why: "Vyhral osemkrát, aj to je rekord."
+        why: "Vyhral osemkrát, aj to je rekord medzi mužmi."
       - text: Tiger Woods vyhral Masters viackrát ako Jack Nicklaus
         why: "Woods päťkrát, Nicklaus šesťkrát."
       - text: Tadej Pogačar vyhral Tour de France šesťkrát
@@ -712,7 +704,7 @@ questions:
     unit: titulov
     difficulty: 2
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions
+    source: "https://www.formula1.com/en/drivers/lewis-hamilton; https://www.formula1.com/en/information/drivers-hall-of-fame-juan-manuel-fangio.6SSng3B5E6j6pxPNbyqQIv; https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions"
     tags: [formula-1]
     items:
       - { text: Lewis Hamilton, value: 7, why: "Rovnako ako Michael Schumacher." }
@@ -728,7 +720,7 @@ questions:
     direction: desc
     unit: titulov
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/List_of_Grand_Slam_men%27s_singles_champions
+    source: "https://www.espn.com/tennis/story/_/id/39364315/who-won-most-grand-slams-tennis-history; https://en.wikipedia.org/wiki/List_of_Grand_Slam_men%27s_singles_champions"
     tags: [tenis]
     items:
       - { text: Roger Federer, value: 20, why: "Z toho osem Wimbledonov." }
@@ -746,7 +738,7 @@ questions:
     unit: zlatých
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Michael_Phelps
+    source: "https://www.olympedia.org/statistics/medal/athlete; https://www.olympedia.org/athletes/28995; https://www.olympedia.org/athletes/83053; https://en.wikipedia.org/wiki/Michael_Phelps"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Katie_Ledecky, /Marit_Bjørgen, /Simone_Biles, /Nadia_Comăneci, /Katarina_Witt"
     tags: [olympiada]
     items:
@@ -764,13 +756,13 @@ questions:
     unit: Zlatých lôpt
     difficulty: 1
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/Ballon_d%27Or
+    source: "https://www.goal.com/en/news/who-has-won-the-most-ballons-d-or/blt78966a20d4735e44; https://en.wikipedia.org/wiki/Ballon_d%27Or"
     tags: [futbal, zlata-lopta]
     items:
       - { text: Lionel Messi, value: 8, why: "Rekord, prvú získal v roku 2009." }
-      - { text: Cristiano Ronaldo, value: 5, why: "Má aj rekordných 18 nominácií." }
+      - { text: Cristiano Ronaldo, value: 5, why: "Zlatú loptu vyhral v rokoch 2008, 2013, 2014, 2016 a 2017." }
       - { text: Johan Cruyff, value: 3, why: "Prvý trojnásobný víťaz." }
-      - { text: Franz Beckenbauer, value: 2, why: "Jediný obranca, ktorý ju vyhral dvakrát." }
+      - { text: Franz Beckenbauer, value: 2, why: "Zlatú loptu vyhral v rokoch 1972 a 1976." }
       - { text: Zinedine Zidane, value: 1, why: "Rok 1998, rok titulu majstra sveta." }
 
   - id: ms-futbal-strelci
@@ -780,7 +772,7 @@ questions:
     unit: gólov
     difficulty: 3
     asOf: "2026-11"
-    source: https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers
+    source: "https://africa.espn.com/football/story/_/id/49019838/who-scored-most-goals-men-world-cup-history; https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"
     tags: [futbal, majstrovstva-sveta]
     items:
       - { text: Kylian Mbappé, value: 22, why: "Na MS 2026 sa stal novým rekordérom." }
@@ -796,17 +788,17 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Gordie_Howe
+    source: "https://www.hockey-reference.com/players/h/howego01.html; https://www.hockey-reference.com/players/o/orrbo01.html; https://www.hockey-reference.com/players/g/gretzwa01.html; https://www.olympedia.org/athletes/102199; https://www.hockey-reference.com/players/j/jagrja01.html; https://www.hockey-reference.com/players/c/crosbsi01.html; https://www.hockey-reference.com/players/m/mcdavco01.html; https://en.wikipedia.org/wiki/Gordie_Howe"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Bobby_Orr, /Wayne_Gretzky, /Mario_Lemieux, /Jaromír_Jágr, /Sidney_Crosby, /Connor_McDavid"
     tags: [hokej, nhl]
     items:
-      - { text: Gordie Howe, value: 1928, why: "Mr. Hockey, väčšinu kariéry v Detroite." }
-      - { text: Bobby Orr, value: 1948, why: "Obranca, ktorý v Bostone menil hru." }
-      - { text: Wayne Gretzky, value: 1961, why: "Narodil sa v januári 1961 v Kanade." }
-      - { text: Mario Lemieux, value: 1965, why: "V NHL debutoval v októbri 1984." }
-      - { text: Jaromír Jágr, value: 1972, why: "Draftoval ho Pittsburgh v roku 1990." }
-      - { text: Sidney Crosby, value: 1987, why: "V NHL debutoval v októbri 2005." }
-      - { text: Connor McDavid, value: 1997, why: "V NHL debutoval v októbri 2015." }
+      - { text: Gordie Howe, value: 1928, why: "Narodil sa 31. marca 1928 vo Floral." }
+      - { text: Bobby Orr, value: 1948, why: "Narodil sa 20. marca 1948 v Parry Sound." }
+      - { text: Wayne Gretzky, value: 1961, why: "Narodil sa 26. januára 1961 v Brantforde." }
+      - { text: Mario Lemieux, value: 1965, why: "Narodil sa 5. októbra 1965 v Montréale." }
+      - { text: Jaromír Jágr, value: 1972, why: "Narodil sa 15. februára 1972 v Kladne." }
+      - { text: Sidney Crosby, value: 1987, why: "Narodil sa 7. augusta 1987 v Cole Harbour." }
+      - { text: Connor McDavid, value: 1997, why: "Narodil sa 13. januára 1997 v Richmond Hill." }
 
   # ---------------------------------------------------------------- NUMBER
   - id: cislo-phelps-peking
@@ -818,7 +810,7 @@ questions:
     tolerance: 1
     why: "Prekonal tak rekord Marka Spitza, ktorý v Mníchove 1972 získal sedem."
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Michael_Phelps
+    source: "https://www.olympedia.org/athletes/93860; https://www.olympedia.org/athletes/51572; https://en.wikipedia.org/wiki/Michael_Phelps"
     tags: [plavanie, olympiada]
 
   - id: cislo-tyson-vek
@@ -830,7 +822,7 @@ questions:
     tolerance: 2
     why: "Mal 20 rokov a necelých 5 mesiacov; tento rekord platí dodnes."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Mike_Tyson
+    source: "https://history.com/this-day-in-history/mike-tyson-becomes-the-youngest-heavyweight-champ-in-history; https://en.wikipedia.org/wiki/Mike_Tyson"
     tags: [box]
 
   - id: cislo-cavendish-etapy
@@ -842,7 +834,7 @@ questions:
     tolerance: 3
     why: "Vyhrával ich od roku 2008 do roku 2024, celkové poradie nikdy."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Mark_Cavendish
+    source: "https://www.skysports.com/more-sports/news/15264/13163004/sir-mark-cavendish-makes-cycling-history-at-tour-de-france-with-record-breaking-35th-stage-win; https://en.wikipedia.org/wiki/Mark_Cavendish"
     tags: [cyklistika]
 
   - id: cislo-deep-blue
@@ -854,7 +846,7 @@ questions:
     tolerance: 3
     why: "Odveta v New Yorku skončila 3½ : 2½; prvý zápas o rok skôr ešte vyhral Kasparov."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov
+    source: "https://www.ibm.com/history/deep-blue; https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov"
     tags: [sach]
 
   # ---------------------------------------------------------------- CHOICE
@@ -862,22 +854,22 @@ questions:
     type: choice
     prompt: Ktorý hokejista mal prezývku „The Great One“ (Veľký)?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Wayne_Gretzky
+    source: "https://www.foxsports.com/stories/other/what-100-best-athlete-nicknames-all-time; https://www.yardbarker.com/nba/articles/the_75_best_sports_nicknames_of_all_time/s1__27581885; https://www.hockey-reference.com/players/g/gretzwa01.html; https://en.wikipedia.org/wiki/Wayne_Gretzky"
     note: "Ďalšie zdroje: en.wikipedia.org/wiki/Mario_Lemieux, /Gordie_Howe, /Bobby_Orr"
     tags: [hokej, prezyvky]
-    correct: { text: Wayne Gretzky, why: "V NHL hral za štyri tímy v rokoch 1979 až 1999." }
+    correct: { text: Wayne Gretzky, why: "Narodil sa v januári 1961 v Brantforde." }
     wrong:
-      - { text: Mario Lemieux, why: "Ten bol Super Mario alebo Le Magnifique, Veľkolepý." }
+      - { text: Mario Lemieux, why: "Ten bol Super Mario." }
       - { text: Gordie Howe, why: "Jeho prezývali Mr. Hockey." }
-      - { text: Bobby Orr, why: "Obranca Bostonu, ktorý v rokoch 1970 a 1972 strelil gól rozhodujúci o pohári." }
+      - { text: Bobby Orr, why: "Obranca Bostonu, dvojnásobný víťaz Stanleyho pohára." }
 
   - id: pogacar-krajina
     type: choice
     prompt: Z ktorej krajiny pochádza cyklista Tadej Pogačar?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Tadej_Poga%C4%8Dar
+    source: "https://www.skysports.com/more-sports/cycling/news/15264/13567235/tour-de-france-2026-tadej-pogacar-wins-record-equalling-fifth-title-and-third-in-a-row-after-race-completed-in-paris; https://en.wikipedia.org/wiki/Tadej_Poga%C4%8Dar"
     tags: [cyklistika, krajiny]
-    correct: { text: Slovinsko, why: "Narodil sa v Klanci pri Komende; ako prvý Slovinec vyhral Tour de France." }
+    correct: { text: Slovinsko, why: "Slovinec, ktorý v roku 2026 získal piaty titul na Tour de France." }
     wrong:
       - { text: Chorvátsko, why: "Susedná krajina, Pogačar je však zo Slovinska." }
       - { text: Slovensko, why: "Častá zámena Slovinska a Slovenska, aj v cyklistike." }
@@ -887,19 +879,19 @@ questions:
     type: choice
     prompt: V ktorom športe je hviezdou Ronnie O'Sullivan?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Ronnie_O%27Sullivan
+    source: "https://worldsnooker.com/ronnie-osullivan; https://en.wikipedia.org/wiki/Ronnie_O%27Sullivan"
     tags: [snooker]
     correct: { text: snooker, why: "Sedemkrát majster sveta, čo je v modernej ére rekord, ktorý zdieľa so Stephenom Hendrym." }
     wrong:
       - { text: šípky, why: "Aj tam sa hrá v sálach pred plným hľadiskom, Rocket však hrá snooker." }
-      - { text: golf, why: "Prezývku The Rocket dostal za rýchlu hru pri snookerovom stole." }
+      - { text: golf, why: "Prezývka The Rocket patrí práve hráčovi snookeru." }
       - { text: bowling, why: "Rýchlosť ho preslávila pri snookerovom stole, nie na bowlingovej dráhe." }
 
   - id: pele-druhy-klub
     type: choice
     prompt: Za ktorý klub hral Pelé okrem brazílskeho Santosu?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Pel%C3%A9
+    source: "https://www.nycosmos.com/history; https://en.wikipedia.org/wiki/Pel%C3%A9"
     tags: [futbal, kluby]
     correct: { text: New York Cosmos, why: "Kariéru dohral v Spojených štátoch." }
     wrong:

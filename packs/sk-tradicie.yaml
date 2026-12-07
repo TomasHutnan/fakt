@@ -13,20 +13,20 @@ questions:
     prompt: Ktoré z týchto zvykov patria k tradičným slovenským Vianociam a Štedrému večeru?
     difficulty: 1
     tags: [vianoce, zvyky]
-    source: https://sk.wikipedia.org/wiki/%C5%A0tedr%C3%BD_de%C5%88
+    source: "https://www.teraz.sk/magazin/vianoce-rodiny-stedry-den/172169-clanok.html; https://www.ludovakultura.sk/polozka-encyklopedie/stedry-den/; https://sk.wikipedia.org/wiki/%C5%A0tedr%C3%BD_de%C5%88"
     correct:
       - text: prekrojenie jablka
-        why: Ak sa v strede ukázala päťcípa hviezdička zo zdravých jadierok, sľubovala zdravie.
+        why: Hviezdička z jadierok v strede symbolizovala zdravie pre celú rodinu.
       - text: šupina z kapra pod obrusom
-        why: Mala do domu priniesť hojnosť a peniaze po celý nasledujúci rok.
+        why: Mala zabezpečiť zdravie a dostatok peňazí pre rodinu počas celého roka.
       - text: oblátky s medom a cesnakom
-        why: Med mal zabezpečiť lásku a dobrotu, cesnak zas pevné zdravie.
+        why: Med mal symbolizovať hojnosť a dobrotu, cesnak ochranu pred zlými silami.
       - text: reťaz okolo štedrovečerného stola
-        why: Spájala nohy stola, aby rodina držala celý rok pokope.
+        why: Nohy stola sa obkrútili reťazou na znak súdržnosti rodiny.
       - text: pôst až do prvej večernej hviezdy
         why: Kto ho vydržal, tomu sa vraj malo ukázať zlaté prasiatko.
       - text: betlehemci a koledníci
-        why: Chodili od domu k domu s vianočnou hrou o narodení Ježiša a vinšmi.
+        why: Chodili od domu k domu s vianočnou hrou o narodení Krista a s koledami.
     wrong:
       - text: vynášanie slameného panáka do potoka
         why: To je jarné vynášanie Moreny pred Veľkou nocou.
@@ -46,18 +46,18 @@ questions:
     prompt: Ktoré zvyky a predmety patria k tradičnej slovenskej Veľkej noci a Veľkému týždňu?
     difficulty: 1
     tags: [velka-noc, zvyky]
-    source: https://sk.wikipedia.org/wiki/Ve%C4%BEkono%C4%8Dn%C3%BD_pondelok
+    source: "https://www.ludovakultura.sk/polozka-encyklopedie/velkonocny-pondelok/; https://www.ludovakultura.sk/polozka-encyklopedie/zeleny-stvrtok/; https://www.teraz.sk/import/prehlad-tradicnych-zvykov-pocas-jednotli/316399-nahlad.html; https://sk.wikipedia.org/wiki/Ve%C4%BEkono%C4%8Dn%C3%BD_pondelok"
     correct:
       - text: šibačka vŕbovým korbáčom
-        why: Šibanie vŕbovými prútmi malo dievčatám priniesť zdravie a sviežosť.
+        why: Dievčatá verili, že po vyšibaní budú svieže, zdravé a opeknejú.
       - text: oblievačka studenou vodou
         why: Chlapci oblievali dievčatá vodou, aby boli zdravé a svieže.
       - text: maľované kraslice ako odmena
-        why: Dievčatá nimi na Veľkonočný pondelok obdarúvali šibačov a kupačov.
+        why: Dievčatá nimi na Veľkonočný pondelok obdarúvali chlapcov, ktorí ich navštívili.
       - text: rapkáče namiesto kostolných zvonov
-        why: Od Zeleného štvrtka zvony symbolicky odleteli do Ríma a nahradilo ich drevené rapkanie.
+        why: Po poslednom zvonení na Zelený štvrtok sa zvony „odviezli do Ríma“ a ticho vyplnilo rapkanie.
       - text: špenát alebo žihľava na Zelený štvrtok
-        why: Zelené jarné jedlo v tento deň malo zabezpečiť zdravie na celý rok.
+        why: Zelené jedlá v tento deň mali zabezpečiť zdravie na celý rok.
     wrong:
       - text: stavanie vyzdobenej brezy pred dom dievčaťa
         why: Stavanie mája patrí k prelomu apríla a mája.
@@ -77,23 +77,23 @@ questions:
     prompt: Čo tradične patrí k slovenským fašiangom (obdobiu od Troch kráľov do Popolcovej stredy)?
     difficulty: 2
     tags: [fasiangy, zvyky]
-    source: https://sk.wikipedia.org/wiki/Fa%C5%A1iangy
+    source: "https://www.ludovakultura.sk/polozka-encyklopedie/fasiangy/; https://www.teraz.sk/import/fasiangy-zaciatok-2018/370507-clanok.html; https://sk.wikipedia.org/wiki/Fa%C5%A1iangy"
     correct:
       - text: pochovávanie basy
-        why: Veselá paródia pohrebu na záver fašiangov, keď hudba na 40 dní pôstu stíchne.
+        why: Na poslednej muzike pred pôstom sa symbolicky pochovala basa a zábava sa skončila.
       - text: maska Turoňa s klapajúcou tlamou
-        why: Zvieracia maska s klapajúcou tlamou, ktorá chodila v sprievode po dedine.
+        why: Maska volskej hlavy s otvárateľnou papuľou a zvoncami, ktorá chodila po dedine.
       - text: vyprážané šišky a fánky
-        why: Sýte pečivo pred pôstom; fánkam sa hovorilo aj božie milosti.
+        why: Šišky, fánky či pampúchy sa smažili na pohostenie pred pôstom.
       - text: domáce zabíjačky
-        why: Mäsité hody a hostiny pred pôstom.
+        why: Spolu so zakáľačkami prichádzali sýte zabíjačkové hostiny pred pôstom.
       - text: obchôdzky s ražňom alebo šabľou
-        why: Mládenci chodili po domoch a na šabľu či ražeň napichovali darovanú slaninu a klobásy.
+        why: Gazdiné napichovali potravinové dary na šabľu masky vojaka.
       - text: hlavná svadobná sezóna
-        why: Počas nasledujúceho pôstu sa svadby nekonali, takže ľudia sa ponáhľali zosobášiť.
+        why: Pred jarnými prácami bol čas na svadby, ktoré trvali dlhšie než dnes.
     wrong:
       - text: vynášanie slameného panáka do potoka
-        why: Morena sa vynáša až neskôr v pôste, najčastejšie na Smrtnú nedeľu.
+        why: Morena sa vynáša až neskôr v pôste, na Smrtnú alebo Kvetnú nedeľu.
       - text: pletenie vŕbových korbáčov
         why: Zvyk spojený s Veľkonočným pondelkom, nie s fašiangami.
       - text: zbieranie deviatich druhov liečivých bylín
@@ -110,22 +110,22 @@ questions:
     prompt: Ktoré z týchto nástrojov patria medzi tradičné slovenské ľudové hudobné nástroje?
     difficulty: 1
     tags: [hudba, nastroje]
-    source: https://sk.wikipedia.org/wiki/Fujara
+    source: "https://www.ludovakultura.sk/polozka-encyklopedie/hudobne-nastroje/; https://sk.wikipedia.org/wiki/Fujara"
     correct:
       - text: fujara
-        why: Až dvojmetrová pastierska píšťala zo stredného Slovenska zapísaná v UNESCO.
+        why: Veľká trojdierková píšťala dlhá 150 – 180 cm zo stredného Slovenska, zapísaná v UNESCO.
       - text: gajdy
-        why: Dychový nástroj s koženým mechom; gajdošská kultúra je na Slovensku v UNESCO.
+        why: Viachlasný nástroj s mechom na vzduch; gajdošská kultúra je na Slovensku v UNESCO.
       - text: koncovka
-        why: Bezdierková pastierska píšťala, na ktorej sa tóny menia dychom a zakrývaním konca.
+        why: Bezdierková píšťala zo severu Slovenska, na ktorej sa tóny menia dychom a zakrývaním dolného konca.
       - text: pastierska trombita
-        why: Dlhá drevená trúba, ktorou sa pastieri dorozumievali v horách.
+        why: Dlhá pastierska bezdierková trúba, od 1 do 5,5 m, ktorou sa pastieri dorozumievali v horách.
       - text: drumbľa
-        why: Malý nástroj s jazýčkom priložený k ústam, ktoré slúžia ako ozvučnica.
+        why: Malý kovový rám s oceľovým jazýčkom, pri hre sa priloží k perám a ústna dutina slúži ako ozvučnica.
       - text: ozembuch
-        why: Rytmický nástroj, ktorým sa búcha o zem; hrá sa pri tanci a vo fašiangových sprievodoch.
+        why: Palica s plieškami, zvoncami a činelou, ktorá pri natriasaní chrastí a cinká.
       - text: dvojačka
-        why: Dvojitá drevená píšťala, kde jedna rúrka hrá melódiu a druhá stály sprievodný tón.
+        why: Dvojitá píšťala, jedna rúrka má hmatové dierky a druhá ich spravidla nemá.
     wrong:
       - text: balalajka
         why: Ruský strunový nástroj s typickým trojuholníkovým telom.
@@ -148,22 +148,22 @@ questions:
     difficulty: 2
     tags: [architektura, pamiatky]
     asOf: "2026-11"
-    source: https://sk.wikipedia.org/wiki/Zoznam_pamiatkov%C3%BDch_rezerv%C3%A1ci%C3%AD_na_Slovensku
+    source: "https://pamiatky.gov.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf; https://slovakia.travel/en/things-to-see-and-do/culture-and-sights/open-air-museums-and-folk-architecture; https://sk.wikipedia.org/wiki/Zoznam_pamiatkov%C3%BDch_rezerv%C3%A1ci%C3%AD_na_Slovensku"
     correct:
       - text: Čičmany
-        why: Rezervácia od roku 1977, slávna bielymi ornamentmi na dreveniciach.
+        why: Slávna zrubovými domami s typickými bielymi ornamentmi.
       - text: Vlkolínec
         why: Osada pri Ružomberku, rezervácia od roku 1977 a od roku 1993 aj v UNESCO.
       - text: Ždiar
-        why: Goralská obec pod Belianskymi Tatrami, rezervácia od roku 1977.
+        why: Goralská obec medzi Belianskymi Tatrami a Spišskou Magurou.
       - text: Podbiel
-        why: Obec na Orave, rezervácia od roku 1977.
+        why: Oravská obec so súborom zrubových domov Bobrova rala.
       - text: Špania Dolina
-        why: Bývalá banská obec pri Banskej Bystrici, rezervácia od roku 1979.
+        why: Banícka obec pri Banskej Bystrici s domami z dreva a kameňa.
       - text: Brhlovce
-        why: Obec pri Leviciach, rezervácia od roku 1983.
+        why: Obec pri Leviciach s obydliami vytesanými do tufových skál.
       - text: Veľké Leváre
-        why: Záhorácka obec, rezervácia od roku 1981.
+        why: Záhorácka obec s najväčšou zachovanou lokalitou habánskych obydlí v Európe.
     wrong:
       - text: Terchová
         why: Slávna jánošíkovská obec, no v zozname rezervácií ľudovej architektúry nie je.
@@ -184,7 +184,7 @@ questions:
     difficulty: 2
     tags: [architektura, muzea]
     asOf: "2026-11"
-    source: https://sk.wikipedia.org/wiki/Skanzen
+    source: "https://slovakia.travel/en/things-to-see-and-do/culture-and-sights/open-air-museums-and-folk-architecture; https://sita.sk/najstarsi-skanzen-na-slovensku-oslavuje-60-rokov-dostane-hned-niekolko-darov/; https://sk.wikipedia.org/wiki/Skanzen"
     correct:
       - text: Martin
         why: Múzeum slovenskej dediny v Jahodníckych hájoch je najväčší skanzen na Slovensku.
@@ -193,11 +193,11 @@ questions:
       - text: Zuberec
         why: Múzeum oravskej dediny pri Zuberci.
       - text: Vychylovka
-        why: Múzeum kysuckej dediny v Novej Bystrici, súčasťou je aj lesná železnička.
+        why: Múzeum kysuckej dediny pri Novej Bystrici, stavby zachránené pred zatopením priehradou.
       - text: Bardejovské Kúpele
-        why: Najstarší skanzen na Slovensku, prvá expozícia vznikla v roku 1965.
+        why: Najstarší skanzen na Slovensku, prvýkrát sa otvoril koncom augusta 1965.
       - text: Stará Ľubovňa
-        why: Ľubovniansky skanzen, národopisná expozícia v prírode.
+        why: Múzeum ľudovej architektúry pod Ľubovnianskym hradom so stavbami z okolitých obcí.
       - text: Humenné
         why: Expozícia ľudovej architektúry a bývania v prírode.
     wrong:
@@ -285,13 +285,13 @@ questions:
     source: https://www.vlkolinec.sk/en/about-vlkolinec/customs/weddings/
     correct:
       - text: čepčenie nevesty
-        why: Polnočný obrad, pri ktorom neveste zložia venček a nasadia čepiec vydatej ženy.
+        why: Obrad založenia čepca mladuche, ktorým sa z dievky stala vydatá žena.
       - text: pytačky
-        why: Ženích s krstným otcom prichádza do nevestinho domu požiadať o ruku.
+        why: Získavanie súhlasu so svadbou v dome rodičov dievčaťa.
       - text: odobierka
-        why: Lúčenie nevesty alebo ženícha s rodičmi pred odchodom z domu.
+        why: Lúčenie mladuchy s rodičmi pred cestou na sobáš.
       - text: starejší
-        why: Hlavná postava svadby, ktorá ju vedie a prednáša svadobné reči.
+        why: Hlavný svadobný funkcionár, ktorý riadi celú svadbu; býval ním často krstný otec ženícha.
       - text: rozbíjanie taniera a zametanie črepov
         why: Mladomanželia musia črepy pozametať a to, čo ostane, vraj ohlasuje deti.
     wrong:
@@ -313,22 +313,22 @@ questions:
     prompt: Ktoré z týchto názvov označujú súčasti tradičného slovenského ľudového kroja?
     difficulty: 2
     tags: [kroje, odev]
-    source: https://sk.wikipedia.org/wiki/Kroj
+    source: "https://www.ludovakultura.sk/polozka-encyklopedie/kroj/; https://sk.wikipedia.org/wiki/Kroj"
     correct:
       - text: čepiec
         why: Pokrývka hlavy vydatých žien.
       - text: parta
-        why: Ozdobná čelenka či veniec slobodných dievčat a neviest.
+        why: Ozdobná čelenka, znak dospelého slobodného dievčaťa; s venčekom aj nevesty.
       - text: krpce
-        why: Jednoduchá kožená obuv uväzovaná remencami.
+        why: Nízka kožená obuv, ktorá sa stiahla remencami prevlečenými cez dierky.
       - text: lajblík
-        why: Krátka zdobená vesta bez rukávov.
+        why: Vesta bez rukávov, ktorá siahala zvyčajne po pás.
       - text: oplecko
-        why: Ženská súčasť kroja, vyšívané rukávce.
+        why: Iný názov pre rukávce, krátku ženskú košeľu.
       - text: kabanica
-        why: Trojštvrťový kabát zo súkna, súčasť zimného odevu.
+        why: Vrchný odev zo súkna, na strednom Slovensku často tmavý.
       - text: guba
-        why: Vlnený kabát či plášť, súčasť zimného odevu.
+        why: Vrchný odev z vlnenej tkaniny s dlhým vlasom, nosil sa prehodený cez plecia.
     wrong:
       - text: dirndl
         why: Tradičný ženský kroj alpských regiónov v Bavorsku a Rakúsku.
@@ -348,20 +348,20 @@ questions:
     prompt: Ktoré jedlá a pečivá patria na Slovensku k tradičným vianočným, fašiangovým alebo veľkonočným stolom?
     difficulty: 1
     tags: [jedlo, zvyky]
-    source: https://sk.wikipedia.org/wiki/Slovensk%C3%A1_kuchy%C5%88a
+    source: "https://www.ludovakultura.sk/polozka-encyklopedie/stedrovecerne-jedla/; https://www.ludovakultura.sk/polozka-encyklopedie/velkonocne-jedla/; https://www.ludovakultura.sk/polozka-encyklopedie/opekance/; https://sk.wikipedia.org/wiki/Slovensk%C3%A1_kuchy%C5%88a"
     correct:
       - text: opekance alebo bobáľky
-        why: Malé guľky z kysnutého cesta s makom na Štedrý večer.
+        why: Pečivo z chlebového cesta, obarené a posypané makom a cukrom, na Štedrý večer.
       - text: vianočná kapustnica
-        why: Polievka z kyslej kapusty, húb a sušených sliviek, v mnohých krajoch aj s klobásou.
+        why: Štedrovečerná polievka z kyslej kapusty, často so sušenými hubami alebo ovocím.
       - text: oblátky s medom
-        why: Tenké pečené oplátky, ktoré sa na Vianoce jedia na úvod večere.
+        why: Vianočné oblátky sa jedli potreté medom a so strúčikom cesnaku.
       - text: fašiangové šišky a fánky
-        why: Vyprážané pečivo pred pôstom, v niektorých krajoch zvané pampúchy.
+        why: Pečivo smažené na pohostenie pred pôstom, v niektorých krajoch zvané pampúchy.
       - text: veľkonočná paska
-        why: Slávnostný kysnutý veľkonočný koláč, ktorý sa nosí svätiť do kostola.
+        why: Biely veľkonočný koláč, ktorý sa nosil svätiť do kostola.
       - text: veľkonočná hrudka alebo syrek
-        why: Sladkastá či slaná vajíčkovo-mliečna špecialita varená na Veľkú noc.
+        why: Východoslovenská veľkonočná špecialita z mlieka a vajec.
     wrong:
       - text: panettone
         why: Taliansky vysoký vianočný koláč z Milána s hrozienkami a kandizovaným ovocím.
@@ -382,22 +382,22 @@ questions:
     difficulty: 2
     tags: [festivaly, folklor]
     asOf: "2026-11"
-    source: https://sk.wikipedia.org/wiki/Folkl%C3%B3rny_festival_V%C3%BDchodn%C3%A1
+    source: "https://slovakia.travel/en/things-to-see-and-do/traditions/folklore-events; https://festivalvychodna.sk/2022/en/about-the-festival/history/; https://enrsi.stvr.sk/articles/news/330227/weekend-full-of-summer-solstice-events-across-slovakia; https://sk.wikipedia.org/wiki/Folkl%C3%B3rny_festival_V%C3%BDchodn%C3%A1"
     correct:
       - text: Východná
-        why: Najstarší celoslovenský folklórny festival, koná sa od roku 1953.
+        why: Najstarší a najrozsiahlejší celoslovenský folklórny festival, prvý ročník bol v roku 1953.
       - text: Detva
         why: Dejisko Folklórnych slávností pod Poľanou, ktoré sa konajú od roku 1966.
       - text: Myjava
-        why: Každý jún sa tu koná Medzinárodný folklórny festival Myjava.
+        why: V júni sa tu koná Medzinárodný folklórny festival Myjava.
       - text: Terchová
-        why: Hostí Jánošíkove dni, ktoré sa konajú od roku 1963.
+        why: Rodisko Juraja Jánošíka a dejisko medzinárodného festivalu Jánošíkove dni.
       - text: Heľpa
         why: Obec na Horehroní, dejisko Horehronských dní spevu a tanca.
       - text: Zuberec
-        why: Každý august sa tu konajú Podroháčske folklórne slávnosti.
+        why: Podroháčske folklórne slávnosti sa tu konajú od roku 1975.
       - text: Raslavice
-        why: Šarišská obec, dejisko Šarišských slávností piesní a tancov.
+        why: Východoslovenská obec, kde sa konajú Šarišské slávnosti piesní a tancov.
     wrong:
       - text: Strážnice
         why: Folklórny festival na južnej Morave v Česku.
@@ -420,15 +420,15 @@ questions:
     source: https://spectator.sme.sk/culture-and-lifestyle/c/under-the-festive-spell
     correct:
       - text: Katarína (25. november)
-        why: Prvá zo stridžích dní, začínalo obdobie ochrany pred zlými silami.
+        why: Považovala sa za prvý stridží deň a začiatok zimy.
       - text: Ondrej (30. november)
         why: Noc pred ním patrila dievčenským ľúbostným veštbám.
       - text: Barbora (4. december)
-        why: V predvečer chodili Barborky a dievčatá rezali čerešňové halúzky.
+        why: Dievčatá dávali do vody halúzky, ktoré mali do Štedrého dňa vykvitnúť.
       - text: Mikuláš (6. december)
         why: Okrem obdarúvania detí patril aj medzi stridžie dni.
       - text: Lucia (13. december)
-        why: Najdôležitejší zo stridžích dní, Lucia sa v rozprávkach považovala za najväčšiu čarodejnicu.
+        why: Podľa povier bol najväčším stridžím dňom a Lucia najväčšou bosorkou.
     wrong:
       - text: Martin (11. november)
         why: Prinášal sneh, husacinu a mladé víno, do stridžích dní však nepatril.
@@ -450,18 +450,18 @@ questions:
     prompt: Ktoré z týchto techník patria medzi tradičné ľudové spôsoby zdobenia slovenských veľkonočných kraslíc?
     difficulty: 2
     tags: [velka-noc, remesla]
-    source: https://sk.wikipedia.org/wiki/Kraslica
+    source: "https://www.ludovakultura.sk/polozka-encyklopedie/kraslica/; https://sk.wikipedia.org/wiki/Kraslica"
     correct:
       - text: batikovanie včelím voskom
-        why: Rozohriaty vosk sa nanášal špendlíkom či trubičkou pred farbením v kúpeli.
+        why: Vosk sa nanášal kovovou rúrkou alebo špendlíkom a miesta pod ním ostali po farbení svetlé.
       - text: vyškrabávanie ornamentov
-        why: Do zafarbeného vajíčka sa jemný vzor vyškrabával ostrým nožíkom alebo ihlou.
+        why: Do zafarbenej škrupiny sa vzor vyškrabával.
       - text: odrôtovanie jemným drôtom
-        why: Špecialita drotárov, ktorí vajíčko opletali drôtenou sieťkou ako čipkou.
+        why: Používalo sa v obciach s rozšíreným drotárstvom.
       - text: oblepovanie slamou a sitinou
-        why: Na škrupinu sa lepili drobné kosoštvorce z nalisovanej slamy či duše sitiny.
+        why: Na škrupinu sa lepila slama, dužina sitiny či priadza.
       - text: leptanie octom alebo kapustovou šťavou
-        why: Kyselina vyleptala zo zafarbeného vajíčka svetlý vzor.
+        why: Kyslá kapustnica alebo ocot vyleptali zo zafarbeného vajíčka svetlý vzor.
     wrong:
       - text: smaltovanie v keramickej peci
         why: Vaječná škrupina by vysokú teplotu výpalu v peci nevydržala.
@@ -481,25 +481,21 @@ questions:
     prompt: Ktoré z týchto spôsobov veštenia patria do starých slovenských ľudových tradícií (najmä na Ondreja, Luciu či Štedrý večer)?
     difficulty: 2
     tags: [zvyky, povery]
-    source: https://sk.wikipedia.org/wiki/Vianoce
+    source: "https://www.teraz.sk/magazin/knedlovestba/235166-clanok.html; https://www.teraz.sk/najnovsie/ako-vyzerala-stedra-vecera-nasich-pr/680079-clanok.html; https://www.ludovakultura.sk/polozka-encyklopedie/vestenie/; https://sk.wikipedia.org/wiki/Vianoce"
     correct:
       - text: liatie roztaveného olova do vody
-        why: Podľa stuhnutého tvaru sa hádalo povolanie budúceho ženícha alebo osud v novom roku.
+        why: Zo stuhnutého tvaru sa hádalo, čo prinesie nový rok.
       - text: trasenie plotom v noci na Ondreja
-        why: Z ktorej strany zabrechal pes, odtiaľ mal prísť budúci manžel.
+        why: Dievčatá načúvali, z ktorej strany sa rozbreše pes, odtiaľ mal prísť ženích.
       - text: hádzanie topánky cez hlavu ku dverám
         why: Špička smerujúca k dverám znamenala skorý odchod z domu a svadbu.
       - text: krájanie jablka naprieč na Štedrý večer
-        why: Päťcípa hviezdička zdravých jadierok sľubovala zdravie, krížik zas chorobu.
+        why: Hviezdička z jadierok sľubovala zdravie, kríž zas chorobu či smrť.
       - text: púšťanie orechových škrupiniek so sviečkou
         why: Lodičky v mise vody ukazovali, kto zostane doma a kto odíde do sveta.
-      - text: počítanie kolov v plote potme
-        why: Párny počet kolov mal predpovedať budúceho muža.
     wrong:
       - text: čítanie budúcnosti z čajových lístkov
         why: Britská a východná tradícia veštenia zo šálky sypaného čaju.
-      - text: vykladanie tarotových kariet
-        why: Kartová tradícia pôvodom z renesančného Talianska, nie slovenská dedinská mágia.
       - text: veštenie zo severských rún
         why: Zvyk spojený so starogermánskou a škandinávskou kultúrou.
       - text: čítanie z kávovej usadeniny
@@ -566,10 +562,10 @@ questions:
     unit: rok
     scale: linear
     tolerance: 2
-    why: Do Zoznamu svetového dedičstva ho zapísali v roku 1993.
+    why: Do Zoznamu svetového dedičstva ho zapísali 11. decembra 1993.
     difficulty: 3
     tags: [unesco, architektura]
-    source: https://sk.wikipedia.org/wiki/Vlkol%C3%ADnec
+    source: "https://www.ruzomberok.sk/wp-content/uploads/2024/03/Prakticka-prirucka-pre-manazment-lokality-Vlkolinec.pdf; https://sk.wikipedia.org/wiki/Vlkol%C3%ADnec"
 
   - id: vychodna-prvy-rocnik
     type: number
@@ -581,7 +577,7 @@ questions:
     why: Festival sa vo Východnej koná od roku 1953.
     difficulty: 2
     tags: [festivaly, folklor]
-    source: https://sk.wikipedia.org/wiki/Folkl%C3%B3rny_festival_V%C3%BDchodn%C3%A1
+    source: "https://festivalvychodna.sk/2022/en/about-the-festival/history/; https://sk.wikipedia.org/wiki/Folkl%C3%B3rny_festival_V%C3%BDchodn%C3%A1"
 
   - id: rezervacie-architektury-pocet
     type: number
@@ -591,10 +587,10 @@ questions:
     scale: linear
     tolerance: 1
     asOf: "2026-11"
-    why: Prvé štyri vyhlásili v roku 1977 (Čičmany, Vlkolínec, Podbiel, Ždiar), poslednou je Plavecký Peter z roku 1990.
+    why: Pamiatkový úrad ich eviduje desať, napríklad Čičmany, Vlkolínec, Ždiar, Osturňu či Španiu Dolinu.
     difficulty: 3
     tags: [architektura, pamiatky]
-    source: https://sk.wikipedia.org/wiki/Zoznam_pamiatkov%C3%BDch_rezerv%C3%A1ci%C3%AD_na_Slovensku
+    source: "https://pamiatky.gov.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf; https://sk.wikipedia.org/wiki/Zoznam_pamiatkov%C3%BDch_rezerv%C3%A1ci%C3%AD_na_Slovensku"
 
   - id: unesco-nehmotne-pocet
     type: number
@@ -615,7 +611,7 @@ questions:
     prompt: Čo tradične symbolizuje slamená figurína Morena, ktorú ľudia na jar vynášajú z dediny?
     difficulty: 1
     tags: [zvyky, jar]
-    source: https://sk.wikipedia.org/wiki/Morena
+    source: "https://www.ludovakultura.sk/polozka-encyklopedie/morena/; https://sk.wikipedia.org/wiki/Morena"
     correct:
       text: zimu, chlad a smrť
       why: Jej vynesením z dediny sa ľudia symbolicky lúčili so zimou.
@@ -625,21 +621,21 @@ questions:
       - text: ochranu domu pred letnými búrkami
         why: Na ochranu pred bleskom sa na Hromnice svätili sviece hromničky.
       - text: svadbu a príchod mládencov do dediny
-        why: Zvyk sa viaže na Smrtnú nedeľu pred Veľkou nocou, nie na svadby.
+        why: Obrad sa konal na Smrtnú alebo Kvetnú nedeľu pred Veľkou nocou, nie na svadbách.
 
   - id: cicmany-poziar
     type: choice
-    prompt: Ktorý architekt navrhol nové zrubové domy v Čičmanoch po veľkom požiari v roku 1921?
+    prompt: Ktorý architekt sa po veľkom požiari v roku 1921 pričinil o obnovu Čičmian v podobe tradičných maľovaných zrubových domov?
     difficulty: 3
     tags: [architektura, cicmany]
-    source: https://sk.wikipedia.org/wiki/%C4%8Ci%C4%8Dmany
+    source: "https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf; https://sk.wikipedia.org/wiki/%C4%8Ci%C4%8Dmany"
     correct:
       text: Dušan Jurkovič
-      why: Po požiari z roku 1921 navrhol náhradné zrubové domy práve on.
+      why: Presadil, aby sa po požiari stavali tradičné zruby s miestnymi maľovanými ornamentmi.
     wrong:
       - text: Michal Milan Harminc
-        why: Známy slovenský architekt, no čičmianske zruby po požiari nenavrhoval.
+        why: Známy slovenský architekt, no s obnovou Čičmian po požiari nie je spájaný.
       - text: Jozef Gočár
-        why: Český architekt, nie autor čičmianskych zrubov.
+        why: Český architekt, s obnovou Čičmian po požiari nie je spájaný.
       - text: Emil Belluš
-        why: Slovenský architekt, nie autor čičmianskych zrubov.
+        why: Slovenský architekt, s obnovou Čičmian po požiari nie je spájaný.

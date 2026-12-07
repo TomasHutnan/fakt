@@ -14,54 +14,54 @@ questions:
     prompt: "Ktoré z týchto vecí sa naozaj stali alebo naozaj existovali (sú doložené odtajnenými dokumentmi či vyšetrovaním), hoci znejú ako konšpirácia?"
     difficulty: 2
     tags: [konšpirácie]
-    source: "https://en.wikipedia.org/wiki/MKUltra https://en.wikipedia.org/wiki/Operation_Northwoods https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study https://en.wikipedia.org/wiki/COINTELPRO https://en.wikipedia.org/wiki/Operation_Paperclip https://en.wikipedia.org/wiki/Operation_Sea-Spray"
+    source: "https://nsarchive2.gwu.edu/news/20010430/; https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://pmc.ncbi.nlm.nih.gov/articles/PMC9872801/; https://www.ebsco.com/research-starters/history/cointelpro/; https://www.smithsonianmag.com/smart-news/1950-us-released-bioweapon-san-francisco-180955819/; https://www.archives.gov/iwg/reports/nazi-war-crimes-interim-report-october-1999; https://www.archives.gov/research/investigations/watergate; https://en.wikipedia.org/wiki/MKUltra; https://en.wikipedia.org/wiki/Operation_Northwoods; https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study; https://en.wikipedia.org/wiki/COINTELPRO; https://en.wikipedia.org/wiki/Operation_Paperclip; https://en.wikipedia.org/wiki/Operation_Sea-Spray"
     correct:
-      - { text: "Projekt MKUltra", why: "Program CIA z rokov 1953 – 1972, ktorý podával ľuďom bez ich súhlasu drogy, najmä LSD." }
-      - { text: "Operácia Northwoods", why: "Skutočný plán amerických náčelníkov štábov z roku 1962 na zinscenované útoky ako zámienku proti Kube; nikdy sa neuskutočnil." }
-      - { text: "Štúdia syfilisu v Tuskegee", why: "Americká štátna zdravotná služba v rokoch 1932 – 1972 nechávala chorých mužov bez liečby a nepovedala im diagnózu." }
+      - { text: "Projekt MKUltra", why: "Program CIA z rokov 1953 – 1973, ktorý podával ľuďom bez ich súhlasu drogy, najmä LSD." }
+      - { text: "Operácia Northwoods", why: "Tajné návrhy amerických náčelníkov štábov z marca 1962 na zámienky pre vojenský zásah proti Kube; neuskutočnili sa." }
+      - { text: "Štúdia syfilisu v Tuskegee", why: "Lekári v rokoch 1932 – 1972 úmyselne odopierali účinnú liečbu stovkám chorých mužov a klamali ich, že sa o nich lekársky starajú." }
       - { text: "COINTELPRO", why: "Tajný program FBI z rokov 1956 – 1971 na sledovanie a rozkladanie politických skupín." }
-      - { text: "Operácia Paperclip", why: "USA po vojne tajne previezli viac ako 1 600 nemeckých vedcov a technikov z nacistického Nemecka." }
-      - { text: "Operácia Sea-Spray", why: "V roku 1950 americké námorníctvo tajne rozprašovalo baktérie nad oblasťou San Francisca, aby otestovalo biologický útok." }
+      - { text: "Operácia Paperclip", why: "USA po vojne tajne previezli stovky nemeckých vedcov a technikov; podľa Národného archívu 765 v rokoch 1945 – 1955." }
+      - { text: "Operácia Sea-Spray", why: "V septembri 1950 americké námorníctvo rozprášilo nad San Franciscom baktériu Serratia marcescens, aby otestovalo zraniteľnosť veľkého mesta." }
       - { text: "Aféra Watergate", why: "Vlámanie do sídla demokratov a jeho zakrývanie viedli v roku 1974 k odstúpeniu prezidenta Nixona." }
     wrong:
       - { text: "Sfalšované pristátie na Mesiaci", why: "Vyvrátená teória; šesť pristátí Apolla v rokoch 1969 – 1972 sa naozaj uskutočnilo." }
       - { text: "Chemtrails", why: "Vyvrátená teória; biele pásy za lietadlami sú kondenzačné stopy z vodnej pary." }
       - { text: "Plazí ľudia (reptiliáni) vládnu svetu", why: "Teória, ktorú spopularizoval David Icke; nemá žiadny dôkaz." }
       - { text: "Birds Aren't Real (vtáky sú vládne drony)", why: "Zámerne satirická „teória“, ktorú si v roku 2017 vymyslel Peter McIndoe." }
-      - { text: "Paul McCartney zomrel v roku 1966", why: "Fáma z konca 60. rokov; McCartney žije a v roku 1969 to vyvrátil v rozhovore pre Life." }
-      - { text: "Nemecké mesto Bielefeld neexistuje", why: "Žartovná teória z roku 1994; Bielefeld má vyše 340 000 obyvateľov." }
-      - { text: "Karol Veľký nikdy nežil (fantómový čas)", why: "Pseudohistorická teória Heriberta Illiga z roku 1991; vyvracajú ju archeológia aj astronomické záznamy." }
-      - { text: "Pád UFO v Roswelli", why: "Trosky z roku 1947 pochádzali z tajného balónového projektu Mogul, nie z mimozemskej lode." }
+      - { text: "Paul McCartney zomrel v roku 1966", why: "Fáma z konca 60. rokov; McCartney žije a časopis Life ho v roku 1969 ukázal živého s rodinou." }
+      - { text: "Nemecké mesto Bielefeld neexistuje", why: "Žartovná teória z roku 1994; Bielefeld má okolo 340 000 obyvateľov." }
+      - { text: "Karol Veľký nikdy nežil (fantómový čas)", why: "Pseudohistorická teória Heriberta Illiga z roku 1991; historici ju odmietajú." }
+      - { text: "Pád UFO v Roswelli", why: "Trosky z roku 1947 pochádzali z tajného programu Mogul, nie z mimozemskej lode." }
 
   - id: kons-po-roku-2000
     type: pick
     prompt: "Ktoré z týchto konšpiračných teórií (všetky sú nepravdivé) vznikli až po roku 2000?"
     difficulty: 2
     tags: [konšpirácie, história]
-    source: "https://en.wikipedia.org/wiki/QAnon https://en.wikipedia.org/wiki/Birds_Aren%27t_Real https://en.wikipedia.org/wiki/Pizzagate_conspiracy_theory https://en.wikipedia.org/wiki/Paul_is_dead https://en.wikipedia.org/wiki/Bielefeld_conspiracy https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory https://en.wikipedia.org/wiki/Moon_landing_conspiracy_theories https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory"
+    source: "https://www.bbc.com/news/53498434; https://www.cbsnews.com/amp/news/birds-arent-real-origin-60-minutes-2022-05-01/; https://www.pbs.org/newshour/nation/pizzagate-gunman-d-c-sentenced-four-years-prison; https://www.openculture.com/2014/12/paul-mccartney-is-dead-hoax-started-at-an-american-college-newspaper.html; https://www.nbcwashington.com/news/national-international/germany-conspiracy-city/133048/?amp=1; https://skeptoid.com/episodes/4338; https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion; https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory; https://archive.org/stream/WeatherAsAForceMultiplier/WeatherAsAForceMultiplier_djvu.txt; https://en.wikipedia.org/wiki/QAnon; https://en.wikipedia.org/wiki/Birds_Aren%27t_Real; https://en.wikipedia.org/wiki/Pizzagate_conspiracy_theory; https://en.wikipedia.org/wiki/Paul_is_dead; https://en.wikipedia.org/wiki/Bielefeld_conspiracy; https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory; https://en.wikipedia.org/wiki/Moon_landing_conspiracy_theories; https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory"
     correct:
-      - { text: "QAnon", why: "Rozbehla sa v októbri 2017, keď „Q“ prvýkrát prispel na fórum 4chan." }
-      - { text: "Birds Aren't Real", why: "Peter McIndoe si ju ako vtip vymyslel v januári 2017 v Memphise." }
-      - { text: "Pizzagate", why: "Vyvrátená fáma, ktorá sa rozšírila počas amerických volieb v roku 2016." }
+      - { text: "QAnon", why: "Rozbehla sa v októbri 2017, keď sa na fóre 4chan objavil anonym podpisujúci sa „Q“." }
+      - { text: "Birds Aren't Real", why: "Peter McIndoe ju ako vtip vymyslel v Memphise deň po inaugurácii prezidenta Trumpa v januári 2017." }
+      - { text: "Pizzagate", why: "Vyvrátená fáma o pizzerii vo Washingtone, kvôli ktorej v decembri 2016 vtrhol do podniku ozbrojený muž." }
     wrong:
-      - { text: "Paul is dead – Paul McCartney zomrel", why: "Fáma o McCartneyho smrti kolovala od roku 1966 a naplno sa rozšírila v roku 1969." }
-      - { text: "Bielefeld neexistuje", why: "Prvýkrát ju zverejnil študent Achim Held na Usenete 16. mája 1994." }
-      - { text: "Chemtrails", why: "Vznikla koncom 90. rokov po správe amerického letectva o počasí z roku 1996." }
+      - { text: "Paul is dead – Paul McCartney zomrel", why: "Fáma o McCartneyho smrti sa masovo rozšírila v roku 1969, v tom istom roku ju vyvrátil aj časopis Life." }
+      - { text: "Bielefeld neexistuje", why: "Achim Held ju zverejnil na internete v roku 1994." }
+      - { text: "Chemtrails", why: "Zástancovia sa odvolávajú na štúdiu amerického letectva o počasí z roku 1996." }
       - { text: "Sfalšované pristátie na Mesiaci", why: "Rôzni ľudia to tvrdia už od polovice 70. rokov." }
       - { text: "Fantómový čas", why: "Heribert Illig ju prvýkrát predstavil v roku 1991." }
-      - { text: "Protokoly sionských mudrcov", why: "Antisemitský podvrh prvýkrát vydaný v Rusku v roku 1903." }
-      - { text: "Spoločnosť plochej Zeme", why: "Samuel Shenton ju založil v roku 1956 v anglickom Doveri." }
+      - { text: "Protokoly sionských mudrcov", why: "Antisemitský podvrh prvýkrát vyšiel v ruských novinách v roku 1903." }
+      - { text: "Spoločnosť plochej Zeme", why: "Anglický maliar reklamných tabúľ Samuel Shenton ju založil v roku 1956." }
 
   - id: kons-mimozemstania
     type: pick
     prompt: "Ktoré z týchto konšpiračných teórií (všetky vyvrátené) tvrdia, že sú v hre mimozemšťania?"
     difficulty: 1
     tags: [konšpirácie, vesmír]
-    source: "https://en.wikipedia.org/wiki/Roswell_incident https://en.wikipedia.org/wiki/Area_51 https://en.wikipedia.org/wiki/Reptilian_conspiracy_theory https://en.wikipedia.org/wiki/Birds_Aren%27t_Real https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory"
+    source: "https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/; https://www.publicpolicypolling.com/wp-content/uploads/2017/09/PPP_Release_National_ConspiracyTheories_040213.pdf; https://en.wikipedia.org/wiki/Roswell_incident; https://en.wikipedia.org/wiki/Area_51; https://en.wikipedia.org/wiki/Reptilian_conspiracy_theory; https://en.wikipedia.org/wiki/Birds_Aren%27t_Real; https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory"
     correct:
-      - { text: "Roswell – armáda ukrýva havarované UFO", why: "Skutočne išlo o trosky tajného balóna projektu Mogul z roku 1947." }
-      - { text: "Oblasť 51 skrýva mimozemšťanov", why: "Základňa v Nevade slúžila od roku 1955 najmä na testy lietadiel, napríklad U-2." }
-      - { text: "Reptiliáni – svetu vládnu plazí mimozemšťania", why: "Podľa Davida Ickeho meniaci podobu mimozemšťania ovládajú politikov." }
+      - { text: "Roswell – armáda ukrýva havarované UFO", why: "Armáda v roku 1947 hovorila o balóne a správa letectva z roku 1994 uviedla, že išlo o zariadenie tajného projektu Mogul." }
+      - { text: "Oblasť 51 skrýva mimozemšťanov", why: "Odtajnené dokumenty z roku 2013 hovoria o testoch špionážnych lietadiel, napríklad U-2, nie o mimozemšťanoch." }
+      - { text: "Reptiliáni – svetu vládnu plazí mimozemšťania", why: "Podľa tejto teórie svet tajne ovládajú plazí tvorovia meniaci podobu; v prieskume PPP z roku 2013 tomu verili 4 % amerických voličov." }
     wrong:
       - { text: "Birds Aren't Real", why: "Podľa tejto satiry sú vtáky vládne drony, nie mimozemšťania." }
       - { text: "Chemtrails", why: "Podľa teórie stopy za lietadlami rozprašuje vláda, nie mimozemšťania." }
@@ -76,18 +76,18 @@ questions:
     prompt: "Ktoré z týchto tvrdení o Roswelli a Oblasti 51 sú pravdivé?"
     difficulty: 2
     tags: [konšpirácie, vesmír]
-    source: "https://en.wikipedia.org/wiki/Area_51 https://en.wikipedia.org/wiki/Roswell_incident"
+    source: "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/; https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://en.wikipedia.org/wiki/Area_51; https://en.wikipedia.org/wiki/Roswell_incident"
     correct:
-      - { text: "Oblasť 51 leží v Nevade", why: "Je to zariadenie amerického letectva pri vyschnutom jazere Groom Lake v Nevade." }
-      - { text: "CIA oficiálne priznala existenciu Oblasti 51 až v roku 2013", why: "Stalo sa tak 25. júna 2013 na základe žiadosti o informácie z roku 2005." }
-      - { text: "Oblasť 51 slúžila na testy špionážneho lietadla U-2", why: "Letectvo a CIA získali miesto v roku 1955 práve kvôli U-2." }
-      - { text: "Miestne noviny v roku 1947 písali o „zajatom lietajúcom tanieri“", why: "Titulok Roswell Daily Record z 8. júla 1947." }
-      - { text: "Trosky z Roswellu pochádzali z tajného balóna", why: "Balóny projektu Mogul mali odhaľovať sovietske jadrové skúšky." }
+      - { text: "Oblasť 51 leží v Nevade", why: "Je to zariadenie amerického letectva pri vyschnutom jazere Groom Lake." }
+      - { text: "CIA oficiálne priznala existenciu Oblasti 51 až v roku 2013", why: "V auguste 2013 CIA odtajnila históriu svojich leteckých programov s mapou a odkazmi na Groom Lake, na základe žiadosti z roku 2005." }
+      - { text: "Oblasť 51 slúžila na testy špionážneho lietadla U-2", why: "Odtajnená história CIA o programe U-2 je plná odkazov na Groom Lake." }
+      - { text: "Armáda 8. júla 1947 oznámila, že získala „lietajúci disk“", why: "Oznámenie z armádnej základne sa dostalo do správ po celých USA a armáda ho čoskoro stiahla." }
+      - { text: "Trosky z Roswellu pochádzali z tajného programu", why: "Správa letectva z roku 1994 uviedla, že išlo o radarové reflektory tajného špionážneho programu proti Sovietskemu zväzu." }
     wrong:
       - { text: "Roswell leží v Nevade", why: "Roswell je v Novom Mexiku." }
-      - { text: "Armáda v roku 1947 tvrdila, že našla balón projektu Mogul", why: "Armáda vtedy hovorila o obyčajnom meteorologickom balóne, aby zakryla tajný projekt." }
+      - { text: "Armáda v roku 1947 tvrdila, že našla balón projektu Mogul", why: "Armáda vtedy hovorila o obyčajnom meteorologickom balóne; o projekte Mogul sa hovorilo až v správe z roku 1994." }
       - { text: "Oblasť 51 bola zrušená v roku 1991", why: "Základňa sa používa od roku 1955 dodnes." }
-      - { text: "CIA odtajnila v Oblasti 51 pitvu mimozemšťana", why: "Odtajnené dokumenty opisujú históriu testov lietadiel, nič mimozemské." }
+      - { text: "CIA odtajnila v Oblasti 51 pitvu mimozemšťana", why: "Odtajnené dokumenty z roku 2013 opisujú testy špionážnych lietadiel, nič mimozemské." }
       - { text: "Udalosť v Roswelli sa stala v roku 1957", why: "Stalo sa to v roku 1947." }
 
   - id: kons-pokusy-bez-suhlasu
@@ -95,11 +95,11 @@ questions:
     prompt: "Pri ktorých z týchto skutočných a doložených amerických projektov boli ľudia vystavení pokusom bez toho, aby o tom vedeli alebo s tým súhlasili?"
     difficulty: 3
     tags: [konšpirácie, história]
-    source: "https://en.wikipedia.org/wiki/MKUltra https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study https://en.wikipedia.org/wiki/Operation_Sea-Spray https://en.wikipedia.org/wiki/Operation_Northwoods https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair"
+    source: "https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://pmc.ncbi.nlm.nih.gov/articles/PMC9872801/; https://www.smithsonianmag.com/smart-news/1950-us-released-bioweapon-san-francisco-180955819/; https://nsarchive2.gwu.edu/news/20010430/; https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm; https://en.wikipedia.org/wiki/MKUltra; https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study; https://en.wikipedia.org/wiki/Operation_Sea-Spray; https://en.wikipedia.org/wiki/Operation_Northwoods; https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident; https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair"
     correct:
-      - { text: "MKUltra", why: "CIA podávala ľuďom drogy, najmä LSD, bez ich súhlasu." }
-      - { text: "Štúdia syfilisu v Tuskegee", why: "Mužom nepovedali ich diagnózu a odopreli im liečbu; viac ako 100 z nich zomrelo." }
-      - { text: "Operácia Sea-Spray", why: "Námorníctvo v roku 1950 tajne rozprášilo baktérie nad obyvateľmi oblasti San Francisca." }
+      - { text: "MKUltra", why: "CIA v rokoch 1953 – 1973 podávala ľuďom drogy, najmä LSD, bez ich súhlasu." }
+      - { text: "Štúdia syfilisu v Tuskegee", why: "Mužov klamali, že sa o nich lekársky starajú, a úmyselne im odopierali účinnú liečbu." }
+      - { text: "Operácia Sea-Spray", why: "Námorníctvo v roku 1950 rozprášilo nad San Franciscom baktériu, aby otestovalo zraniteľnosť veľkého mesta; obyvatelia o tom nevedeli." }
     wrong:
       - { text: "Operácia Paperclip", why: "Išlo o tajný nábor nemeckých vedcov po 2. svetovej vojne, nie o pokusy na ľuďoch." }
       - { text: "COINTELPRO", why: "Tajné sledovanie a rozkladanie politických skupín zo strany FBI." }
@@ -107,26 +107,26 @@ questions:
       - { text: "Aféra Watergate", why: "Politický škandál s vlámaním a odpočúvaním, nie lekársky pokus." }
       - { text: "Aféra Irán-Contras", why: "Tajný predaj zbraní Iránu v rokoch 1985 – 1987." }
       - { text: "Incident v Tonkinskom zálive", why: "Druhý hlásený útok z 4. augusta 1964 sa nikdy nestal, ale nešlo o pokus na ľuďoch." }
-      - { text: "Projekt Mogul", why: "Balóny na odhaľovanie sovietskych jadrových skúšok; jeden z nich spadol pri Roswelli." }
+      - { text: "Projekt Mogul", why: "Tajný špionážny program proti Sovietskemu zväzu; jeho zariadenie našli pri Roswelli." }
 
   - id: kons-povod-teorii
     type: pick
     prompt: "Ktoré z týchto tvrdení o vzniku konšpiračných teórií sú pravdivé?"
     difficulty: 2
     tags: [konšpirácie, história]
-    source: "https://en.wikipedia.org/wiki/Bielefeld_conspiracy https://en.wikipedia.org/wiki/Birds_Aren%27t_Real https://en.wikipedia.org/wiki/QAnon https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion https://en.wikipedia.org/wiki/Paul_is_dead https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs"
+    source: "https://www.nbcwashington.com/news/national-international/germany-conspiracy-city/133048/?amp=1; https://www.cbsnews.com/amp/news/birds-arent-real-origin-60-minutes-2022-05-01/; https://www.bbc.com/news/53498434; https://archive.org/stream/WeatherAsAForceMultiplier/WeatherAsAForceMultiplier_djvu.txt; https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion; https://www.openculture.com/2014/12/paul-mccartney-is-dead-hoax-started-at-an-american-college-newspaper.html; https://skeptoid.com/episodes/4338; https://en.wikipedia.org/wiki/Bielefeld_conspiracy; https://en.wikipedia.org/wiki/Birds_Aren%27t_Real; https://en.wikipedia.org/wiki/QAnon; https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory; https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion; https://en.wikipedia.org/wiki/Paul_is_dead; https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs"
     correct:
-      - { text: "Birds Aren't Real vznikla ako improvizovaný vtip na demonštrácii", why: "Peter McIndoe ju vymyslel v januári 2017 medzi protidemonštrantmi pri Pochode žien v Memphise." }
-      - { text: "Teóriu o Bielefelde vymyslel študent informatiky", why: "Achim Held z univerzity v Kieli ju zverejnil na Usenete v roku 1994." }
-      - { text: "QAnon odštartovali príspevky na fóre 4chan", why: "„Q“ prvýkrát prispel v októbri 2017, neskôr sa presunul na 8chan." }
-      - { text: "Chemtrails sa rozšírili po štúdii amerického letectva o ovládaní počasia", why: "Štúdia z roku 1996 sa volala Weather as a Force Multiplier: Owning the Weather in 2025." }
-      - { text: "Protokoly sionských mudrcov sú z veľkej časti odpísané zo staršej satiry", why: "Antisemitský podvrh plagioval satiru Maurica Jolyho z roku 1864." }
-      - { text: "Fámu „Paul is dead“ rozšírili americkí vysokoškoláci", why: "Masovo sa rozšírila v septembri 1969 z amerických univerzitných kampusov." }
+      - { text: "Birds Aren't Real vznikla ako improvizovaný vtip na demonštrácii", why: "Peter McIndoe s plagátom v ruke improvizoval v Memphise deň po inaugurácii prezidenta Trumpa v roku 2017." }
+      - { text: "Teóriu o Bielefelde vymyslel Achim Held ako internetový žart", why: "Zverejnil ju na internete v roku 1994, aby sa vysmial konšpiračným teóriám." }
+      - { text: "QAnon odštartovali príspevky na fóre 4chan", why: "„Q“ prvýkrát prispel v októbri 2017 a tvrdil, že má bezpečnostnú previerku „Q clearance“." }
+      - { text: "Zástancovia chemtrails sa odvolávajú na štúdiu amerického letectva o ovládaní počasia", why: "Štúdia z roku 1996 sa volala Weather as a Force Multiplier: Owning the Weather in 2025 a bola len úvahou o budúcnosti." }
+      - { text: "Protokoly sionských mudrcov sú z veľkej časti odpísané zo staršej satiry", why: "The Times v roku 1921 ukázal, že text plagiuje satiru Maurica Jolyho z roku 1864." }
+      - { text: "Fámu „Paul is dead“ rozšírili americkí vysokoškoláci", why: "Prvý článok vyšiel v roku 1969 v študentských novinách univerzity Drake." }
     wrong:
-      - { text: "Teóriu o Bielefelde vymyslela radnica ako reklamu", why: "Vymyslel ju študent; mesto ju použilo v marketingu až neskôr." }
+      - { text: "Teóriu o Bielefelde vymyslela radnica ako reklamu", why: "Vymyslel ju počítačový odborník; mesto ponúklo odmenu až v roku 2019." }
       - { text: "QAnon vznikol na Facebooku v roku 2012", why: "Vznikol na 4chane v októbri 2017." }
       - { text: "Fáma „Paul is dead“ vznikla po vražde Johna Lennona", why: "Lennona zastrelili v roku 1980, fáma o McCartneym je z rokov 1966 – 1969." }
-      - { text: "Spoločnosť plochej Zeme vznikla v Texase", why: "Založil ju Samuel Shenton v roku 1956 v anglickom Doveri." }
+      - { text: "Spoločnosť plochej Zeme vznikla v Texase", why: "Založil ju Angličan Samuel Shenton v roku 1956." }
       - { text: "Protokoly sionských mudrcov sú pravý dokument zo 17. storočia", why: "Ide o antisemitský podvrh, prvýkrát vydaný v Rusku v roku 1903." }
       - { text: "Chemtrails vymyslel v roku 1947 svedok udalosti v Roswelli", why: "Chemtrails sú z konca 90. rokov a s Roswellom nesúvisia." }
 
@@ -135,19 +135,19 @@ questions:
     prompt: "Ktoré z týchto „udalostí“ sa v skutočnosti nikdy nestali?"
     difficulty: 3
     tags: [konšpirácie, história]
-    source: "https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident https://en.wikipedia.org/wiki/Operation_Northwoods https://en.wikipedia.org/wiki/Roswell_incident https://en.wikipedia.org/wiki/Pizzagate_conspiracy_theory https://en.wikipedia.org/wiki/Paul_is_dead https://en.wikipedia.org/wiki/Area_51 https://en.wikipedia.org/wiki/Operation_Sea-Spray"
+    source: "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm; https://nsarchive2.gwu.edu/news/20010430/; https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://www.pbs.org/newshour/nation/pizzagate-gunman-d-c-sentenced-four-years-prison; https://www.openculture.com/2014/12/paul-mccartney-is-dead-hoax-started-at-an-american-college-newspaper.html; https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/; https://www.smithsonianmag.com/smart-news/1950-us-released-bioweapon-san-francisco-180955819/; https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident; https://en.wikipedia.org/wiki/Operation_Northwoods; https://en.wikipedia.org/wiki/Roswell_incident; https://en.wikipedia.org/wiki/Pizzagate_conspiracy_theory; https://en.wikipedia.org/wiki/Paul_is_dead; https://en.wikipedia.org/wiki/Area_51; https://en.wikipedia.org/wiki/Operation_Sea-Spray"
     correct:
-      - { text: "Druhý útok na americké lode v Tonkinskom zálive (4. 8. 1964)", why: "Hlásený útok sa nestal, žiadne severovietnamské lode tam neboli; McNamara to priznal v roku 2003." }
-      - { text: "Zinscenované útoky podľa plánu Northwoods", why: "Plán z roku 1962 existoval, ale nikdy sa nevykonal." }
-      - { text: "Havária mimozemskej lode v Roswelli", why: "Trosky patrili balónu tajného projektu Mogul." }
-      - { text: "Odhalenie detského krúžku v pizzerii Comet Ping Pong", why: "Pizzagate je vymyslená fáma z roku 2016." }
-      - { text: "Smrť Paula McCartneyho v roku 1966", why: "McCartney žije; fámu vyvrátil už v roku 1969." }
+      - { text: "Druhý útok na americké lode v Tonkinskom zálive (4. 8. 1964)", why: "Odtajnená štúdia z roku 2005 potvrdila, že útok sa nestal, hoci to vtedy tvrdila Johnsonova vláda." }
+      - { text: "Zinscenované útoky podľa plánu Northwoods", why: "Plán z roku 1962 existoval ako návrh, ale nikdy sa nevykonal." }
+      - { text: "Havária mimozemskej lode v Roswelli", why: "Trosky patrili tajnému projektu Mogul, ako uviedla správa letectva z roku 1994." }
+      - { text: "Odhalenie detského krúžku v pizzerii Comet Ping Pong", why: "Išlo o nepodložené internetové zvesti z roku 2016." }
+      - { text: "Smrť Paula McCartneyho v roku 1966", why: "McCartney žije; časopis Life ho v roku 1969 ukázal živého s rodinou." }
     wrong:
       - { text: "Pristátie Apolla 11 na Mesiaci", why: "Stalo sa v roku 1969; bolo to prvé zo šiestich pristátí." }
       - { text: "Rozprašovanie baktérií nad San Franciscom", why: "Operácia Sea-Spray námorníctva USA, september 1950." }
-      - { text: "Priznanie Oblasti 51 zo strany CIA", why: "CIA ho urobila 25. júna 2013." }
-      - { text: "Podávanie LSD bez súhlasu v programe CIA", why: "Projekt MKUltra, 1953 – 1972." }
-      - { text: "Prevoz nemeckých vedcov do USA po vojne", why: "Operácia Paperclip, viac ako 1 600 ľudí v rokoch 1945 – 1959." }
+      - { text: "Priznanie Oblasti 51 zo strany CIA", why: "CIA ho urobila v roku 2013." }
+      - { text: "Podávanie LSD bez súhlasu v programe CIA", why: "Projekt MKUltra, 1953 – 1973." }
+      - { text: "Prevoz nemeckých vedcov do USA po vojne", why: "Operácia Paperclip, podľa Národného archívu 765 ľudí v rokoch 1945 – 1955." }
 
   # ---------------------------------------------------------------- order
   - id: kons-ppp-2013-poradie
@@ -193,14 +193,14 @@ questions:
     unit: rok
     difficulty: 2
     tags: [konšpirácie, história]
-    source: "https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs https://en.wikipedia.org/wiki/Paul_is_dead https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory https://en.wikipedia.org/wiki/Bielefeld_conspiracy https://en.wikipedia.org/wiki/QAnon"
+    source: "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion; https://skeptoid.com/episodes/4338; https://www.openculture.com/2014/12/paul-mccartney-is-dead-hoax-started-at-an-american-college-newspaper.html; https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory; https://www.nbcwashington.com/news/national-international/germany-conspiracy-city/133048/?amp=1; https://www.bbc.com/news/53498434; https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion; https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs; https://en.wikipedia.org/wiki/Paul_is_dead; https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory; https://en.wikipedia.org/wiki/Bielefeld_conspiracy; https://en.wikipedia.org/wiki/QAnon"
     items:
-      - { text: "Protokoly sionských mudrcov", value: 1903, why: "Antisemitský podvrh prvýkrát vyšiel v ruských novinách Znamja v roku 1903." }
+      - { text: "Protokoly sionských mudrcov", value: 1903, why: "Antisemitský podvrh vyšiel po častiach v petrohradských novinách Znamia na jeseň 1903." }
       - { text: "Spoločnosť plochej Zeme", value: 1956, why: "Samuel Shenton ju založil v roku 1956." }
-      - { text: "Paul is dead", value: 1969, why: "Fáma sa masovo rozšírila v septembri 1969." }
+      - { text: "Paul is dead", value: 1969, why: "Fáma sa masovo rozšírila v roku 1969, po článku v študentských novinách." }
       - { text: "Fantómový čas", value: 1991, why: "Heribert Illig s ňou prišiel v roku 1991." }
-      - { text: "Bielefeld neexistuje", value: 1994, why: "Prvý príspevok na Usenete 16. mája 1994." }
-      - { text: "QAnon", value: 2017, why: "Prvý príspevok „Q“ na 4chane v októbri 2017." }
+      - { text: "Bielefeld neexistuje", value: 1994, why: "Achim Held ju zverejnil na internete v roku 1994." }
+      - { text: "QAnon", value: 2017, why: "Prvé príspevky „Q“ na 4chane sú z októbra 2017." }
 
   # ---------------------------------------------------------------- number
   - id: kons-globsec-slovensko-tajne-skupiny
@@ -236,10 +236,10 @@ questions:
     unit: rok
     scale: linear
     tolerance: 5
-    why: "V roku 1956 v anglickom Doveri, tesne pred štartom Sputnika a vesmírnymi zábermi guľatej Zeme."
+    why: "V roku 1956 ju založil anglický maliar reklamných tabúľ; o rok neskôr vyletel Sputnik a o guľatosti Zeme už nikto vážne nepochyboval."
     difficulty: 3
     tags: [konšpirácie, história]
-    source: https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs
+    source: "https://skeptoid.com/episodes/4338; https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs"
 
   - id: kons-area51-priznanie
     type: number
@@ -248,10 +248,10 @@ questions:
     unit: rok
     scale: linear
     tolerance: 3
-    why: "25. júna 2013, na základe žiadosti podľa zákona o slobodnom prístupe k informáciám podanej v roku 2005."
+    why: "V auguste 2013 CIA odtajnila svoju históriu programu U-2 s odkazmi na Oblasť 51, na základe žiadosti podľa zákona o slobodnom prístupe k informáciám z roku 2005."
     difficulty: 2
     tags: [konšpirácie]
-    source: https://en.wikipedia.org/wiki/Area_51
+    source: "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/; https://en.wikipedia.org/wiki/Area_51"
 
   - id: kons-fantomovy-cas-roky
     type: number
@@ -260,31 +260,31 @@ questions:
     unit: rokov
     scale: log
     tolerance: 0.1
-    why: "297 rokov (614 – 911); vrátane Karola Veľkého. Teóriu vyvracajú archeológia, datovacie metódy aj astronomické záznamy."
+    why: "297 rokov (614 – 911); vrátane Karola Veľkého. Historici teóriu odmietajú."
     difficulty: 3
     tags: [konšpirácie, história]
-    source: https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory
+    source: "https://www.abendzeitung-muenchen.de/inhalt.1200-todestag-karl-der-grosse-hat-nie-gelebt.4406bf48-c264-486a-a932-155afc26e797.html; https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory; https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory"
 
   # ---------------------------------------------------------------- choice
   - id: kons-protokoly-odhalenie
     type: choice
-    prompt: "Ktoré noviny v roku 1921 ako prvé verejne odhalili antisemitské Protokoly sionských mudrcov ako podvrh?"
+    prompt: "Ktoré noviny v roku 1921 verejne ukázali, že antisemitské Protokoly sionských mudrcov sú podvrh odpísaný zo satiry?"
     difficulty: 3
     tags: [konšpirácie, história]
-    source: https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion
-    correct: { text: "The Times", why: "Novinár Philip Graves v sérii článkov ukázal, že text je odpísaný zo satiry Maurica Jolyho." }
+    source: "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion; https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion"
+    correct: { text: "The Times", why: "Reportér Philip Graves v sérii článkov porovnal text so satirou Maurica Jolyho z roku 1864 a dokázal, že ide o plagiát." }
     wrong:
-      - { text: "Frankfurter Zeitung", why: "Tá podvrh odhalila tiež, ale až v roku 1924." }
-      - { text: "The New York Times", why: "Prvenstvo patrí londýnskemu The Times." }
-      - { text: "Le Monde", why: "Prvé verejné odhalenie priniesol londýnsky The Times." }
+      - { text: "Frankfurter Zeitung", why: "Tento dôkaz priniesol londýnsky The Times." }
+      - { text: "The New York Times", why: "Dôkaz priniesol londýnsky The Times." }
+      - { text: "Le Monde", why: "Dôkaz priniesol londýnsky The Times." }
 
   - id: kons-bielefeld-odmena
     type: choice
     prompt: "Koľko ponúklo mesto Bielefeld v roku 2019 tomu, kto nevyvrátiteľne dokáže, že Bielefeld neexistuje?"
     difficulty: 2
     tags: [konšpirácie, kuriozity]
-    source: https://en.wikipedia.org/wiki/Bielefeld_conspiracy
-    correct: { text: "1 milión eur", why: "Nikto to, prirodzene, nedokázal." }
+    source: "https://www.nbcwashington.com/news/national-international/germany-conspiracy-city/133048/?amp=1; https://en.wikipedia.org/wiki/Bielefeld_conspiracy"
+    correct: { text: "1 milión eur", why: "Mesto s asi 340 000 obyvateľmi sa dôkazu o vlastnej neexistencii nemalo čoho báť." }
     wrong:
       - { text: "Doživotnú permanentku na miestny futbal", why: "Mesto ponúklo peniaze, nie permanentku." }
       - { text: "100 000 eur", why: "Ponuka bola desaťkrát vyššia." }
@@ -292,15 +292,15 @@ questions:
 
   - id: kons-chemtrails-povod
     type: choice
-    prompt: "Z čoho podľa amerického letectva vychádzala teória o chemtrails, ktorá sa rozšírila koncom 90. rokov?"
+    prompt: "Na ktorú štúdiu amerického letectva z roku 1996 sa odvolávajú zástancovia teórie o chemtrails?"
     difficulty: 3
     tags: [konšpirácie]
-    source: https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory
-    correct: { text: "Zo štúdie o ovládaní počasia v roku 2025", why: "Strategická štúdia z roku 1996 Weather as a Force Multiplier: Owning the Weather in 2025." }
+    source: "https://archive.org/stream/WeatherAsAForceMultiplier/WeatherAsAForceMultiplier_djvu.txt; https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory"
+    correct: { text: "Na štúdiu o ovládaní počasia v roku 2025", why: "Dokument Weather as a Force Multiplier: Owning the Weather in 2025 bol úvahou o tom, ako by letectvo mohlo využívať počasie v budúcnosti; zástancovia teórie ho citujú ako „dôkaz“." }
     wrong:
-      - { text: "Z unikutého manuálu na postrek polí", why: "Teória sa opierala o štúdiu letectva z roku 1996." }
-      - { text: "Z havárie lietadla nad Roswellom", why: "Roswell (1947) súvisí s teóriami o UFO, nie s chemtrails." }
-      - { text: "Zo sci-fi filmu z 50. rokov", why: "Pôvodom bola štúdia amerického letectva o ovládaní počasia." }
+      - { text: "Na uniknutý manuál na postrek polí", why: "Odvolávajú sa na štúdiu letectva z roku 1996." }
+      - { text: "Na vraky z havárie lietadla nad Roswellom", why: "Roswell (1947) súvisí s teóriami o UFO, nie s chemtrails." }
+      - { text: "Na sci-fi film z 50. rokov", why: "Odvolávajú sa na štúdiu amerického letectva o ovládaní počasia, nie na film." }
 
   # ================================================================ SEKTY
   # ---------------------------------------------------------------- pick
@@ -309,18 +309,18 @@ questions:
     prompt: "Ktoré z týchto hnutí sa skončili hromadnou smrťou vlastných členov?"
     difficulty: 1
     tags: [sekty]
-    source: "https://en.wikipedia.org/wiki/Jonestown https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group) https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple https://en.wikipedia.org/wiki/Waco_siege https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack"
+    source: "https://jonestown.sdsu.edu/?p=16601; https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://www.nbcbayarea.com/news/national-international/heavens-gate-mass-suicide-remembered-25-years-later/2847747/; https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://ebsco.com/research-starters/history/waco-siege; https://www.ebsco.com/research-starters/politics-and-government/terrorists-use-sarin-gas-tokyo-subway-attack/; https://www.ebsco.com/research-starters/religion-and-philosophy/aum-shinrikyo-religious-movement/; https://www.nwcphp.org/docs/si/epi/Salmonellosis_article.pdf; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple; https://en.wikipedia.org/wiki/Waco_siege; https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack"
     correct:
       - { text: "Chrám ľudu (Jim Jones)", why: "V roku 1978 zomrelo v osade Jonestown v Guyane 909 ľudí, vrátane 304 detí." }
-      - { text: "Heaven's Gate", why: "V roku 1997 našli v Kalifornii telá všetkých 39 aktívnych členov." }
-      - { text: "Rád slnečného chrámu", why: "Pri hromadných vraždách a samovraždách v Švajčiarsku, Francúzsku a Quebecu v rokoch 1994 – 1997 zomrelo 74 ľudí." }
-      - { text: "Davidiáni (David Koresh)", why: "Obliehanie vo Waco v roku 1993 skončilo požiarom, v ktorom zomrelo 76 ľudí vrátane 28 detí." }
+      - { text: "Heaven's Gate", why: "V roku 1997 našli v kalifornskom dome telá 39 členov." }
+      - { text: "Rád slnečného chrámu", why: "Pri hromadných vraždách a samovraždách vo Švajčiarsku, Francúzsku a Kanade v rokoch 1994 – 1997 zomrelo 74 ľudí." }
+      - { text: "Davidiáni (David Koresh)", why: "Obliehanie vo Waco v roku 1993 skončilo požiarom, v ktorom zomrelo 76 ľudí vrátane detí." }
     wrong:
       - { text: "Óm šinrikjó", why: "Pri saríne v tokijskom metre v roku 1995 zomrelo 14 ľudí, cestujúci aj zamestnanci metra, nie členovia sekty." }
       - { text: "Scientológia", why: "Hromadnou smrťou členov sa nikdy neskončila." }
-      - { text: "Raeliáni", why: "Hnutie existuje od roku 1974 dodnes." }
+      - { text: "Raeliáni", why: "Hnutie vzniklo v roku 1974 a podľa vlastných údajov má desaťtisíce členov." }
       - { text: "Hnutie zjednotenia (Mun)", why: "Známe skôr hromadnými svadbami než hromadnou smrťou." }
-      - { text: "Hnutie Grálu", why: "Existuje dodnes, dnes najmä v Afrike." }
+      - { text: "Hnutie Grálu", why: "Posolstvo Grálu sa šíri už od 20. rokov 20. storočia, hromadnou smrťou členov sa nikdy nespájalo." }
       - { text: "Deti Božie", why: "Hnutie dnes funguje pod menom The Family International." }
       - { text: "Radžníšovci v Oregone", why: "Ich salmonelový útok v roku 1984 nikoho nezabil, otrávilo sa 751 ľudí." }
 
@@ -329,10 +329,10 @@ questions:
     prompt: "V učení ktorých z týchto hnutí hrajú úlohu mimozemšťania alebo vesmírne lode?"
     difficulty: 2
     tags: [sekty, vesmír]
-    source: "https://en.wikipedia.org/wiki/Ra%C3%ABlism https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group) https://en.wikipedia.org/wiki/Xenu"
+    source: "https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://www.cs.cmu.edu/~dst/Library/Shelf/la90/la90-1b.html; https://en.wikipedia.org/wiki/Ra%C3%ABlism; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Xenu"
     correct:
-      - { text: "Raeliáni", why: "Raël tvrdí, že ho v roku 1973 kontaktovali mimozemskí Elohim, tvorcovia ľudstva." }
-      - { text: "Heaven's Gate", why: "Členovia verili, že ich vesmírna loď vezme na „vyššiu úroveň“; podľa fámy mala letieť za kométou Hale-Bopp." }
+      - { text: "Raeliáni", why: "Raël tvrdí, že ho 13. decembra 1973 kontaktovali mimozemskí Elohim, tvorcovia ľudstva." }
+      - { text: "Heaven's Gate", why: "Členovia verili, že po smrti nastúpia na vesmírnu loď ukrytú za kométou Hale-Bopp." }
       - { text: "Scientológia", why: "V tajnejšej časti učenia vystupuje Xenu, vládca Galaktickej konfederácie spred 75 miliónov rokov." }
     wrong:
       - { text: "Chrám ľudu", why: "Letničné kresťanstvo s prvkami socializmu, nie mimozemšťania." }
@@ -348,20 +348,20 @@ questions:
     prompt: "Ktorí z týchto ľudí založili alebo viedli sektu či nové náboženské hnutie?"
     difficulty: 2
     tags: [sekty, osobnosti]
-    source: "https://en.wikipedia.org/wiki/Jim_Jones https://en.wikipedia.org/wiki/David_Koresh https://en.wikipedia.org/wiki/Marshall_Applewhite https://en.wikipedia.org/wiki/L._Ron_Hubbard https://en.wikipedia.org/wiki/Shoko_Asahara https://en.wikipedia.org/wiki/Ra%C3%ABl https://en.wikipedia.org/wiki/Unification_Church https://en.wikipedia.org/wiki/NXIVM https://en.wikipedia.org/wiki/Charles_Manson https://en.wikipedia.org/wiki/Jonestown"
+    source: "https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.ebsco.com/research-starters/history/l-ron-hubbard/; https://www.ebsco.com/research-starters/biography/shoko-asahara/; https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://www.ebsco.com/research-starters/biography/sun-myung-moon/; https://ebsco.com/research-starters/psychology/life-coaching; https://abc7news.com/news/notorious-cult-leader-and-murderer-charles-manson-dead-in-prison-at-83/2672455/; https://jonestown.sdsu.edu/?p=16601; https://en.wikipedia.org/wiki/Jim_Jones; https://en.wikipedia.org/wiki/David_Koresh; https://en.wikipedia.org/wiki/Marshall_Applewhite; https://en.wikipedia.org/wiki/L._Ron_Hubbard; https://en.wikipedia.org/wiki/Shoko_Asahara; https://en.wikipedia.org/wiki/Ra%C3%ABl; https://en.wikipedia.org/wiki/Unification_Church; https://en.wikipedia.org/wiki/NXIVM; https://en.wikipedia.org/wiki/Charles_Manson; https://en.wikipedia.org/wiki/Jonestown"
     correct:
-      - { text: "Jim Jones", why: "Založil Chrám ľudu v roku 1955 v Indianapolise." }
-      - { text: "David Koresh", why: "Vodca Davidiánov vo Waco, vlastným menom Vernon Howell." }
-      - { text: "Marshall Applewhite", why: "Spoluzakladateľ Heaven's Gate." }
-      - { text: "L. Ron Hubbard", why: "Zakladateľ scientológie." }
+      - { text: "Jim Jones", why: "Založil Chrám ľudu v indianskom Indianapolise v 50. rokoch." }
+      - { text: "David Koresh", why: "Vodca Davidiánov vo Waco, vlastným menom Vernon Wayne Howell." }
+      - { text: "Marshall Applewhite", why: "Bývalý učiteľ hudby, ktorý spolu s Bonnie Nettlesovou založil toto hnutie." }
+      - { text: "L. Ron Hubbard", why: "Autor sci-fi poviedok, ktorý založil Cirkev scientológie." }
       - { text: "Šóko Asahara", why: "Zakladateľ Óm šinrikjó, popravený v roku 2018." }
-      - { text: "Raël (Claude Vorilhon)", why: "Zakladateľ raeliánskeho hnutia." }
-      - { text: "Sun Mjong Mun", why: "V roku 1954 založil v Soule Hnutie zjednotenia." }
+      - { text: "Raël (Claude Vorilhon)", why: "Francúzsky novinár, zakladateľ raeliánskeho hnutia." }
+      - { text: "Sun Mjong Mun", why: "V roku 1954 založil v Južnej Kórei Cirkev zjednotenia." }
       - { text: "Keith Raniere", why: "Vodca NXIVM, odsúdený na 120 rokov väzenia." }
-      - { text: "Charles Manson", why: "Vodca skupiny známej ako Mansonova rodina." }
+      - { text: "Charles Manson", why: "Vodca skupiny známej ako Mansonova rodina, odsúdený v roku 1971." }
     wrong:
-      - { text: "Leo Ryan", why: "Americký kongresman, ktorý prišiel preveriť Jonestown a členovia Chrámu ľudu ho zastrelili." }
-      - { text: "Dennis Wilson", why: "Bubeník Beach Boys, ktorý Mansona zoznámil s hudobným priemyslom." }
+      - { text: "Leo Ryan", why: "Americký kongresman, ktorý prišiel preveriť Jonestown a v sprievode novinárov ho pri odlete zastrelili." }
+      - { text: "Dennis Wilson", why: "Bubeník Beach Boys, ktorý sa s Mansonom stretol koncom 60. rokov." }
       - { text: "Alan Hale", why: "Astronóm, spoluobjaviteľ kométy Hale-Bopp." }
       - { text: "Philip Graves", why: "Novinár, ktorý odhalil Protokoly sionských mudrcov ako podvrh." }
       - { text: "Samuel Shenton", why: "Založil Spoločnosť plochej Zeme, nie náboženské hnutie." }
@@ -372,13 +372,13 @@ questions:
     prompt: "Ktoré z týchto faktov patria k sekte Heaven's Gate?"
     difficulty: 2
     tags: [sekty]
-    source: "https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group) https://en.wikipedia.org/wiki/Marshall_Applewhite"
+    source: "https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.nbcbayarea.com/news/national-international/heavens-gate-mass-suicide-remembered-25-years-later/2847747/; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Marshall_Applewhite"
     correct:
-      - { text: "Kométa Hale-Bopp", why: "Samovraždy sa zhodovali s najväčším priblížením kométy v roku 1997." }
-      - { text: "Členovia mali na nohách tenisky Nike", why: "Všetci boli v čiernom oblečení a teniskách Nike Decades." }
+      - { text: "Kométa Hale-Bopp", why: "Členovia verili, že za kométou na nich čaká vesmírna loď." }
+      - { text: "Členovia mali na nohách tenisky Nike", why: "Všetkých našli v čiernom oblečení a v teniskách Nike." }
       - { text: "39 mŕtvych", why: "21 žien a 18 mužov vo veku 26 až 72 rokov." }
-      - { text: "Rancho Santa Fe v Kalifornii", why: "Telá našli v dome na predmestí San Diega." }
-      - { text: "Zakladateľ predtým viedol cirkevný zbor", why: "Marshall Applewhite bol hudobným riaditeľom presbyteriánskeho kostola." }
+      - { text: "Rancho Santa Fe v Kalifornii", why: "Telá našli v dome v exkluzívnom predmestí San Diega." }
+      - { text: "Zakladateľ predtým učil hudbu", why: "Marshall Applewhite bol pred vznikom hnutia učiteľom hudby." }
       - { text: "Rok 1997", why: "Telá našli 26. marca 1997." }
     wrong:
       - { text: "Guyana", why: "Tam bola osada Jonestown Chrámu ľudu." }
@@ -393,54 +393,54 @@ questions:
     prompt: "Ktoré z týchto udalostí spojených so sektami sa odohrali na území USA?"
     difficulty: 2
     tags: [sekty, geografia]
-    source: "https://en.wikipedia.org/wiki/Waco_siege https://en.wikipedia.org/wiki/1984_Rajneeshee_bioterror_attack https://en.wikipedia.org/wiki/Manson_Family https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group) https://en.wikipedia.org/wiki/NXIVM https://en.wikipedia.org/wiki/Jonestown https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple https://en.wikipedia.org/wiki/Marina_Tsvigun https://en.wikipedia.org/wiki/Ra%C3%ABl"
+    source: "https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://www.nwcphp.org/docs/si/epi/Salmonellosis_article.pdf; https://abc7news.com/news/notorious-cult-leader-and-murderer-charles-manson-dead-in-prison-at-83/2672455/; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.culteducation.com/pdf/nxivm/RANIERE%20Verdict%20Press%20Release%20.pdf; https://jonestown.sdsu.edu/?p=16601; https://www.ebsco.com/research-starters/politics-and-government/terrorists-use-sarin-gas-tokyo-subway-attack/; https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://www.themoscowtimes.com/archive/great-white-brotherhood-down-but-not-out; https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://www.ebsco.com/research-starters/biography/sun-myung-moon/; https://en.wikipedia.org/wiki/Waco_siege; https://en.wikipedia.org/wiki/1984_Rajneeshee_bioterror_attack; https://en.wikipedia.org/wiki/Manson_Family; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/NXIVM; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack; https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple; https://en.wikipedia.org/wiki/Marina_Tsvigun; https://en.wikipedia.org/wiki/Ra%C3%ABl"
     correct:
       - { text: "Obliehanie Davidiánov", why: "Areál Mount Carmel pri meste Waco v Texase, 1993." }
       - { text: "Salmonelový útok radžníšovcov", why: "Šalátové bary v meste The Dalles v Oregone, 1984." }
       - { text: "Vraždy Mansonovej rodiny", why: "Los Angeles, 1969." }
       - { text: "Samovraždy Heaven's Gate", why: "Rancho Santa Fe v Kalifornii, 1997." }
-      - { text: "Sídlo NXIVM", why: "Colonie pri Albany v štáte New York." }
+      - { text: "Sídlo NXIVM", why: "Podľa amerického ministerstva spravodlivosti sídlilo v meste Albany v štáte New York." }
     wrong:
       - { text: "Tragédia v Jonestowne", why: "Sekta bola americká, ale osada Jonestown ležala v Guyane v Južnej Amerike." }
       - { text: "Sarínový útok Óm šinrikjó", why: "Tokijské metro, Japonsko, 1995." }
-      - { text: "Masaker Rádu slnečného chrámu v roku 1994", why: "Najprv vražda rodiny bývalých členov v kanadskom Quebecu, potom dve komúny vo Švajčiarsku; v USA nič." }
+      - { text: "Masaker Rádu slnečného chrámu v roku 1994", why: "Obete padli vo Švajčiarsku a v kanadskom Quebecu; v USA nie." }
       - { text: "Obsadenie Sofijského chrámu Bielym bratstvom", why: "Kyjev, Ukrajina, 1993." }
       - { text: "Raëlovo stretnutie s mimozemšťanmi", why: "Podľa Raëla sa stalo v decembri 1973 vo Francúzsku." }
-      - { text: "Založenie Hnutia zjednotenia", why: "Soul, Južná Kórea, 1954." }
+      - { text: "Založenie Hnutia zjednotenia", why: "Južná Kórea, 1954." }
 
   - id: sekty-vznik-v-europe
     type: pick
     prompt: "Ktoré z týchto hnutí vznikli v Európe?"
     difficulty: 2
     tags: [sekty, geografia]
-    source: "https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple https://en.wikipedia.org/wiki/Ra%C3%ABlism https://en.wikipedia.org/wiki/Grail_Movement https://en.wikipedia.org/wiki/Marina_Tsvigun https://en.wikipedia.org/wiki/Aum_Shinrikyo https://en.wikipedia.org/wiki/Unification_Church https://en.wikipedia.org/wiki/The_Family_International https://en.wikipedia.org/wiki/Peoples_Temple"
+    source: "https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://reachouttrust.org/the-grail-foundation/; https://www.themoscowtimes.com/archive/great-white-brotherhood-down-but-not-out; https://www.ebsco.com/research-starters/biography/sun-myung-moon/; https://www.ebsco.com/research-starters/history/family-international-new-religious-movement; https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple; https://en.wikipedia.org/wiki/Ra%C3%ABlism; https://en.wikipedia.org/wiki/Grail_Movement; https://en.wikipedia.org/wiki/Marina_Tsvigun; https://en.wikipedia.org/wiki/Aum_Shinrikyo; https://en.wikipedia.org/wiki/Unification_Church; https://en.wikipedia.org/wiki/The_Family_International; https://en.wikipedia.org/wiki/Peoples_Temple"
     correct:
-      - { text: "Rád slnečného chrámu", why: "Založený v roku 1984 v Ženeve." }
-      - { text: "Raeliáni", why: "Založení v roku 1974 vo francúzskej Auvergne, sídlo majú v Ženeve." }
-      - { text: "Hnutie Grálu", why: "Vzniklo v Nemecku okolo Oskara Ernsta Bernhardta (Abd-ru-shin); silné bolo aj v Československu." }
-      - { text: "Biele bratstvo", why: "Ukrajinská sekta Mariny Cvigunovej (Maria Devi Christos) zo začiatku 90. rokov." }
+      - { text: "Rád slnečného chrámu", why: "Vznikol v Ženeve ako tajný rád spájajúci viaceré skupiny." }
+      - { text: "Raeliáni", why: "Zakladateľ Raël je Francúz a hnutie vzniklo vo Francúzsku v roku 1974." }
+      - { text: "Hnutie Grálu", why: "Vzniklo v Nemecku okolo Oskara Ernsta Bernhardta (Abd-ru-shin), ktorý od roku 1923 zverejňoval prednášky Posolstva Grálu." }
+      - { text: "Biele bratstvo", why: "Ukrajinská sekta vodkyne Maria Devi Christos (Marina Cvigunová) z začiatku 90. rokov." }
     wrong:
       - { text: "Scientológia", why: "Vznikla v USA." }
-      - { text: "Chrám ľudu", why: "Založený v roku 1955 v Indianapolise v USA." }
-      - { text: "Heaven's Gate", why: "Vznikla v roku 1974 v USA." }
+      - { text: "Chrám ľudu", why: "Založený v Indianapolise v USA v 50. rokoch." }
+      - { text: "Heaven's Gate", why: "Vznikla v USA." }
       - { text: "Óm šinrikjó", why: "Japonsko, Tokio." }
       - { text: "Hnutie zjednotenia", why: "Soul, Južná Kórea, 1954." }
       - { text: "Deti Božie", why: "Huntington Beach v Kalifornii, 1968." }
-      - { text: "NXIVM", why: "Štát New York, 1998." }
+      - { text: "NXIVM", why: "Štát New York, USA." }
 
   - id: sekty-jonestown-fakty
     type: pick
     prompt: "Ktoré z týchto faktov o tragédii v Jonestowne sú pravdivé?"
     difficulty: 2
     tags: [sekty, história]
-    source: "https://en.wikipedia.org/wiki/Jonestown https://en.wikipedia.org/wiki/Peoples_Temple"
+    source: "https://jonestown.sdsu.edu/?p=16601; https://www.history.com/this-day-in-history/november-18/mass-suicide-at-jonestown; https://www.ebsco.com/research-starters/history/peoples-temple-members-commit-mass-suicide; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Peoples_Temple"
     correct:
-      - { text: "Stalo sa to v Guyane", why: "Osada Peoples Temple Agricultural Project ležala v guyanskom regióne Barima-Waini." }
-      - { text: "Stalo sa to 18. novembra 1978", why: "V ten deň zomrelo na troch miestach spolu 918 ľudí." }
-      - { text: "Zomrelo pri nej aj 304 detí", why: "Z 909 obetí v samotnej osade bolo 304 detí." }
-      - { text: "Predtým zastrelili amerického kongresmana", why: "Leo Ryan bol zabitý na letisku v Port Kaituma." }
-      - { text: "Väčšina obetí zomrela na otravu kyanidom", why: "Mnohým ho podali injekčne proti ich vôli." }
-      - { text: "Chrám ľudu založil Jim Jones v Indianapolise", why: "V roku 1955; neskôr sa presunul do Kalifornie." }
+      - { text: "Stalo sa to v Guyane", why: "Osada ležala v odľahlej džungli Guyany v Južnej Amerike." }
+      - { text: "Stalo sa to 18. novembra 1978", why: "V ten deň zomrelo na viacerých miestach spolu 918 ľudí." }
+      - { text: "Zomrelo pri nej aj 304 detí", why: "Z 909 obetí v samotnej osade bolo 304 detí do 18 rokov." }
+      - { text: "Predtým zastrelili amerického kongresmana", why: "Leo Ryan bol zabitý pri odlete z letiska v blízkosti osady spolu s ďalšími štyrmi ľuďmi." }
+      - { text: "Väčšina obetí zomrela na otravu kyanidom", why: "Jed so sedatívami ľuďom podali injekčne alebo ho vypili v nápoji." }
+      - { text: "Chrám ľudu založil Jim Jones v Indianapolise", why: "Stalo sa to v 50. rokoch; v roku 1965 sa hnutie presťahovalo do Kalifornie." }
     wrong:
       - { text: "Stalo sa to v Texase", why: "V Texase bolo obliehanie Davidiánov vo Waco v roku 1993." }
       - { text: "Obete otrávil sarín", why: "Sarín použila japonská Óm šinrikjó." }
@@ -453,19 +453,19 @@ questions:
     prompt: "Ktorí z týchto vodcov zomreli spolu so svojimi nasledovníkmi pri tragédii vlastnej sekty?"
     difficulty: 2
     tags: [sekty, osobnosti]
-    source: "https://en.wikipedia.org/wiki/Jim_Jones https://en.wikipedia.org/wiki/David_Koresh https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group) https://en.wikipedia.org/wiki/Joseph_Di_Mambro https://en.wikipedia.org/wiki/Charles_Manson https://en.wikipedia.org/wiki/Shoko_Asahara https://en.wikipedia.org/wiki/L._Ron_Hubbard https://en.wikipedia.org/wiki/Osho https://en.wikipedia.org/wiki/Unification_Church https://en.wikipedia.org/wiki/The_Family_International"
+    source: "https://jonestown.sdsu.edu/?p=16601; https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://abc7news.com/news/notorious-cult-leader-and-murderer-charles-manson-dead-in-prison-at-83/2672455/; https://www.ebsco.com/research-starters/biography/shoko-asahara/; https://www.ebsco.com/research-starters/history/l-ron-hubbard/; https://www.ebsco.com/research-starters/history/guru-bhagwan-shree-rajneesh-indicted-immigration-fraud/; https://www.ebsco.com/research-starters/biography/sun-myung-moon/; https://www.ebsco.com/research-starters/history/family-international-new-religious-movement; https://en.wikipedia.org/wiki/Jim_Jones; https://en.wikipedia.org/wiki/David_Koresh; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Joseph_Di_Mambro; https://en.wikipedia.org/wiki/Charles_Manson; https://en.wikipedia.org/wiki/Shoko_Asahara; https://en.wikipedia.org/wiki/L._Ron_Hubbard; https://en.wikipedia.org/wiki/Osho; https://en.wikipedia.org/wiki/Unification_Church; https://en.wikipedia.org/wiki/The_Family_International"
     correct:
-      - { text: "Jim Jones", why: "Zomrel 18. novembra 1978 v Jonestowne na strelné poranenie hlavy." }
-      - { text: "David Koresh", why: "Zomrel 19. apríla 1993 v horiacom areáli Mount Carmel pri Waco." }
-      - { text: "Marshall Applewhite", why: "Bol medzi 39 mŕtvymi Heaven's Gate v roku 1997." }
-      - { text: "Joseph Di Mambro", why: "Spoluzakladateľ Rádu slnečného chrámu zomrel 5. októbra 1994 vo švajčiarskom Salvane." }
+      - { text: "Jim Jones", why: "Zomrel 18. novembra 1978 v Jonestowne na strelné poranenie." }
+      - { text: "David Koresh", why: "Zomrel 19. apríla 1993 v areáli Mount Carmel pri Waco počas záverečného útoku." }
+      - { text: "Marshall Applewhite", why: "Bol medzi 39 mŕtvymi v roku 1997." }
+      - { text: "Joseph Di Mambro", why: "Spoluzakladateľ Rádu slnečného chrámu bol medzi mŕtvymi v roku 1994 vo Švajčiarsku." }
     wrong:
-      - { text: "Charles Manson", why: "Zomrel vo väzbe v roku 2017 v Kalifornii." }
+      - { text: "Charles Manson", why: "Zomrel v roku 2017 vo väzení v Kalifornii." }
       - { text: "Šóko Asahara", why: "Popravili ho v Japonsku v roku 2018." }
-      - { text: "L. Ron Hubbard", why: "Zomrel v roku 1986 v Kalifornii." }
-      - { text: "Bhagwan Šrí Radžníš (Osho)", why: "Zomrel v roku 1990 v indickom Puné." }
-      - { text: "Sun Mjong Mun", why: "Zomrel v roku 2012 v Južnej Kórei." }
-      - { text: "David Berg", why: "Vodca Detí Božích zomrel koncom roka 1994; hnutie prevzala jeho vdova." }
+      - { text: "L. Ron Hubbard", why: "Zomrel v roku 1986." }
+      - { text: "Bhagwan Šrí Radžníš (Osho)", why: "Zomrel v roku 1990." }
+      - { text: "Sun Mjong Mun", why: "Zomrel v roku 2012." }
+      - { text: "David Berg", why: "Vodca Detí Božích zomrel v roku 1994; hnutie potom viedla Karen Zerby s manželom." }
 
   # ---------------------------------------------------------------- order
   - id: sekty-tragedie-rok
@@ -475,11 +475,11 @@ questions:
     unit: rok
     difficulty: 2
     tags: [sekty, história]
-    source: "https://en.wikipedia.org/wiki/Jonestown https://en.wikipedia.org/wiki/Manson_Family https://en.wikipedia.org/wiki/1984_Rajneeshee_bioterror_attack https://en.wikipedia.org/wiki/Waco_siege https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group)"
+    source: "https://abc7news.com/news/notorious-cult-leader-and-murderer-charles-manson-dead-in-prison-at-83/2672455/; https://jonestown.sdsu.edu/?p=16601; https://www.nwcphp.org/docs/si/epi/Salmonellosis_article.pdf; https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://www.ebsco.com/research-starters/politics-and-government/terrorists-use-sarin-gas-tokyo-subway-attack/; https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Manson_Family; https://en.wikipedia.org/wiki/1984_Rajneeshee_bioterror_attack; https://en.wikipedia.org/wiki/Waco_siege; https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group)"
     items:
-      - { text: "Vraždy Mansonovej rodiny", value: 1969, why: "August 1969, Los Angeles." }
+      - { text: "Vraždy Mansonovej rodiny", value: 1969, why: "Los Angeles, 1969." }
       - { text: "Tragédia v Jonestowne", value: 1978, why: "18. novembra 1978, Guyana." }
-      - { text: "Salmonelový útok radžníšovcov", value: 1984, why: "August až október 1984, Oregon." }
+      - { text: "Salmonelový útok radžníšovcov", value: 1984, why: "September až október 1984, Oregon." }
       - { text: "Obliehanie vo Waco", value: 1993, why: "28. februára až 19. apríla 1993." }
       - { text: "Sarín v tokijskom metre", value: 1995, why: "20. marca 1995." }
       - { text: "Samovraždy Heaven's Gate", value: 1997, why: "Telá našli 26. marca 1997." }
@@ -491,13 +491,12 @@ questions:
     unit: obetí
     difficulty: 2
     tags: [sekty, história]
-    source: "https://en.wikipedia.org/wiki/Jonestown https://en.wikipedia.org/wiki/Waco_siege https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group) https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack"
+    source: "https://jonestown.sdsu.edu/?p=16601; https://abc13.com/waco-branch-davidian-compound-fire/1892261/; https://ebsco.com/research-starters/history/waco-siege; https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.ebsco.com/research-starters/religion-and-philosophy/aum-shinrikyo-religious-movement/; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Waco_siege; https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack"
     items:
       - { text: "Jonestown (1978)", value: 909, why: "909 mŕtvych v samotnej osade, spolu s ďalšími miestami 918." }
-      - { text: "Obliehanie vo Waco (1993)", value: 86, why: "82 Davidiánov a 4 agenti ATF." }
-      - { text: "Rád slnečného chrámu (1994 – 1997)", value: 74, why: "Spolu 74 mŕtvych vo Švajčiarsku, Francúzsku a Quebecu." }
-      - { text: "Heaven's Gate (1997)", value: 39, why: "Všetkých 39 aktívnych členov." }
-      - { text: "Sarín v tokijskom metre (1995)", value: 14, why: "14 mŕtvych a asi 1 000 ľudí s dočasnými problémami so zrakom." }
+      - { text: "Rád slnečného chrámu (1994 – 1997)", value: 74, why: "Spolu 74 mŕtvych vo Švajčiarsku, Francúzsku a Kanade." }
+      - { text: "Heaven's Gate (1997)", value: 39, why: "Našli 39 mŕtvych členov." }
+      - { text: "Sarín v tokijskom metre (1995)", value: 14, why: "14 mŕtvych a vyše 5 500 zranených." }
 
   # ---------------------------------------------------------------- number
   - id: sekty-heavens-gate-pocet
@@ -507,22 +506,22 @@ questions:
     unit: ľudí
     scale: linear
     tolerance: 4
-    why: "39 ľudí, 21 žien a 18 mužov, vrátane zakladateľa Marshalla Applewhita."
+    why: "39 ľudí, 21 žien a 18 mužov, vrátane vodcu Marshalla Applewhita."
     difficulty: 2
     tags: [sekty]
-    source: https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group)
+    source: "https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.nbcbayarea.com/news/national-international/heavens-gate-mass-suicide-remembered-25-years-later/2847747/; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group)"
 
   - id: sekty-osho-rolls-royce
     type: number
-    prompt: "Koľko áut Rolls-Royce mal nakoniec vo svojej zbierke guru Bhagwan Šrí Radžníš (Osho) v Oregone?"
+    prompt: "Koľko áut Rolls-Royce mal podľa väčšiny zdrojov guru Bhagwan Šrí Radžníš (Osho) v Oregone?"
     answer: 93
     unit: áut
     scale: log
     tolerance: 0.15
-    why: "93; nasledovníkov počas „drive-by“ ceremónií zdravil z Rolls-Roycu. O komúne je dokument Wild Wild Country (2018)."
+    why: "93; denne sa v jednom z nich viezol Rajneeshpuramom a zdravil nasledovníkov."
     difficulty: 2
     tags: [sekty, kuriozity]
-    source: "https://en.wikipedia.org/wiki/Osho https://en.wikipedia.org/wiki/Rajneeshpuram"
+    source: "https://99percentinvisible.org/episode/rajneeshpuram/transcript/; https://www.ebsco.com/research-starters/history/guru-bhagwan-shree-rajneesh-indicted-immigration-fraud/; https://en.wikipedia.org/wiki/Osho; https://en.wikipedia.org/wiki/Rajneeshpuram"
 
   - id: sekty-waco-dni
     type: number
@@ -534,7 +533,7 @@ questions:
     why: "51 dní, od 28. februára do 19. apríla 1993, keď areál zachvátil požiar."
     difficulty: 2
     tags: [sekty, história]
-    source: https://en.wikipedia.org/wiki/Waco_siege
+    source: "https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://ebsco.com/research-starters/history/waco-siege; https://en.wikipedia.org/wiki/Waco_siege"
 
   # ---------------------------------------------------------------- choice
   - id: sekty-tokio-latka
@@ -542,8 +541,8 @@ questions:
     prompt: "Akú látku vypustila sekta Óm šinrikjó v roku 1995 v tokijskom metre?"
     difficulty: 1
     tags: [sekty, história]
-    source: https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack
-    correct: { text: "Sarín", why: "Nervovo-paralytická látka zabila 14 ľudí na troch linkách metra." }
+    source: "https://www.ebsco.com/research-starters/religion-and-philosophy/aum-shinrikyo-religious-movement/; https://www.ebsco.com/research-starters/politics-and-government/terrorists-use-sarin-gas-tokyo-subway-attack/; https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack"
+    correct: { text: "Sarín", why: "Nervová látka zabila 14 ľudí a zranila vyše 5 500." }
     wrong:
       - { text: "Antrax", why: "V tokijskom metre išlo o sarín." }
       - { text: "Kyanid", why: "Kyanid je spojený s Jonestownom." }
@@ -554,8 +553,8 @@ questions:
     prompt: "Čím sa preslávil zakladateľ scientológie L. Ron Hubbard, ešte kým založil hnutie?"
     difficulty: 1
     tags: [sekty, osobnosti]
-    source: https://en.wikipedia.org/wiki/L._Ron_Hubbard
-    correct: { text: "Písal brakovú sci-fi a fantasy", why: "Bol plodným autorom pulpovej sci-fi; neskôr napísal aj román Battlefield Earth (1982)." }
+    source: "https://www.ebsco.com/research-starters/history/l-ron-hubbard/; https://en.wikipedia.org/wiki/L._Ron_Hubbard"
+    correct: { text: "Písal brakovú sci-fi a fantasy", why: "V 30. rokoch sa preslávil sci-fi a fantasy poviedkami; až v roku 1950 prišla Dianetika." }
     wrong:
       - { text: "Bol hollywoodskym hercom", why: "Bol spisovateľ, nie herec." }
       - { text: "Bol psychiatrom", why: "Psychiatrom nebol; jeho Dianetika je pseudovedecká kniha." }
@@ -566,8 +565,8 @@ questions:
     prompt: "Čím sa živil Francúz Claude Vorilhon, predtým ako sa ako Raël vyhlásil za posla mimozemšťanov?"
     difficulty: 3
     tags: [sekty, osobnosti]
-    source: https://en.wikipedia.org/wiki/Ra%C3%ABl
-    correct: { text: "Bol novinárom o športových autách", why: "Písal a testoval autá pre vlastný motoristický časopis Autopop." }
+    source: "https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://en.wikipedia.org/wiki/Ra%C3%ABl"
+    correct: { text: "Bol novinárom o športových autách", why: "V roku 1971 založil motoristický časopis Autopop, kde testoval športové autá." }
     wrong:
       - { text: "Bol astronómom", why: "Bol motoristický novinár." }
       - { text: "Bol katolíckym kňazom", why: "Bol motoristický novinár." }
@@ -578,8 +577,8 @@ questions:
     prompt: "Čím v roku 1984 otrávili stúpenci gurua Radžníša šalátové bary v oregonskom meste The Dalles, aby ovplyvnili miestne voľby?"
     difficulty: 2
     tags: [sekty, história]
-    source: https://en.wikipedia.org/wiki/1984_Rajneeshee_bioterror_attack
-    correct: { text: "Salmonelou", why: "Ochorelo 751 ľudí, 45 skončilo v nemocnici; nikto nezomrel." }
+    source: "https://www.nwcphp.org/docs/si/epi/Salmonellosis_article.pdf; https://en.wikipedia.org/wiki/1984_Rajneeshee_bioterror_attack"
+    correct: { text: "Salmonelou", why: "Ochorelo 751 ľudí, aspoň 45 skončilo v nemocnici; nikto nezomrel." }
     wrong:
       - { text: "Arzénom", why: "Šlo o baktériu salmonely." }
       - { text: "LSD", why: "LSD je spojené s programom CIA MKUltra." }

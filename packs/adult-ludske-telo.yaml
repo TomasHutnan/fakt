@@ -11,27 +11,28 @@ questions:
   # ---------------------------------------------------------------- pick
   - id: prdy-plyny
     type: pick
-    prompt: Ktoré z týchto plynov sú hlavnou zložkou prdov alebo pôvodcom ich zápachu?
+    prompt: Ktoré z týchto plynov sa bežne nachádzajú v prdoch alebo spôsobujú ich zápach?
     difficulty: 2
     tags: [prdy, chémia]
-    source: https://en.wikipedia.org/wiki/Flatulence
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC1727181; https://pubmed.ncbi.nlm.nih.gov/34623578/; https://www.nature.com/articles/2121238a0; https://en.wikipedia.org/wiki/Flatulence
+    note: "Levitt 1998 (Gut): hlavná zlúčenina síry v prde je sírovodík, potom metántiol a dimetylsulfid. Meta-analýza 2022: dusík, kyslík, oxid uhličitý, vodík a metán. Nature 1966: dusík, CO2 a vodík bežne, kyslík takmer vždy, metán len niekedy."
     correct:
       - text: dusík
-        why: V čreve nevzniká, je to prehltnutý vzduch, ktorý si našiel zadný východ.
+        why: V priemere asi dve tretiny objemu; časť je prehltnutý vzduch.
       - text: oxid uhličitý
-        why: Jedna z bezzápachových zložiek, ktoré tvoria vyše 99 % objemu.
+        why: Vzniká okrem iného kvasením v hrubom čreve.
       - text: vodík
-        why: Vyrábajú ho črevné baktérie; je horľavý, preto sa prd dá zapáliť.
+        why: Vyrábajú ho črevné baktérie.
       - text: metán
-        why: Bez zápachu a horľavý; tvoria ho len niektorí ľudia, podľa ich črevných mikróbov.
+        why: Tvoria ho mikróby v čreve, no nie každý človek ho produkuje.
       - text: kyslík
-        why: Tiež pochádza z prehltnutého vzduchu.
+        why: Takmer vždy ho nájdeš v malom množstve, pochádza z prehltnutého vzduchu.
       - text: sírovodík
-        why: Jedna z prchavých zlúčenín síry, ktoré v stopovom množstve robia ten typický smrad.
+        why: Najhojnejšia zlúčenina síry v prde a hlavný vinník smradu.
       - text: metántiol
-        why: Zlúčenina síry (metylmerkaptán), ktorá výrazne prispieva k zápachu.
+        why: Druhá najhojnejšia zlúčenina síry v prde.
       - text: dimetylsulfid
-        why: Ďalšia zlúčenina síry z „vôňovej“ zmesi prdu.
+        why: Najmenej zastúpená zlúčenina síry, no do „vôňovej“ zmesi prispieva tiež.
     wrong:
       - text: hélium
         why: Hlas po ňom piští, ale v prdoch medzi hlavnými zložkami nie je.
@@ -49,149 +50,128 @@ questions:
     prompt: Ktoré z týchto rozšírených tvrdení o ľudskom tele sú MÝTY?
     difficulty: 2
     tags: [mýty]
-    source: https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics
-    note: "Pravdivé tvrdenia overené v článkoch en.wikipedia: Flatulence, Sneeze, Hiccup, Yawn, Photic sneeze reflex, Nocturnal penile tumescence."
+    source: https://health.clevelandclinic.org/is-cracking-your-knuckles-bad-for-you; https://health.clevelandclinic.org/does-shaving-make-hair-thicker; https://health.clevelandclinic.org/what-happens-when-you-swallow-gum; https://health.clevelandclinic.org/what-color-is-blood; https://health.clevelandclinic.org/myth-truth-period-really-sync-close-friends; https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/; https://www.scientificamerican.com/article/waking-a-sleepwalker-may-kill-them/; https://pmc.ncbi.nlm.nih.gov/articles/PMC3957746/; https://pmc.ncbi.nlm.nih.gov/articles/PMC8956797/; https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics
+    note: "Pravdivé tvrdenia: Cleveland Clinic (kýchanie v REM spánku a pri otvorených očiach, fotický reflex 18 až 35 %, nočné erekcie https://health.clevelandclinic.org/morning-wood; https://my.clevelandclinic.org/health/symptoms/sneezing; https://health.clevelandclinic.org/why-does-the-sun-cause-me-to-sneeze), prd https://en.wikipedia.org/wiki/Flatulence."
     correct:
       - text: Človek využíva len 10 % mozgu
-        why: Mýtus; mozog nevyužívame len z desatiny.
-      - text: Po smrti ďalej rastú vlasy a nechty
-        why: Mýtus; po smrti vlasy ani nechty ďalej nerastú.
+        why: Mýtus; zobrazovacie metódy nenašli v mozgu oblasť, ktorá by bola trvalo nečinná.
       - text: Po holení rastú chlpy hustejšie a tmavšie
-        why: Mýtus; holenie hrúbku ani farbu chlpov nemení.
+        why: Mýtus; holenie hrúbku ani farbu chlpov nemení, len strnisko na dotyk škrie.
       - text: Pukanie prstami spôsobuje artritídu
-        why: Mýtus; s osteoartritídou to súvislosť nemá.
+        why: Mýtus; štúdie súvislosť s artritídou nepotvrdili.
       - text: Prehltnutá žuvačka sa trávi sedem rokov
-        why: Mýtus; trávenie žuvačky netrvá sedem rokov.
+        why: Mýtus; v žalúdku nezostáva ani sedem dní.
       - text: Jednotlivé chute cítime len na určitých miestach jazyka
-        why: Mýtus; všetky chute vnímajú chuťové poháriky na celom jazyku.
-      - text: Polovicu tepla strácame cez hlavu
-        why: Mýtus; cez hlavu neodchádza polovica telesného tepla.
+        why: Mýtus; chuťové bunky reagujúce na všetky základné chute sú rozmiestnené po celom jazyku.
       - text: Krv v žilách je modrá
-        why: Mýtus; krv je vždy červená vďaka hemoglobínu.
-      - text: Zobudiť námesačníka je nebezpečné
-        why: Mýtus; zobudenie mu neublíži.
-      - text: Podľa veľkosti nohy sa dá odhadnúť veľkosť penisu
-        why: Mýtus; veľkosť ruky ani nohy s veľkosťou penisu nesúvisí.
+        why: Mýtus; krv je červená, žily vyzerajú modro len vďaka tomu, ako cez kožu prechádza svetlo.
+      - text: Zobudenie námesačníka ho môže zabiť alebo mu poškodiť mozog
+        why: Mýtus; zdokumentovaný prípad úmrtia po zobudení nie je, no môže ho vystrašiť a zmiasť.
       - text: Ženám, ktoré bývajú spolu, sa zosynchronizuje menštruácia
-        why: Mýtus; štúdie to nepotvrdili.
+        why: Mýtus; zhoda dátumov je podľa lekárov skôr náhoda.
       - text: Moč je sterilný
-        why: Mýtus; moč nie je sterilný ani v močovom mechúri.
+        why: Mýtus; aj v zdravom mechúri žijú baktérie.
     wrong:
       - text: Prd sa dá zapáliť
         why: Pravda; vodík a metán sú horľavé.
       - text: V REM spánku nemôžeme kýchnuť
-        why: Pravda; svaly sú v REM spánku ochabnuté, kýchnuť dokáže až prebudený človek.
-      - text: Štikútať môže aj dieťa ešte v maternici
-        why: Pravda; štikútanie bolo pozorované už u plodu.
-      - text: Zívnuť sa nám môže chcieť aj z čítania o zívaní
-        why: Pravda; aj čítanie alebo myslenie na zívanie ho vie spustiť. Zívaš?
+        why: Pravda; príslušné svaly sú v REM spánku neaktívne.
       - text: Niektorí ľudia kýchajú, keď sa pozrú do slnka
-        why: Pravda; tento dedičný reflex má 18 až 35 % ľudí.
+        why: Pravda; tento reflex sa odhaduje u 18 až 35 % ľudí.
       - text: Muži mávajú počas spánku niekoľko erekcií za noc
-        why: Pravda; zvyčajne tri až päť, najmä v REM spánku.
+        why: Pravda; penis sa môže cez noc niekoľkokrát napnúť a uvoľniť, najmä v REM spánku.
       - text: Kýchnuť sa dá aj s otvorenými očami
-        why: Pravda; oči sa reflexne zatvárajú, ale tvrdenie, že to inak nejde, je nepresné.
+        why: Pravda; oči sa reflexne zatvárajú, ale nie je to nutné.
 
   - id: moc-fakty
     type: pick
     prompt: Ktoré z týchto tvrdení o moči sú pravdivé?
     difficulty: 2
     tags: [moč, história]
-    source: https://en.wikipedia.org/wiki/Urine
+    source: https://www.health.harvard.edu/press_release/color-odor-changes-in-urine-usually-but-not-always-harmless; https://www.thecollector.com/human-urine-valuable-historical-commodity/; https://mentalfloss.com/article/76994/6-practical-ways-romans-used-human-urine-and-feces-daily-life; https://courses.lumenlearning.com/suny-ap2/chapter/physical-characteristics-of-urine/; https://pmc.ncbi.nlm.nih.gov/articles/PMC3957746/; https://en.wikipedia.org/wiki/Urine
     note: "Súkenníci: https://en.wikipedia.org/wiki/Fulling"
     correct:
-      - text: Z 91 až 96 % je to voda
-        why: Zvyšok tvoria rozpustené látky.
-      - text: Po špargli môže silno zapáchať
-        why: Telo rozkladá kyselinu asparagusovú na páchnuce látky.
+      - text: Po špargli môže zvláštne zapáchať
+        why: Harvard píše o moči po špargli, že sa niekedy zafarbí do zelenkava a má výrazný zápach.
       - text: Po cvikle môže zružovieť
-        why: Volá sa to beetúria a je to neškodné.
+        why: Za farbu môže pigment betanín z cvikly.
       - text: Rímski súkenníci ním čistili a bielili vlnu
-        why: Odstatý moč bol zdrojom amoniakálnych solí, preto bol pre nich cenný.
+        why: Moč sa rozkladá na amoniak, ktorý rozpúšťal mastnotu z odevov.
       - text: Rimania vyberali daň z obchodu s močom
-        why: Volala sa vectigal urinae.
-      - text: Používal sa pri výrobe pušného prachu
-        why: Pred nástupom chemického priemyslu.
-      - text: Garbiari ním odstraňovali chlpy z koží
-        why: Pomáhal pripraviť kožu na vyčinenie.
-      - text: Mechúr dospelého bežne pojme 300 až 500 ml
-        why: Toľko býva pred močením, no vydrží aj podstatne viac.
+        why: Volala sa vectigal urinae; zaviedol ju vraj Nero a obnovil Vespasianus.
+      - text: Garbiari ním uvoľňovali chlpy z koží
+        why: Kože sa v ňom namáčali, aby sa chlpy dali zoškrabať.
+      - text: Dospelý ho denne vylúči zvyčajne jeden až dva litre
+        why: Učebnice udávajú normálne rozpätie 1 až 2 litre za deň.
+      - text: V zdravom mechúri žijú aj baktérie
+        why: Zdravý mechúr má vlastné drobné mikrobiálne spoločenstvo.
     wrong:
       - text: Moč je sterilný, kým neopustí telo
-        why: Mýtus; nie je sterilný ani v mechúri.
+        why: Mýtus; baktérie našli aj v zdravom mechúri.
       - text: Žltú farbu mu dáva najmä vitamín C
-        why: Farbu mu dáva hlavne urobilín.
+        why: Vitamín C ho skôr zafarbí do oranžova, žltý odtieň mu dávajú pigmenty.
       - text: Dospelý ho denne vyprodukuje asi päť litrov
-        why: Priemer je okolo 1,4 litra denne.
-      - text: Mechúr dospelého pojme najviac 100 ml
-        why: Bežne 300 až 500 ml, niekedy aj viac.
+        why: Normálne je 1 až 2 litre za deň.
       - text: Červený moč po cvikle je vždy príznak krvácania
-        why: Cvikla ho bežne a neškodne sfarbí, volá sa to beetúria.
+        why: Cvikla ho bežne a neškodne sfarbí.
 
   - id: hovienko-fakty
     type: pick
     prompt: Ktoré z týchto tvrdení o ľudskej stolici sú pravdivé?
     difficulty: 2
     tags: [stolica]
-    source: https://en.wikipedia.org/wiki/Human_feces
+    source: https://health.clevelandclinic.org/healthy-poop-shape-type-color/; https://www.medicalnewstoday.com/articles/320938; https://pmc.ncbi.nlm.nih.gov/articles/PMC1727181; https://pmc.ncbi.nlm.nih.gov/articles/PMC6181972/; https://en.wikipedia.org/wiki/Human_feces
+    note: "Bristolská stupnica a typy 1 až 7: stránka Cleveland Clinic o Bristolskej stupnici. Bilirubín a zápach plynov z baktérií: Medical News Today. Skatol vzniká činnosťou baktérií: PMC6181972."
     correct:
-      - text: Čerstvá stolica je asi zo 75 % voda
-        why: Sušina tvorí len zhruba štvrtinu.
-      - text: Hnedú farbu jej dávajú látky z rozkladu bilirubínu
-        why: Sú to sterkobilín a urobilín.
-      - text: Veľkú časť sušiny tvoria baktérie
-        why: Bakteriálna biomasa tvorí 25 až 54 % organickej sušiny.
-      - text: Za zápach môžu okrem iného indol a skatol
-        why: Prchavé látky zo skupiny benzopyrolov.
+      - text: Hnedú farbu jej dávajú pigmenty z rozkladu bilirubínu
+        why: Bilirubín vzniká pri rozklade červených krviniek.
       - text: Bristolská stupnica delí stolicu do siedmich typov
-        why: Lekárska pomôcka od tvrdých bobkov po úplne tekutú.
-      - text: Tvar stolice závisí od toho, ako dlho bola v hrubom čreve
-        why: Preto lekári podľa tvaru odhadujú, ako rýchlo trávenie prebieha.
-      - text: Zdravý človek vylúči denne v priemere asi 128 g
-        why: Priemerné množstvo čerstvej stolice na osobu a deň.
+        why: Lekárska pomôcka na hodnotenie tvaru a konzistencie stolice.
+      - text: Typy 1 a 2 na Bristolskej stupnici naznačujú zápchu
+        why: Sú suché, tvrdé a ťažko sa vylučujú.
+      - text: Tekutá stolica vzniká, keď črevá nestihnú absorbovať dosť vody
+        why: Preto je pri hnačke taká riedka.
+      - text: Za zápach môže skatol, ktorý vzniká činnosťou baktérií
+        why: Je to zapáchajúca látka, ktorú tvoria črevné baktérie.
+      - text: Zápach stolice robia plyny, ktoré vypúšťajú baktérie
+        why: Medical News Today ich uvádza ako pôvod typického smradu.
     wrong:
       - text: Hnedú farbu jej dáva hlavne čokoláda a káva
-        why: Farbu dávajú látky z rozkladu bilirubínu, nie jedlo.
+        why: Farbu dáva pigment z rozkladu červených krviniek, nie jedlo.
       - text: Bristolská stupnica má desať typov
         why: Má ich sedem.
-      - text: Zdravý človek vylúči denne asi kilogram
-        why: Priemer je okolo 128 g denne.
       - text: Zapácha najmä pre metán
-        why: Metán je bez zápachu; smrdia zlúčeniny síry, indol a skatol.
-      - text: Čerstvá stolica obsahuje menej ako 20 % vody
-        why: Vody je v nej okolo 75 %.
+        why: Metán je bez zápachu; smrdia zlúčeniny síry.
+      - text: Typ 7 na Bristolskej stupnici je tvrdá bobkovitá stolica
+        why: Typ 7 je vodnatá stolica bez pevných kúskov; tvrdé bobky sú typ 1.
 
   - id: pot-a-pach
     type: pick
     prompt: Ktoré z týchto tvrdení o pote sú pravdivé?
     difficulty: 2
     tags: [pot, smrad]
-    source: https://en.wikipedia.org/wiki/Perspiration
-    note: "Ušný maz a pach z podpazušia: https://en.wikipedia.org/wiki/Earwax"
+    source: https://my.clevelandclinic.org/health/body/sweat; https://www.pbs.org/wgbh/nova/article/science-of-sweat; https://pubmed.ncbi.nlm.nih.gov/19650936/; https://en.wikipedia.org/wiki/Perspiration
+    note: "Ušný maz a pach z podpazušia: https://pubmed.ncbi.nlm.nih.gov/19650936/ (ABCC11); https://en.wikipedia.org/wiki/Earwax"
     correct:
-      - text: Čerstvý pot z podpazušia je bez zápachu
+      - text: Čerstvý pot je bez zápachu
         why: Smrdieť začne, až keď ho rozložia baktérie na koži.
       - text: Apokrinné potné žľazy sú hlavne v podpazuší
-        why: A na niekoľkých ďalších miestach; ekrinné sú takmer po celom tele.
-      - text: Pri extrémnej záťaži vie dospelý vypotiť 2 až 4 litre za hodinu
-        why: Za deň to môže byť až 10 až 14 litrov.
-      - text: Pot je prevažne voda
-        why: Rozpustené látky tvoria iba 0,2 až 1 %.
-      - text: Ušný maz vyrábajú upravené potné žľazy
-        why: Hlavnou zložkou mazu sú však odlúpené kožné bunky.
+        why: A v oblasti rozkroku; ich pot je hustejší a bohatší na tuky.
+      - text: Väčšina potných žliaz sú ekrinné a nájdeš ich po celom tele
+        why: Sú hlavným regulátorom teploty.
+      - text: Pot z ekrinných žliaz je asi z 99 % voda
+        why: Zvyšok tvoria najmä sodík a chlór.
+      - text: Ušný maz vyrábajú upravené apokrinné žľazy
+        why: Upravené apokrinné žľazy sú aj mliečne žľazy.
       - text: Ľudia s mokrým ušným mazom mávajú výraznejší pach z podpazušia
-        why: Mokrý typ mazu súvisí s pachom podpazušia.
-      - text: Pri nervozite sa potia hlavne dlane, chodidlá a podpazušie
-        why: Emočné potenie sa obmedzuje na tieto miesta, niekedy aj čelo.
+        why: Súvislosť s pachom podpazušia vedci pozorovali už v minulom storočí.
     wrong:
       - text: Pot páchne hneď, ako vyjde z kože
         why: Zápach vzniká až rozkladom baktériami.
       - text: Apokrinné žľazy sú rovnomerne po celom tele
-        why: Sú hlavne v podpazuší; po celom tele sú ekrinné.
+        why: Sú hlavne v podpazuší a rozkroku; po celom tele sú ekrinné.
       - text: Pot je asi z pätiny soľ
-        why: Rozpustených látok je v ňom len 0,2 až 1 %.
-      - text: Človek nedokáže vypotiť viac ako liter za deň
-        why: Pri záťaži aj 10 až 14 litrov za deň.
+        why: Soľ tvorí z potu len asi 1 %.
       - text: Mokrý ušný maz súvisí so slabším pachom tela
         why: Je to naopak, súvisí s výraznejším pachom z podpazušia.
 
@@ -200,102 +180,92 @@ questions:
     prompt: Ktoré z týchto tvrdení o soploch a ušnom maze sú pravdivé?
     difficulty: 2
     tags: [sople, ušný maz]
-    source: https://en.wikipedia.org/wiki/Earwax
-    note: "Sople: https://en.wikipedia.org/wiki/Mucus"
+    source: https://pubmed.ncbi.nlm.nih.gov/16444273/; https://www.nhs.uk/conditions/earwax-build-up/; https://my.clevelandclinic.org/health/diseases/14428-ear-wax-buildup--blockage; https://www.sciencefocus.com/the-human-body/why-is-snot-green/; https://en.wikipedia.org/wiki/Earwax
+    note: "Sople: https://www.sciencefocus.com/the-human-body/why-is-snot-green/; https://en.wikipedia.org/wiki/Mucus"
     correct:
-      - text: Hlien je asi z 95 % voda
-        why: Hustotu mu dávajú bielkoviny mucíny.
-      - text: Hlien sa v dýchacích cestách tvorí neustále
-        why: Nielen pri nádche, ale stále, aj keď si ho nevšímaš.
-      - text: Sopeľ môže zozelenieť aj pri vírusovej infekcii
-        why: Zelený sopeľ nie je automaticky dôkaz baktérií.
+      - text: Sopeľ môže zozelenieť aj pri nádche
+        why: Zelenú farbu mu dáva enzým z bielych krviniek, ktoré bojujú s nádchou.
       - text: Ušný maz býva buď mokrý, alebo suchý
-        why: Mokrý typ je dominantný, suchý recesívny.
+        why: V niektorých populáciách prevláda jedna z nich.
       - text: Typ ušného mazu určuje zmena jediného písmena v DNA
         why: Rozdiel spôsobuje jedna zámena bázy v géne ABCC11.
       - text: Vatové tyčinky tlačia maz hlbšie do ucha
-        why: Preto sa na čistenie uší neodporúčajú.
-      - text: Ucho sa čistí samo, pomáha pri tom pohyb čeľuste
-        why: Maz sa pomaly posúva von aj pri žuvaní a rozprávaní.
-      - text: Hlavnou zložkou ušného mazu sú odlúpené kožné bunky
-        why: Platí pre mokrý aj suchý typ.
+        why: Tlačia ho smerom k bubienku.
+      - text: Mokrý ušný maz je dominantný typ
+        why: Mokrý maz sa prejaví už pri jednej „mokrej“ verzii génu.
+      - text: Suchý ušný maz je bežný u Východoázijcov
+        why: Medzi nimi je väčšinový.
+      - text: Ušné sviečky sú na odstraňovanie mazu neúčinné
+        why: Cleveland Clinic ich nepovažuje za účinné.
     wrong:
       - text: Zelený sopeľ vždy znamená bakteriálnu infekciu
-        why: Zozelenie aj pri vírusoch, ktoré prejdú samy.
-      - text: Hlien sa tvorí iba pri nádche
-        why: Tvorí sa neustále.
+        why: Farbu dáva enzým bielych krviniek, ktoré bojujú aj s obyčajnou nádchou.
       - text: Suchý ušný maz je dominantný typ
         why: Dominantný je mokrý, suchý je recesívny.
-      - text: Ušný maz je hlavne zrazená krv
-        why: Je to hlavne odlúpená koža a výlučok žliaz.
       - text: Uši treba denne čistiť vatovými tyčinkami
-        why: Tyčinky tlačia maz hlbšie; ucho sa čistí samo.
+        why: Tyčinky tlačia maz hlbšie.
+      - text: Ušné sviečky maz bezpečne vytiahnu
+        why: Sú neúčinné a môžu spôsobiť popáleniny.
 
   - id: spanok-zvlastnosti
     type: pick
     prompt: Ktoré z týchto tvrdení o spánku sú pravdivé?
     difficulty: 2
     tags: [spánok]
-    source: https://en.wikipedia.org/wiki/Hypnic_jerk
-    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Sleep-talking, https://en.wikipedia.org/wiki/Nocturnal_penile_tumescence, https://en.wikipedia.org/wiki/Sneeze"
+    source: https://www.sleepfoundation.org/parasomnias/hypnic-jerks; https://my.clevelandclinic.org/health/symptoms/sneezing; https://health.clevelandclinic.org/morning-wood; https://pubmed.ncbi.nlm.nih.gov/3418036/; https://en.wikipedia.org/wiki/Hypnic_jerk
+    note: "Nočné erekcie a vek: Schiavi a Schreiner-Engel 1988, J Gerontol (40 mužov vo veku 23 až 73 rokov)."
     correct:
-      - text: Trhnutie celým telom pri zaspávaní zažije asi 70 % ľudí
-        why: Hypnický záškub, často s pocitom pádu.
+      - text: Trhnutie celým telom pri zaspávaní zažije aspoň raz za život asi 70 % ľudí
+        why: Je to neškodný svalový záškub pri prechode do spánku.
       - text: V REM spánku nemožno kýchnuť
-        why: Svaly sú ochabnuté; kýchneš, až keď sa aspoň čiastočne zobudíš.
-      - text: Muži mávajú za noc zvyčajne tri až päť erekcií
-        why: Prichádzajú najmä v REM spánku.
-      - text: Aj ženy majú v spánku podobné prekrvenie klitorisu
-        why: Volá sa nočná tumescencia klitorisu.
-      - text: Rozprávanie v spánku sa odborne volá somnilokvia
-        why: Hovorí sa mu aj jednoducho rozprávanie zo sna.
-      - text: Polovica malých detí aspoň raz za rok rozpráva v spánku
-        why: Po 25. roku sa to u mnohých ľudí stáva čoraz zriedkavejšie.
-      - text: Rozprávanie v spánku je zvyčajne neškodné
-        why: Iba veľmi dramatické alebo vulgárne môže naznačiť inú poruchu spánku.
+        why: Príslušné svaly sú v tejto fáze spánku neaktívne.
+      - text: Muži mávajú počas noci niekoľko erekcií
+        why: Penis sa môže cez noc viackrát napnúť a uvoľniť.
+      - text: Nočné erekcie sa objavujú najmä v REM spánku
+        why: Zvyčajne v „sennej“ fáze spánku.
+      - text: S vekom nočných erekcií ubúda
+        why: Ubúda ich počet aj trvanie.
+      - text: Väčšina mužov nad 60 rokov už nemá úplné nočné erekcie
+        why: Ukázala to štúdia 40 mužov vo veku 23 až 73 rokov.
     wrong:
       - text: Hypnický záškub zažíva denne väčšina ľudí
-        why: Denne ho má asi 10 % ľudí, aspoň raz v živote 70 %.
-      - text: Rozprávanie v spánku sa deje len počas snov v REM spánku
-        why: Deje sa v REM aj NREM spánku, najčastejšie v hlbokom NREM.
+        why: Zažije ho až 70 % ľudí, no aspoň raz za život, nie denne.
       - text: Nočných erekcií s vekom pribúda
-        why: S vekom ich ubúda; väčšina mužov nad 60 už nemá úplné nočné erekcie.
-      - text: V hlbokom spánku často kýchame
-        why: V REM spánku sa kýchnuť nedá.
+        why: S vekom ich ubúda.
+      - text: V REM spánku často kýchame
+        why: Svaly sú neaktívne, takže sa kýchnuť nedá.
       - text: Zobudený námesačník môže dostať infarkt
-        why: Mýtus; zobudenie námesačníkovi neublíži.
+        why: Mýtus; zdokumentovaný prípad úmrtia po zobudení nie je.
 
   - id: po-smrti
     type: pick
     prompt: Ktoré z týchto tvrdení o tom, čo sa deje s telom po smrti, sú pravdivé?
     difficulty: 3
     tags: [smrť]
-    source: https://en.wikipedia.org/wiki/Rigor_mortis
-    note: "Posmrtné škvrny: https://en.wikipedia.org/wiki/Livor_mortis"
+    source: https://emedicine.medscape.com/article/1680032-overview; https://en.wikipedia.org/wiki/Rigor_mortis
+    note: "Medscape (Postmortem Changes): stuhnutosť začína v 1 až 2 h, plne po 6 až 12 h, povoľuje po 24 až 48 h; posmrtné škvrny začínajú za 30 minút až hodinu, maximum po 8 až 12 h. Posmrtné škvrny: https://en.wikipedia.org/wiki/Livor_mortis"
     correct:
-      - text: Posmrtná stuhnutosť môže nastúpiť už hodinu po smrti
-        why: Vrchol dosahuje zhruba po 13 hodinách.
+      - text: Posmrtná stuhnutosť môže nastúpiť už po jednej až dvoch hodinách
+        why: Plne sa rozvinie za 6 až 12 hodín.
       - text: Stuhnutosť vzniká, lebo svalom dôjde ATP
         why: Bez energie sa svalové vlákna nevedia uvoľniť.
       - text: Krv po smrti klesá do najnižšie položených častí tela
-        why: Vznikajú tak posmrtné škvrny (livor mortis).
-      - text: Posmrtné škvrny sa začnú tvoriť už 20 až 30 minút po smrti
-        why: Okom viditeľné bývajú zhruba po dvoch hodinách.
+        why: Vplyvom gravitácie sa usadzuje v tele, ktoré už nepumpuje.
+      - text: Prvé posmrtné škvrny sa objavia už do hodiny po smrti
+        why: Najvýraznejšie sú až po 8 až 12 hodinách.
       - text: Posmrtné škvrny bývajú fialovočervené
-        why: Odtieň závisí od množstva hemoglobínu bez kyslíka.
-      - text: Pri otrave oxidom uhoľnatým sú škvrny jasnejšie červené
-        why: Namiesto fialovej majú červený odtieň.
-      - text: Stuhnutosť nakoniec povolí, keď sa svaly začnú rozkladať
-        why: Svalové vlákna sa rozpadajú 48 až 60 hodín po vrchole stuhnutosti.
+        why: Vznikajú na miestach, ktoré nie sú pritlačené k podložke.
+      - text: Stuhnutosť nakoniec povolí a trvá to približne jeden až dva dni
+        why: Svalové bielkoviny rozkladajú enzýmy.
     wrong:
       - text: Vlasy a nechty po smrti ešte niekoľko dní rastú
         why: Mýtus; po smrti vlasy ani nechty nerastú.
       - text: Posmrtné škvrny sa tvoria na najvyššie položených miestach tela
         why: Krv klesá dole, škvrny sú na najnižšie položených miestach.
       - text: Posmrtná stuhnutosť nastupuje až po troch dňoch
-        why: Môže začať už hodinu po smrti.
+        why: Začína už po jednej až dvoch hodinách.
       - text: Posmrtná stuhnutosť už nikdy nepovolí
-        why: Povolí, keď sa začnú rozkladať svalové vlákna.
+        why: Povolí, keď sa svalové bielkoviny rozložia.
       - text: Stuhnutosť spôsobuje zrazená krv vo svaloch
         why: Príčinou je nedostatok ATP vo svaloch.
 
@@ -304,101 +274,87 @@ questions:
     prompt: Ktoré z týchto tvrdení o mužskej anatómii sú pravdivé?
     difficulty: 2
     tags: [sex, anatómia]
-    source: https://en.wikipedia.org/wiki/Human_penis
-    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Testicle, https://en.wikipedia.org/wiki/Semen"
+    source: https://my.clevelandclinic.org/health/body/semen; https://my.clevelandclinic.org/health/body/scrotum; https://my.clevelandclinic.org/health/body/22511-corpus-cavernosum; https://my.clevelandclinic.org/health/diseases/21707-penile-fracture; https://www.training.seer.cancer.gov/anatomy/reproductive/male/glands.html; https://en.wikipedia.org/wiki/Human_penis
+    note: "Cleveland Clinic: ejakulát z 65 až 75 % tvoria semenné mechúriky, z 25 až 30 % prostata, z 1 až 5 % spermie; počet spermií 15 až viac ako 200 miliónov na mililiter."
     correct:
       - text: Ľudský penis nemá kosť
-        why: Nemá bakulum, spolieha sa len na toporivé telesá.
+        why: Preto sa pri úraze hovorí o „zlomenine“ penisu len v úvodzovkách.
       - text: Erekciu spôsobuje krv, ktorá naplní toporivé telesá
-        why: Tepny sa rozšíria a krv naplní tri toporivé telesá (dve dutinkaté a jedno hubovité).
+        why: Hubovité telesá s dutinkami sa napnú, keď ich krv vyplní.
       - text: Semenníky majú nižšiu teplotu ako zvyšok tela
-        why: Udržiavajú sa okolo 34,4 °C.
-      - text: V studenej vode sa semenníky vytiahnu bližšie k telu
-        why: Chlad ich pritiahne k telu.
-      - text: Spermie tvoria iba 2 až 5 % objemu ejakulátu
-        why: Zvyšok sú tekutiny zo semenných mechúrikov a prostaty.
+        why: Miešok ich drží o niekoľko stupňov pod telesnou teplotou.
+      - text: Semenníky sa vedia približovať k telu a oddiaľovať od neho
+        why: Robí to zdvíhač semenníka (cremaster), aby udržal ideálnu teplotu.
+      - text: Spermie tvoria len asi 1 až 5 % objemu ejakulátu
+        why: Zvyšok sú tekutiny z prídavných žliaz.
       - text: Ejakulát obsahuje fruktózu
-        why: Pridávajú ju semenné mechúriky, 2 až 5 mg na mililiter.
-      - text: Jedna ejakulácia obsahuje stovky miliónov spermií
-        why: Zhruba 200 až 500 miliónov.
-      - text: Typický objem ejakulátu je zhruba čajová lyžička
-        why: Prehľad 30 štúdií uvádza priemer okolo 3,4 ml.
+        why: Pridávajú ju semenné mechúriky ako zdroj energie pre spermie.
+      - text: V mililitri ejakulátu je zvyčajne desiatky až stovky miliónov spermií
+        why: Typické rozpätie je 15 až vyše 200 miliónov na mililiter.
     wrong:
       - text: Penis je sval, ktorý sa pri erekcii napne
         why: Erekcia je vec krvi v toporivých telesách, nie zaťatého svalu.
       - text: Ľudský penis má malú kosť
-        why: Ľudský penis bakulum (kosť) nemá.
+        why: Ľudský penis kosť nemá.
       - text: Spermie tvoria väčšinu objemu ejakulátu
-        why: Iba 2 až 5 %; zvyšok sú tekutiny zo žliaz.
+        why: Len 1 až 5 %; zvyšok sú tekutiny zo žliaz.
       - text: Semenníky majú o pár stupňov vyššiu teplotu ako telo
-        why: Majú nižšiu, okolo 34,4 °C.
-      - text: Jedna ejakulácia obsahuje zhruba tisíc spermií
-        why: Je ich 200 až 500 miliónov.
+        why: Majú nižšiu, preto visia mimo tela.
+      - text: Jeden mililiter ejakulátu obsahuje zhruba tisíc spermií
+        why: Typicky ich je 15 až vyše 200 miliónov.
       - text: Väčšinu objemu ejakulátu tvorí výlučok prostaty
-        why: Väčšinu, asi 70 %, tvoria semenné mechúriky; prostata 25 až 30 %.
+        why: Väčšinu, asi 65 až 75 %, tvoria semenné mechúriky; prostata 25 až 30 %.
 
   - id: zenske-telo
     type: pick
     prompt: Ktoré z týchto tvrdení o ženskom tele sú pravdivé?
     difficulty: 2
     tags: [sex, menštruácia, anatómia]
-    source: https://en.wikipedia.org/wiki/Menstrual_cycle
-    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Breast, https://en.wikipedia.org/wiki/Clitoris, https://news.ohsu.edu/2022/10/27/pleasure-producing-human-clitoris-has-more-than-10-000-nerve-fibers"
+    source: https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle; https://pubmed.ncbi.nlm.nih.gov/36763957/; https://www.medicalnewstoday.com/articles/why-is-the-clit-so-sensitive-thanks-to-over-10000-nerves-first-real-count-finds; https://www.opb.org/article/2022/11/05/ohsu-research-clitorus-nerve-fibers-science/; https://health.clevelandclinic.org/myth-truth-period-really-sync-close-friends; https://en.wikipedia.org/wiki/Menstrual_cycle
+    note: "Ďalšie zdroje: https://news.ohsu.edu/2022/10/27/pleasure-producing-human-clitoris-has-more-than-10-000-nerve-fibers. womenshealth.gov: typický cyklus 28 dní, pravidelný 24 až 38 dní, priemerná strata 2 až 3 polievkové lyžice krvi, priemerný vek menopauzy v USA 52 rokov."
     correct:
-      - text: Väčšina žien má jeden prsník o trochu väčší
-        why: Mierna asymetria je bežná.
-      - text: Prsia tvorí hlavne tuk a väzivo
-        why: Žľazové tkanivo je len asi 10 až 20 % objemu.
-      - text: Bežný cyklus trvá 21 až 35 dní
-        why: Medián je 28 dní.
-      - text: Počas menštruácie žena stratí asi 30 až 60 ml krvi
-        why: Zhruba dve až štyri polievkové lyžice, aj keď to vyzerá na viac.
+      - text: Typický menštruačný cyklus trvá 28 dní
+        why: Za pravidelný sa však berie aj cyklus od 24 do 38 dní.
+      - text: Počas menštruácie žena stratí priemerne dve až tri polievkové lyžice krvi
+        why: Aj keď to vyzerá na viac.
       - text: Priemerný vek menopauzy je okolo 52 rokov
         why: Zvyčajne prichádza medzi 45. a 55. rokom.
-      - text: Jediná známa funkcia klitorisu je pôžitok
-        why: Žiadnu inú úlohu nemá.
-      - text: Klitoris aj s vnútornými časťami môže merať 10 cm a viac
-        why: Viditeľný žaluď je len špička; telo a ramená sú vnútri.
+      - text: O menopauze sa hovorí, keď žena nemala 12 mesiacov po sebe menštruáciu
+        why: Až potom sa vie, že cykly skončili.
       - text: Klitoris má podľa štúdie z roku 2022 vyše 10 000 nervových vlákien
-        why: 10 281 len v hlavnom nerve; staršie číslo 8 000 vraj pochádzalo z výskumu hospodárskych zvierat.
+        why: 10 281 len v hlavnom nerve; autori ich násobili dvoma, lebo skúmali vzorku z jednej strany.
+      - text: Staršie číslo 8 000 nervových vlákien vychádzalo zo štúdie na hovädzom dobytku
+        why: Bol to dlho opakovaný údaj z knihy z roku 1976.
     wrong:
-      - text: Prsia sú prevažne zo svalov
-        why: Sú z tuku, väziva a žliaz; ležia na veľkom prsnom svale.
-      - text: Menštruácia sa riadi fázami Mesiaca
-        why: Prevláda názor, že s Mesiacom nesúvisí.
       - text: Ženám, ktoré bývajú spolu, sa menštruácie zosynchronizujú
-        why: Mýtus; výskumy to nepotvrdili.
+        why: Mýtus; podľa lekárov je zhoda skôr náhoda.
       - text: Za jednu menštruáciu žena stratí asi pol litra krvi
-        why: Bežne len 30 až 60 ml.
-      - text: Klitoris je len malý hrbolček, nič viac
-        why: Väčšina je skrytá vnútri, celé meria 10 cm a viac.
-      - text: Bežný cyklus trvá presne 28 dní
-        why: 28 je medián; normálne je 21 až 35 dní.
+        why: Priemer sú dve až tri polievkové lyžice.
+      - text: Menštruačný cyklus trvá vždy presne 28 dní
+        why: 28 je typická dĺžka; každá žena má svoju.
+      - text: Klitoris má viac nervových vlákien než hlavný nerv ruky
+        why: Hlavný nerv ruky ich má asi 18 000, teda takmer dvakrát viac.
 
   - id: vlasy-chlpy-nechty
     type: pick
     prompt: Ktoré z týchto tvrdení o vlasoch, chlpoch a nechtoch sú pravdivé?
     difficulty: 1
     tags: [chlpy, nechty]
-    source: https://en.wikipedia.org/wiki/Human_hair_growth
-    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Goose_bumps, https://en.wikipedia.org/wiki/Nail_(anatomy)"
+    source: https://www.medicalnewstoday.com/articles/326764.php; https://pubmed.ncbi.nlm.nih.gov/19744178/; https://health.clevelandclinic.org/does-shaving-make-hair-thicker; https://en.wikipedia.org/wiki/Human_hair_growth
+    note: "MNT: vlasy rastú 0,5 až 1,7 cm za mesiac; 50 až 100 vlasov či chlpov denne; okolo 100 000 folikulov na hlave, pri narodení asi 5 miliónov. Yaemsiri 2010: nechty rúk 3,47 mm, nôh 1,62 mm za mesiac."
     correct:
       - text: Vlasy rastú zhruba centimeter za mesiac
-        why: Hrubšie o niečo rýchlejšie, tenšie pomalšie.
-      - text: Zdravý človek stratí denne 50 až 100 vlasov
+        why: Zvyčajné rozpätie je od pol do necelých dvoch centimetrov.
+      - text: Človek stratí denne 50 až 100 vlasov či chlpov
         why: To je normálne, pokiaľ dorastajú nové.
-      - text: Na dlaniach a chodidlách chlpy nerastú
-        why: Patria medzi miesta bez chlpov.
-      - text: Husiu kožu robia drobné svaly pri korienkoch chlpov
-        why: Vzpriamovače chlpov sa stiahnu a chlp sa postaví.
-      - text: Husia koža môže naskočiť aj z hudby
-        why: Okrem zimy a strachu ju vyvolávajú aj silné emócie a hudba.
-      - text: Niektorí ľudia vedia vyvolať husiu kožu vôľou
-        why: Bez akéhokoľvek vonkajšieho podnetu.
+      - text: Na hlave máme okolo 100 000 vlasových folikulov
+        why: Každý z nich prechádza fázou rastu aj fázou pokoja.
+      - text: Pri narodení má človek zhruba 5 miliónov vlasových folikulov
+        why: Väčšina z nich je na tele a nie na hlave.
       - text: Nechty na rukách rastú asi dvakrát rýchlejšie než na nohách
         why: Asi 3,5 mm oproti 1,6 mm za mesiac.
-      - text: Necht ukazováka rastie rýchlejšie ako necht malíčka
-        why: Rýchlosť rastu sa líši aj medzi prstami.
+      - text: Necht na malíčku rastie pomalšie ako nechty na ostatných prstoch rúk
+        why: Štúdia 22 mladých Američanov to potvrdila.
     wrong:
       - text: Vlasy rastú zhruba centimeter za týždeň
         why: Asi centimeter za mesiac.
@@ -408,110 +364,102 @@ questions:
         why: Rastú asi o polovicu pomalšie.
       - text: Po oholení chlpy dorastú hrubšie a tmavšie
         why: Mýtus; holenie ich nemení.
-      - text: Husia koža je stiahnutie kožných ciev
-        why: Spôsobujú ju svaly, ktoré dvíhajú chlpy.
+      - text: Na hlave máme okolo milióna vlasových folikulov
+        why: Je ich približne 100 000.
 
   - id: kychanie-zivanie
     type: pick
     prompt: Ktoré z týchto tvrdení o kýchaní a zívaní sú pravdivé?
     difficulty: 2
     tags: [kýchanie, zívanie]
-    source: https://en.wikipedia.org/wiki/Sneeze
-    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Photic_sneeze_reflex, https://en.wikipedia.org/wiki/Yawn"
+    source: https://my.clevelandclinic.org/health/symptoms/sneezing; https://health.clevelandclinic.org/why-does-the-sun-cause-me-to-sneeze; https://pubmed.ncbi.nlm.nih.gov/22526686/; https://en.wikipedia.org/wiki/Sneeze
+    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Photic_sneeze_reflex, https://en.wikipedia.org/wiki/Yawn. Psy: Anim Cogn 2012 (Auditory contagious yawning in domestic dogs)."
     correct:
       - text: Asi pätina až tretina ľudí kýcha, keď sa pozrie do slnka
-        why: Dedičný reflex, ktorý má 18 až 35 % ľudí.
-      - text: Tomuto reflexu sa po anglicky hovorí ACHOO syndróm
+        why: Odhady sa pohybujú medzi 18 a 35 %.
+      - text: Kýchaniu na slnko sa po anglicky hovorí ACHOO syndróm
         why: Vymyslená skratka, ktorá znie ako kýchnutie.
-      - text: Jedno kýchnutie môže vytvoriť 40 000 kvapôčok
+      - text: Jedno kýchnutie môže vyslať až 40 000 kvapôčok
         why: Preto si zakrývaj ústa.
-      - text: Niektorí ľudia kýchajú pri sexuálnom vzrušení
-        why: Lekári podozrievajú skrížené vodiče v autonómnom nervovom systéme.
-      - text: Niektorí ľudia kýchajú po veľmi výdatnom jedle
-        why: Má to aj meno, snatiation, a je to dedičné.
-      - text: Zívanie môže vyvolať aj obrázok zívajúceho
-        why: Stačí aj čítať o zívaní alebo naň myslieť.
-      - text: Zívať vie aj plod v maternici
-        why: Zachytili to napríklad v 30. týždni tehotenstva.
+      - text: Kýchnuť sa dá aj s otvorenými očami
+        why: Zatvorenie očí je len automatický reflex.
+      - text: Kýchanie môžu spustiť aj silné emócie či stres
+        why: Podobne ako alergie, prach či nádcha.
+      - text: Kýchať môžeme aj po štipľavom jedle
+        why: Cleveland Clinic ho uvádza medzi bežnými spúšťačmi.
       - text: Nákazlivé zívanie pozorovali aj u psov
-        why: Aj u šimpanzov, mačiek, vtákov a plazov.
+        why: Prvé dôkazy ukázali, že psy sa nakazia zívnutím aj sluchom.
     wrong:
       - text: Pri kýchnutí sa na okamih zastaví srdce
-        why: Stará povera, odtiaľ aj zvyk vravieť „na zdravie“.
-      - text: S otvorenými očami sa kýchnuť nedá
-        why: Oči sa síce reflexne zatvárajú, no tvrdenie, že inak to nejde, je nepresné.
+        why: Stará povera; srdce sa len na chvíľu mierne spomalí či zrýchli.
+      - text: V REM spánku sa dá kýchnuť bez problémov
+        why: Príslušné svaly sú v REM spánku neaktívne.
       - text: Nákazlivé zívanie poznajú iba ľudia
-        why: Pozorovali ho aj u psov, mačiek, šimpanzov či vtákov.
-      - text: Kýchnutie vyletí rýchlosťou vyše 500 km/h
-        why: Merania uvádzajú najvyššiu rýchlosť vydychovaného prúdu asi 4,5 m/s, teda okolo 16 km/h.
-      - text: Zívanie typicky trvá asi pol minúty
-        why: Bežne okolo šiestich sekúnd.
+        why: Pozorovali ho aj u psov.
 
   - id: grganie-stikutanie-krucanie
     type: pick
     prompt: Ktoré z týchto tvrdení o grganí, štikútaní a kručaní v bruchu sú pravdivé?
     difficulty: 2
     tags: [grganie, štikútanie]
-    source: https://en.wikipedia.org/wiki/Burping
-    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Hiccup, https://en.wikipedia.org/wiki/Borborygmus"
+    source: https://www.merckmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/hiccups; https://www.health.harvard.edu/digestive-health/stomach-growling-and-other-digestive-noise; https://en.wikipedia.org/wiki/Burping
+    note: "Merck Manual: štikútanie je opakované mimovoľné stiahnutie bránice a rýchle zatvorenie hlasivkovej štrbiny; krátke záchvaty trvajú pár minút, dlhšie ako 2 dni sa volajú pretrvávajúce, dlhšie ako mesiac pretrvávajúce nezvládnuteľné. Harvard: grganie (eructation) je vypustenie vzduchu zo žalúdka; kručanie (borborygmi) sprevádza pohyb plynu."
     correct:
-      - text: Grgnutie je väčšinou prehltnutý vzduch
-        why: Hlavne kyslík a dusík, ktoré sa pri jedle a pití dostali do žalúdka.
-      - text: Po pive či minerálke grgáme hlavne oxid uhličitý
-        why: Bublinky sa musia niekam podieť.
-      - text: V Japonsku sa grganie pri jedle považuje za neslušné
-        why: Rovnako ako v Európe a Severnej Amerike.
+      - text: Grgnutie je vypustenie vzduchu zo žalúdka
+        why: Odborne sa mu hovorí eruktácia.
       - text: Štikútanie je mimovoľný kŕč bránice
-        why: Myoklonický záškub bránice.
+        why: Sú to opakované stiahnutia svalu, ktorý oddeľuje hruď od brucha.
       - text: Zvuk „hik“ vzniká, keď sa náhle zatvorí hlasivková štrbina
-        why: Zavrie sa asi za 35 milisekúnd.
-      - text: Štikútanie dlhšie ako 48 hodín sa považuje za pretrvávajúce
-        why: Kratšie záchvaty sú bežné v každom veku.
-      - text: Kručanie v bruchu vzniká hlavne v črevách
-        why: Ozýva sa pri žalúdku, ale robí ho pohyb plynu a tekutín v črevách.
+        why: Zastaví tým prúd vzduchu do pľúc.
+      - text: Krátke záchvaty štikútania, trvajúce pár minút, sú veľmi bežné
+        why: Zvyčajne nemajú zjavnú príčinu.
+      - text: Štikútanie dlhšie ako dva dni sa považuje za pretrvávajúce
+        why: Niekedy trvá aj dlhšie ako mesiac.
+      - text: Štikútanie môže spustiť nafúknutý žalúdok či alkohol
+        why: Aj horúce alebo dráždivé jedlo a pitie.
+      - text: Kručanie v bruchu sprevádza pohyb plynu v črevách
+        why: Odborne sa mu hovorí borborygmus.
     wrong:
-      - text: Grgnutie tvorí hlavne metán z čriev
-        why: Je to väčšinou prehltnutý vzduch.
       - text: Štikútanie je kŕč srdca
         why: Je to kŕč bránice.
-      - text: Kručanie v bruchu vzniká výlučne v žalúdku
-        why: Robí ho najmä pohyb plynu a tekutín v črevách, len sa ozýva pri žalúdku.
-      - text: Štikútať začíname až po narodení
-        why: Štikútanie pozorovali aj u plodu v maternici.
-      - text: Grganie pri jedle je v Japonsku prejav vďaky
-        why: V Japonsku je to neslušné.
+      - text: Grgnutie je vypustenie plynu z hrubého čreva
+        why: Pochádza zo žalúdka; črevný plyn odchádza inou cestou.
+      - text: Štikútanie bežne trvá niekoľko dní
+        why: Typicky trvá pár minút.
+      - text: Kručanie v bruchu nikdy nemá nič spoločné s plynom
+        why: Sprevádza ho pohyb plynu v črevách.
 
   - id: rozmery-tela
     type: pick
     prompt: Ktoré z týchto údajov o ľudskom tele sú pravdivé?
     difficulty: 2
     tags: [rozmery]
-    source: https://en.wikipedia.org/wiki/Human_skin
-    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Nail_(anatomy), https://en.wikipedia.org/wiki/Human_penis, https://en.wikipedia.org/wiki/Testicle"
+    source: https://www.guinnessworldrecords.com/world-records/83791-largest-human-organ; https://www.kcl.ac.uk/archive/news/ioppn/records/2015/march/am-i-normal-an-analysis-of-penis-lengths; https://pubmed.ncbi.nlm.nih.gov/19744178/; https://en.wikipedia.org/wiki/Human_skin
+    note: "Guinness: koža 180 cm vysokého muža s 70 kg má 1,5 až 2 m² a váži asi 3,8 kg, pečeň okolo 1,5 kg. KCL / Veale 2015: stoporený penis 13,12 cm, ochabnutý 9,16 cm. Nechty: Yaemsiri 2010."
     correct:
       - text: Koža dospelého má plochu 1,5 až 2 m²
-        why: Zhruba ako dvojlôžko.
-      - text: Koža tvorí asi 16 % hmotnosti tela
-        why: Najväčší orgán tela.
-      - text: Necht na ruke celý dorastie za tri až šesť mesiacov
-        why: Rastie asi 3,5 mm za mesiac.
-      - text: Necht na nohe celý dorastie za 12 až 18 mesiacov
-        why: Rastie asi o polovicu pomalšie ako na ruke.
+        why: Zhruba ako jednolôžko.
+      - text: Koža dospelého muža váži zhruba 3 až 4 kg
+        why: Podľa Guinnessovej knihy rekordov pre 180 cm vysokého muža s hmotnosťou 70 kg.
+      - text: Najväčší vnútorný orgán, pečeň, váži u dospelého muža okolo 1,5 kg
+        why: Podľa Guinnessovej knihy rekordov pre muža s hmotnosťou 70 kg.
+      - text: Necht na ruke rastie asi 3,5 mm za mesiac
+        why: Necht na nohe rastie približne polovičnou rýchlosťou.
       - text: Priemerný stoporený penis meria okolo 13 cm
         why: Prehľad štúdií z roku 2015 uvádza 13,12 cm.
-      - text: Priemerný semenník má objem okolo 18 cm³
-        why: Normálne je 15 až 25 cm³.
+      - text: Priemerný ochabnutý penis meria okolo 9 cm
+        why: Prehľad 2015 uvádza 9,16 cm.
     wrong:
       - text: Koža dospelého má plochu ako tenisový kurt
         why: Má len 1,5 až 2 m².
-      - text: Koža tvorí iba asi 2 % hmotnosti tela
-        why: Tvorí asi 16 %.
+      - text: Koža dospelého váži asi 30 kg
+        why: Váži zhruba 3 až 4 kg.
       - text: Necht na ruke dorastie celý za týždeň
-        why: Trvá to tri až šesť mesiacov.
+        why: Rastie asi 3,5 mm za mesiac, takže celý dorastie za mesiace.
       - text: Priemerný stoporený penis meria okolo 20 cm
         why: Priemer je okolo 13 cm; filmy pre dospelých nie sú štatistika.
-      - text: Priemerný semenník má objem okolo 100 cm³
-        why: Priemer je okolo 18 cm³.
+      - text: Priemerný ochabnutý penis meria okolo 15 cm
+        why: Priemer je okolo 9 cm.
 
   # ---------------------------------------------------------------- order
   - id: po-smrti-casova-os
@@ -521,21 +469,21 @@ questions:
     unit: hodín po smrti
     difficulty: 3
     tags: [smrť]
-    source: https://en.wikipedia.org/wiki/Livor_mortis
-    note: "Stuhnutosť: https://en.wikipedia.org/wiki/Rigor_mortis"
+    source: https://emedicine.medscape.com/article/1680032-overview; https://en.wikipedia.org/wiki/Livor_mortis
+    note: "Medscape (Postmortem Changes): posmrtné škvrny začínajú za 30 minút až hodinu, maximum po 8 až 12 h; stuhnutosť začína v 1 až 2 h, začína povoľovať po 24 h. Stuhnutosť: https://en.wikipedia.org/wiki/Rigor_mortis"
     items:
       - text: začínajú sa tvoriť posmrtné škvrny
-        value: 0.4
-        why: Už 20 až 30 minút po smrti.
-      - text: posmrtné škvrny sú viditeľné okom
-        value: 2
-        why: Zhruba dve hodiny po smrti.
-      - text: stuhnutosť je na vrchole
-        value: 13
-        why: Približne 13 hodín po smrti.
-      - text: svalové vlákna sa rozpadajú a stuhnutosť povoľuje
-        value: 61
-        why: 48 až 60 hodín po vrchole stuhnutosti, teda vyše dvoch dní po smrti.
+        value: 0.75
+        why: Do 30 minút až hodiny po smrti.
+      - text: nastupuje posmrtná stuhnutosť
+        value: 1.5
+        why: Zvyčajne za jednu až dve hodiny.
+      - text: posmrtné škvrny sú najviditeľnejšie
+        value: 10
+        why: Maximum dosiahnu za 8 až 12 hodín.
+      - text: stuhnutosť začína povoľovať
+        value: 24
+        why: Podľa Medscape zvyčajne po 24 až 48 hodinách.
 
   - id: rast-vlasov-nechtov
     type: order
@@ -544,15 +492,15 @@ questions:
     unit: mm za mesiac
     difficulty: 2
     tags: [chlpy, nechty]
-    source: https://en.wikipedia.org/wiki/Human_hair_growth
-    note: "Nechty: https://en.wikipedia.org/wiki/Nail_(anatomy)"
+    source: "https://www.unsw.edu.au/newsroom/news/2025/01/why-do-some-peoples-hair-and-nails-grow-quicker-than-mine; https://www.keratin.com/hair-biology/differences-in-human-hair-follicle-growth-rates-what-varies-why-it-varies-and-why-it-matters; https://pubmed.ncbi.nlm.nih.gov/19744178/; https://en.wikipedia.org/wiki/Human_hair_growth"
+    note: "Vlasy 1 cm za mesiac (UNSW; asi 0,34 mm za deň). Obočie 0,16 mm za deň, teda asi 4,8 mm za mesiac (keratin.com podľa Myersa a Hamiltona). Nechty: 3,47 a 1,62 mm za mesiac (PubMed 19744178)."
     items:
-      - text: hrubý vlas
-        value: 11.4
-        why: Asi 11,4 mm za mesiac.
-      - text: tenký vlas
-        value: 7.6
-        why: Asi 7,6 mm za mesiac.
+      - text: vlasy na hlave
+        value: 10
+        why: Asi 1 cm za mesiac.
+      - text: obočie
+        value: 4.8
+        why: Asi 0,16 mm za deň, teda zhruba 4,8 mm za mesiac.
       - text: necht na ruke
         value: 3.5
         why: Asi 3,5 mm za mesiac.
@@ -567,7 +515,8 @@ questions:
     unit: vlasov
     difficulty: 2
     tags: [chlpy]
-    source: https://en.wikipedia.org/wiki/Human_hair_growth
+    source: "https://www.healthline.com/health/how-many-hairs-on-a-human-head; https://en.wikipedia.org/wiki/Human_hair_growth"
+    note: "Healthline ich uvádza ako odhady (blondiak 150 000, hnedovlasý 110 000, čiernovlasý 100 000, ryšavý 90 000); zdroje sa v poradí líšia."
     items:
       - text: blondiak
         value: 150000
@@ -589,7 +538,7 @@ questions:
     unit: "% objemu"
     difficulty: 3
     tags: [sex]
-    source: https://en.wikipedia.org/wiki/Semen
+    source: https://my.clevelandclinic.org/health/body/semen; https://en.wikipedia.org/wiki/Semen
     items:
       - text: semenné mechúriky
         value: 70
@@ -598,8 +547,8 @@ questions:
         value: 27
         why: Asi 25 až 30 %.
       - text: semenníky (samotné spermie)
-        value: 3.5
-        why: Len 2 až 5 %, hoci ide o stovky miliónov spermií.
+        value: 3
+        why: Len 1 až 5 %, hoci ide o miliónov spermií v každom mililitri.
       - text: bulbouretrálne žľazy
         value: 0.5
         why: Menej ako 1 %.
@@ -613,10 +562,10 @@ questions:
     scale: linear
     tolerance: 5
     asOf: "2026-11"
-    why: Američan Charles Osborne štikútal od roku 1922 do roku 1990.
+    why: Američan Charles Osborne štikútal od roku 1922 do februára 1990.
     difficulty: 2
     tags: [štikútanie, rekordy]
-    source: https://en.wikipedia.org/wiki/Hiccup
+    source: https://guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups; https://en.wikipedia.org/wiki/Hiccup
 
   - id: wadlow-vyska
     type: number
@@ -626,10 +575,10 @@ questions:
     scale: linear
     tolerance: 8
     asOf: "2026-11"
-    why: Za výšku mohla zväčšená hypofýza; nosil topánky veľkosti asi 75 a zomrel v 22 rokoch.
+    why: Za výšku mohla zväčšená hypofýza; mal obuv veľkosti 37AA (47 cm) a zomrel v 22 rokoch.
     difficulty: 2
     tags: [rekordy]
-    source: https://en.wikipedia.org/wiki/Robert_Wadlow
+    source: https://www.guinnessworldrecords.com/records/hall-of-fame/robert-wadlow-tallest-man-ever; https://en.wikipedia.org/wiki/Robert_Wadlow
 
   - id: kosen-vyska
     type: number
@@ -659,27 +608,27 @@ questions:
 
   - id: moc-za-den
     type: number
-    prompt: Koľko mililitrov moču vyprodukuje dospelý človek priemerne za deň?
-    answer: 1400
+    prompt: Koľko mililitrov moču vyprodukuje dospelý človek za deň v strede normálneho rozpätia?
+    answer: 1500
     unit: ml
     scale: log
-    tolerance: 0.2
-    why: Okolo 1,4 litra; mechúr pritom pred močením bežne drží 300 až 500 ml.
+    tolerance: 0.25
+    why: Učebnice udávajú normálne rozpätie 1 až 2 litre za deň, teda zhruba 1,5 litra.
     difficulty: 1
     tags: [moč]
-    source: https://en.wikipedia.org/wiki/Urine
+    source: https://courses.lumenlearning.com/suny-ap2/chapter/physical-characteristics-of-urine/; https://en.wikipedia.org/wiki/Urine
 
   - id: stolica-za-den
     type: number
-    prompt: Koľko gramov stolice vylúči zdravý človek priemerne za deň?
+    prompt: Koľko gramov stolice vylúči zdravý človek typicky (medián) za deň?
     answer: 128
     unit: g
     scale: log
     tolerance: 0.25
-    why: V priemere 128 g čerstvej stolice, z ktorej asi 75 % je voda.
+    why: Medián je 128 g čerstvej stolice za deň (rozpätie je široké a závisí od vlákniny), z ktorej asi 75 % je voda.
     difficulty: 2
     tags: [stolica]
-    source: https://en.wikipedia.org/wiki/Human_feces
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4500995/; https://en.wikipedia.org/wiki/Human_feces"
 
   - id: prdy-za-den
     type: number
@@ -688,10 +637,10 @@ questions:
     unit: ml
     scale: log
     tolerance: 0.2
-    why: Normálny rozsah je 476 až 1 491 ml za 24 hodín, rozdelených do 8 až 20 prdov.
+    why: V klasickej štúdii s 10 zdravými dobrovoľníkmi (aj s fazuľou v jedálničku) sa denný objem pohyboval od 476 do 1 491 ml, medián bol 705 ml.
     difficulty: 3
     tags: [prdy]
-    source: https://en.wikipedia.org/wiki/Flatulence
+    source: https://pubmed.ncbi.nlm.nih.gov/1648028/; https://en.wikipedia.org/wiki/Flatulence
 
   # ---------------------------------------------------------------- choice
   - id: zapach-z-ust
@@ -699,33 +648,33 @@ questions:
     prompt: Odkiaľ pochádza zápach z úst vo väčšine prípadov?
     difficulty: 1
     tags: [smrad]
-    source: https://en.wikipedia.org/wiki/Halitosis
-    correct: { text: "z úst, najmä z povlaku na jazyku", why: "Asi 90 % prípadov má pôvod priamo v ústach, väčšinou na jazyku." }
+    source: https://www.nature.com/articles/ijos201239; https://en.wikipedia.org/wiki/Halitosis
+    correct: { text: "z úst, najmä z povlaku na jazyku", why: "Podľa prehľadu v časopise Nature má pôvod v ústnej dutine (povlak na jazyku, ďasná) asi 85 % prípadov." }
     wrong:
       - { text: "zo žalúdka", why: "Je to častá predstava, no zdroj je vo väčšine prípadov v ústach." }
-      - { text: "z pľúc", why: "Asi 90 % prípadov vzniká priamo v ústach." }
-      - { text: "z pečene", why: "Väčšinou je vinný povlak na jazyku." }
+      - { text: "z pľúc", why: "Väčšinou vzniká priamo v ústnej dutine." }
+      - { text: "z pečene", why: "Väčšinou je vinný povlak na jazyku a ďasná." }
 
   - id: zeleny-sopel
     type: choice
     prompt: Čo dáva soplu pri nádche zelenú farbu?
     difficulty: 2
     tags: [sople]
-    source: https://en.wikipedia.org/wiki/Mucus
-    correct: { text: "enzým myeloperoxidáza", why: "Obsahuje železo v hemovej skupine, ktorá je zelená." }
+    source: https://www.sciencefocus.com/the-human-body/why-is-snot-green/; https://en.wikipedia.org/wiki/Mucus
+    correct: { text: "enzým myeloperoxidáza", why: "Vyrábajú ho biele krvinky a jeho pigment so železom farbí hlien dozelena." }
     wrong:
       - { text: "chlorofyl zo zeleniny", why: "Šalát s tým nemá nič spoločné." }
       - { text: "žlč", why: "Žlč farbí stolicu, nie sople." }
-      - { text: "zelené baktérie", why: "Zelený sopeľ býva aj pri vírusoch; farbu robí enzým." }
+      - { text: "zelené baktérie", why: "Farbu robí enzým z bielych krviniek, nie zelené baktérie." }
 
   - id: puberta-skor
     type: choice
     prompt: Kto v priemere začína pubertu skôr?
     difficulty: 1
     tags: [puberta]
-    source: https://en.wikipedia.org/wiki/Puberty
-    correct: { text: "dievčatá, asi o rok a pol", why: "Dievčatá okolo 10,5 roka, chlapci okolo 11,5 až 12 rokov." }
+    source: https://courses.lumenlearning.com/adolescent/chapter/puberty-begins/; https://www.nichd.nih.gov/health/topics/factsheets/puberty; https://en.wikipedia.org/wiki/Puberty
+    correct: { text: "dievčatá, v priemere asi o rok", why: "Dievčatá začínajú v priemere okolo 10 až 11 rokov, chlapci okolo 11 až 12 rokov." }
     wrong:
       - { text: "chlapci, asi o rok", why: "Je to naopak, dievčatá začínajú skôr." }
-      - { text: "obe pohlavia v rovnakom veku", why: "Dievčatá v priemere asi o 18 mesiacov skôr." }
-      - { text: "chlapci, asi o tri roky", why: "Chlapci začínajú neskôr, okolo 11,5 až 12 rokov." }
+      - { text: "obe pohlavia v rovnakom veku", why: "Dievčatá začínajú v priemere o rok skôr." }
+      - { text: "chlapci, asi o tri roky", why: "Chlapci začínajú neskôr, okolo 11 až 12 rokov." }

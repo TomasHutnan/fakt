@@ -32,10 +32,10 @@ questions:
     type: pick
     prompt: "Ktoré dvojice „hláška – film“ sedia?"
     difficulty: 2
-    source: "https://cs.wikiquote.org/wiki/D%C3%ADlo:Obecn%C3%A1_%C5%A1kola https://cs.wikiquote.org/wiki/D%C3%ADlo:Vesni%C4%8Dko_m%C3%A1_st%C5%99ediskov%C3%A1 https://cs.wikiquote.org/wiki/D%C3%ADlo:Limon%C3%A1dov%C3%BD_Joe_aneb_Ko%C5%88sk%C3%A1_opera https://cs.wikiquote.org/wiki/D%C3%ADlo:Post%C5%99i%C5%BEiny https://cs.wikiquote.org/wiki/D%C3%ADlo:Kolja https://cs.wikipedia.org/wiki/J%C3%A1chyme,_ho%C4%8F_ho_do_stroje! https://cs.wikipedia.org/wiki/Mare%C4%8Dku,_podejte_mi_pero! https://sk.wikiquote.org/wiki/Pacho,_hybsk%C3%BD_zbojn%C3%ADk"
+    source: "https://www.kfilmu.net/film/postriziny/hlasky/; https://www.kfilmu.net/film/obecnaskola/hlasky/; https://www.kfilmu.net/film/limjoe/hlasky/; https://www.kfilmu.net/film/vesnicka/hlasky/; https://www.kfilmu.net/film/jachym/hlasky/; https://www.kfilmu.net/film/marecek/hlasky/; https://humpolec.cz/mesto/hlinikarium/; https://cs.wikiquote.org/wiki/D%C3%ADlo:Obecn%C3%A1_%C5%A1kola; https://cs.wikiquote.org/wiki/D%C3%ADlo:Post%C5%99i%C5%BEiny; https://sk.wikiquote.org/wiki/Pacho,_hybsk%C3%BD_zbojn%C3%ADk"
     correct:
-      - { text: "„Neber úplatky, neber úplatky, nebo se z toho zblázníš.“ – Jáchyme, hoď ho do stroje!", why: "Hláška tak zľudovela, že ju ľudia citovali aj pri vybavovaní na úradoch." }
-      - { text: "„Hliník se odstěhoval do Humpolce.“ – Marečku, podejte mi pero!", why: "Veta sa ujala tak, že má v Humpolci vlastné múzeum." }
+      - { text: "„Neber úplatky, neber úplatky, nebo se z toho zblázníš.“ – Jáchyme, hoď ho do stroje!", why: "Replika vedúceho autodielne v scéne kurzu proti braniu úplatkov." }
+      - { text: "„Hliník se odstěhoval do Humpolce.“ – Marečku, podejte mi pero!", why: "Veta sa ujala tak, že má v Humpolci vlastné recesistické múzeum." }
       - { text: "„Kolaloka, to je zákon!“ – Limonádový Joe", why: "Hrdina, ktorý pije len Kolalokovu limonádu." }
       - { text: "„Pan Chroust je blbec!“ – Obecná škola", why: "Otec Souček (Zdeněk Svěrák) synovi Edovi." }
       - { text: "„Vy jednou špatně skončíte, pane doktore.“ – Vesničko má středisková", why: "Pávek doktorovi Skružnému; ten odpovedá: „To každej, Karle.“" }
@@ -64,8 +64,8 @@ questions:
     type: choice
     prompt: "Kto v Obecnej škole vyhlasuje školským rozhlasom „Neolizujte železné zábradlí! Neolizujte ani namrzlé kliky dveří!“?"
     difficulty: 2
-    source: "https://cs.wikiquote.org/wiki/D%C3%ADlo:Obecn%C3%A1_%C5%A1kola"
-    correct: { text: "Pán riaditeľ (Rudolf Hrušínský)", why: "Ten istý riaditeľ pozýva rodičov, „kteří chtějí vidět Idiota“, do riaditeľne." }
+    source: "https://www.opengate.cz/en/blog/news-from-primary-school-2167; https://www.kfilmu.net/film/obecnaskola/hlasky/; https://cs.wikiquote.org/wiki/D%C3%ADlo:Obecn%C3%A1_%C5%A1kola"
+    correct: { text: "Pán riaditeľ (Rudolf Hrušínský)", why: "Ten istý riaditeľ pozýva rodičov, ktorí chcú vidieť Idiota, do riaditeľne." }
     wrong:
       - { text: "Učiteľ Igor Hnízdo (Jan Tříska)", why: "Ten sa triede predstaví úderom do tabule so svojím menom." }
       - { text: "Otec Souček (Zdeněk Svěrák)", why: "Ten sa doma rozčuľuje na pána Chrousta." }
@@ -75,7 +75,7 @@ questions:
     type: choice
     prompt: "Kto v Limonádovom Joeovi tvrdí: „Alkohol podávaný v malých dávkách neškodí v jakémkoliv množství!“?"
     difficulty: 2
-    source: "https://cs.wikiquote.org/wiki/D%C3%ADlo:Limon%C3%A1dov%C3%BD_Joe_aneb_Ko%C5%88sk%C3%A1_opera"
+    source: "https://www.kfilmu.net/film/limjoe/hlasky/; https://cs.wikiquote.org/wiki/D%C3%ADlo:Limon%C3%A1dov%C3%BD_Joe_aneb_Ko%C5%88sk%C3%A1_opera"
     correct: { text: "Horác-Hogofogo (Miloš Kopecký)", why: "Darebák, ktorý má aj hlášku „Setřu tvůj pel, poupátko.“" }
     wrong:
       - { text: "Limonádový Joe (Karel Fiala)", why: "Ten pije výhradne limonádu: „Kolaloka, to je zákon!“" }
@@ -86,7 +86,7 @@ questions:
     type: choice
     prompt: "Kto vo filme Vesničko má středisková hovorí: „Vy ste se zase kochal, že jo, pane doktore“?"
     difficulty: 1
-    source: "https://cs.wikiquote.org/wiki/D%C3%ADlo:Vesni%C4%8Dko_m%C3%A1_st%C5%99ediskov%C3%A1"
+    source: "https://www.kfilmu.net/film/vesnicka/hlasky/; https://www.nafilmy.com/vesnicko-ma-strediskova/hlasky; https://cs.wikiquote.org/wiki/D%C3%ADlo:Vesni%C4%8Dko_m%C3%A1_st%C5%99ediskov%C3%A1"
     correct: { text: "Šofér Karel Pávek (Marián Labuda)", why: "Vyčíta to doktorovi Skružnému, ktorý sa za volantom kochá." }
     wrong:
       - { text: "Doktor Skružný (Rudolf Hrušínský)", why: "Je to ten, kto sa kochá; odpovedá „Vono to snad nemá brzdy nebo co.“" }
@@ -110,12 +110,12 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: "https://cs.wikiquote.org/wiki/D%C3%ADlo:Limon%C3%A1dov%C3%BD_Joe_aneb_Ko%C5%88sk%C3%A1_opera https://cs.wikiquote.org/wiki/D%C3%ADlo:J%C3%A1chyme,_ho%C4%8F_ho_do_stroje! https://cs.wikipedia.org/wiki/Mare%C4%8Dku,_podejte_mi_pero! https://cs.wikiquote.org/wiki/D%C3%ADlo:Post%C5%99i%C5%BEiny https://cs.wikiquote.org/wiki/D%C3%ADlo:Vesni%C4%8Dko_m%C3%A1_st%C5%99ediskov%C3%A1 https://cs.wikiquote.org/wiki/D%C3%ADlo:Obecn%C3%A1_%C5%A1kola https://cs.wikiquote.org/wiki/D%C3%ADlo:Kolja https://cs.wikiquote.org/wiki/D%C3%ADlo:Pel%C3%AD%C5%A1ky"
+    source: "https://www.nafilmy.com/limonadovy-joe-aneb-konska-opera/hlasky; https://www.nafilmy.com/jachyme-hod-ho-do-stroje/hlasky; https://www.nafilmy.com/marecku-podejte-mi-pero/hlasky; https://www.filmovyprehled.cz/en/film/397282/postriziny; https://www.nafilmy.com/vesnicko-ma-strediskova/hlasky; https://www.nafilmy.com/obecna-skola/hlasky; https://www.nafilmy.com/kolja/hlasky; https://www.nafilmy.com/pelisky/hlasky"
     items:
       - { text: "„Kolaloka, to je zákon!“", value: 1964, why: "Limonádový Joe aneb Koňská opera, 1964." }
       - { text: "„Neber úplatky, neber úplatky…“", value: 1974, why: "Jáchyme, hoď ho do stroje!, 1974." }
       - { text: "„Hliník se odstěhoval do Humpolce.“", value: 1976, why: "Marečku, podejte mi pero!, 1976." }
-      - { text: "„Pro mě za mě, vlezte si třeba na komín.“", value: 1980, why: "Postřižiny, 1980." }
+      - { text: "„Pro mě za mě, vlezte si třeba na komín.“", value: 1980, why: "Postřižiny, natáčané v roku 1980 (premiéra 1981)." }
       - { text: "„Vy ste se zase kochal, že jo, pane doktore.“", value: 1985, why: "Vesničko má středisková, natočená v roku 1985 (premiéra 1986)." }
       - { text: "„Neolizujte železné zábradlí!“", value: 1991, why: "Obecná škola, 1991." }
       - { text: "„Hudbu nezajímají rasy a národy.“", value: 1996, why: "Kolja, 1996." }
@@ -125,7 +125,7 @@ questions:
     type: pick
     prompt: "Ktoré z týchto viet zaznejú vo filme Casablanca (1942)?"
     difficulty: 3
-    source: "https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Movie_Quotes https://en.wikipedia.org/wiki/Play_it_again,_Sam"
+    source: "https://filmsite.org/afi400quotes.html; https://www.tcm.com/articles/90473/play-it-again-sam; https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Movie_Quotes"
     correct:
       - { text: "Here's looking at you, kid.", why: "V ankete AFI piata najlepšia filmová hláška." }
       - { text: "Louis, I think this is the beginning of a beautiful friendship.", why: "V ankete AFI na 20. mieste." }
@@ -145,7 +145,7 @@ questions:
     type: pick
     prompt: "Ktoré dvojice „hláška – film“ sedia?"
     difficulty: 1
-    source: "https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Movie_Quotes"
+    source: "https://filmsite.org/afi400quotes.html; https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Movie_Quotes"
     correct:
       - { text: "„I'll be back.“ – Terminátor", why: "Rok 1984." }
       - { text: "„Hasta la vista, baby.“ – Terminátor 2: Deň zúčtovania", why: "Pokračovanie z roku 1991." }
@@ -169,7 +169,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: "https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Movie_Quotes"
+    source: "https://filmsite.org/afi400quotes.html; https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Movie_Quotes"
     items:
       - { text: "„Here's looking at you, kid.“ (Casablanca)", value: 1942, why: "Casablanca, 1942." }
       - { text: "„Bond. James Bond.“ (Dr. No)", value: 1962, why: "Dr. No, 1962." }
@@ -184,11 +184,11 @@ questions:
     type: pick
     prompt: "Ktoré z týchto slávnych viet v uvedenom diele alebo situácii v skutočnosti nikdy nezazneli?"
     difficulty: 2
-    source: "https://en.wikipedia.org/wiki/Beam_me_up,_Scotty https://en.wikipedia.org/wiki/Play_it_again,_Sam https://en.wikipedia.org/wiki/Sherlock_Holmes https://en.wikipedia.org/wiki/Houston,_we_have_a_problem https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Movie_Quotes"
+    source: "https://quoteinvestigator.com/2016/07/14/watson/; https://www.mentalfloss.com/entertainment/star-trek/did-captain-kirk-say-beam-me-up-scotty; https://www.tcm.com/articles/90473/play-it-again-sam; https://www.nasa.gov/history/houston-weve-had-a-problem/; https://filmsite.org/afi400quotes.html; https://en.wikipedia.org/wiki/Houston,_we_have_a_problem"
     correct:
-      - { text: "„Beam me up, Scotty.“ – v seriáloch a filmoch Star Trek", why: "Kapitán Kirk to presne takto nepovedal v žiadnej epizóde ani filme." }
-      - { text: "„Play it again, Sam.“ – vo filme Casablanca", why: "Vo filme zaznie „Play it, Sam. Play 'As Time Goes By.'“" }
-      - { text: "„Elementary, my dear Watson.“ – v Doylových príbehoch o Sherlockovi Holmesovi", why: "V 60 príbehoch to nie je; povie to až Holmes vo filme z roku 1939." }
+      - { text: "„Beam me up, Scotty.“ – v seriáloch a filmoch Star Trek", why: "Kapitán Kirk to presne takto nepovedal v žiadnej epizóde seriálu." }
+      - { text: "„Play it again, Sam.“ – vo filme Casablanca", why: "Presne takto to vo filme nezaznie; je to slávny omyl." }
+      - { text: "„Elementary, my dear Watson.“ – v Doylových príbehoch o Sherlockovi Holmesovi", why: "V 60 príbehoch to nie je; až vo filme Návrat Sherlocka Holmesa (1929) znie „Elementary, my dear Watson“." }
       - { text: "„Houston, we have a problem.“ – počas skutočnej misie Apollo 13", why: "Jack Swigert povedal „Okay, Houston … we've had a problem here.“" }
     wrong:
       - { text: "„Play it, Sam.“ – vo filme Casablanca", why: "Presne toto vo filme zaznie." }
@@ -220,39 +220,39 @@ questions:
     type: pick
     prompt: "Ktoré z týchto výrokov Winston Churchill preukázateľne povedal?"
     difficulty: 3
-    source: "https://en.wikiquote.org/wiki/Winston_Churchill https://en.wikipedia.org/wiki/Blood,_toil,_tears_and_sweat"
+    source: "https://winstonchurchill.org/resources/speeches/1940-the-finest-hour/blood-toil-tears-and-sweat/; https://winstonchurchill.org/resources/speeches/1940-the-finest-hour/the-few/; https://winstonchurchill.org/resources/speeches/1940-the-finest-hour/we-shall-fight-on-the-beaches/; https://api.parliament.uk/historic-hansard/commons/1947/nov/11/parliament-bill; https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/; https://quoteinvestigator.com/2013/09/03/success-final/; https://richardlangworth.com/optimist-pessimists; https://barrypopik.com/blog/there_is_no_such_thing_as_a_good_tax; https://quoteinvestigator.com/2014/08/27/drink-it/; https://en.wikiquote.org/wiki/Winston_Churchill"
     correct:
-      - { text: "I have nothing to offer but blood, toil, tears, and sweat.", why: "Krv, drina, slzy a pot – prvý prejav v Dolnej snemovni ako premiér, 13. mája 1940." }
+      - { text: "I have nothing to offer but blood, toil, tears and sweat.", why: "Krv, drina, slzy a pot – prvý prejav v Dolnej snemovni ako premiér, 13. mája 1940." }
       - { text: "Never in the field of human conflict was so much owed by so many to so few.", why: "O pilotoch RAF v bitke o Britániu, august 1940." }
       - { text: "…democracy is the worst form of government except all those other forms that have been tried…", why: "Dolná snemovňa, 11. novembra 1947; sám uviedol, že „it has been said“." }
       - { text: "We shall fight on the beaches, we shall fight on the landing grounds…", why: "Budeme bojovať na plážach – jeden z jeho najslávnejších vojnových prejavov." }
     wrong:
-      - { text: "Success is not final, failure is not fatal: it is the courage to continue that counts.", why: "Pochádza z reklamnej kampane na pivo Budweiser z konca 30. rokov." }
-      - { text: "If you're going through hell, keep going.", why: "Ak ideš peklom, choď ďalej – v 50 miliónoch slov od Churchilla a o ňom sa nenašlo." }
-      - { text: "If you're not a liberal when you're 25, you have no heart…", why: "Churchillovo centrum: „niet záznamu, že by to niekto od neho počul“." }
-      - { text: "A pessimist sees the difficulty in every opportunity; an optimist sees the opportunity in every difficulty.", why: "Langworthova zbierka Churchillových citátov ho vedie medzi falošnými." }
-      - { text: "There is no such thing as a good tax.", why: "Povedal ho senátor z Oklahomy Thomas Gore v roku 1935." }
-      - { text: "If I were your husband I'd drink it.", why: "Vtip je americký humor z roku 1899 (káva v ňom pribudla až neskôr), nie odpoveď lady Astorovej." }
+      - { text: "Success is not final, failure is not fatal: it is the courage to continue that counts.", why: "Najstaršia známa podoba je z reklamy na pivo Budweiser z 30. rokov; Churchillovi ju pripísali až neskôr." }
+      - { text: "If you're going through hell, keep going.", why: "Ak ideš peklom, choď ďalej – International Churchill Society ju v jeho slovách nenašla." }
+      - { text: "If you're not a liberal when you're 25, you have no heart…", why: "International Churchill Society: nie je záznam, že by to od neho niekto počul." }
+      - { text: "A pessimist sees the difficulty in every opportunity; an optimist sees the opportunity in every difficulty.", why: "Churchillov znalec Richard Langworth ho vedie medzi výrokmi, ktoré Churchill nepovedal." }
+      - { text: "There is no such thing as a good tax.", why: "V Churchillových publikovaných slovách sa nenašiel; najstaršie doložené použitie je od senátora Thomasa Gora z roku 1935." }
+      - { text: "If I were your husband I'd drink it.", why: "Podobný vtip (s čajom) vyšiel v amerických novinách už v roku 1899; s Churchillom ho spájajú až texty od roku 1949." }
 
   - id: nedolozene-vyroky
     type: pick
     prompt: "Ktoré z týchto slávnych výrokov podľa historikov a zbierok citátov uvedená osoba nikdy preukázateľne nepovedala?"
     difficulty: 2
-    source: "https://en.wikipedia.org/wiki/Let_them_eat_cake https://en.wikipedia.org/wiki/Evelyn_Beatrice_Hall https://en.wikipedia.org/wiki/And_yet_it_moves https://en.wikipedia.org/wiki/L%27%C3%89tat,_c%27est_moi https://en.wikiquote.org/wiki/Mahatma_Gandhi https://en.wikiquote.org/wiki/Mark_Twain https://en.wikipedia.org/wiki/Ich_bin_ein_Berliner https://en.wikipedia.org/wiki/Tear_down_this_wall! https://en.wikipedia.org/wiki/Winning_isn%27t_everything;_it%27s_the_only_thing https://en.wikipedia.org/wiki/Olympic_symbols https://en.wikipedia.org/wiki/Standing_on_the_shoulders_of_giants"
+    source: "https://csmonitor.com/USA/Politics/2011/0603/Political-misquotes-The-10-most-famous-things-never-actually-said/Let-them-eat-cake.-Marie-Antoinette; https://quoteinvestigator.com/2015/06/01/defend-say/; https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/; https://www.revueconflits.com/louis-xiv-monarchie/; https://quoteinvestigator.com/2017/10/23/be-change/; https://quoteinvestigator.com/2010/12/27/eye-for-eye-blind; https://quoteinvestigator.com/2012/09/19/easy-quit-smoking/; https://www.presidency.ucsb.edu/documents/remarks-the-rudolph-wilde-platz-berlin; https://www.presidency.ucsb.edu/documents/remarks-east-west-relations-the-brandenburg-gate-west-berlin; https://newtonproject.ox.ac.uk/view/texts/normalized/OTHE00101; https://quoteinvestigator.com/2017/03/13/winning/; https://www.olympedia.org/definitions/117; https://en.wikipedia.org/wiki/Let_them_eat_cake; https://en.wikipedia.org/wiki/Ich_bin_ein_Berliner"
     correct:
-      - { text: "Mária Antoinetta: „Nech jedia koláče!“", why: "Príbeh je už v Rousseauových Vyznaniach, keď mala deväť rokov a vo Francúzsku ešte nebola." }
-      - { text: "Voltaire: „Nesúhlasím s tým, čo hovoríte, ale až do smrti budem brániť vaše právo to hovoriť.“", why: "Napísala to jeho životopiskyňa Evelyn Beatrice Hall v roku 1906 ako zhrnutie jeho postoja." }
-      - { text: "Galileo Galilei pred inkvizíciou: „A predsa sa točí!“", why: "Súdne záznamy ani prvý životopis to neuvádzajú; prvý raz to tlačou vyšlo až v roku 1757." }
-      - { text: "Ľudovít XIV.: „Štát som ja!“", why: "V záznamoch parlamentu nie je; frázu mu pripísal Lémontey až v roku 1818." }
-      - { text: "Gándhí: „Buď tou zmenou, ktorú chceš vidieť vo svete.“", why: "Podľa New York Times pre ňu „niet spoľahlivého dokladu“; stopy vedú k americkému projektu zo 70. rokov." }
-      - { text: "Gándhí: „Oko za oko a celý svet oslepne.“", why: "Vložil mu ju do úst scenárista filmu Gándhí (1982) John Briley." }
-      - { text: "Mark Twain: „Správy o mojej smrti sú veľmi prehnané.“", why: "Twain napísal „the report of my death was an exaggeration“; známa verzia je skomolenina." }
+      - { text: "Mária Antoinetta: „Nech jedia koláče!“", why: "Príbeh je už v Rousseauových Vyznaniach (dokončených 1769), keď mala 14 rokov a bola ešte v Rakúsku." }
+      - { text: "Voltaire: „Nesúhlasím s tým, čo hovoríte, ale až do smrti budem brániť vaše právo to hovoriť.“", why: "Najstaršie doložené je v knihe jeho životopiskyne Evelyn Beatrice Hall z roku 1906 ako zhrnutie jeho postoja." }
+      - { text: "Galileo Galilei pred inkvizíciou: „A predsa sa točí!“", why: "Pred inkvizíciou to takmer iste nepovedal; v tlači sa to prvý raz objavilo až v roku 1757 (Baretti)." }
+      - { text: "Ľudovít XIV.: „Štát som ja!“", why: "Podľa historikov ju nikdy nepovedal; ide o legendu o zasadnutí parlamentu z roku 1655." }
+      - { text: "Gándhí: „Buď tou zmenou, ktorú chceš vidieť vo svete.“", why: "Podľa New York Times pre ňu „niet spoľahlivého dokladu“; najstaršia známa podoba je z roku 1974 od Američanky Arleen Lorrance." }
+      - { text: "Gándhí: „Oko za oko a celý svet oslepne.“", why: "Vo filme Gándhí (1982) ju hovorí hlavná postava; presná citácia od Gándhího sa nenašla (Quote Investigator)." }
+      - { text: "Mark Twain: „Prestať fajčiť je ľahké. Ja som to urobil už tisíckrát.“", why: "Quote Investigator nenašiel dôkaz, že to Twain povedal alebo napísal; vtip sa pripisuje aj iným." }
     wrong:
       - { text: "John F. Kennedy: „Ich bin ein Berliner.“", why: "Povedal to v Západnom Berlíne 26. júna 1963." }
       - { text: "Ronald Reagan: „Mr. Gorbachev, tear down this wall!“", why: "Pri Brandenburskej bráne 12. júna 1987." }
       - { text: "Isaac Newton: „Ak som videl ďalej, bolo to preto, že som stál na pleciach obrov.“", why: "Napísal to v liste Robertovi Hookovi (1675), hoci obraz je starší, od Bernarda z Chartres." }
-      - { text: "Vince Lombardi: „Víťazstvo nie je všetko, je to jediné, na čom záleží.“", why: "Lombardi ju naozaj používal od roku 1959, len ju vymyslel tréner Red Sanders." }
-      - { text: "Pierre de Coubertin: „Na olympijských hrách nie je najdôležitejšie vyhrať, ale zúčastniť sa.“", why: "Coubertin ju hlásal, prevzal ju však z kázne biskupa Ethelberta Talbota z roku 1908." }
+      - { text: "Vince Lombardi: „Víťazstvo nie je všetko, je to jediné, na čom záleží.“", why: "Lombardi ju používal, no najstaršie doložené použitie je od trénera Reda Sanders z roku 1948." }
+      - { text: "Pierre de Coubertin: „Na olympijských hrách nie je najdôležitejšie vyhrať, ale zúčastniť sa.“", why: "Coubertin ju hlásal; inšpiroval ho biskup Ethelbert Talbot (kázeň 1908), ktorý však takto doslova nehovoril." }
 
   - id: poradie-svetove-vyroky
     type: order
@@ -260,20 +260,20 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: "https://en.wikipedia.org/wiki/Blood,_toil,_tears_and_sweat https://en.wikipedia.org/wiki/Elvis_has_left_the_building https://en.wikipedia.org/wiki/Ich_bin_ein_Berliner https://en.wikipedia.org/wiki/More_popular_than_Jesus https://en.wikipedia.org/wiki/Apollo_11 https://en.wikipedia.org/wiki/Tear_down_this_wall!"
+    source: "https://winstonchurchill.org/resources/speeches/1940-the-finest-hour/blood-toil-tears-and-sweat/; https://wordhistories.net/2018/10/07/elvis-left-building/; https://www.presidency.ucsb.edu/documents/remarks-the-rudolph-wilde-platz-berlin; https://beatlesbible.com/1966/03/04/how-does-a-beatle-live-by-maureen-cleave; https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.step.html; https://www.presidency.ucsb.edu/documents/remarks-east-west-relations-the-brandenburg-gate-west-berlin; https://en.wikipedia.org/wiki/Elvis_has_left_the_building"
     items:
       - { text: "Churchill: „Blood, toil, tears and sweat“", value: 1940, why: "13. mája 1940, prvý Churchillov prejav vo funkcii premiéra." }
-      - { text: "„Elvis has left the building“", value: 1956, why: "Promotér Horace Logan, 15. decembra 1956 v Shreveporte." }
+      - { text: "„Elvis has left the building“", value: 1956, why: "Rok 1956: tradične sa pripisuje rozhlasovému producentovi Horaceovi Loganovi (15. decembra), no promotér Oscar Davis ju mal použiť už 22. novembra 1956." }
       - { text: "Kennedy: „Ich bin ein Berliner“", value: 1963, why: "26. júna 1963 v Západnom Berlíne." }
       - { text: "Lennon: Beatles sú „more popular than Jesus“", value: 1966, why: "Rozhovor z roku 1966; v USA potom pálili platne Beatles." }
-      - { text: "Armstrong: „That's one small step for [a] man…“", value: 1969, why: "Pristátie Apolla 11 na Mesiaci, 1969." }
+      - { text: "Armstrong: „That's one small step for [a] man…“", value: 1969, why: "Prvý krok na Mesiaci, misia Apollo 11, 20. júla 1969." }
       - { text: "Reagan: „Mr. Gorbachev, tear down this wall!“", value: 1987, why: "12. júna 1987 pri Brandenburskej bráne." }
 
   - id: ich-bin-ein-berliner
     type: choice
     prompt: "Kto v roku 1963 v Západnom Berlíne povedal „Ich bin ein Berliner“?"
     difficulty: 1
-    source: "https://en.wikipedia.org/wiki/Ich_bin_ein_Berliner https://en.wikipedia.org/wiki/Tear_down_this_wall! https://en.wikipedia.org/wiki/I_Have_a_Dream https://en.wikipedia.org/wiki/Blood,_toil,_tears_and_sweat"
+    source: "https://www.presidency.ucsb.edu/documents/remarks-the-rudolph-wilde-platz-berlin; https://www.presidency.ucsb.edu/documents/remarks-east-west-relations-the-brandenburg-gate-west-berlin; https://kinginstitute.stanford.edu/i-have-dream; https://winstonchurchill.org/resources/speeches/1940-the-finest-hour/blood-toil-tears-and-sweat/; https://en.wikipedia.org/wiki/Ich_bin_ein_Berliner"
     correct: { text: "John F. Kennedy", why: "26. júna 1963, necelé dva roky po postavení Berlínskeho múru." }
     wrong:
       - { text: "Ronald Reagan", why: "Ten v Berlíne v roku 1987 vyzval Gorbačova, aby múr zbúral." }
@@ -284,7 +284,7 @@ questions:
     type: choice
     prompt: "Kto ako prvý použil frázu „survival of the fittest“ (prežitie najschopnejších)?"
     difficulty: 3
-    source: "https://en.wikipedia.org/wiki/Survival_of_the_fittest"
+    source: "https://www.darwinproject.ac.uk/commentary/survival-fittest; https://darwin-online.org.uk/EditorialIntroductions/Chancellor_Origin5th.html; https://en.wikipedia.org/wiki/Survival_of_the_fittest"
     correct: { text: "Herbert Spencer", why: "V Principles of Biology (1864), po prečítaní Darwinovho O pôvode druhov." }
     wrong:
       - { text: "Charles Darwin", why: "Ten ju prevzal od Spencera až neskôr, v knihe z roku 1868." }
@@ -295,7 +295,7 @@ questions:
     type: choice
     prompt: "Čo v skutočnosti povedal Jack Swigert z Apolla 13 riadiacemu stredisku po výbuchu na palube?"
     difficulty: 3
-    source: "https://en.wikipedia.org/wiki/Houston,_we_have_a_problem https://en.wikipedia.org/wiki/Apollo_11"
+    source: "https://www.nasa.gov/history/houston-weve-had-a-problem/; https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.step.html; https://en.wikipedia.org/wiki/Houston,_we_have_a_problem"
     correct: { text: "„Okay, Houston … we've had a problem here.“", why: "Mali sme tu problém – v minulom čase." }
     wrong:
       - { text: "„Houston, we have a problem.“", why: "Populárna skomolenina, ktorú preslávil film Apollo 13 (1995)." }
@@ -308,7 +308,7 @@ questions:
     difficulty: 2
     source: "https://www.startitup.sk/?p=759364 https://www.teraz.sk/ms-v-hokeji-2022/hokej-ms2002-zlato-od-triumfalneho-go/632448-clanok.html"
     correct:
-      - { text: "„Sme majstri sveta! Sme majstri sveta!“ – finále MS v hokeji 2002", why: "Miloš Kováč po výhre nad Ruskom 4:3 v Göteborgu." }
+      - { text: "„Sme majstri sveta! Sme majstri sveta!“ – finále MS v hokeji 2002", why: "Miloš Kováč po víťaznom finále 4:3." }
       - { text: "„Riško, nech ti to vyjde. Dáva gól! Sme vo finále!“ – semifinále MS 2002 proti Švédsku", why: "Rozhodujúci nájazd Richarda Lintnera poslal Slovensko do finále." }
       - { text: "„Petra Vlhová je olympijskou víťazkou!“ – slalom na ZOH 2022", why: "Marcel Merčiak, Peking 2022." }
       - { text: "„Peťo je majstrom sveta!“ – Saganov prvý titul v Richmonde", why: "„Peťo, poď! Peťo, ešte poď!“ znelo v cieli v USA." }
@@ -345,10 +345,10 @@ questions:
 
   - id: jagr-barcelona
     type: choice
-    prompt: "Kto po zápase so Slovenskom na MS 2011 žartoval: „My hrajeme jako Barcelona, akorát nám první dvě třetiny chyběl Messi“?"
+    prompt: "Kto po zápase so Slovenskom na MS 2011 žartoval: „Dvě třetiny jsme hráli jako Barcelona. Jenom nám chyběl Messi“?"
     difficulty: 1
-    source: "https://cs.wikiquote.org/wiki/Jarom%C3%ADr_J%C3%A1gr"
-    correct: { text: "Jaromír Jágr", why: "Povedal to v rozhovore pre Českú televíziu; Česi federálne derby vyhrali." }
+    source: "https://www.denik.cz/hokej/slavne-hlasky-jaromira-jagra-nejsem-gott-chybejici-messi-i-sezrana-nominace-2022/; https://cs.wikiquote.org/wiki/Jarom%C3%ADr_J%C3%A1gr"
+    correct: { text: "Jaromír Jágr", why: "Povedal to po zápase so Slovenskom na MS 2011." }
     wrong:
       - { text: "Miroslav Šatan", why: "Hral za Slovensko, ktoré v tom zápase prehralo." }
       - { text: "Peter Sagan", why: "Cyklista, nie hokejista." }
@@ -401,19 +401,19 @@ questions:
     type: choice
     prompt: "Kto v roku 1966 vyhlásil, že Beatles sú „more popular than Jesus“ (populárnejší ako Ježiš)?"
     difficulty: 1
-    source: "https://en.wikipedia.org/wiki/More_popular_than_Jesus"
-    correct: { text: "John Lennon", why: "V Londýne nikoho nepohoršil, v USA potom pálili platne Beatles a protestoval aj Ku-klux-klan." }
+    source: "https://beatlesbible.com/1966/03/04/how-does-a-beatle-live-by-maureen-cleave; https://ultimateclassicrock.com/john-lennon-beatles-more-popular-than-jesus/; https://en.wikipedia.org/wiki/More_popular_than_Jesus"
+    correct: { text: "John Lennon", why: "V Londýne nikoho nepohoršil, v USA ho potom rádiá spustili bojkot a pálenie platní Beatles." }
     wrong:
-      - { text: "Paul McCartney", why: "Výrok patrí Lennonovi; ten sa za neho napokon ospravedlňoval na tlačovkách." }
+      - { text: "Paul McCartney", why: "Výrok patrí Lennonovi; ten ho potom vysvetľoval na tlačových konferenciách." }
       - { text: "Elvis Presley", why: "O ňom sa hovorilo „Elvis has left the building“, toto nie." }
-      - { text: "Ringo Starr", why: "Bubeník Beatles; výrok je Lennonov z rozhovoru pre londýnsky Evening Standard." }
+      - { text: "Ringo Starr", why: "Bubeník Beatles; výrok je Lennonov z rozhovoru pre londýnsky Evening Standard (4. marca 1966)." }
 
   - id: elvis-left-the-building
     type: choice
-    prompt: "Kto prvý raz ohlásil „Elvis has left the building“ (Elvis opustil budovu)?"
+    prompt: "Komu sa tradične pripisuje, že v roku 1956 ohlásil „Elvis has left the building“ (Elvis opustil budovu)?"
     difficulty: 2
-    source: "https://en.wikipedia.org/wiki/Elvis_has_left_the_building"
-    correct: { text: "Promotér Horace Logan", why: "V decembri 1956 v Shreveporte, aby sa fanúšikovia prestali dožadovať prídavku." }
+    source: "https://wordhistories.net/2018/10/07/elvis-left-building/; https://www.thecurrent.org/feature/2015/12/14/today-in-music-history-elvis-presley-on-louisiana-hayride; https://en.wikipedia.org/wiki/Elvis_has_left_the_building"
+    correct: { text: "Rozhlasový producent Horace Logan", why: "Tradične uvádzaný autor, december 1956 v Shreveporte; novinové archívy však ukazujú, že promotér Oscar Davis ju použil už 22. novembra 1956 v Toledu." }
     wrong:
       - { text: "Elvis Presley sám", why: "Veta je o ňom, nie od neho." }
       - { text: "John Lennon", why: "Ten sa preslávil vetou, že Beatles sú populárnejší ako Ježiš." }
@@ -423,19 +423,19 @@ questions:
     type: pick
     prompt: "Ktoré dvojice „výrok – autor“ sedia?"
     difficulty: 1
-    source: "https://en.wikipedia.org/wiki/Veni,_vidi,_vici https://en.wikipedia.org/wiki/Alea_iacta_est https://en.wikipedia.org/wiki/Eureka_(word) https://en.wikiquote.org/wiki/Archimedes https://en.wikipedia.org/wiki/Cogito,_ergo_sum https://en.wikipedia.org/wiki/I_know_that_I_know_nothing https://en.wikipedia.org/wiki/Standing_on_the_shoulders_of_giants"
+    source: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html; https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html; https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html; https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Marcellus*.html; https://plato.stanford.edu/entries/descartes-epistemology/; https://classics.mit.edu/Plato/apology.html; https://newtonproject.ox.ac.uk/view/texts/normalized/OTHE00101; https://en.wikipedia.org/wiki/Veni,_vidi,_vici"
     correct:
-      - { text: "Veni, vidi, vici – Július Caesar", why: "Prišiel som, videl som, zvíťazil som – správa o rýchlom víťazstve." }
-      - { text: "Alea iacta est – Július Caesar", why: "Kocky sú hodené – pri prechode cez Rubikon, ktorým začal občiansku vojnu." }
+      - { text: "Veni, vidi, vici – Július Caesar", why: "Prišiel som, videl som, zvíťazil som – nápis v Caesarovom triumfe nad Pontom podľa Suetonia." }
+      - { text: "Alea iacta est – Július Caesar", why: "Kocky sú hodené – pri prechode cez Rubikon, ktorým začal občiansku vojnu (Plutarchos: „Let the die be cast“)." }
       - { text: "Heuréka! – Archimedes", why: "Našiel som! Podľa legendy vybehol z kúpeľa nahý." }
-      - { text: "Dajte mi pevný bod a pohnem Zemou – Archimedes", why: "Tak opisoval silu páky." }
-      - { text: "Cogito, ergo sum – René Descartes", why: "Myslím, teda som – po francúzsky už v Rozprave o metóde (1637), latinské znenie je neskoršie." }
+      - { text: "Dajte mi pevný bod a pohnem Zemou – Archimedes", why: "Plutarchos: napísal Hierónovi, že danou silou sa dá pohnúť akoukoľvek váhou." }
+      - { text: "Cogito, ergo sum – René Descartes", why: "Myslím, teda som – slávna Descartesova formulácia, doslovne nie je ani v Meditáciách." }
       - { text: "Viem, že nič neviem – Sokrates", why: "Ustálená parafráza Sokratových slov z Platónovej Obrany Sokrata." }
-      - { text: "Stojím na pleciach obrov – Isaac Newton", why: "V liste Robertovi Hookovi; obraz je však ešte zo stredoveku." }
+      - { text: "Stojím na pleciach obrov – Isaac Newton", why: "V liste Robertovi Hookovi (5. februára 1675/76); obraz je však ešte zo stredoveku." }
     wrong:
       - { text: "Veni, vidi, vici – Napoleon Bonaparte", why: "Je to Caesar; uvádzajú to Plutarchos aj Suetonius." }
       - { text: "Alea iacta est – cisár Nero", why: "Povedal to Caesar pri Rubikone." }
       - { text: "Heuréka! – Pytagoras", why: "Je to Archimedes." }
       - { text: "Cogito, ergo sum – Sokrates", why: "Je to Descartes, takmer o dve tisícročia neskôr." }
       - { text: "Viem, že nič neviem – René Descartes", why: "Pripisuje sa Sokratovi." }
-      - { text: "Stojím na pleciach obrov – Albert Einstein", why: "V liste z roku 1675 to napísal Newton." }
+      - { text: "Stojím na pleciach obrov – Albert Einstein", why: "V liste Hookovi z roku 1675/76 to napísal Newton." }

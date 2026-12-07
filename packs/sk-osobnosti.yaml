@@ -12,11 +12,11 @@ questions:
     prompt: Kto z týchto ľudí bol od roku 1993 zvoleným prezidentom Slovenskej republiky?
     difficulty: 1
     asOf: "2026-11"
-    source: https://sk.wikipedia.org/wiki/Zoznam_prezidentov_Slovenska
+    source: "https://sita.sk/prvykrat-si-obcania-vyberali-hlavu-statu-v-roku-1999-na-cele-slovenska-doteraz-stali-styria-muzi-a-jedna-zena/ (Michal Kováč 2. 3. 1993 – 2. 3. 1998, Rudolf Schuster 15. 6. 1999 – 15. 6. 2004, Ivan Gašparovič 2004 – 2014, Andrej Kiska 2014 – 2019, Zuzana Čaputová 2019 – 2024); https://sk.wikipedia.org/wiki/Zoznam_prezidentov_Slovenska"
     correct:
       - { text: "Michal Kováč", why: "Prvý prezident samostatného Slovenska, v úrade od 2. marca 1993 do 2. marca 1998." }
       - { text: "Rudolf Schuster", why: "Prezidentom bol 1999 – 2004, po prvej priamej voľbe hlavy štátu." }
-      - { text: "Ivan Gašparovič", why: "Jediný prezident, ktorý bol zvolený dvakrát: 2004 a 2009, spolu desať rokov." }
+      - { text: "Ivan Gašparovič", why: "Jediný prezident, ktorý pôsobil v úrade dve funkčné obdobia, spolu desať rokov." }
       - { text: "Andrej Kiska", why: "Prezidentom bol od 15. júna 2014 do 15. júna 2019." }
       - { text: "Zuzana Čaputová", why: "Prvá prezidentka Slovenska, v úrade 2019 – 2024." }
       - { text: "Peter Pellegrini", why: "Úrad prevzal 15. júna 2024; jeho mandát sa má skončiť v roku 2029." }
@@ -32,34 +32,34 @@ questions:
     type: pick
     prompt: Ktoré osobnosti sa objavili na slovenských korunových bankovkách po roku 1993?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Slovensk%C3%A1_koruna
+    source: "https://nbs.sk/_img/documents/_publikacie/ostatnepublik/nbs_spomienka_na_korunu.pdf (NBS: 20 Sk Pribina, 50 Sk Cyril a Metod, 200 Sk Bernolák, 500 Sk Štúr, 1000 Sk Hlinka, 5000 Sk Štefánik); https://sk.wikipedia.org/wiki/Slovensk%C3%A1_koruna"
     correct:
-      - { text: "knieža Pribina", why: "Bol na dvadsaťkorune; vládol v Nitre." }
+      - { text: "knieža Pribina", why: "Bol na dvadsaťkorune; vládol na našom území v 9. storočí." }
       - { text: "Svätý Cyril a Metod", why: "Slovanskí vierozvestcovia zdobili päťdesiatku." }
-      - { text: "Anton Bernolák", why: "Autor prvej kodifikácie slovenčiny bol na dvojstovke." }
-      - { text: "Ľudovít Štúr", why: "Kodifikátor súčasnej spisovnej slovenčiny bol na päťstovke." }
+      - { text: "Anton Bernolák", why: "Kodifikátor prvého slovenského spisovného jazyka bol na dvojstovke." }
+      - { text: "Ľudovít Štúr", why: "Hlavný tvorca koncepcie slovenskej národnej samobytnosti bol na päťstovke." }
       - { text: "Andrej Hlinka", why: "Na tisícke bol kňaz a politik." }
-      - { text: "Milan Rastislav Štefánik", why: "Astronóm a generál zdobil najvyššiu bankovku, päťtisícku." }
+      - { text: "Milan Rastislav Štefánik", why: "Diplomat, vedec a generál zdobil najvyššiu bankovku, päťtisícku." }
     wrong:
       - { text: "Pavol Országh Hviezdoslav", why: "Medzi bankovkami slovenskej koruny sa nenachádza." }
       - { text: "Alexander Dubček", why: "Na korunovej bankovke nebol, má však dvojeurovú mincu." }
       - { text: "Juraj Jánošík", why: "Zbojník sa na bankovke neobjavil." }
       - { text: "Martin Kukučín", why: "Spisovateľ sa na žiadnej slovenskej bankovke nenachádzal." }
       - { text: "Ján Kollár", why: "Medzi osobnosťami slovenských korunových bankoviek nefiguruje." }
-      - { text: "Milan Hodža", why: "Politik a jazykovedec nebol na žiadnej bankovke." }
+      - { text: "Milan Hodža", why: "Politik a publicista nebol na žiadnej bankovke." }
 
   - id: vynalezcovia-tvrdenia
     type: pick
     prompt: Ktoré z týchto tvrdení o slovenských vynálezcoch a vedcoch sú pravdivé?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/%C5%A0tefan_Bani%C4%8D
+    source: "https://www.teraz.sk/magazin/padak-stefan-banic-patent/95612-clanok.html (Banič, patent č. 1 108 484, 25. 8. 1914); https://vedanadosah.cvtisr.sk/ine/jan-bahyl-vynalez-vrtulnika/ (Bahýľ, patent 13. 8. 1895, Zvolenská Slatina); https://www.startitup.sk/zabudnuta-osobnost-jan-bahyl-slovak-stojaci-za-prvym-patentom-vrtulnik/; https://www.jozefmurgas.sk/media/Wireless_World_2014_Sebo_V.5.pdf (Murgaš, patenty 1904); https://hls-dhs-dss.ch/de/articles/031674/2013-10-22/ (Stodola, ETH 1892 – 1929); https://www.bayerisches-aerzteblatt.de/fileadmin/aerzteblatt/ausgaben/2014/03/einzelpdf/BAB_3_2014_115.pdf (Stodola a Sauerbruch); https://www.teraz.sk/magazin/pred-220-rokmi-sa-narodil-fyzik-a-vynal/439830-clanok.html (Jedlík); https://www.hnf.de/en/permanent-exhibition/exhibition-areas/the-mechanization-of-information-technology/early-automatons-miracles-of-technology/wolfgang-von-kempelens-chess-turk.html (Kempelen); https://sk.wikipedia.org/wiki/%C5%A0tefan_Bani%C4%8D"
     correct:
       - { text: "Štefan Banič získal v USA patent na padák", why: "Patent č. 1 108 484 mu udelili 25. augusta 1914." }
       - { text: "Jozef Murgaš bol kňaz, maliar a priekopník bezdrôtovej telegrafie", why: "V roku 1904 dostal dva americké patenty na bezdrôtový telegraf." }
-      - { text: "Ján Bahýľ postavil vrtuľník Avion", why: "Patentové privilégium na vrtuľník dostal v roku 1895, Avion postavil v roku 1901." }
-      - { text: "Wolfgang Kempelen sa narodil v Bratislave", why: "Preslávil ho šachový automat Turek a hovoriaci stroj." }
-      - { text: "Aurel Stodola dlhé roky učil na ETH v Zürichu", why: "Považuje sa za zakladateľa teórie parných a plynových turbín." }
-      - { text: "Stodola s chirurgom Sauerbruchom vyvinul pohyblivú umelú ruku", why: "Volá sa Stodolova ruka a vznikla v roku 1915." }
+      - { text: "Ján Bahýľ získal patent na vrtuľník", why: "Patentovú listinu mu 13. augusta 1895 podpísal cisár František Jozef I." }
+      - { text: "Wolfgang Kempelen sa narodil v Bratislave", why: "Preslávil ho šachový automat Turek." }
+      - { text: "Aurel Stodola dlhé roky učil na ETH v Zürichu", why: "Na tamojšej polytechnike pôsobil v rokoch 1892 – 1929 a napísal slávnu učebnicu o parných a plynových turbínach." }
+      - { text: "Stodola inšpiroval chirurga Sauerbrucha k vývoju umelej ruky", why: "Ruka sa mala ovládať svalmi pahýľa amputovanej končatiny." }
       - { text: "Štefan Anián Jedlík zostrojil zariadenie na výrobu sódovej vody", why: "Bol benediktínsky kňaz a fyzik, pochádzal zo Zemného." }
     wrong:
       - { text: "Štefan Banič svoj padák vyskúšal na streche mrakodrapu v Londýne", why: "Slávny test sa tradične spája s Washingtonom, nie s Londýnom." }
@@ -73,43 +73,43 @@ questions:
     type: pick
     prompt: Ktoré z týchto diel napísal Pavol Országh Hviezdoslav?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Hviezdoslav
+    source: "https://rtvs.sk/media/a542/file/item/sk/0001/hviezdoslav_pavol_orszagh.xApU.pdf; https://casopiskniznica.snk.sk/fileadmin/user_upload/Rocnik_2024/2024_06_28_13_Cabadaj_2.pdf; https://sk.wikipedia.org/wiki/Hviezdoslav"
     correct:
-      - { text: "Hájnikova žena", why: "Epická báseň o tragickej láske, jedno z jeho najznámejších diel." }
-      - { text: "Krvavé sonety", why: "Cyklus z čias prvej svetovej vojny." }
-      - { text: "Gábor Vlkolinský", why: "Epická báseň a aj jeho vlastný literárny hrdina." }
-      - { text: "Ežo Vlkolinský", why: "Epos o hrdinovi z rodu Vlkolinských." }
-      - { text: "Bútora a Čútora", why: "Rozprávková veršovaná epika." }
-      - { text: "Sen Šalamúnov", why: "Biblická poézia Pavla Országha." }
-      - { text: "Herodes a Herodias", why: "Dráma v jeho tvorbe." }
-      - { text: "Letorosty", why: "Lyrický cyklus básní." }
+      - { text: "Hájnikova žena", why: "Lyricko-epická báseň o tragickom príbehu mladého hájnika a jeho ženy." }
+      - { text: "Krvavé sonety", why: "Cyklus 32 sonetov, ktorý napísal v auguste a septembri 1914 ako protest proti vojne." }
+      - { text: "Gábor Vlkolinský", why: "Rozsiahla epická báseň, jedna z jeho veľkých skladieb." }
+      - { text: "Ežo Vlkolinský", why: "Ďalší z jeho veľkých veršovaných eposov." }
+      - { text: "Bútora a Čútora", why: "Úsmevná idylka z dedinského života." }
+      - { text: "Sen Šalamúnov", why: "Alegorická báseň s biblickým námetom." }
+      - { text: "Herodes a Herodias", why: "Jeho rozsiahla dráma z roku 1909." }
+      - { text: "Letorosty", why: "Trojdielny lyrický cyklus z rokov 1885 – 1893." }
     wrong:
       - { text: "Ťapákovci", why: "Novela Timravy z roku 1914." }
       - { text: "Dom v stráni", why: "Román Martina Kukučína." }
       - { text: "Zvony", why: "Zbierka Milana Rúfusa z roku 1968." }
-      - { text: "Skúsenosť", why: "Novela Timravy z roku 1902." }
+      - { text: "Skúsenosť", why: "Novela Timravy." }
       - { text: "Mať volá", why: "Kukučínov román o chorvátskych vysťahovalcoch v Čile." }
-      - { text: "Stôl chudobných", why: "Zbierka Milana Rúfusa z roku 1972." }
-      - { text: "Keď báčik z Chochoľova umrie", why: "Poviedka Martina Kukučína z roku 1890." }
+      - { text: "Stôl chudobných", why: "Zbierka Milana Rúfusa." }
+      - { text: "Keď báčik z Chochoľova umrie", why: "Poviedka Martina Kukučína." }
       - { text: "Až dozrieme", why: "Debut Milana Rúfusa z roku 1956." }
 
   - id: spisovatelia-tvrdenia
     type: pick
     prompt: Ktoré z týchto tvrdení o slovenských spisovateľoch sú pravdivé?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Martin_Kukučín
+    source: "https://hl.rs/?p=29418 (Kukučín: lekár, Selca na Brači, Punta Arenas, Lipik 1928); https://snl.no/Timrava (Timrava, Ťapákovci 1914); https://visegradliterature.net/works/sk-all/R%C3%BAfus%2C_Milan-1928/bibliography (Rúfus: Až dozrieme 1956, preklady); https://litcentrum.sk/en/author/milan-rufus/curriculum-vitae; https://sk.wikipedia.org/wiki/Martin_Kukučín"
     correct:
-      - { text: "Martin Kukučín bol povolaním lekár", why: "Vlastným menom Matej Bencúr, bol lekárom na Brači aj v Čile." }
-      - { text: "Kukučín pracoval ako lekár v Selci na ostrove Brač", why: "Na Brači strávil roky 1893 – 1906 a odtiaľ je námet Domu v stráni." }
-      - { text: "Kukučín napokon žil v čilskom meste Punta Arenas", why: "Do Čile sa vysťahoval v roku 1908." }
-      - { text: "Timrava sa vlastným menom volala Božena Slančíková", why: "Narodila sa v Polichne a bola spoluzakladateľkou slovenského feminizmu." }
+      - { text: "Martin Kukučín bol povolaním lekár", why: "Vlastným menom Matej Bencúr, lekárom bol aj v zahraničí." }
+      - { text: "Kukučín pracoval ako lekár v Selci na ostrove Brač", why: "Strávil tam trinásť rokov a tamojší život opísal v Dome v stráni." }
+      - { text: "Kukučín pôsobil ako lekár aj v čilskom meste Punta Arenas", why: "Do Chorvátska sa vrátil až v roku 1922." }
+      - { text: "Timrava sa vlastným menom volala Božena Slančíková", why: "Takmer celý život prežila v Novohrade." }
       - { text: "Timrava napísala novelu Ťapákovci", why: "Vyšla v roku 1914." }
       - { text: "Milan Rúfus debutoval zbierkou Až dozrieme", why: "Zbierka vyšla v roku 1956." }
-      - { text: "Rúfus bol viackrát nominovaný na Nobelovu cenu za literatúru", why: "Pomenovali po ňom aj asteroid (33158) Rúfus." }
-      - { text: "Rúfus preložil Ibsenovho Peera Gynta", why: "Prekladal aj Jesenina, Lermontova a žalmy zo Starého zákona." }
+      - { text: "Rúfus vyučoval na Univerzite Komenského", why: "V rokoch 1971 – 1972 prednášal aj na univerzite v Neapole." }
+      - { text: "Rúfus preložil Ibsenovho Peera Gynta", why: "Prekladal aj Jesenina a Lermontova." }
     wrong:
       - { text: "Martin Kukučín bol právnik a sudca", why: "Právnikom a sudcom bol Hviezdoslav." }
-      - { text: "Kukučín zomrel v Čile", why: "Zomrel v chorvátskom Pakraci v roku 1928." }
+      - { text: "Kukučín zomrel v Čile", why: "Zomrel v Chorvátsku v roku 1928, kam sa vrátil po rokoch v Čile." }
       - { text: "Timrava sa vlastným menom volala Terézia Vansová", why: "Vlastné meno Timravy je Božena Slančíková." }
       - { text: "Timrava sa narodila v Martine", why: "Narodila sa v Polichne a zomrela v Lučenci." }
       - { text: "Milan Rúfus sa narodil v Martine", why: "Narodil sa v Závažnej Porube." }
@@ -119,20 +119,19 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o Milanovi Rastislavovi Štefánikovi sú pravdivé?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Milan_Rast%C3%ADslav_%C5%A0tef%C3%A1nik
+    source: "https://www.teraz.sk/magazin/stefanik-umrtie-vyrocie/45071-clanok.html (TASR: Košariská, astronóm, Meudon, Tahiti, pilot, francúzsky generál, Čestná légia 1914, Ivanka pri Dunaji); https://www.teraz.sk/slovensko/slovensko-stefanik-vyrocie-umrtie/132855-clanok.html; https://nbs.sk/_img/documents/_publikacie/ostatnepublik/nbs_spomienka_na_korunu.pdf; https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/ (2 € 2019); https://sk.wikipedia.org/wiki/Milan_Rast%C3%ADslav_%C5%A0tef%C3%A1nik"
     correct:
-      - { text: "Narodil sa v Košariskách", why: "Dnes sú súčasťou Slovenska, vtedy to bolo Uhorsko." }
+      - { text: "Narodil sa v Košariskách", why: "Narodil sa 21. júla 1880 ako šiesty z dvanástich detí evanjelického farára." }
       - { text: "Bol astronóm", why: "V Paríži pracoval na observatóriu v Meudone." }
-      - { text: "Na Tahiti išiel pozorovať Halleyho kométu", why: "V Papeete bol od apríla 1910 asi desať mesiacov." }
-      - { text: "Za prvej svetovej vojny slúžil ako vojenský pilot", why: "Pilotný diplom získal v Chartres v roku 1915." }
-      - { text: "Dosiahol hodnosť brigádneho generála francúzskej armády", why: "Zároveň bol diplomatom a politikom." }
-      - { text: "Bol nositeľom Čestnej légie", why: "Stal sa jej rytierom (1914), dôstojníkom (1917) a veliteľom (1919)." }
+      - { text: "Pri astronomických výskumných cestách navštívil aj Tahiti", why: "Ďalšie cesty ho zaviedli do Alžírska, na Nový Zéland aj do Južnej Ameriky." }
+      - { text: "Za prvej svetovej vojny slúžil ako vojenský pilot", why: "Fotografia z roku 1915 ho zachytáva v lietadle na francúzskom fronte." }
+      - { text: "Bol francúzskym generálom", why: "Francúzskym občanom sa stal v roku 1912." }
+      - { text: "Bol nositeľom Čestnej légie", why: "Za svoju činnosť ho v roku 1914 vymenovali za rytiera tohto rádu." }
       - { text: "Zomrel pri páde lietadla neďaleko Ivanky pri Dunaji", why: "Stalo sa tak 4. mája 1919 pri návrate do vlasti." }
       - { text: "Je na päťtisícovej korune a dvojeurovej minci", why: "Dvojeurovka vyšla v roku 2019 k stému výročiu jeho smrti." }
     wrong:
       - { text: "Zomrel pri autonehode", why: "Zomrel pri havárii lietadla Caproni." }
       - { text: "Stal sa prvým prezidentom Československa", why: "Bol ministrom vojny, nie prezidentom." }
-      - { text: "Na Tahiti išiel pozorovať zatmenie Slnka", why: "Na Tahiti šiel v roku 1910 pozorovať Halleyho kométu; zatmenie Slnka pozoroval až v roku 1911 na ostrove Vavau." }
       - { text: "Narodil sa v Martine", why: "Narodil sa v Košariskách." }
       - { text: "Zomrel v Paríži v roku 1925", why: "Zomrel v roku 1919 pri Ivanke pri Dunaji." }
       - { text: "Celý život pracoval na observatóriu v Greenwichi", why: "Pôsobil najmä v Meudone pri Paríži." }
@@ -141,13 +140,13 @@ questions:
     type: pick
     prompt: Kto z týchto ľudí sa narodil v Bratislave?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Hana_Hegerov%C3%A1
+    source: "https://hc.sk/en/o-slovenskej-hudbe/osobnost-detail/4241-hana-hegerova (Hegerová); https://www.teraz.sk/kultura/bratislava-10-novembra-tasr-zomrel/589626-clanok.html (Žbirka); https://litcentrum.sk/en/node/177132/curriculum-vitae (Satinský); https://www.hnf.de/en/permanent-exhibition/exhibition-areas/the-mechanization-of-information-technology/early-automatons-miracles-of-technology/wolfgang-von-kempelens-chess-turk.html (Kempelen); https://mathshistory.st-andrews.ac.uk/Biographies/Segner/ (Segner); https://www.nobelprize.org/prizes/physics/1905/lenard/biographical/ (Lenard); https://sk.wikipedia.org/wiki/Hana_Hegerov%C3%A1"
     correct:
       - { text: "Hana Hegerová", why: "Narodila sa 20. októbra 1931 a stala sa šansoniérkou." }
       - { text: "Miro Žbirka", why: "Narodil sa 21. októbra 1952, zomrel v Prahe." }
       - { text: "Július Satinský", why: "Narodil sa 20. augusta 1941." }
       - { text: "Wolfgang Kempelen", why: "Narodil sa v roku 1734, vtedy ešte v Prešporku." }
-      - { text: "Ján Andrej Segner", why: "Narodil sa v roku 1704, neskôr bol profesorom v Göttingene a Halle." }
+      - { text: "Ján Andrej Segner", why: "Narodil sa v roku 1704, v Göttingene bol prvým profesorom matematiky." }
       - { text: "Filip Lenard", why: "Nositeľ Nobelovej ceny za fyziku z roku 1905." }
     wrong:
       - { text: "Milan Lasica", why: "Rodák zo Zvolena." }
@@ -163,16 +162,16 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o Andym Warholovi sú pravdivé?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Andy_Warhol
+    source: "https://schunck.nl/en/museum/exhibitions/andy-warhol-vanitas/about-andy-warhol (Pittsburgh 6. 8. 1928, rodičia z Rutenska, Factory, Velvet Underground, 1968, †22. 2. 1987 New York); https://www.budapesttimes.hu/travel/nowhere-ws-undeniably-somewhere-for-andy-warhol/ (Miková, rusínski rodičia, múzeum 1991); https://slovakia.travel/en/andy-warhol-museum-of-modern-art-medzilaborce; https://www.thecollector.com/andy-warhol-factory/ (Solanas, 3. 6. 1968); https://boulakia.gallery/artists/46-andy-warhol/biography/ (komplikácie po operácii žlčníka); https://sk.wikipedia.org/wiki/Andy_Warhol"
     correct:
       - { text: "Narodil sa v Pittsburghu", why: "Vlastným menom sa volal Andrew Warhola." }
-      - { text: "Jeho rodičia pochádzali z Mikovej", why: "Dedina leží v okrese Stropkov." }
-      - { text: "Rodičia boli rusínskej národnosti", why: "Do USA prišli z Rakúsko-Uhorska." }
-      - { text: "Viedol umeleckú dielňu Factory", why: "V šesťdesiatych rokoch sa tam točili aj filmy." }
-      - { text: "Manažoval skupinu The Velvet Underground", why: "Začal v roku 1965." }
-      - { text: "V roku 1968 ho postrelila Valerie Solanas", why: "Úplne sa z toho nikdy nezotavil." }
+      - { text: "Jeho rodičia pochádzali z Mikovej", why: "Dedina leží na východe Slovenska." }
+      - { text: "Rodičia boli rusínskej národnosti", why: "Do USA prišli z oblasti, ktorá je dnes súčasťou Slovenska." }
+      - { text: "Viedol umeleckú dielňu Factory", why: "Sídlila na 47. ulici v New Yorku." }
+      - { text: "Manažoval skupinu The Velvet Underground", why: "Skupinu zároveň produkoval." }
+      - { text: "V roku 1968 ho postrelila Valerie Solanas", why: "Útok prežil." }
       - { text: "Zomrel v New Yorku po operácii žlčníka", why: "Stalo sa tak 22. februára 1987." }
-      - { text: "Jeho múzeum stojí v Medzilaborciach", why: "Založili ho v roku 1991, asi 15 km od Mikovej." }
+      - { text: "Jeho múzeum stojí v Medzilaborciach", why: "Založili ho v roku 1991 ako prvé múzeum na svete zasvätené jemu." }
     wrong:
       - { text: "Narodil sa v Bratislave", why: "Na svet prišiel v Pittsburghu v Pensylvánii." }
       - { text: "Jeho rodičia pochádzali z Košíc", why: "Pochádzali z dediny Miková." }
@@ -185,40 +184,39 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o slovenských hudobníkoch a humoristoch sú pravdivé?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Miro_%C5%BDbirka
+    source: "https://www.teraz.sk/kultura/bratislava-10-novembra-tasr-zomrel/589626-clanok.html (Žbirka: Modus, Zlatý slávik 1982); https://www.teraz.sk/magazin/spevacka-marika-gombitova-bude-mat-6/575860-clanok.html (Modus 1977, Vyznanie, Hit storočia 2007); https://hc.sk/en/o-slovenskej-hudbe/osobnost-detail/4241-hana-hegerova (Hegerová); https://slovakdrama.theatre.sk/s/satinsky-julius.html and https://slovakdrama.theatre.sk/l/lasica-milan.html (Divadlo na korze, zákaz, Večerní Brno); https://www.filmcenter.gov.cz/en/films-series/3954-saturnin; https://sk.wikipedia.org/wiki/Miro_%C5%BDbirka"
     correct:
-      - { text: "Miro Žbirka bol spoluzakladateľom skupiny Modus", why: "S Modusom vyhral v roku 1977 Zlatú bratislavskú lyru." }
-      - { text: "Žbirka bol prvý Slovák, ktorý získal Zlatého slávika", why: "Stalo sa to v roku 1982." }
-      - { text: "Marika Gombitová naspievala pieseň Vyznanie", why: "Anketa Hit storočia ju v roku 2007 vyhlásila za víťaza." }
+      - { text: "Miro Žbirka začínal v skupine Modus", why: "Modus vyhral v roku 1977 Bratislavskú lyru s piesňou Úsmev." }
+      - { text: "Žbirka bol prvý Slovák, ktorý získal Zlatého slávika", why: "Stalo sa to za rok 1982, keď v ankete preskočil Karla Gotta." }
+      - { text: "Marika Gombitová naspievala pieseň Vyznanie", why: "V súťaži Hit storočia zvíťazila v roku 2007." }
       - { text: "Hana Hegerová vystupovala v parížskej Olympii", why: "Bolo to v rokoch 1967 – 1969." }
-      - { text: "Hegerová získala v Sopotoch cenu za pieseň „Zlá neděle“", why: "Stalo sa tak v roku 1962." }
-      - { text: "Lasica a Satinský hrali od roku 1968 v Divadle na korze", why: "Divadlo zrušili začiatkom 70. rokov a obaja dostali zákaz." }
-      - { text: "Július Satinský podpísal Antichartu", why: "Dokument z roku 1977 podpísal aj Lasica." }
-      - { text: "Milan Lasica hral doktora Vlacha vo filme Saturnin", why: "Film vznikol v roku 1994." }
+      - { text: "Hegerová študovala herectvo na konzervatóriu v Bratislave", why: "Neskôr hrala v žilinskom divadle." }
+      - { text: "Lasica a Satinský hrali koncom 60. rokov v Divadle na korze", why: "Bolo to vtedy najvýznamnejšie generačné divadlo na Slovensku." }
+      - { text: "Po zákaze vystupovať na Slovensku hrávali Lasica a Satinský v brnenskom kabarete Večerní Brno", why: "Bolo to v rokoch 1970 – 1972, potom im zakázali vystupovať aj tam." }
+      - { text: "Milan Lasica hral vo filme Saturnin z roku 1994", why: "Film režíroval Jiří Věrčák." }
     wrong:
       - { text: "Miro Žbirka zomrel v Bratislave", why: "Zomrel v Prahe 10. novembra 2021." }
       - { text: "Marika Gombitová mala vážnu autonehodu v roku 1999", why: "Autonehoda sa stala 30. novembra 1980." }
       - { text: "Hana Hegerová sa narodila v Prahe", why: "Narodila sa v Bratislave." }
       - { text: "Július Satinský zomrel v roku 2021", why: "Zomrel už v roku 2002." }
       - { text: "Divadlo na korze sídlilo v Košiciach", why: "Sídlilo v Bratislave." }
-      - { text: "Pieseň „Zlá neděle“ preslávila Marika Gombitová", why: "Pieseň je spojená s Hanou Hegerovou." }
 
   - id: sportovci-tvrdenia
     type: pick
     prompt: Ktoré z týchto tvrdení o slovenských športovcoch sú pravdivé?
     difficulty: 1
     asOf: "2026-11"
-    source: https://sk.wikipedia.org/wiki/Peter_Sagan
+    source: "https://www.cyclingnews.com/riders/peter-sagan/ (Sagan: MS 2015 – 2017, Paríž – Roubaix 2018, 7 zelených dresov); https://www.fis-ski.com/alpine-skiing/news/2021-22/beijing-2022-petra-vlhova-wins-the-women-s-slalom; https://www.cbc.ca/lite/story/1.5957737 (Vlhová, Svetový pohár 2021); https://www.nhl.com/news/zdeno-chara-s-drive-inspired-boston-bruins-on-way-to-hockey-hall-of-fame (Chára: 6-9, Stanley Cup 2011); https://hhof.com/induction/induction2021/marianhossa.html (Hossa: 3 Stanley Cupy, Chicago); https://www.teraz.sk/sport/kuzminova-pred-15-rokmi-ziskala-pre-sl/856159-clanok.html (Kuzminová, Whistler 2010); https://sk.wikipedia.org/wiki/Peter_Sagan"
     correct:
-      - { text: "Peter Sagan bol majstrom sveta v cestnej cyklistike v rokoch 2015, 2016 a 2017", why: "Trikrát za sebou vyhral dúhový dres." }
+      - { text: "Peter Sagan bol majstrom sveta v cestnej cyklistike v rokoch 2015, 2016 a 2017", why: "Ako jediný muž získal tri dúhové dresy po sebe." }
       - { text: "Sagan vyhral Paríž – Roubaix", why: "Triumfoval v roku 2018." }
-      - { text: "Sagan sedemkrát vyhral bodovaciu súťaž na Tour de France", why: "Zelený dres mal v rokoch 2012 – 2016, 2018 a 2019." }
-      - { text: "Petra Vlhová získala olympijské zlato v slalome", why: "V Pekingu 2022." }
+      - { text: "Sagan sedemkrát vyhral bodovaciu súťaž na Tour de France", why: "Rekordných sedem zelených dresov získal medzi rokmi 2012 a 2019." }
+      - { text: "Petra Vlhová získala olympijské zlato v slalome", why: "Vyhrala 9. februára 2022 v Pekingu." }
       - { text: "Vlhová vyhrala celkové hodnotenie Svetového pohára", why: "V sezóne 2020/21 ako prvá Slovenka." }
-      - { text: "Zdeno Chára je najvyšší hráč, aký kedy hral v NHL", why: "Meria približne 206 – 207 cm (podľa zdroja)." }
-      - { text: "Chára vyhral Stanleyho pohár v roku 2011 s Bostonom", why: "Ako prvý Slovák bol kapitánom víťazného tímu." }
+      - { text: "Zdeno Chára je najvyšší hráč, aký kedy hral v NHL", why: "Meria 6 stôp 9 palcov, teda asi 206 cm." }
+      - { text: "Chára vyhral Stanleyho pohár v roku 2011 s Bostonom", why: "Bol to pre klub prvý titul po 39 rokoch." }
       - { text: "Marián Hossa získal trikrát Stanleyho pohár", why: "Vždy s Chicagom: 2010, 2013 a 2015." }
-      - { text: "Anastasiya Kuzminová priniesla Slovensku prvé zimné olympijské zlato", why: "Vyhrala šprint v biatlone vo Vancouveri 2010." }
+      - { text: "Anastasiya Kuzminová priniesla Slovensku prvé zimné olympijské zlato", why: "Vyhrala šprint v biatlone na ZOH 2010 vo Whistleri." }
     wrong:
       - { text: "Sagan bol majstrom sveta v rokoch 2014 a 2018", why: "Dúhový dres mal v rokoch 2015 až 2017." }
       - { text: "Sagan vyhral Okolo Flámska v roku 2018", why: "Vyhral ho v roku 2016, Paríž – Roubaix v roku 2018." }
@@ -231,19 +229,19 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o vzniku spisovnej slovenčiny sú pravdivé?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/%C4%BDudov%C3%ADt_%C5%A0t%C3%BAr
+    source: "https://www.teraz.sk/slovensko/bernolak-celozivotnou-pracou-polozil-zak/309012-clanok.html (Bernolák: kňaz 1787, Grammatica Slavica 1790, západoslovenské nárečie); https://www.teraz.sk/slovensko/a/832373-clanok.html (Štúr: Hlboké 1843, Uhrovec); https://www.snm.sk/swift_data/source/historicke_muzeum/dokumenty/catalogue_ludovit_stur_exhibition_2015.pdf (Slovenskje národňje novini 1. 8. 1845); https://enrsi.stvr.sk/articles/topical-issue/97697/160-years-since-the-death-of-ludovit-stur (úraz 22. 12. 1855, †12. 1. 1856); https://sk.wikipedia.org/wiki/%C4%BDudov%C3%ADt_%C5%A0t%C3%BAr"
     correct:
-      - { text: "Anton Bernolák bol rímskokatolícky kňaz", why: "Kodifikoval prvú spisovnú slovenčinu." }
-      - { text: "Bernolák vydal Grammatica Slavica v roku 1790", why: "Bola to prvá normatívna gramatika slovenčiny." }
-      - { text: "Bernolákova norma vychádzala z trnavského nárečia", why: "Preto sa jej hovorí aj bernolákovčina." }
-      - { text: "Ľudovít Štúr navrhol spisovný jazyk na základe stredoslovenských nárečí", why: "Návrh predstavil v roku 1843." }
-      - { text: "Štúr bol šéfredaktorom novín Slovenskje národňje novini", why: "Vychádzali od roku 1845." }
-      - { text: "Štúr zomrel po náhodnom výstrele pri love", why: "Postrelil sa v decembri 1855 a zomrel 12. januára 1856 v Modre." }
-      - { text: "Štúr sa narodil v Uhrovci", why: "V rovnakej obci sa narodil aj Alexander Dubček." }
+      - { text: "Anton Bernolák bol rímskokatolícky kňaz", why: "Vysvätili ho v roku 1787." }
+      - { text: "Bernolák vydal Grammatica Slavica v roku 1790", why: "Bola to prvá gramatika spisovnej slovenčiny." }
+      - { text: "Bernolákova norma vychádzala zo západoslovenského nárečia", why: "Preto sa jej hovorí aj bernolákovčina." }
+      - { text: "Ľudovít Štúr navrhol spisovný jazyk na základe stredoslovenských nárečí", why: "Rozhodlo sa o ňom v júli 1843 na fare v Hlbokom." }
+      - { text: "Štúr bol šéfredaktorom novín Slovenskje národňje novini", why: "Začali vychádzať 1. augusta 1845." }
+      - { text: "Štúr sa postrelil pri love a o tri týždne zomrel", why: "Úraz sa stal 22. decembra 1855 pri Modre, zomrel 12. januára 1856." }
+      - { text: "Štúr sa narodil v Uhrovci", why: "V rovnakom dome sa o viac než sto rokov neskôr narodil aj Alexander Dubček." }
     wrong:
-      - { text: "Bernolák bol evanjelický farár", why: "Bol rímskokatolícky kňaz a farár v Nových Zámkoch." }
+      - { text: "Bernolák bol evanjelický farár", why: "Bol rímskokatolícky kňaz." }
       - { text: "Bernolákova gramatika vyšla v roku 1843", why: "Vyšla v roku 1790; rok 1843 patrí Štúrovmu návrhu." }
-      - { text: "Bernolákova norma vychádzala zo stredoslovenčiny", why: "Opierala sa o trnavské nárečie." }
+      - { text: "Bernolákova norma vychádzala zo stredoslovenčiny", why: "Opierala sa o západoslovenské nárečie." }
       - { text: "Štúr zomrel v súboji", why: "Zomrel po nešťastnej príhode pri love." }
       - { text: "Štúr sa narodil v Trnave", why: "Narodil sa v Uhrovci." }
       - { text: "Štúr zomrel v roku 1893", why: "Zomrel v roku 1856." }
@@ -252,19 +250,18 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o Alexandrovi Dubčekovi sú pravdivé?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Alexander_Dub%C4%8Dek
+    source: "https://www.upn.gov.sk/data/files/upn_letak_dubcek_EN_verzia.pdf (Ústav pamäti národa: Uhrovec, detstvo v Biškeku, január 1968, apríl 1969 Husák, Federálne zhromaždenie, autonehoda, †7. 11. 1992); https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/100th-anniversary-birth-alexander-dubcek (2 € 2021); https://www.teraz.sk/slovensko/a/832373-clanok.html (narodený 27. 11. 1921 v Uhrovci); https://sk.wikipedia.org/wiki/Alexander_Dub%C4%8Dek"
     correct:
       - { text: "Narodil sa v Uhrovci", why: "Narodil sa 27. novembra 1921." }
-      - { text: "Časť detstva prežil v Kirgizsku", why: "Rodina odišla v roku 1925 so spolkom Interhelpo do Biškeku (vtedy Frunze)." }
+      - { text: "Časť detstva prežil v Kirgizsku", why: "Rodina odišla do robotníckej komunity v dnešnom Biškeku (vtedy Frunze)." }
       - { text: "V januári 1968 sa stal prvým tajomníkom ÚV KSČ", why: "Viedol reformy pražskej jari." }
       - { text: "V apríli 1969 ho vystriedal Gustáv Husák", why: "Husák nastolil normalizáciu." }
-      - { text: "Po novembri 1989 sa stal predsedom Federálneho zhromaždenia", why: "Funkciu zastával do roku 1992." }
-      - { text: "Zomrel po autonehode na diaľnici D1 pri Humpolci", why: "Nehoda sa stala v septembri 1992, zomrel 7. novembra." }
-      - { text: "Zomrel v Prahe", why: "Zomrel v nemocnici po dvoch operáciách." }
-      - { text: "Je na slovenskej dvojeurovej minci", why: "Minca z roku 2021 pripomína sté výročie jeho narodenia." }
+      - { text: "Po novembri 1989 sa stal predsedom Federálneho zhromaždenia", why: "Federálne zhromaždenie viedol až do roku 1992." }
+      - { text: "Zomrel po autonehode na diaľnici medzi Prahou a Bratislavou", why: "Zraneniam podľahol 7. novembra 1992." }
+      - { text: "Je na slovenskej dvojeurovej minci", why: "Minca z 26. novembra 2021 pripomína sté výročie jeho narodenia." }
     wrong:
       - { text: "Narodil sa v Bratislave", why: "Narodil sa v Uhrovci, rovnako ako Štúr." }
-      - { text: "Detstvo prežil v Rakúsku", why: "Detstvo prežil v Kirgizsku a v Gorkom." }
+      - { text: "Detstvo prežil v Rakúsku", why: "Detstvo prežil v Sovietskom zväze, v dnešnom Kirgizsku." }
       - { text: "V roku 1969 vystriedal Husáka", why: "Bolo to naopak: Husák vystriedal Dubčeka." }
       - { text: "Zomrel na rakovinu", why: "Zomrel následkom zranení po autonehode." }
       - { text: "Bol prezidentom Československa", why: "Viedol parlament, nie štát." }
@@ -274,16 +271,16 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o Ivanovi Bellovi, prvom Slovákovi vo vesmíre, sú pravdivé?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Ivan_Bella
+    source: "https://www.teraz.sk/magazin/ivan-bella-kozmonaut-profil/85034-clanok.html (TASR: Brezno, MiG-21 a Su-22, Mir, asteroid, vyznamenanie 1999); https://www.teraz.sk/magazin/pred-25-rokmi-sa-uskutocnil-let-prveho/775777-clanok.html (let 20. – 28. 2. 1999, 7 d 21 h 56 min); https://www.esa.int/ESA_Multimedia/Images/2010/05/Cosmonaut_Ivan_Bella; https://sk.wikipedia.org/wiki/Ivan_Bella"
     correct:
       - { text: "Narodil sa v Brezne", why: "Narodil sa 21. mája 1964." }
       - { text: "Vo vesmíre bol vo februári 1999", why: "Štartoval 20. februára a pristál 28. februára." }
-      - { text: "Letel na lodi Sojuz TM-29", why: "Misia sa volala Mir-Štefánik." }
-      - { text: "Pracoval na orbitálnej stanici Mir", why: "Bol členom 27. hlavnej expedície." }
+      - { text: "Letel na lodi Sojuz TM-29", why: "Štartovala z kozmodrómu Bajkonur v Kazachstane." }
+      - { text: "Pracoval na orbitálnej stanici Mir", why: "Bol členom 27. expedície." }
       - { text: "Let trval skoro osem dní", why: "Presne 7 dní, 21 hodín a 56 minút." }
       - { text: "Pôvodne bol stíhací pilot", why: "Lietal na MiG-21 a Su-22." }
-      - { text: "Je brigádnym generálom", why: "Povýšila ho prezidentka Čaputová v roku 2021." }
-      - { text: "Je po ňom pomenovaný asteroid", why: "Asteroid 22901 Ivanbella dostal meno v roku 2001." }
+      - { text: "Za let dostal štátne vyznamenanie Rad Ľudovíta Štúra I. triedy", why: "Prepožičal mu ho prezident v roku 1999." }
+      - { text: "Je po ňom pomenovaný asteroid", why: "Asteroid Ivanbella má priemer približne šesť kilometrov." }
     wrong:
       - { text: "Narodil sa v Prešove", why: "Narodil sa v Brezne." }
       - { text: "Do vesmíru letel na americkom raketoplane", why: "Letel na ruskej lodi Sojuz." }
@@ -296,23 +293,21 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o maliaroch Ľudovítovi Fullovi a Martinovi Benkovi sú pravdivé?
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/%C4%BDudov%C3%ADt_Fulla
+    source: "https://www.webumenia.sk/en/dielo/SVK:SNG.O_1223 (Slovenská národná galéria: Fullova galéria v Ružomberku od 1969, Grand Prix Paríž 1937, zlatá medaila Brusel 1958); https://courtauld.ac.uk/wp-content/uploads/2021/05/Chapter-8-A-Reader-in-East-Central-European-Modernism-1918–1956.pdf (Pieseň a práca 1934 – 1935, Grand Prix 1937); https://www.nedbalka.sk/en/exhibitions/martin-benka-malba/ (Benka, Kiripolec/Kostolište, Spolok slovenských výtvarných umelcov); https://slovakia.travel/en/martin-benka-museum-snm-martin (Benkove husle); https://sk.wikipedia.org/wiki/%C4%BDudov%C3%ADt_Fulla"
     correct:
-      - { text: "Fulla sa narodil v Ružomberku", why: "V rodnom meste je aj pochovaný a má tam galériu." }
-      - { text: "Fulla maľoval obraz Pieseň a práca", why: "Vznikol v rokoch 1934 – 1935." }
-      - { text: "Pieseň a práca získala Grand Prix na svetovej výstave v Paríži v roku 1937", why: "Neskôr ju pretkali ako tapisériu." }
-      - { text: "Tapisériu Pieseň a práca ocenili zlatou medailou na Expo 1958 v Bruseli", why: "Fulla bol priekopník slovenskej tapisérie." }
-      - { text: "Fulla ilustroval rozprávky Pavla Dobšinského", why: "Napríklad Popolvára a Zakliaty zámok." }
-      - { text: "Fulla namaľoval Jánošíka na bielom koni", why: "Obraz vznikol v roku 1948." }
-      - { text: "Martin Benka sa narodil v Kostolišti", why: "Narodil sa v roku 1888." }
-      - { text: "Benka si postavil asi trinásť huslí", why: "Niektoré sú kubistické a sú v múzeu v Martine." }
-      - { text: "Benka bol esperantista", why: "Kreslil aj esperantské pohľadnice." }
+      - { text: "Fulla sa narodil v Ružomberku", why: "V rodnom meste má od roku 1969 aj galériu." }
+      - { text: "Fulla maľoval obraz Pieseň a práca", why: "Vznikol v rokoch 1934 – 1935 a patrí k jeho najznámejším dielam." }
+      - { text: "Pieseň a práca získala Grand Prix na svetovej výstave v Paríži v roku 1937", why: "Bolo to veľké medzinárodné uznanie slovenského moderného maliarstva." }
+      - { text: "Fullovu tvorbu ocenili zlatou medailou na svetovej výstave v Bruseli v roku 1958", why: "Okrem toho získal v roku 1937 aj striebornú medailu." }
+      - { text: "Fulla daroval svoje dielo štátu", why: "Dnes je vystavené v galérii nesúcej jeho meno." }
+      - { text: "Martin Benka sa narodil v Kostolišti", why: "Vtedy sa obec volala Kiripolec." }
+      - { text: "Benka si sám navrhol a vyrobil husle", why: "Dnes sú najcennejším kusom zbierky hudobných nástrojov v jeho múzeu v Martine." }
+      - { text: "Benka bol zakladajúcim členom Spolku slovenských výtvarných umelcov", why: "Stal sa aj jeho predsedom." }
     wrong:
       - { text: "Fulla sa narodil v Martine", why: "Rodisko je Ružomberok." }
       - { text: "Pieseň a práca dostala Grand Prix na výstave v Bruseli v roku 1937", why: "Grand Prix bola z Paríža; Brusel bol až v roku 1958." }
-      - { text: "Fulla zomrel v Ružomberku", why: "Zomrel v Bratislave, pochovaný je v Ružomberku." }
+      - { text: "Fulla zomrel v Ružomberku", why: "Zomrel v Bratislave." }
       - { text: "Pieseň a práca je dielo Martina Benku", why: "Autorom je Ľudovít Fulla." }
-      - { text: "Benka postavil asi trinásť sôch", why: "Postavil asi trinásť huslí." }
       - { text: "Benka sa narodil v Ružomberku", why: "Narodil sa v Kostolišti." }
 
   - id: poradie-spisovatelia-narodenie
@@ -321,7 +316,7 @@ questions:
     direction: asc
     unit: rok narodenia
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Hviezdoslav
+    source: "https://nbs.sk/_img/documents/_publikacie/ostatnepublik/nbs_spomienka_na_korunu.pdf (Bernolák 1762); https://www.teraz.sk/slovensko/a/832373-clanok.html (Štúr 1815); https://litcentrum.sk/en/author/pavol-orszagh-hviezdoslav/curriculum-vitae (1849); https://snl.no/Martin_Kukučín (1860); https://snl.no/Timrava (1867); https://litcentrum.sk/en/author/milan-rufus/curriculum-vitae (1928); https://sk.wikipedia.org/wiki/Hviezdoslav"
     items:
       - { text: "Anton Bernolák", value: 1762 }
       - { text: "Ľudovít Štúr", value: 1815 }
@@ -337,7 +332,7 @@ questions:
     unit: rok nástupu
     difficulty: 1
     asOf: "2026-11"
-    source: https://sk.wikipedia.org/wiki/Zoznam_prezidentov_Slovenska
+    source: "https://sita.sk/prvykrat-si-obcania-vyberali-hlavu-statu-v-roku-1999-na-cele-slovenska-doteraz-stali-styria-muzi-a-jedna-zena/; https://sk.wikipedia.org/wiki/Zoznam_prezidentov_Slovenska"
     items:
       - { text: "Michal Kováč", value: 1993 }
       - { text: "Rudolf Schuster", value: 1999 }
@@ -352,7 +347,7 @@ questions:
     direction: asc
     unit: rok narodenia
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Miro_%C5%BDbirka
+    source: "https://hc.sk/en/o-slovenskej-hudbe/osobnost-detail/4241-hana-hegerova (1931); https://slovakdrama.theatre.sk/l/lasica-milan.html (1940); https://www.teraz.sk/kultura/bratislava-10-novembra-tasr-zomrel/589626-clanok.html (1952); https://www.teraz.sk/magazin/spevacka-marika-gombitova-bude-mat-6/575860-clanok.html (1956); https://www.nhl.com/news/zdeno-chara-s-drive-inspired-boston-bruins-on-way-to-hockey-hall-of-fame (Chára, 1977); https://www.cyclingnews.com/riders/peter-sagan/ (1990); https://www.olympedia.org/athletes/128548 (Vlhová, 1995); https://sk.wikipedia.org/wiki/Miro_%C5%BDbirka"
     items:
       - { text: "Hana Hegerová", value: 1931 }
       - { text: "Milan Lasica", value: 1940 }
@@ -371,7 +366,7 @@ questions:
     tolerance: 1
     why: Štartoval 20. februára 1999 na lodi Sojuz TM-29 a pristál o osem dní neskôr.
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Ivan_Bella
+    source: "https://www.teraz.sk/magazin/ivan-bella-kozmonaut-profil/85034-clanok.html; https://sk.wikipedia.org/wiki/Ivan_Bella"
 
   - id: warhol-rok-narodenia
     type: number
@@ -382,18 +377,19 @@ questions:
     tolerance: 3
     why: Narodil sa 6. augusta 1928 v Pittsburghu ako Andrew Warhola.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Andy_Warhol
+    source: "https://schunck.nl/en/museum/exhibitions/andy-warhol-vanitas/about-andy-warhol; https://sk.wikipedia.org/wiki/Andy_Warhol"
 
   - id: chara-vyska
     type: number
     prompt: Koľko centimetrov meria Zdeno Chára, najvyšší hráč v histórii NHL?
-    answer: 207
+    answer: 206
     unit: cm
     scale: linear
     tolerance: 4
-    why: Meria približne 206 – 207 cm (zdroje sa líšia o centimeter), takže prečnieva nad väčšinu súperov aj spoluhráčov.
+    why: NHL ho uvádza ako 6 stôp 9 palcov, teda asi 206 cm, takže prečnieva nad väčšinu súperov aj spoluhráčov.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Zdeno_Ch%C3%A1ra
+    asOf: "2026-12"
+    source: "https://www.nhl.com/news/zdeno-chara-s-drive-inspired-boston-bruins-on-way-to-hockey-hall-of-fame (the tallest player to play in the NHL, 6-foot-9); https://sk.wikipedia.org/wiki/Zdeno_Ch%C3%A1ra"
 
   - id: stur-rok-umrtia
     type: number
@@ -402,16 +398,16 @@ questions:
     unit: rok
     scale: linear
     tolerance: 3
-    why: Postrelil sa v decembri 1855 a 12. januára 1856 zomrel v Modre vo veku 40 rokov.
+    why: Postrelil sa 22. decembra 1855 a 12. januára 1856 zomrel v Modre vo veku 40 rokov.
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/%C4%BDudov%C3%ADt_%C5%A0t%C3%BAr
+    source: "https://enrsi.stvr.sk/articles/topical-issue/97697/160-years-since-the-death-of-ludovit-stur; https://sk.wikipedia.org/wiki/%C4%BDudov%C3%ADt_%C5%A0t%C3%BAr"
 
   - id: padak-patent
     type: choice
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/%C5%A0tefan_Bani%C4%8D
+    source: "https://www.teraz.sk/magazin/padak-stefan-banic-patent/95612-clanok.html; https://www.teraz.sk/import/pred-110-rokmi-predviedol-stefan-banic/799106-clanok.html; https://sk.wikipedia.org/wiki/%C5%A0tefan_Bani%C4%8D"
     prompt: Ktorý Slovák získal v roku 1914 americký patent na padák?
-    correct: { text: "Štefan Banič", why: "Padák vyskúšal skokom z 15-poschodovej budovy vo Washingtone." }
+    correct: { text: "Štefan Banič", why: "Podľa slovenských prameňov ho vyskúšal skokom zo strechy 15-poschodovej budovy vo Washingtone." }
     wrong:
       - { text: "Jozef Murgaš", why: "Bol priekopníkom bezdrôtovej telegrafie." }
       - { text: "Ján Bahýľ", why: "Navrhol motorový vrtuľník." }
@@ -420,7 +416,7 @@ questions:
   - id: bankovka-5000
     type: choice
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Slovensk%C3%A1_koruna
+    source: "https://nbs.sk/_img/documents/_publikacie/ostatnepublik/nbs_spomienka_na_korunu.pdf; https://sk.wikipedia.org/wiki/Slovensk%C3%A1_koruna"
     prompt: Kto bol zobrazený na slovenskej päťtisícovej korune?
     correct: { text: "Milan Rastislav Štefánik", why: "Bola to najvyššia nominálna hodnota slovenskej koruny." }
     wrong:

@@ -1,4 +1,5 @@
 import { CATEGORIES, CONTENT_WARNINGS, type Category, type ContentWarning, type Difficulty, type Option, type OrderItem, type Pack, type Question } from "./types.ts";
+import { namedOptions } from "./spoilers.ts";
 
 // Validation shared by scripts/build-packs.ts and the in-app importer.
 // Messages are Slovak because the importer shows them to players.
@@ -175,6 +176,11 @@ function validateQuestion(q: unknown, where: string, now: Date) {
       if (wrong.length < 2) err("pick potrebuje aspoň 2 nesprávne možnosti");
       if (correct.length + wrong.length < 10) err("pick potrebuje spolu aspoň 10 možností");
       noDuplicates([...correct, ...wrong].map((o) => o.text));
+      const texts = [...correct, ...wrong].map((o) => o.text);
+      for (const c of correct) {
+        const named = namedOptions(c.why, c.text, texts);
+        if (named.length) warnings.push(`${where}: vysvetlenie „${c.text}“ prezrádza ďalšie možnosti: ${named.join(", ")}`);
+      }
       question = { ...base, type: "pick", correct, wrong };
       break;
     }

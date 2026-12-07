@@ -13,33 +13,33 @@ questions:
     prompt: "Ktoré z týchto vecí vníma ľudský jazyk ako chuť, teda cez chuťové poháriky?"
     difficulty: 1
     tags: [zmysly]
-    source: "https://en.wikipedia.org/wiki/Taste"
+    source: "https://www.nidcd.nih.gov/health/taste-disorders; https://my.clevelandclinic.org/health/body/22845-tongue; https://en.wikipedia.org/wiki/Taste"
     correct:
       - { text: "sladkú", why: "Jedna z piatich základných chutí." }
       - { text: "slanú", why: "Jedna z piatich základných chutí." }
       - { text: "kyslú", why: "Jedna z piatich základných chutí." }
       - { text: "horkú", why: "Jedna z piatich základných chutí." }
-      - { text: "umami", why: "Piata základná chuť, signalizuje glutamát; objavil ju japonský chemik Kikunae Ikeda." }
+      - { text: "umami", why: "Piata základná chuť, vníma glutamát, ktorý je napríklad v mäsovom vývare a v syroch." }
     wrong:
-      - { text: "štipľavosť papriky", why: "Pálenie spôsobuje podráždenie nervov (kapsaicín), nie chuťové poháriky." }
-      - { text: "chlad mentolu", why: "Chladivý pocit vzniká podráždením nervov, nie chuťou." }
-      - { text: "teplotu horúceho čaju", why: "Teplotu vnímajú teplotné receptory, nie chuťové." }
+      - { text: "štipľavosť papriky", why: "Pálenie chilli vníma „spoločný chemický zmysel“, teda nervy, nie chuťové poháriky." }
+      - { text: "chlad mentolu", why: "Chlad mäty vnímajú špeciálne nervy, nie chuťové poháriky." }
+      - { text: "teplotu horúceho čaju", why: "Horúčavu a chlad vnímajú iné nervy než chuťové bunky." }
       - { text: "pálenie alkoholu", why: "Etanol dráždi nervy podobne ako kapsaicín, chuťou to nie je." }
-      - { text: "chrumkavosť čipsov", why: "Textúru vnímame hmatom v ústach (a sluchom), nie chuťou." }
+      - { text: "chrumkavosť čipsov", why: "Textúru vnímajú špeciálne nervy v ústach, nie chuťové bunky." }
 
   - id: telo-krv-zlozky
     type: pick
     prompt: "Ktoré z týchto vecí sú súčasťou ľudskej krvi?"
     difficulty: 1
     tags: [krv]
-    source: "https://en.wikipedia.org/wiki/Blood"
+    source: "https://my.clevelandclinic.org/health/body/24836-blood; https://my.clevelandclinic.org/health/body/22865-plasma; https://www.msdmanuals.com/home/blood-disorders/biology-of-blood/components-of-blood; https://en.wikipedia.org/wiki/Blood"
     correct:
-      - { text: "červené krvinky", why: "Prenášajú kyslík a tvoria asi 45 % objemu krvi." }
-      - { text: "biele krvinky", why: "Bránia telo pred infekciami; je ich omnoho menej než červených." }
+      - { text: "červené krvinky", why: "Prenášajú kyslík a tvoria asi 44 % objemu krvi." }
+      - { text: "biele krvinky", why: "Bránia telo pred infekciami a tvoria menej ako 1 % objemu krvi." }
       - { text: "krvné doštičky", why: "Pomáhajú zrážať krv, keď sa poraníme." }
       - { text: "krvná plazma", why: "Tekutá časť krvi, asi 92 % tvorí voda." }
-      - { text: "albumín", why: "Bielkovina krvnej plazmy." }
-      - { text: "protilátky", why: "Imunoglobulíny sú bielkoviny v krvnej plazme." }
+      - { text: "albumín", why: "Najhojnejšia bielkovina v tekutej časti krvi; drží vodu v cievach." }
+      - { text: "protilátky", why: "Bielkoviny imunity, ktoré krv roznáša po celom tele." }
     wrong:
       - { text: "žlč", why: "Vyrába ju pečeň a zbiera sa v žlčníku; do krvi nepatrí." }
       - { text: "sliny", why: "Vylučujú ich slinné žľazy do úst." }
@@ -52,12 +52,12 @@ questions:
     prompt: "Ktoré z týchto orgánov, žliaz alebo ich častí má človek normálne po dvoch?"
     difficulty: 2
     tags: [orgány]
-    source: "https://en.wikipedia.org/wiki/Adrenal_gland https://en.wikipedia.org/wiki/Kidney https://en.wikipedia.org/wiki/Lung https://en.wikipedia.org/wiki/Thyroid"
+    source: "https://my.clevelandclinic.org/health/body/21201-endocrine-system; https://www.ncbi.nlm.nih.gov/sites/books/NBK470197/; https://www.ncbi.nlm.nih.gov/sites/books/NBK532914/; https://en.wikipedia.org/wiki/Adrenal_gland; https://en.wikipedia.org/wiki/Kidney; https://en.wikipedia.org/wiki/Lung; https://en.wikipedia.org/wiki/Thyroid"
     correct:
       - { text: "oblička", why: "Máme dve obličky, ale vystačíme si aj s jednou." }
-      - { text: "pľúcne krídlo", why: "Pravé a ľavé; ľavé má výrez pre srdce." }
-      - { text: "nadoblička", why: "Žľaza, ktorá sedí na každej obličke a vyrába napríklad adrenalín." }
-      - { text: "slzná žľaza", why: "Každé oko má svoju, nad vonkajším kútikom." }
+      - { text: "pľúcne krídlo", why: "Pravé má tri laloky, ľavé len dva a na boku výrez, aby sa v hrudi zmestil sused." }
+      - { text: "nadoblička", why: "Dve malé trojuholníkové žľazy, ktoré riadia okrem iného stresovú reakciu a krvný tlak." }
+      - { text: "slzná žľaza", why: "Každé oko má svoju, v hornej vonkajšej časti očnice." }
       - { text: "mozgová hemisféra", why: "Mozog má pravú a ľavú pologuľu, spojené nervovými vláknami." }
     wrong:
       - { text: "štítna žľaza", why: "Je len jedna; má dva laloky spojené úzkym mostíkom, preto ju ľahko pomýliť s dvojicou." }
@@ -72,13 +72,13 @@ questions:
     prompt: "Ktoré z týchto žliaz vyrábajú hormóny a vypúšťajú ich priamo do krvi?"
     difficulty: 2
     tags: [hormóny, orgány]
-    source: "https://en.wikipedia.org/wiki/Endocrine_system"
+    source: "https://my.clevelandclinic.org/health/body/21201-endocrine-system; https://en.wikipedia.org/wiki/Endocrine_system"
     correct:
-      - { text: "štítna žľaza", why: "Vyrába hormóny, ktoré riadia rýchlosť metabolizmu." }
-      - { text: "hypofýza", why: "Podmozgová žľaza veľkosti hrášku, ktorá riadi mnohé ďalšie žľazy." }
-      - { text: "nadobličky", why: "Vyrábajú adrenalín a kortizol." }
+      - { text: "štítna žľaza", why: "Vyrába hormóny, ktoré pomáhajú riadiť metabolizmus." }
+      - { text: "hypofýza", why: "Podmozgová žľaza veľkosti hrášku, ktorá spúšťa hormóny mnohých iných žliaz." }
+      - { text: "nadobličky", why: "Vyrábajú hormóny, ktoré riadia stresovú reakciu a krvný tlak." }
       - { text: "epifýza", why: "Šišinka v mozgu; vyrába melatonín, hormón spánku." }
-      - { text: "prištítne telieska", why: "Malé žľazy pri štítnej žľaze, ktoré regulujú vápnik v krvi." }
+      - { text: "prištítne telieska", why: "Štyri drobné žľazy veľkosti hrášku, ktoré regulujú vápnik v krvi." }
       - { text: "pankreas", why: "Okrem tráviacich štiav vyrába aj inzulín a glukagón." }
     wrong:
       - { text: "slinné žľazy", why: "Vylučujú sliny do úst, nie hormóny do krvi." }
@@ -92,7 +92,7 @@ questions:
     prompt: "Ktoré z týchto vecí sú skutočné svaly?"
     difficulty: 2
     tags: [svaly]
-    source: "https://en.wikipedia.org/wiki/List_of_muscles_of_the_human_body"
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12839929/; https://en.wikipedia.org/wiki/List_of_muscles_of_the_human_body"
     correct:
       - { text: "biceps", why: "Dvojhlavý sval ramena." }
       - { text: "triceps", why: "Trojhlavý sval na zadnej strane ramena." }
@@ -112,18 +112,18 @@ questions:
     prompt: "Ktoré z týchto častí patria k oku, a nie k uchu?"
     difficulty: 1
     tags: [zmysly]
-    source: "https://en.wikipedia.org/wiki/Human_eye https://en.wikipedia.org/wiki/Ear"
+    source: "https://my.clevelandclinic.org/health/body/21823-eyes; https://my.clevelandclinic.org/health/body/24048-ear; https://en.wikipedia.org/wiki/Human_eye; https://en.wikipedia.org/wiki/Ear"
     correct:
       - { text: "rohovka", why: "Priehľadná predná vrstva oka." }
-      - { text: "dúhovka", why: "Farebná časť oka, ktorá upravuje veľkosť zrenice." }
-      - { text: "zrenica", why: "Otvor v dúhovke, ktorým vstupuje svetlo." }
-      - { text: "šošovka", why: "Zaostruje svetlo na sietnicu." }
+      - { text: "dúhovka", why: "Farebná časť oka; jej svaly riadia, koľko svetla vojde dovnútra." }
+      - { text: "zrenica", why: "Tmavý kruh uprostred oka, ktorým vstupuje svetlo." }
+      - { text: "šošovka", why: "Zaostruje svetlo, ktoré vstúpilo do oka, na jeho zadnú stranu." }
       - { text: "sietnica", why: "Vrstva citlivá na svetlo na zadnej strane oka." }
       - { text: "sklovec", why: "Rôsolovitá hmota, ktorá vypĺňa vnútro oka." }
     wrong:
       - { text: "bubienok", why: "Blana, ktorá sa rozochvieva zvukom; je v uchu." }
-      - { text: "slimák", why: "Špirálový orgán vo vnútornom uchu, ktorý mení zvuk na nervové signály." }
-      - { text: "polkruhovité kanáliky", why: "Orgán rovnováhy vo vnútornom uchu." }
+      - { text: "slimák", why: "Slimák (kochlea) je orgán sluchu vo vnútornom uchu." }
+      - { text: "polkruhovité kanáliky", why: "Tekutinou vyplnené kanáliky vo vnútornom uchu, ktoré súvisia s rovnováhou." }
       - { text: "Eustachova trubica", why: "Spája stredné ucho s hltanom, preto nám v lietadle „puká“ v ušiach." }
       - { text: "kladivko", why: "Kostička v strednom uchu." }
 
@@ -132,18 +132,18 @@ questions:
     prompt: "Ktoré z týchto „najviac“ tvrdení o ľudskom tele sú pravdivé?"
     difficulty: 1
     tags: [rekordy, anatómia]
-    source: "https://en.wikipedia.org/wiki/Human_skin https://en.wikipedia.org/wiki/Bone https://en.wikipedia.org/wiki/Tooth_enamel https://en.wikipedia.org/wiki/Liver https://en.wikipedia.org/wiki/Gluteus_maximus"
+    source: "https://my.clevelandclinic.org/health/body/10978-skin; https://my.clevelandclinic.org/health/body/25176-bones; https://my.clevelandclinic.org/health/body/24798-tooth-enamel; https://my.clevelandclinic.org/health/body/21481-liver; https://pmc.ncbi.nlm.nih.gov/articles/PMC12839929/; https://en.wikipedia.org/wiki/Human_skin; https://en.wikipedia.org/wiki/Bone"
     correct:
-      - { text: "Najväčší orgán tela je koža.", why: "Tvorí zhruba 16 % telesnej hmotnosti." }
-      - { text: "Najdlhšia kosť je stehenná kosť.", why: "Femur je najväčšia kosť tela." }
-      - { text: "Najmenšia kosť je strmienok v strednom uchu.", why: "Meria zopár milimetrov." }
-      - { text: "Najtvrdšia látka v tele je zubná sklovina.", why: "Je z 96 % z minerálov." }
-      - { text: "Najťažší vnútorný orgán je pečeň.", why: "Váži okolo 1,5 kg." }
+      - { text: "Najväčší orgán tela je koža.", why: "Chráni telo pred baktériami a pomáha regulovať jeho teplotu." }
+      - { text: "Najdlhšia kosť je stehenná kosť.", why: "Meria okolo 46 cm a je aj najsilnejšia." }
+      - { text: "Najmenšia kosť je strmienok v strednom uchu.", why: "Patrí medzi tri maličké sluchové kostičky, najmenšie v tele." }
+      - { text: "Najtvrdšia látka v tele je zubná sklovina.", why: "Z 95 % ju tvoria minerály." }
+      - { text: "Najťažší vnútorný orgán je pečeň.", why: "Váži zhruba 1,4 až 2,3 kg." }
       - { text: "Najväčší sval je veľký sedací sval.", why: "Gluteus maximus." }
     wrong:
       - { text: "Najväčší orgán tela je pečeň.", why: "Pečeň je najväčší vnútorný orgán, ale koža je väčšia." }
       - { text: "Najdlhšia kosť je holenná kosť.", why: "Je druhá najdlhšia; stehenná je dlhšia." }
-      - { text: "Najmenšia kosť je kladivko.", why: "Kladivko je väčšie než strmienok." }
+      - { text: "Najmenšia kosť je kladivko.", why: "Strmienok je najmenšia z troch sluchových kostičiek." }
       - { text: "Najtvrdšia látka v tele je kosť.", why: "Tvrdšia je zubná sklovina." }
       - { text: "Najväčší sval je biceps.", why: "Biceps je slávny, ale veľký sedací sval je väčší." }
 
@@ -152,15 +152,15 @@ questions:
     prompt: "Ktoré tvrdenia o ľudskom mozgu sú pravdivé?"
     difficulty: 2
     tags: [mozog]
-    source: "https://en.wikipedia.org/wiki/Human_brain"
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3046985/; https://www.ncbi.nlm.nih.gov/sites/books/NBK551718/; https://pmc.ncbi.nlm.nih.gov/articles/PMC10870962/; https://pmc.ncbi.nlm.nih.gov/articles/PMC13639092; https://my.clevelandclinic.org/health/body/22638-brain; https://en.wikipedia.org/wiki/Human_brain"
     correct:
-      - { text: "Dospelý mozog váži asi 1,2 až 1,4 kg.", why: "Zhruba ako väčší grep." }
-      - { text: "Mozog tvorí len asi 2 % telesnej hmotnosti.", why: "Napriek tomu je to energeticky najnáročnejší orgán." }
-      - { text: "Mozog spotrebuje až 20 % energie tela.", why: "Pritom tvorí len asi 2 % hmotnosti tela." }
-      - { text: "Hematoencefalická bariéra chráni mozog pred časťou látok v krvi.", why: "Voľne prepúšťa napríklad vodu, kyslík či oxid uhličitý, no mnohé iné látky zadrží." }
-      - { text: "U väčšiny ľudí je reč spojená s ľavou hemisférou.", why: "Pravá hemisféra sa zas viac podieľa na priestorovej predstavivosti." }
+      - { text: "Dospelý mozog váži asi 1,4 kg.", why: "Zhruba ako tri väčšie grepy." }
+      - { text: "Mozog tvorí len asi 2 % telesnej hmotnosti.", why: "Je to malý podiel, ale mozog patrí k najväčším orgánom tela." }
+      - { text: "Mozog spotrebuje až 20 % energie tela.", why: "Aj v spánku; je to energeticky najnáročnejší orgán." }
+      - { text: "Hematoencefalická bariéra chráni mozog pred časťou látok v krvi.", why: "Kyslík a oxid uhličitý ním prechádzajú voľne, mnohé iné látky a väčšinu choroboplodných zárodkov zastaví." }
+      - { text: "U väčšiny ľudí je reč spojená s ľavou hemisférou.", why: "Pravá hemisféra sa zas viac podieľa na priestorovej pozornosti." }
     wrong:
-      - { text: "Dospelý mozog váži okolo 5 kg.", why: "Váži asi štvrtinu: 1,2 až 1,4 kg." }
+      - { text: "Dospelý mozog váži okolo 5 kg.", why: "Váži asi 1,4 kg." }
       - { text: "Mozog tvorí štvrtinu hmotnosti tela.", why: "Len asi 2 %." }
       - { text: "Mozog je najväčší orgán ľudského tela.", why: "Najväčšia je koža, z vnútorných je najťažšia pečeň." }
       - { text: "Mozog má len asi miliardu neurónov.", why: "Okolo 86 miliárd." }
@@ -171,14 +171,14 @@ questions:
     prompt: "Ktoré z týchto rozšírených tvrdení o tele a zdraví sú MÝTY?"
     difficulty: 1
     tags: [mýty]
-    source: "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics"
+    source: "https://www.aao.org/eye-health/tips-prevention/common-eye-vision-myths-facts; https://pubmed.ncbi.nlm.nih.gov/7474248/; https://www.redcross.org/take-a-class/resources/articles/eating-before-swimming-myth; https://health.clevelandclinic.org/having-a-cold-one-out-in-the-cold-5-safety-tips; https://www.cdc.gov/clean-hands/faq/index.html; https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics"
     correct:
-      - { text: "Mrkva výrazne zlepšuje videnie v tme", why: "Betakarotén pomáha len pri nedostatku vitamínu A; mýtus podporila vojnová propaganda." }
-      - { text: "Čítanie pri slabom svetle natrvalo poškodí oči", why: "Oči sa unavia, ale trvalý zrak tým nestratíme." }
-      - { text: "Cukor robí deti hyperaktívnymi", why: "Štúdie klinickú hyperaktivitu pri cukre nepotvrdili." }
-      - { text: "Po jedle sa nesmie plávať, lebo hrozia kŕče a utopenie", why: "Riziko kŕčov ani utopenia sa tým významne nezvyšuje." }
-      - { text: "Alkohol nás zahreje", why: "Rozširuje cievy, takže sa nám zdá teplejšie, no telo tak teplo stráca." }
-      - { text: "Teplou vodou a mydlom si ruky umyjeme od baktérií lepšie ako studenou a mydlom", why: "Pri umývaní mydlom nezáleží na teplote vody." }
+      - { text: "Mrkva výrazne zlepšuje videnie v tme", why: "Telo potrebuje na videnie len málo vitamínu A, ktorý je aj v mnohých iných potravinách." }
+      - { text: "Čítanie pri slabom svetle natrvalo poškodí oči", why: "Oči sa pri slabom svetle unavia, ale nepoškodia sa." }
+      - { text: "Cukor robí deti hyperaktívnymi", why: "Metaanalýza 23 štúdií z roku 1995 nenašla vplyv cukru na správanie detí; rodičia ho vidia, lebo ho očakávajú." }
+      - { text: "Po jedle sa nesmie plávať, lebo hrozia kŕče a utopenie", why: "Podľa Červeného kríža plávanie do hodiny po jedle riziko utopenia nezvyšuje." }
+      - { text: "Alkohol nás zahreje", why: "Rozširuje cievy v koži, takže nám je teplo, no z jadra tela sa teplo odvádza." }
+      - { text: "Teplou vodou a mydlom si ruky umyjeme od baktérií lepšie ako studenou a mydlom", why: "Podľa CDC teplá aj studená voda odstránia rovnako veľa mikróbov." }
     wrong:
       - { text: "Pečeň sa dokáže po poškodení obnoviť", why: "Pravda; pečeň má veľkú schopnosť regenerácie." }
       - { text: "Srdce človeka má štyri dutiny", why: "Pravda: dve predsiene a dve komory." }
@@ -191,14 +191,14 @@ questions:
     prompt: "Ktoré z týchto dvojíc „osobnosť a čin“ sú správne?"
     difficulty: 2
     tags: [dejiny medicíny]
-    source: "https://en.wikipedia.org/wiki/Alexander_Fleming https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen https://en.wikipedia.org/wiki/Edward_Jenner https://en.wikipedia.org/wiki/Karl_Landsteiner https://en.wikipedia.org/wiki/Christiaan_Barnard https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+    source: "https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/; https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts/; https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/; https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/; https://pmc.ncbi.nlm.nih.gov/articles/PMC4200566/; https://pmc.ncbi.nlm.nih.gov/articles/PMC6053623/; https://en.wikipedia.org/wiki/Alexander_Fleming; https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen; https://en.wikipedia.org/wiki/Edward_Jenner; https://en.wikipedia.org/wiki/Karl_Landsteiner; https://en.wikipedia.org/wiki/Christiaan_Barnard; https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
     correct:
-      - { text: "Alexander Fleming objavil penicilín", why: "V roku 1928; bolo to prvé antibiotikum na svete." }
+      - { text: "Alexander Fleming objavil penicilín", why: "V roku 1928; penicilín sa neskôr stal prvým masovo vyrábaným antibiotikom." }
       - { text: "Wilhelm Röntgen objavil röntgenové lúče", why: "V roku 1895 vo Würzburgu; za objav dostal prvú Nobelovu cenu za fyziku." }
-      - { text: "Edward Jenner vyvinul očkovanie proti pravým kiahňam", why: "V roku 1796 očkoval chlapca hnisom z kravských kiahní." }
+      - { text: "Edward Jenner vyvinul očkovanie proti pravým kiahňam", why: "V máji 1796 očkoval chlapca látkou z kravských kiahní." }
       - { text: "Karl Landsteiner opísal krvné skupiny systému ABO", why: "V roku 1901; neskôr za to dostal Nobelovu cenu." }
       - { text: "Christiaan Barnard vykonal prvú transplantáciu ľudského srdca", why: "V decembri 1967 v Kapskom Meste." }
-      - { text: "Ignác Semmelweis zaviedol dezinfekciu rúk v pôrodniciach", why: "Od roku 1847 tak výrazne znížil úmrtnosť rodičiek." }
+      - { text: "Ignác Semmelweis zaviedol dezinfekciu rúk v pôrodniciach", why: "Od mája 1847 viedenským lekárom nariadil umývať si ruky chlórovým vápnom, čím znížil úmrtnosť rodičiek." }
     wrong:
       - { text: "Louis Pasteur objavil penicilín", why: "Pasteur je spojený s vakcínou proti besnote a s pasterizáciou; penicilín objavil Fleming." }
       - { text: "Marie Curie objavila röntgenové lúče", why: "Curie objavila rádium a polónium; röntgenové lúče objavil Röntgen." }
@@ -211,13 +211,13 @@ questions:
     prompt: "Ktoré tvrdenia o ľudskom srdci sú pravdivé?"
     difficulty: 1
     tags: [srdce]
-    source: "https://en.wikipedia.org/wiki/Heart"
+    source: "https://my.clevelandclinic.org/health/body/21704-heart; https://health.clevelandclinic.org/fun-facts-about-your-heart; https://www.ncbi.nlm.nih.gov/sites/books/NBK482452/; https://en.wikipedia.org/wiki/Heart"
     correct:
       - { text: "Srdce má štyri dutiny: dve predsiene a dve komory.", why: "Pravá strana posiela krv do pľúc, ľavá do celého tela." }
-      - { text: "Dospelé srdce váži zhruba 250 až 350 gramov.", why: "Zhruba ako tri tabuľky čokolády." }
-      - { text: "Srdce leží v strede hrudníka, mierne vychýlené doľava.", why: "Preto ho cítime vľavo; väčšia časť je však za hrudnou kosťou." }
+      - { text: "Dospelé srdce váži zhruba 250 až 350 gramov.", why: "Zhruba ako tri tabuľky čokolády (asi 10 uncí)." }
+      - { text: "Srdce leží v strede hrudníka, mierne vychýlené doľava.", why: "Preto ho cítime vľavo; špička srdca mieri doľava." }
       - { text: "Chlopne v srdci zabezpečujú, aby krv tiekla jedným smerom.", why: "Zabraňujú spätnému toku." }
-      - { text: "Srdce začne biť už v embryu v prvých týždňoch vývoja.", why: "Prvé údery sa objavia už v prvých týždňoch po počatí." }
+      - { text: "Srdce začne biť už v embryu v prvých týždňoch vývoja.", why: "Spontánne sa rozbúši koncom štvrtého týždňa vývoja." }
     wrong:
       - { text: "Srdce má len tri dutiny.", why: "Štyri: dve predsiene a dve komory." }
       - { text: "Srdce leží celé na ľavej strane hrudníka.", why: "Je v strede, len jeho hrot je mierne vľavo." }
@@ -230,10 +230,10 @@ questions:
     prompt: "Ktoré tvrdenia o odtlačkoch prstov sú pravdivé?"
     difficulty: 2
     tags: [koža, kriminalistika]
-    source: "https://en.wikipedia.org/wiki/Fingerprint https://en.wikipedia.org/wiki/Jan_Evangelista_Purkyn%C4%9B"
+    source: "https://www.ojp.gov/pdffiles1/nij/225320.pdf; https://en.wikipedia.org/wiki/Fingerprint; https://en.wikipedia.org/wiki/Jan_Evangelista_Purkyn%C4%9B"
     correct:
-      - { text: "Vznikajú ešte pred narodením.", why: "Zhruba v 13. až 15. týždni vývoja plodu." }
-      - { text: "Majú ich aj jednovaječné dvojčatá, no nie sú rovnaké.", why: "Sú si veľmi podobné, ale nie identické." }
+      - { text: "Vznikajú ešte pred narodením.", why: "Jedinečné črty kože sa ustália zhruba medzi 10. a 16. týždňom tehotenstva." }
+      - { text: "Majú ich aj jednovaječné dvojčatá, no nie sú rovnaké.", why: "Ani identické dvojčatá nemajú rovnaké odtlačky." }
       - { text: "Počas života sa zásadne nemenia.", why: "Zostávajú v zásade rovnaké až do smrti." }
       - { text: "Prvú klasifikáciu odtlačkov navrhol český fyziológ Jan Evangelista Purkyně.", why: "V roku 1823 rozlíšil deväť základných typov." }
       - { text: "Slúžia na identifikáciu osôb pre políciu.", why: "Sú jedinečné a ťažko sa menia." }
@@ -249,13 +249,13 @@ questions:
     prompt: "Ktoré tvrdenia o krvných skupinách sú pravdivé?"
     difficulty: 2
     tags: [krv]
-    source: "https://en.wikipedia.org/wiki/Blood_type https://en.wikipedia.org/wiki/Karl_Landsteiner"
+    source: "https://www.nhs.uk/conditions/blood-groups/; https://www.blood.co.uk/why-give-blood/blood-types/; https://www.redcrossblood.org/donate-blood/blood-types.html; https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts/; https://www.arib.eu/science/jan-jansky/; https://en.wikipedia.org/wiki/Blood_type; https://en.wikipedia.org/wiki/Karl_Landsteiner"
     correct:
       - { text: "Skupina 0 negatívna je univerzálny darca červených krviniek.", why: "Dá sa podať ľuďom s inou skupinou, preto je pre nemocnice taká cenná." }
-      - { text: "Skupina AB pozitívna sa nazýva univerzálny príjemca.", why: "Môže prijať červené krvinky od všetkých skupín." }
+      - { text: "Skupina AB pozitívna sa nazýva univerzálny príjemca.", why: "Môže prijať červené krvinky od všetkých štyroch skupín." }
       - { text: "Základné krvné skupiny A, B a 0 opísal Karl Landsteiner.", why: "Objav z roku 1901 mu o tri desaťročia neskôr priniesol Nobelovu cenu." }
-      - { text: "Skupiny ABO určuje prítomnosť antigénov na červených krvinkách.", why: "Skupina 0 nemá ani antigén A, ani B." }
-      - { text: "Krvnú skupinu dieťa dedí od rodičov.", why: "Skupinu určujú gény." }
+      - { text: "Skupiny ABO určuje prítomnosť antigénov na červených krvinkách.", why: "Podľa toho, ktoré antigény na krvinkách sú, sa určí skupina A, B, AB alebo 0." }
+      - { text: "Krvnú skupinu dieťa dedí od rodičov.", why: "Skupinu určujú gény zdedené od rodičov." }
     wrong:
       - { text: "Skupina AB je univerzálny darca červených krviniek.", why: "Môže darovať len ľuďom so skupinou AB; univerzálny príjemca je." }
       - { text: "Krvné skupiny objavil Louis Pasteur.", why: "Opísal ich Landsteiner v roku 1901." }
@@ -268,11 +268,11 @@ questions:
     prompt: "Ktoré z týchto tvrdení o pečeni sú pravdivé?"
     difficulty: 2
     tags: [orgány]
-    source: "https://en.wikipedia.org/wiki/Liver"
+    source: "https://my.clevelandclinic.org/health/body/21481-liver; https://en.wikipedia.org/wiki/Liver"
     correct:
-      - { text: "vyrába žlč", why: "Žlč pomáha tráviť tuky a zbiera sa v žlčníku." }
-      - { text: "odbúrava alkohol a mnohé jedy", why: "Metabolizuje aj lieky." }
-      - { text: "ukladá zásoby glukózy ako glykogén", why: "Ak je treba, uvoľní ich do krvi." }
+      - { text: "vyrába žlč", why: "Žlč pomáha tráviť tuky." }
+      - { text: "rozkladá toxíny a škodlivé látky", why: "Telo ich potom vylúči v moči a stolici." }
+      - { text: "ukladá zásoby glukózy ako glykogén", why: "Ak je treba, uvoľní ich do krvi, aby hladina cukru držala stabilne." }
       - { text: "vyrába časť bielkovín krvnej plazmy", why: "Napríklad albumín." }
       - { text: "dokáže sa po poškodení sčasti obnoviť", why: "Má veľkú schopnosť regenerácie." }
     wrong:
@@ -287,28 +287,28 @@ questions:
     prompt: "Ktoré tvrdenia o zuboch sú pravdivé?"
     difficulty: 1
     tags: [zuby]
-    source: "https://en.wikipedia.org/wiki/Human_tooth https://en.wikipedia.org/wiki/Tooth_enamel"
+    source: "https://my.clevelandclinic.org/health/body/24655-teeth; https://my.clevelandclinic.org/health/body/24798-tooth-enamel; https://health.clevelandclinic.org/are-teeth-bones; https://en.wikipedia.org/wiki/Human_tooth; https://en.wikipedia.org/wiki/Tooth_enamel"
     correct:
-      - { text: "Dieťa má 20 mliečnych zubov.", why: "Neskôr ich nahradí 32 trvalých." }
-      - { text: "Dospelý má pôvodne 32 trvalých zubov vrátane zubov múdrosti.", why: "Niektorým ľuďom však zuby múdrosti chýbajú." }
-      - { text: "Zubná sklovina je najtvrdšia látka v tele.", why: "Pozostáva z 96 % z minerálov." }
+      - { text: "Dieťa má 20 mliečnych zubov.", why: "Vyrastajú medzi 4. mesiacom a 6. rokom života a neskôr ich nahradia trvalé." }
+      - { text: "Dospelý má pôvodne 32 trvalých zubov vrátane zubov múdrosti.", why: "Niektorí ľudia však majú zubov menej alebo viac." }
+      - { text: "Zubná sklovina je najtvrdšia látka v tele.", why: "Z 95 % ju tvoria minerály." }
       - { text: "Zuby nie sú kosti.", why: "Tvoria ich sklovina, zubovina a zubná dreň." }
-      - { text: "Poškodená sklovina sa sama neobnoví.", why: "Nie je z buniek, takže ju telo nedokáže nahradiť." }
+      - { text: "Poškodená sklovina sa sama neobnoví.", why: "Zničená sklovina nedorastie; zubári môžu pomôcť len mierne poškodenej." }
     wrong:
       - { text: "Dospelý má 36 zubov.", why: "Pôvodne 32." }
       - { text: "Zuby sú kosti pokryté sklovinou.", why: "Zuby sú iné tkanivo než kosti." }
-      - { text: "Sklovina sa po poškodení zregeneruje ako pečeň.", why: "Sklovina nie je z buniek a sama nedorastie." }
+      - { text: "Sklovina sa po poškodení zregeneruje ako pečeň.", why: "Zničená sklovina nedorastie." }
       - { text: "Dieťa sa rodí s 32 zubami.", why: "Mliečne zuby rastú v prvých rokoch života; dieťa ich má 20." }
-      - { text: "Zuby múdrosti má každý človek.", why: "Niektorým nikdy nenarastú." }
+      - { text: "Zuby múdrosti má každý človek.", why: "Niektorí ľudia sa rodia s chýbajúcimi zubami." }
 
   - id: telo-kosti-pravda
     type: pick
     prompt: "Ktoré tvrdenia o kostiach sú pravdivé?"
     difficulty: 2
     tags: [kosti]
-    source: "https://en.wikipedia.org/wiki/Bone https://en.wikipedia.org/wiki/Skull"
+    source: "https://my.clevelandclinic.org/health/body/25176-bones; https://health.clevelandclinic.org/how-many-bones-does-a-baby-have; https://my.clevelandclinic.org/health/body/22818-bone-marrow; https://my.clevelandclinic.org/health/body/rib-cage; https://www.ncbi.nlm.nih.gov/sites/books/NBK499834/; https://en.wikipedia.org/wiki/Bone; https://en.wikipedia.org/wiki/Skull"
     correct:
-      - { text: "Novorodenec má približne 300 kostí.", why: "Počas rastu sa mnohé zrastú, takže dospelý má 206." }
+      - { text: "Novorodenec má približne 270 až 300 kostí.", why: "Počas rastu sa mnohé zrastú, takže dospelý má väčšinou 206." }
       - { text: "Kosti sú živé tkanivo, ktoré sa celý život prestavuje.", why: "Staré kosti odbúravajú osteoklasty, nové tvoria osteoblasty." }
       - { text: "Kostná dreň je miesto, kde sa tvoria krvinky.", why: "Červená kostná dreň je krvotvorná." }
       - { text: "Lebka dospelého sa skladá z 22 kostí (bez sluchových kostičiek).", why: "Osem kostí mozgovej časti a štrnásť kostí tváre." }
@@ -328,10 +328,10 @@ questions:
     unit: rok
     difficulty: 2
     tags: [dejiny medicíny]
-    source: "https://en.wikipedia.org/wiki/Edward_Jenner"
+    source: "https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/; https://pmc.ncbi.nlm.nih.gov/articles/PMC6053623/; https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/; https://www.sciencemuseum.org.uk/objects-and-stories/how-was-penicillin-developed; https://pmc.ncbi.nlm.nih.gov/articles/PMC4200566/; https://en.wikipedia.org/wiki/Edward_Jenner"
     note: "Roky: Jenner 1796, Semmelweis 1847, Röntgen 1895 (https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen), Fleming 1928 (https://en.wikipedia.org/wiki/Alexander_Fleming), Barnard 1967 (https://en.wikipedia.org/wiki/Christiaan_Barnard)."
     items:
-      - { text: "prvá vakcína (proti kiahňam)", value: 1796, why: "Edward Jenner očkoval v máji 1796." }
+      - { text: "prvá vakcína (proti kiahňam)", value: 1796, why: "Edward Jenner očkoval 14. mája 1796." }
       - { text: "dezinfekcia rúk v pôrodniciach", value: 1847, why: "Ignác Semmelweis ju zaviedol vo Viedni." }
       - { text: "objav röntgenových lúčov", value: 1895, why: "Wilhelm Röntgen ich objavil vo Würzburgu." }
       - { text: "objav penicilínu", value: 1928, why: "Alexander Fleming si v Londýne všimol plesňou zničené baktérie." }
@@ -344,12 +344,12 @@ questions:
     unit: g
     difficulty: 2
     tags: [orgány]
-    source: "https://en.wikipedia.org/wiki/Liver"
-    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Heart (250 až 350 g), https://en.wikipedia.org/wiki/Thyroid (25 g), https://en.wikipedia.org/wiki/Kidney (80 až 175 g)."
+    source: "https://my.clevelandclinic.org/health/body/21481-liver; https://my.clevelandclinic.org/health/body/21704-heart; https://pmc.ncbi.nlm.nih.gov/articles/PMC7372852/; https://www.ncbi.nlm.nih.gov/sites/books/NBK470452/; https://en.wikipedia.org/wiki/Liver"
+    note: "Hodnoty sú orientačné: pečeň 3 až 5 libier (Cleveland Clinic), srdce okolo 10 uncí, oblička v švajčiarskej pitevnej štúdii 165 g (muži) a 122 g (ženy), štítna žľaza asi 25 g (StatPearls)."
     items:
-      - { text: "pečeň", value: 1500, why: "Najťažší vnútorný orgán, okolo 1,5 kg." }
-      - { text: "srdce", value: 300, why: "Okolo 250 až 350 gramov." }
-      - { text: "oblička (jedna)", value: 150, why: "Zhruba 80 až 175 gramov." }
+      - { text: "pečeň", value: 1500, why: "Najväčší vnútorný orgán, zhruba 1,4 až 2,3 kg." }
+      - { text: "srdce", value: 280, why: "Okolo 10 uncí, teda asi 280 gramov." }
+      - { text: "oblička (jedna)", value: 145, why: "U mužov v priemere asi 165 g, u žien asi 122 g." }
       - { text: "štítna žľaza", value: 25, why: "Dospelému váži asi 25 gramov." }
 
   - id: telo-zivot-buniek
@@ -359,13 +359,13 @@ questions:
     unit: dní
     difficulty: 3
     tags: [bunky]
-    source: "https://en.wikipedia.org/wiki/Intestinal_epithelium"
-    note: "Ďalšie zdroje: https://en.wikipedia.org/wiki/Epidermis (48 dní), https://en.wikipedia.org/wiki/Platelet (8 až 9 dní), https://en.wikipedia.org/wiki/Red_blood_cell (100 až 120 dní). Hodnoty sú priemerné odhady."
+    source: "https://pubmed.ncbi.nlm.nih.gov/28273069/; https://my.clevelandclinic.org/health/body/22879-platelets; https://my.clevelandclinic.org/health/body/10978-skin; https://my.clevelandclinic.org/health/body/24836-blood; https://en.wikipedia.org/wiki/Intestinal_epithelium"
+    note: "Hodnoty sú priemerné odhady: výstelka tenkého čreva 4 až 5 dní, krvné doštičky 7 až 10 dní, koža asi 30 dní, červené krvinky asi 120 dní."
     items:
-      - { text: "výstelka čreva", value: 4, why: "Bunky sa obnovia za 4 až 5 dní." }
-      - { text: "krvné doštičky", value: 8, why: "V obehu žijú v priemere 8 až 9 dní." }
-      - { text: "vrchná vrstva kože", value: 48, why: "Celá pokožka sa vymení približne za 48 dní." }
-      - { text: "červené krvinky", value: 120, why: "V obehu vydržia 100 až 120 dní." }
+      - { text: "výstelka tenkého čreva", value: 4, why: "Obnovuje sa každé štyri až päť dní." }
+      - { text: "krvné doštičky", value: 8, why: "V obehu žijú asi 7 až 10 dní." }
+      - { text: "vrchná vrstva kože", value: 30, why: "Nová koža vyrastie približne za 30 dní." }
+      - { text: "červené krvinky", value: 120, why: "V obehu vydržia asi 120 dní." }
 
   # ================================================================ NUMBER
   - id: telo-prvy-transplant
@@ -375,10 +375,10 @@ questions:
     unit: rok
     scale: linear
     tolerance: 2
-    why: "Christiaan Barnard v Kapskom Meste 3. decembra 1967 prenesol srdce zosnulej Denise Darvallovej do hrude Louisa Washkanského."
+    why: "Christiaan Barnard v Kapskom Meste v noci na 3. decembra 1967 prenesol srdce zosnulej Denise Darvallovej do hrude Louisa Washkanského."
     difficulty: 2
     tags: [dejiny medicíny]
-    source: "https://en.wikipedia.org/wiki/Christiaan_Barnard"
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4200566/; https://en.wikipedia.org/wiki/Christiaan_Barnard"
 
   - id: telo-tep-za-den
     type: number
@@ -387,10 +387,10 @@ questions:
     unit: úderov
     scale: log
     tolerance: 0.2
-    why: "Pri pokojovej frekvencii okolo 72 úderov za minútu vychádza zhruba 100 000 úderov denne."
+    why: "Srdce bije zhruba 100 000-krát denne, za priemerný život vyše 2,6 miliardy úderov."
     difficulty: 1
     tags: [srdce]
-    source: "https://en.wikipedia.org/wiki/Heart"
+    source: "https://health.clevelandclinic.org/fun-facts-about-your-heart; https://en.wikipedia.org/wiki/Heart"
 
   - id: telo-litre-krvi
     type: number
@@ -399,10 +399,10 @@ questions:
     unit: litrov
     scale: log
     tolerance: 0.2
-    why: "Typický dospelý má asi päť litrov, ženy trochu menej než muži."
+    why: "Dospelý muž má v priemere asi päť litrov krvi, žena okolo štyroch."
     difficulty: 1
     tags: [krv]
-    source: "https://en.wikipedia.org/wiki/Blood_volume"
+    source: "https://my.clevelandclinic.org/health/body/24836-blood; https://en.wikipedia.org/wiki/Blood_volume"
 
   - id: telo-pocet-neuronov
     type: number
@@ -411,10 +411,10 @@ questions:
     unit: miliárd
     scale: log
     tolerance: 0.3
-    why: "Odhad z roku 2009 hovorí o 86 miliardách; najviac z nich je v mozočku."
+    why: "Odhad z roku 2009 hovorí o 86 miliardách neurónov; najviac z nich je v mozočku."
     difficulty: 3
     tags: [mozog]
-    source: "https://en.wikipedia.org/wiki/Neuron"
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2776484/; https://my.clevelandclinic.org/health/body/22638-brain; https://en.wikipedia.org/wiki/Neuron"
 
   - id: telo-calment
     type: number
@@ -427,19 +427,19 @@ questions:
     why: "Žila 122 rokov a 164 dní; zomrela v roku 1997 a rekord drží dodnes."
     difficulty: 1
     tags: [rekordy]
-    source: "https://en.wikipedia.org/wiki/Jeanne_Calment"
+    source: "https://www.guinnessworldrecords.com/news/icons/jeanne-calment-the-oldest-person-ever; https://www.guinnessworldrecords.com/world-records/oldest-person; https://en.wikipedia.org/wiki/Jeanne_Calment"
 
   - id: telo-krvinky-za-sekundu
     type: number
     prompt: "Približne koľko nových červených krviniek vyrobí telo dospelého človeka každú sekundu?"
-    answer: 2400000
+    answer: 2000000
     unit: krviniek
     scale: log
     tolerance: 0.3
-    why: "Kostná dreň vyrobí okolo 2,4 milióna červených krviniek za sekundu."
+    why: "Kostná dreň vyrobí okolo dvoch miliónov červených krviniek za sekundu (odhady siahajú do 2,5 milióna)."
     difficulty: 3
     tags: [krv]
-    source: "https://en.wikipedia.org/wiki/Red_blood_cell"
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6139082/; https://en.wikipedia.org/wiki/Red_blood_cell"
 
   - id: telo-dlzka-travenia
     type: number
@@ -448,22 +448,22 @@ questions:
     unit: metrov
     scale: log
     tolerance: 0.25
-    why: "Pri pitve meria približne deväť metrov; v živom tele je kratšia, lebo svalový tonus črevá sťahuje."
+    why: "Vystretá meria asi 9 metrov (30 stôp); v živom tele je kratšia, lebo svaly čriev sú napäté."
     difficulty: 2
     tags: [trávenie]
-    source: "https://en.wikipedia.org/wiki/Gastrointestinal_tract"
+    source: "https://my.clevelandclinic.org/health/body/7041-digestive-system; https://en.wikipedia.org/wiki/Gastrointestinal_tract"
 
   - id: telo-farboslepost
     type: number
-    prompt: "Koľko percent mužov severoeurópskeho pôvodu má červeno-zelenú farbosleposť?"
+    prompt: "Koľko percent mužov má poruchu farebného videnia, takzvanú farbosleposť?"
     answer: 8
     unit: "%"
     scale: linear
     tolerance: 2
-    why: "Postihuje asi 8 % mužov a len okolo 0,5 % žien, lebo gény ležia na chromozóme X."
+    why: "Postihuje asi každého dvanásteho muža, teda približne 8 %; ženy podstatne zriedkavejšie."
     difficulty: 2
     tags: [zmysly]
-    source: "https://en.wikipedia.org/wiki/Color_blindness"
+    source: "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness; https://en.wikipedia.org/wiki/Color_blindness"
 
   - id: telo-pocet-zubov
     type: number
@@ -475,7 +475,7 @@ questions:
     why: "Osem rezákov, štyri očné zuby, osem zubov pred stoličkami a dvanásť stoličiek vrátane zubov múdrosti."
     difficulty: 1
     tags: [zuby]
-    source: "https://en.wikipedia.org/wiki/Human_tooth"
+    source: "https://my.clevelandclinic.org/health/body/24655-teeth; https://en.wikipedia.org/wiki/Human_tooth"
 
   # ================================================================ CHOICE
   - id: telo-vitamin-slnko
@@ -483,8 +483,8 @@ questions:
     prompt: "Ktorý vitamín si telo vie samo vyrobiť v koži, keď naň dopadá slnečné žiarenie?"
     difficulty: 1
     tags: [vitamíny]
-    source: "https://en.wikipedia.org/wiki/Vitamin_D"
-    correct: { text: "vitamín D", why: "Pôsobením UVB žiarenia z derivátu cholesterolu v koži." }
+    source: "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/; https://medlineplus.gov/vitamind.html; https://en.wikipedia.org/wiki/Vitamin_D"
+    correct: { text: "vitamín D", why: "Koža ho tvorí na slnku; v zime nám slnka na to často nestačí." }
     wrong:
       - { text: "vitamín C", why: "Musíme ho prijať z potravy, napríklad z citrusov a papriky." }
       - { text: "vitamín A", why: "Prijímame ho z potravy, napríklad z mrkvy a pečene." }
@@ -495,7 +495,7 @@ questions:
     prompt: "Ktorý orgán vyrába inzulín, hormón regulujúci hladinu cukru v krvi?"
     difficulty: 1
     tags: [hormóny, orgány]
-    source: "https://en.wikipedia.org/wiki/Insulin"
+    source: "https://my.clevelandclinic.org/health/body/22601-insulin; https://en.wikipedia.org/wiki/Insulin"
     correct: { text: "pankreas", why: "Vyrábajú ho beta bunky Langerhansových ostrovčekov v podžalúdkovej žľaze." }
     wrong:
       - { text: "pečeň", why: "Ukladá glykogén, ale inzulín nevyrába." }
@@ -507,10 +507,10 @@ questions:
     prompt: "Ktorá bielkovina v červených krvinkách prenáša kyslík z pľúc do tkanív?"
     difficulty: 1
     tags: [krv]
-    source: "https://en.wikipedia.org/wiki/Hemoglobin"
-    correct: { text: "hemoglobín", why: "Obsahuje železo a farbí krv na červeno." }
+    source: "https://medlineplus.gov/lab-tests/hemoglobin-test/; https://www.msdmanuals.com/home/blood-disorders/biology-of-blood/components-of-blood; https://en.wikipedia.org/wiki/Hemoglobin"
+    correct: { text: "hemoglobín", why: "Je bohatá na železo a dáva krvi červenú farbu." }
     wrong:
-      - { text: "albumín", why: "Bielkovina krvnej plazmy, ktorá zadržiava vodu v cievach." }
+      - { text: "albumín", why: "Hlavná bielkovina krvnej plazmy, ktorá drží tekutinu v cievach." }
       - { text: "kolagén", why: "Základná bielkovina väziva, šliach a kože." }
       - { text: "keratín", why: "Bielkovina vlasov a nechtov." }
 
@@ -519,23 +519,23 @@ questions:
     prompt: "Kde sa v tele dospelého človeka tvoria krvinky?"
     difficulty: 1
     tags: [krv, kosti]
-    source: "https://en.wikipedia.org/wiki/Bone_marrow"
+    source: "https://my.clevelandclinic.org/health/body/22818-bone-marrow; https://my.clevelandclinic.org/health/body/24836-blood; https://en.wikipedia.org/wiki/Bone_marrow"
     correct: { text: "v kostnej dreni", why: "Červená kostná dreň je krvotvorná." }
     wrong:
-      - { text: "v slezine", why: "Slezina staré krvinky skôr odstraňuje." }
+      - { text: "v slezine", why: "Slezina krv filtruje, krvinky sa v nej netvoria." }
       - { text: "v pankrease", why: "Podžalúdková žľaza vyrába tráviace šťavy a hormóny." }
       - { text: "v štítnej žľaze", why: "Vyrába hormóny, krvinky netvorí." }
 
   - id: telo-jesenius
     type: choice
-    prompt: "Čím sa v roku 1600 preslávil lekár Ján Jesenský (Jessenius), ktorý pôsobil v Prahe?"
+    prompt: "Čím sa v roku 1600 v Prahe preslávil lekár Ján Jesenský (Jessenius)?"
     difficulty: 3
     tags: [dejiny medicíny, Slovensko]
-    source: "https://en.wikipedia.org/wiki/Jan_Jesenius"
-    correct: { text: "vykonal verejnú pitvu v Prahe", why: "Urobil ju na mŕtvole popraveného muža; o rok neskôr z toho vyšlo dielo Anatomiae Pragae." }
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7361665/; https://pmc.ncbi.nlm.nih.gov/articles/PMC7850318/; https://en.wikipedia.org/wiki/Jan_Jesenius"
+    correct: { text: "vykonal verejnú pitvu v Prahe", why: "Pitval telo obesenca pred publikom; o rok neskôr z toho vyšlo dielo Anatomiae Pragae." }
     wrong:
       - { text: "objavil krvný obeh", why: "Ten opísal Angličan William Harvey." }
-      - { text: "vynašiel očkovanie proti kiahňam", why: "To je Edward Jenner z Anglicka, o dvesto rokov neskôr." }
+      - { text: "vynašiel očkovanie proti kiahňam", why: "To je Edward Jenner z Anglicka, takmer o dvesto rokov neskôr." }
       - { text: "objavil röntgenové lúče", why: "To urobil Wilhelm Röntgen v roku 1895." }
 
   - id: telo-jansky
@@ -543,7 +543,7 @@ questions:
     prompt: "Čím sa do dejín medicíny zapísal český lekár Jan Janský?"
     difficulty: 3
     tags: [krv, dejiny medicíny]
-    source: "https://en.wikipedia.org/wiki/Jan_Jansk%C3%BD"
+    source: "https://english.radio.cz/mailbox-8588826; https://www.arib.eu/science/jan-jansky/; https://en.wikipedia.org/wiki/Jan_Jansk%C3%BD"
     correct: { text: "rozdelil ľudskú krv na štyri skupiny", why: "Označil ich rímskymi číslicami I až IV; dnes sa používa Landsteinerovo označenie A, B, AB a 0." }
     wrong:
       - { text: "vynašiel mäkké kontaktné šošovky", why: "To bol český chemik Otto Wichterle." }

@@ -14,14 +14,14 @@ questions:
     difficulty: 1
     asOf: "2025"
     tags: [HDP]
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal) https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+    source: "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&date=2025&per_page=400; https://data.worldbank.org/indicator/NY.GDP.MKTP.CD; https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)"
     correct:
       - { text: USA, why: "Približne 30,8 bilióna dolárov, vyše štvrtiny svetového HDP." }
       - { text: Čína, why: "Druhá s približne 19,5 bilióna dolárov." }
       - { text: Nemecko, why: "Tretie, približne 5 biliónov; najväčšia ekonomika Európy." }
       - { text: Japonsko, why: "Štvrté, približne 4,4 bilióna dolárov." }
       - { text: Spojené kráľovstvo, why: "Približne 4,0 bilióna dolárov, piate miesto." }
-      - { text: India, why: "Približne 3,96 bilióna a rýchlo rastie; Spojené kráľovstvo ju predbieha len tesne." }
+      - { text: India, why: "Približne 3,96 bilióna a rýchlo rastie; do prvej päťky jej chýba len kúsok." }
       - { text: Francúzsko, why: "Siedme, približne 3,4 bilióna dolárov." }
       - { text: Taliansko, why: "Približne 2,55 bilióna dolárov." }
     wrong:
@@ -93,7 +93,7 @@ questions:
     difficulty: 2
     asOf: "2024"
     tags: [poľnohospodárstvo]
-    source: "https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities https://en.wikipedia.org/wiki/List_of_countries_by_coffee_production"
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
     correct:
       - { text: Káva, why: "Dáva asi tretinu svetovej úrody zelenej kávy." }
       - { text: Cukrová trstina, why: "Z nej sa u nich vyrába cukor aj etanol do áut." }
@@ -114,7 +114,7 @@ questions:
     difficulty: 2
     asOf: "2024"
     tags: [poľnohospodárstvo]
-    source: "https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
     correct:
       - { text: Čaj, why: "Rodisko čaju je dodnes jeho najväčším producentom." }
       - { text: Pšenica, why: "Pred Indiou a Ruskom." }
@@ -137,7 +137,7 @@ questions:
     difficulty: 2
     asOf: "2024"
     tags: [kakao, poľnohospodárstvo]
-    source: "https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
     correct:
       - { text: Pobrežie Slonoviny, why: "Číslo jedna medzi producentmi kakaa." }
       - { text: Indonézia, why: "Podľa FAO prekvapivá dvojka, ďaleko od Afriky." }
@@ -149,7 +149,7 @@ questions:
       - { text: Peru, why: "Pestuje kakao, ale nie v prvej štvorke." }
       - { text: Kolumbia, why: "Známa hlavne kávou, nie kakaom." }
       - { text: Mexiko, why: "Kakao sa tam pestovalo už dávno, dnes je však malým producentom." }
-      - { text: Venezuela, why: "Kedysi bola najväčším producentom sveta; dnes už nie." }
+      - { text: Venezuela, why: "Kakao tam rastie, no v prvej štvorke nie je." }
       - { text: Dominikánska republika, why: "Pestuje ho, ale nepatrí medzi najväčších." }
 
   - id: ek-kava-top
@@ -158,9 +158,9 @@ questions:
     difficulty: 2
     asOf: "2024"
     tags: [káva, poľnohospodárstvo]
-    source: "https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities https://en.wikipedia.org/wiki/List_of_countries_by_coffee_production"
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
     correct:
-      - { text: Brazília, why: "Najväčší producent už od roku 1852; približne tretina svetovej úrody." }
+      - { text: Brazília, why: "Najväčší producent kávy na svete; približne tretina svetovej úrody." }
       - { text: Vietnam, why: "Dvojka, väčšinou lacnejšia robusta." }
       - { text: Indonézia, why: "Patrí k štyrom najväčším pestovateľom kávy." }
       - { text: Kolumbia, why: "Patrí k štyrom najväčším pestovateľom, známa kvalitnou arabikou." }
@@ -179,7 +179,7 @@ questions:
     difficulty: 2
     asOf: "2024"
     tags: [čaj, poľnohospodárstvo]
-    source: "https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
     correct:
       - { text: Čína, why: "Rodisko čaju a jeho najväčší producent." }
       - { text: India, why: "Darjeeling a Assam sú svetovo známe čaje." }
@@ -200,7 +200,7 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [meny, euro]
-    source: "https://en.wikipedia.org/wiki/Euro"
+    source: "https://www.ecb.europa.eu/euro/intro/html/index.en.html; https://en.wikipedia.org/wiki/Euro"
     correct:
       - { text: Čierna Hora, why: "Používa euro jednostranne, bez dohody s EÚ." }
       - { text: Kosovo, why: "Používa euro jednostranne, bez dohody s EÚ." }
@@ -214,7 +214,7 @@ questions:
       - { text: Srbsko, why: "Má vlastný dinár." }
       - { text: Albánsko, why: "Má vlastný lek." }
       - { text: Nórsko, why: "Platí nórskymi korunami." }
-      - { text: Bosna a Hercegovina, why: "Má konvertibilnú marku, ktorá je pevne viazaná na euro." }
+      - { text: Bosna a Hercegovina, why: "Má konvertibilnú marku, ktorá je pevne viazaná na euro (kurz 1,95583 KM za euro)." }
       - { text: Ukrajina, why: "Platí hrivnou." }
 
   - id: ek-eu-bez-eura
@@ -223,13 +223,13 @@ questions:
     difficulty: 1
     asOf: "2026-11"
     tags: [meny, euro]
-    source: "https://en.wikipedia.org/wiki/Euro"
+    source: "https://www.ecb.europa.eu/euro/intro/html/index.en.html; https://en.wikipedia.org/wiki/Euro"
     correct:
-      - { text: Česko, why: "Platí korunou; euro sa zaviazalo prijať, ale bez termínu." }
+      - { text: Česko, why: "Platí korunou; euro sa pri vstupe do EÚ zaviazalo prijať, ale bez termínu." }
       - { text: Maďarsko, why: "Platí forintom." }
       - { text: Poľsko, why: "Platí zlotým." }
       - { text: Rumunsko, why: "Platí rumunským leu." }
-      - { text: Švédsko, why: "Platí švédskou korunou; euro v referende odmietlo v roku 2003." }
+      - { text: Švédsko, why: "Platí švédskou korunou; euro v referende odmietlo v septembri 2003." }
       - { text: Dánsko, why: "Má výnimku zo zmluvy, platí dánskou korunou." }
     wrong:
       - { text: Slovensko, why: "Euro zaviedlo 1. januára 2009." }
@@ -238,7 +238,7 @@ questions:
       - { text: Bulharsko, why: "Euro zaviedlo 1. januára 2026." }
       - { text: Fínsko, why: "Euro používa od začiatku." }
       - { text: Estónsko, why: "Euro zaviedlo v roku 2011." }
-      - { text: Slovinsko, why: "Euro zaviedlo ako prvá postkomunistická krajina v roku 2007." }
+      - { text: Slovinsko, why: "Euro zaviedlo v roku 2007 ako prvé z desiatich štátov, ktoré vstúpili do EÚ v roku 2004." }
       - { text: Litva, why: "Euro zaviedla v roku 2015." }
 
   - id: ek-usd-oficialna
@@ -247,12 +247,12 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [meny, dolarizácia]
-    source: "https://en.wikipedia.org/wiki/Currency_substitution"
+    source: "https://www.minneapolisfed.org/article/2007/everything-was-a-dollar; https://bancocentral.tl/en/go/know-your-money; https://som.yale.edu/blog/the-covid-19-crisis-response-in-panama-s-monetary-system; https://imap.cepii.fr/PDF_PUB/lettre/2009/let295ang.pdf; https://en.wikipedia.org/wiki/Currency_substitution"
     correct:
       - { text: Ekvádor, why: "Dolár používa od roku 2000." }
-      - { text: Panama, why: "Používa dolár od roku 1904, vlastné balboy existujú len ako mince." }
+      - { text: Panama, why: "Dolár používa od vzniku republiky; vlastné balboy existujú len ako mince." }
       - { text: Salvádor, why: "Dolár je tu oficiálnou menou od roku 2001." }
-      - { text: Východný Timor, why: "Dolár používa ako oficiálnu menu a popri ňom razí vlastné mince centavo." }
+      - { text: Východný Timor, why: "Dolár používa od roku 2000 a popri ňom vydáva vlastné mince centavo, ktoré majú hodnotu amerických centov." }
     wrong:
       - { text: Honduras, why: "Má vlastnú lempiru, hoci dolár je rozšírený." }
       - { text: Kostarika, why: "Platí kolónom." }
@@ -268,12 +268,12 @@ questions:
     difficulty: 2
     asOf: "2026-11"
     tags: [meny]
-    source: "https://en.wikipedia.org/wiki/List_of_circulating_currencies"
+    source: "https://www.mas.gov.sg/currency/brunei-singapore-currency-interchangeability-agreement; https://mint.ca/en/blog/2022-07-a-tale-of-two-designs-loonie; https://en.wikipedia.org/wiki/List_of_circulating_currencies"
     correct:
-      - { text: Kanada, why: "Jej jednodolárovú mincu poznajú ako „loonie“." }
+      - { text: Kanada, why: "Jej jednodolárovú mincu s vtákom na rube láskavo volajú „loonie“." }
       - { text: Austrália, why: "Austrálsky dolár je vlastná mena." }
-      - { text: Nový Zéland, why: "Jeho dolár volajú „kiwi“." }
-      - { text: Singapur, why: "Singapurský dolár je vlastná mena; je zameniteľný za brunejský v pomere 1 : 1." }
+      - { text: Nový Zéland, why: "Novozélandský dolár je vlastná mena." }
+      - { text: Singapur, why: "Singapurský dolár je vlastná mena; podľa MAS sa dá bez poplatku vymeniť za brunejský v pomere 1 : 1." }
       - { text: Hongkong, why: "Hongkongský dolár je vlastná mena." }
       - { text: Jamajka, why: "Jamajský dolár je vlastná mena." }
       - { text: Fidži, why: "Fidžijský dolár je vlastná mena." }
@@ -291,13 +291,13 @@ questions:
     prompt: Ktoré z týchto krajín zažili v histórii hyperinfláciu (ceny rástli o desiatky percent mesačne)?
     difficulty: 2
     tags: [hyperinflácia, história]
-    source: "https://en.wikipedia.org/wiki/Hyperinflation"
+    source: "https://www.guinnessworldrecords.com/world-records/762605-highest-inflation-rate-ever; https://www.mnb.hu/letoltes/mnb-70-years-of-the-forint-road-from-hyperinflation-to-price-stability.pdf; https://museum.nbb.be/en/node/155; https://en.wikipedia.org/wiki/Hyperinflation"
     correct:
-      - { text: Maďarsko, why: "V rokoch 1945 – 1946 najhoršia hyperinflácia v dejinách: v júli 1946 sa ceny zdvojnásobovali približne každých 15 hodín." }
-      - { text: Weimarské Nemecko, why: "V roku 1923 mala najvyššia bankovka hodnotu 100 biliónov mariek." }
-      - { text: Zimbabwe, why: "Koncom prvej dekády 21. storočia vydalo bankovku s hodnotou 100 biliónov zimbabwianskych dolárov." }
-      - { text: Venezuela, why: "Hyperinflácia tam vypukla v druhej polovici desiatych rokov 21. storočia." }
-      - { text: Juhoslávia, why: "V rokoch 1992 – 1994 hyperinflácia sprevádzala rozpad štátu a vojnu." }
+      - { text: Maďarsko, why: "V júli 1946 zažilo najvyššiu zaznamenanú infláciu v dejinách: ceny sa zdvojnásobovali približne každých 15 hodín." }
+      - { text: Weimarské Nemecko, why: "V novembri 1923 stál bochník chleba 140 miliárd mariek." }
+      - { text: Zimbabwe, why: "V roku 2009 bol skoro každý Zimbabwan milionár či miliardár, no 95 % ľudí nemalo oficiálnu prácu." }
+      - { text: Venezuela, why: "Šálka kávy stála v roku 2016 asi 450 bolívarov a v júni 2018 už milión." }
+      - { text: Juhoslávia, why: "V roku 1993 vydali bankovku v hodnote 500 miliárd dinárov." }
     wrong:
       - { text: Švajčiarsko, why: "Frank sa stal symbolom stability." }
       - { text: Japonsko, why: "V posledných desaťročiach ho skôr trápila deflácia." }
@@ -311,7 +311,7 @@ questions:
     prompt: Ktoré z týchto mien už neexistujú, lebo ich nahradilo euro?
     difficulty: 1
     tags: [meny, euro]
-    source: "https://en.wikipedia.org/wiki/Euro https://en.wikipedia.org/wiki/Slovak_koruna https://en.wikipedia.org/wiki/Deutsche_Mark"
+    source: "https://www.ecb.europa.eu/euro/intro/html/index.en.html; https://en.wikipedia.org/wiki/Euro; https://en.wikipedia.org/wiki/Slovak_koruna"
     correct:
       - { text: Nemecká marka, why: "Euro ju nahradilo ako hotovosť na začiatku roku 2002." }
       - { text: Talianska líra, why: "Hotovostné euro ju nahradilo v roku 2002." }
@@ -332,15 +332,15 @@ questions:
 
   - id: ek-fertilita-vysoka
     type: pick
-    prompt: Ktoré z týchto krajín majú podľa OSN pôrodnosť nad 4 deti na ženu?
+    prompt: Ktoré z týchto krajín majú podľa odhadu OSN na rok 2026 pôrodnosť nad 4 deti na ženu?
     difficulty: 2
     asOf: "2026"
     tags: [demografia]
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate"
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate"
     correct:
       - { text: Čad, why: "Okolo 5,8 dieťaťa na ženu, najviac na svete." }
       - { text: Somálsko, why: "Okolo 5,8 dieťaťa na ženu." }
-      - { text: Niger, why: "Okolo 5,6 dieťaťa na ženu; zároveň má najnižší medián veku na svete." }
+      - { text: Niger, why: "Okolo 5,6 dieťaťa na ženu; patrí aj k najmladším populáciám sveta." }
       - { text: Mali, why: "Okolo 5,3 dieťaťa na ženu." }
       - { text: Angola, why: "Okolo 4,9 dieťaťa na ženu." }
       - { text: Afganistan, why: "Okolo 4,6 dieťaťa na ženu." }
@@ -360,18 +360,18 @@ questions:
     difficulty: 3
     asOf: "2026"
     tags: [demografia]
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate"
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate"
     correct:
       - { text: Južná Kórea, why: "Okolo 0,76 – najnižšia na svete medzi väčšími krajinami." }
-      - { text: Singapur, why: "Okolo 0,9 dieťaťa na ženu." }
+      - { text: Singapur, why: "Okolo 0,97 dieťaťa na ženu." }
       - { text: Ukrajina, why: "Okolo 1,0 dieťaťa na ženu." }
       - { text: Čína, why: "Okolo 1,03, po desaťročiach politiky jedného dieťaťa." }
       - { text: Taliansko, why: "Okolo 1,22 dieťaťa na ženu." }
       - { text: Japonsko, why: "Okolo 1,23 dieťaťa na ženu." }
       - { text: Španielsko, why: "Okolo 1,24 dieťaťa na ženu." }
     wrong:
-      - { text: Francúzsko, why: "Okolo 1,64 – jedna z najvyšších pôrodností v Európe." }
-      - { text: USA, why: "Okolo 1,63 dieťaťa na ženu." }
+      - { text: Francúzsko, why: "Okolo 1,64 – vysoko nad Talianskom či Španielskom." }
+      - { text: USA, why: "Okolo 1,62 dieťaťa na ženu." }
       - { text: Spojené kráľovstvo, why: "Okolo 1,53 dieťaťa na ženu." }
       - { text: Maďarsko, why: "Okolo 1,5 dieťaťa na ženu." }
       - { text: Nemecko, why: "Okolo 1,46 dieťaťa na ženu." }
@@ -380,27 +380,27 @@ questions:
 
   - id: ek-median-veku-nad-40
     type: pick
-    prompt: Ktoré krajiny majú medián veku obyvateľov nad 40 rokov (CIA World Factbook, 2024)?
+    prompt: Ktoré krajiny majú medián veku obyvateľov nad 40 rokov (odhad OSN na rok 2026)?
     difficulty: 2
-    asOf: "2024"
+    asOf: "2026"
     tags: [demografia]
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_median_age"
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_median_age"
     correct:
       - { text: Japonsko, why: "Okolo 50 rokov – jedna z najstarších populácií sveta." }
-      - { text: Taliansko, why: "Okolo 48 rokov." }
-      - { text: Nemecko, why: "Okolo 47 rokov." }
-      - { text: Španielsko, why: "Okolo 47 rokov." }
+      - { text: Taliansko, why: "Okolo 49 rokov." }
+      - { text: Nemecko, why: "Okolo 46 rokov." }
+      - { text: Španielsko, why: "Okolo 46 rokov." }
       - { text: Poľsko, why: "Okolo 43 rokov." }
       - { text: Slovensko, why: "Okolo 43 rokov." }
-      - { text: Francúzsko, why: "Okolo 43 rokov." }
+      - { text: Francúzsko, why: "Okolo 42 rokov." }
     wrong:
       - { text: USA, why: "Okolo 39 rokov – mladšie než Európa." }
       - { text: Brazília, why: "Okolo 35 rokov." }
       - { text: Turecko, why: "Okolo 34 rokov." }
-      - { text: India, why: "Okolo 30 rokov – o 20 rokov mladšia než Japonsko." }
-      - { text: Egypt, why: "Okolo 24 rokov." }
-      - { text: Nigéria, why: "Okolo 19 rokov." }
-      - { text: Niger, why: "Okolo 15 rokov – najmladšia populácia sveta." }
+      - { text: India, why: "Okolo 29 rokov – o 20 rokov mladšia než Japonsko." }
+      - { text: Egypt, why: "Okolo 25 rokov." }
+      - { text: Nigéria, why: "Okolo 18 rokov." }
+      - { text: Niger, why: "Okolo 16 rokov – jedna z najmladších populácií sveta." }
 
   - id: ek-dlzka-zivota-nad-80
     type: pick
@@ -434,7 +434,7 @@ questions:
     difficulty: 2
     asOf: "2025"
     tags: [HDP]
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)"
+    source: "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&date=2025&per_page=400; https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)"
     note: "Svetová banka, údaje za rok 2025 (v miliardách dolárov)."
     items:
       - { text: Nemecko, value: 5051, why: "Tretia najväčšia ekonomika sveta." }
@@ -452,7 +452,7 @@ questions:
     difficulty: 2
     asOf: "2025"
     tags: [HDP]
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita"
+    source: "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=400; https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita"
     note: "Svetová banka, údaje za rok 2025 v bežných cenách."
     items:
       - { text: Švajčiarsko, value: 114769, why: "Jedna z najbohatších krajín sveta." }
@@ -486,16 +486,16 @@ questions:
     direction: desc
     unit: rokov
     difficulty: 2
-    asOf: "2024"
+    asOf: "2026"
     tags: [demografia]
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_median_age"
-    note: "CIA World Factbook 2024."
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_median_age"
+    note: "Odhad OSN (World Population Prospects 2024) pre rok 2026."
     items:
-      - { text: Japonsko, value: 49.9, why: "Jedna z najstarších populácií sveta." }
-      - { text: Nemecko, value: 46.8, why: "Medián veku je tu vyšší než v USA či vo Francúzsku." }
-      - { text: USA, value: 38.9, why: "Mladšie než Európa vďaka prisťahovalectvu." }
-      - { text: India, value: 29.8, why: "Mladá populácia je veľkou ekonomickou šancou." }
-      - { text: Nigéria, value: 19.3, why: "Polovica ľudí má menej než 19 rokov." }
+      - { text: Japonsko, value: 50.2, why: "Jedna z najstarších populácií sveta." }
+      - { text: Nemecko, value: 45.7, why: "Medián veku je tu vyšší než v USA či vo Francúzsku." }
+      - { text: USA, value: 38.7, why: "Mladšie než Európa vďaka prisťahovalectvu." }
+      - { text: India, value: 29.2, why: "Mladá populácia je veľkou ekonomickou šancou." }
+      - { text: Nigéria, value: 18.3, why: "Polovica ľudí má menej než 19 rokov." }
 
   - id: ek-poradie-porodnost
     type: order
@@ -505,13 +505,13 @@ questions:
     difficulty: 2
     asOf: "2026"
     tags: [demografia]
-    source: "https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate"
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate"
     note: "Odhad OSN (World Population Prospects) pre rok 2026."
     items:
-      - { text: Nigéria, value: 4.21, why: "Rastúca populácia, ale pôrodnosť klesá." }
+      - { text: Nigéria, value: 4.20, why: "Rastúca populácia, ale pôrodnosť klesá." }
       - { text: Izrael, value: 2.73, why: "Najvyššia pôrodnosť medzi bohatými krajinami." }
       - { text: India, value: 1.93, why: "Pod hranicou 2,1 potrebnou na udržanie počtu obyvateľov." }
-      - { text: USA, value: 1.63, why: "Dlhodobo pod hranicou 2,1." }
+      - { text: USA, value: 1.62, why: "Dlhodobo pod hranicou 2,1." }
       - { text: Japonsko, value: 1.23, why: "Populácia starne a ubúda." }
       - { text: Južná Kórea, value: 0.76, why: "Najnižšia pôrodnosť medzi väčšími krajinami sveta." }
 
@@ -549,9 +549,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 3
-    why: "Prieplav sa otvoril v roku 1914; USA ho postupne odovzdali Paname do konca roka 1999."
+    why: "Prieplav sa otvoril v roku 1914; USA ho oficiálne odovzdali Paname 31. decembra 1999."
     difficulty: 2
-    source: "https://en.wikipedia.org/wiki/Panama_Canal"
+    source: "https://clintonwhitehouse6.archives.gov/1999/12/1999-12-14-statement-by-the-president-on-the-panama-canal.html; https://en.wikipedia.org/wiki/Panama_Canal"
     tags: [prieplav]
 
   - id: ek-cislo-eurozona
@@ -564,7 +564,7 @@ questions:
     asOf: "2026-11"
     why: "Naposledy sa pridalo Bulharsko 1. januára 2026."
     difficulty: 1
-    source: "https://en.wikipedia.org/wiki/Euro"
+    source: "https://www.ecb.europa.eu/euro/intro/html/index.en.html; https://en.wikipedia.org/wiki/Euro"
     tags: [euro]
 
   # ================================================================ CHOICE
@@ -574,8 +574,8 @@ questions:
     difficulty: 1
     asOf: "2024"
     tags: [autá, priemysel]
-    source: "https://en.wikipedia.org/wiki/Automotive_industry_in_Slovakia"
-    correct: { text: Slovensko, why: "Okolo milióna áut ročne na päť miliónov obyvateľov." }
+    source: "https://www.tasr.sk/tasr-clanok/TASR:2025011600000157; https://en.trend.az/business/economy/1171958.html; https://en.wikipedia.org/wiki/Automotive_industry_in_Slovakia"
+    correct: { text: Slovensko, why: "V roku 2024 vyrobili okolo 993 000 áut na približne 5,4 milióna obyvateľov." }
     wrong:
       - { text: Česko, why: "Aj tam vyrábajú veľa áut, ale na hlavu menej než Slovensko." }
       - { text: Nemecko, why: "Vyrába viac áut celkovo, ale na obyvateľa menej." }
@@ -586,7 +586,7 @@ questions:
     prompt: Ktorá mena nahradila maďarský pengő po hyperinflácii v roku 1946?
     difficulty: 2
     tags: [hyperinflácia, meny]
-    source: "https://en.wikipedia.org/wiki/Hyperinflation"
+    source: "https://www.mnb.hu/letoltes/mnb-70-years-of-the-forint-road-from-hyperinflation-to-price-stability.pdf; https://en.wikipedia.org/wiki/Hyperinflation"
     correct: { text: Forint, why: "Zaviedli ho v auguste 1946 a platí dodnes." }
     wrong:
       - { text: Koruna, why: "Českú korunu používa Česko dodnes, Slovensko malo vlastnú korunu do zavedenia eura v roku 2009." }
@@ -599,8 +599,8 @@ questions:
     difficulty: 2
     asOf: "2026-06"
     tags: [ropa, fondy]
-    source: "https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway"
-    correct: { text: Nórsko, why: "Vlastní približne 1,5 % hodnoty všetkých svetových firiem na burze." }
+    source: "https://www.dailysabah.com/business/economy/worlds-largest-wealth-fund-posts-record-184-billion-h1-profit; https://www.nbim.no/en/the-fund/about-the-fund/; https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway"
+    correct: { text: Nórsko, why: "Vlastní takmer 1,5 % všetkých akcií kótovaných firiem na svete." }
     wrong:
       - { text: Saudská Arábia, why: "Má veľké fondy, no menšie než nórsky." }
       - { text: Spojené arabské emiráty, why: "Abú Zabí má veľký fond, ale nie najväčší." }
@@ -611,7 +611,7 @@ questions:
     prompt: Ktorou menou platí Ekvádor od roku 2000, keď prestal používať vlastnú menu sucre?
     difficulty: 2
     tags: [dolarizácia, meny]
-    source: "https://en.wikipedia.org/wiki/Currency_substitution"
+    source: "https://www.minneapolisfed.org/article/2007/everything-was-a-dollar; https://en.wikipedia.org/wiki/Currency_substitution"
     correct: { text: Americký dolár, why: "Dolár prijal v roku 2000 namiesto vlastnej meny." }
     wrong:
       - { text: Euro, why: "Euro používajú v Latinskej Amerike len malé zámorské územia." }

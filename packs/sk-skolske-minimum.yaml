@@ -12,90 +12,90 @@ questions:
     type: pick
     prompt: "Ktoré dvojice pseudonymu a skutočného mena spisovateľa sú správne?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Ivan_Krasko
+    source: "https://www.litcentrum.sk/autor/ivan-krasko; https://www.litcentrum.sk/autor/jozef-gregor-tajovsky; https://www.stvr.sk/novinky/osobnosti/465046/chudobni-su-v-skutocnosti-tajni-bohaci-co-ste-nevedeli-o-jozefovi-gregorovi-tajovskom; https://nbs.sk/_img/Documents/_BankovkyMince/Zberatelske/Sladkovic_200vyrocie/Sladkovic-a.pdf; https://studovnaliteratury.sav.sk/dom-v-strani/; https://studovnaliteratury.sav.sk/tapakovci/; https://studovnaliteratury.sav.sk/adam-sangala/; https://sk.wikipedia.org/wiki/Ivan_Krasko"
     note: "Ďalšie zdroje - sk.wikipedia.org/wiki/Andrej_Sládkovič, Jozef_Gregor_Tajovský, Ladislav_Nádaši-Jégé, Svetozár_Hurban-Vajanský, Pavol_Országh_Hviezdoslav, Martin_Kukučín, Timrava."
     tags: [literatúra, pseudonymy]
     correct:
-      - { text: "Ivan Krasko – Ján Botto", why: "Áno, volal sa rovnako ako štúrovský básnik Ján Botto, autor Smrti Jánošíkovej." }
-      - { text: "Andrej Sládkovič – Andrej Braxatoris", why: "Autor Maríny písal pod pseudonymom, rodné meno mal Braxatoris." }
-      - { text: "Jozef Gregor Tajovský – Jozef Gregor", why: "Prídomok Tajovský má podľa rodnej obce Tajov." }
-      - { text: "Jégé – Ladislav Nádaši", why: "Lekár z Dolného Kubína, autor Adama Šangalu." }
-      - { text: "Vajanský – Svetozár Hurban", why: "Syn štúrovca Jozefa Miloslava Hurbana." }
-      - { text: "Hviezdoslav – Pavol Országh", why: "Rodák z Vyšného Kubína, povolaním právnik." }
-      - { text: "Martin Kukučín – Matej Bencúr", why: "Rodák z Jasenovej, povolaním lekár, zakladateľ modernej slovenskej prózy." }
-      - { text: "Timrava – Božena Slančíková", why: "Pochádzala z Polichna, písala aj ako Teta z Polichna." }
+      - { text: "Ivan Krasko – Ján Botto", why: "Skutočné meno má rovnaké ako básnik Smrti Jánošíkovej; Krasko bol povolaním chemický inžinier." }
+      - { text: "Andrej Sládkovič – Andrej Braxatoris", why: "Autor Maríny sa narodil ako Andrej Braxatoris." }
+      - { text: "Jozef Gregor Tajovský – Jozef Gregor", why: "Rodným menom Jozef (Alojz) Gregor; prídomok Tajovský si zvolil podľa rodného Tajova." }
+      - { text: "Jégé – Ladislav Nádaši", why: "Autor historického románu Adam Šangala z roku 1923." }
+      - { text: "Vajanský – Svetozár Hurban", why: "Rodák z Hlbokého, zomrel v Martine." }
+      - { text: "Hviezdoslav – Pavol Országh", why: "Rodák z Vyšného Kubína, narodil sa v zemianskej rodine." }
+      - { text: "Martin Kukučín – Matej Bencúr", why: "Rodák z Jasenovej, v rokoch 1894 – 1907 lekár na ostrove Brač." }
+      - { text: "Timrava – Božena Slančíková", why: "Pochádzala z Polichna a podpisovala sa aj ako Teta z Polichna." }
     wrong:
       - { text: "Ivan Krasko – Matej Bencúr", why: "Matej Bencúr je Martin Kukučín." }
       - { text: "Andrej Sládkovič – Ján Kalinčiak", why: "Kalinčiak bol iný štúrovec, autor Reštavrácie, a písal pod vlastným menom." }
-      - { text: "Martin Kukučín – Jozef Gregor", why: "Jozef Gregor je Tajovský." }
+      - { text: "Martin Kukučín – Ján Botto", why: "Ján Botto je Ivan Krasko." }
       - { text: "Timrava – Terézia Vansová", why: "Vansová bola iná spisovateľka; Timrava sa volala Božena Slančíková." }
       - { text: "Hviezdoslav – Andrej Braxatoris", why: "Braxatoris je Sládkovič, Hviezdoslav sa volal Pavol Országh." }
-      - { text: "Jozef Gregor Tajovský – Ladislav Nádaši", why: "Nádaši je Jégé." }
+      - { text: "Jégé – Božena Slančíková", why: "Božena Slančíková je Timrava, Jégé je Ladislav Nádaši." }
 
   - id: diela-autori
     type: pick
     prompt: "Ktoré dvojice diela a autora z povinného čítania sú správne?"
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Martin_Kukučín
+    source: "https://studovnaliteratury.sav.sk/dom-v-strani/; https://studovnaliteratury.sav.sk/tapakovci/; https://studovnaliteratury.sav.sk/jozef-mak/; https://studovnaliteratury.sav.sk/mor-ho/; https://studovnaliteratury.sav.sk/smrt-janosikova/; https://studovnaliteratury.sav.sk/restavracia/; https://studovnaliteratury.sav.sk/zivy-bic/; https://studovnaliteratury.sav.sk/tri-gastanove-kone/; https://studovnaliteratury.sav.sk/adam-sangala/; https://studovnaliteratury.sav.sk/demokrati/; https://www.litcentrum.sk/autor/jozef-gregor-tajovsky; https://sk.wikipedia.org/wiki/Martin_Kukučín"
     note: "Ďalšie zdroje - sk.wikipedia.org/wiki/Timrava, Jozef_Cíger-Hronský, Jozef_Gregor_Tajovský, Samo_Chalupka, Ján_Botto, Ján_Kalinčiak, Milo_Urban, Margita_Figuli, Ladislav_Nádaši-Jégé, Janko_Jesenský, Ivan_Krasko, Andrej_Sládkovič, Pavol_Országh_Hviezdoslav, Svetozár_Hurban-Vajanský."
     tags: [literatúra, povinné čítanie]
     correct:
-      - { text: "Dom v stráni – Martin Kukučín", why: "Román z ostrova Brač, kde Kukučín roky lekárčil." }
-      - { text: "Ťapákovci – Timrava", why: "Novela z roku 1914." }
-      - { text: "Jozef Mak – Jozef Cíger Hronský", why: "Román vyšiel v roku 1933." }
-      - { text: "Maco Mlieč – Jozef Gregor Tajovský", why: "Próza z roku 1903." }
-      - { text: "Mor ho! – Samo Chalupka", why: "Historický spev z roku 1864 o Slovanoch v boji proti Rimanom." }
-      - { text: "Smrť Jánošíkova – Ján Botto", why: "Najúspešnejšie dielo najmladšieho štúrovského básnika." }
-      - { text: "Reštavrácia – Ján Kalinčiak", why: "Humoreska z roku 1860." }
-      - { text: "Živý bič – Milo Urban", why: "Román z roku 1927, prvý diel Urbanovej trilógie z Hornej Oravy." }
-      - { text: "Tri gaštanové kone – Margita Figuli", why: "Novela z roku 1940." }
+      - { text: "Dom v stráni – Martin Kukučín", why: "Román z ostrova Brač, kde Kukučín v rokoch 1894 – 1907 pôsobil ako lekár." }
+      - { text: "Ťapákovci – Timrava", why: "Novela z roku 1914, časopisecky vyšla v Živene." }
+      - { text: "Jozef Mak – Jozef Cíger Hronský", why: "Román z roku 1933, napísaný podľa SAV „akoby jedným ťahom“." }
+      - { text: "Maco Mlieč – Jozef Gregor Tajovský", why: "Autor pracoval aj ako bankový účtovník." }
+      - { text: "Mor ho! – Samo Chalupka", why: "Hrdinská báseň z roku 1864 o boji Slovanov s rímskym vojskom." }
+      - { text: "Smrť Jánošíkova – Ján Botto", why: "Lyricko-epická báseň, prvýkrát vyšla v almanachu Lipa v roku 1862." }
+      - { text: "Reštavrácia – Ján Kalinčiak", why: "Román z roku 1860, prvýkrát vyšiel v zábavníku Lipa." }
+      - { text: "Živý bič – Milo Urban", why: "Román z roku 1927 z Hornej Oravy, prvý diel voľnej trilógie." }
+      - { text: "Tri gaštanové kone – Margita Figuli", why: "Román z roku 1940, dej sa odohráva na Orave." }
       - { text: "Adam Šangala – Jégé", why: "Historický román z roku 1923." }
-      - { text: "Demokrati – Janko Jesenský", why: "Jeho najrozsiahlejšia próza, v roku 1980 sfilmovaná." }
+      - { text: "Demokrati – Janko Jesenský", why: "Satirický politický román o prvej republike, vyšiel v dvoch dieloch (1934, 1938)." }
     wrong:
       - { text: "Jozef Mak – Martin Kukučín", why: "Jozefa Maka napísal Jozef Cíger Hronský." }
-      - { text: "Neprebudený – Timrava", why: "Neprebudeného napísal Martin Kukučín v roku 1886." }
-      - { text: "Statky-zmätky – Janko Jesenský", why: "Hru Statky-zmätky napísal Jozef Gregor Tajovský." }
+      - { text: "Neprebudený – Timrava", why: "Poviedku Neprebudený vydal Martin Kukučín v roku 1886." }
+      - { text: "Maco Mlieč – Martin Kukučín", why: "Maco Mlieč napísal Jozef Gregor Tajovský." }
       - { text: "Smrť Jánošíkova – Samo Chalupka", why: "Chalupka napísal Mor ho!, Jánošíka pochoval Ján Botto." }
       - { text: "Marína – Pavol Országh Hviezdoslav", why: "Marínu napísal Andrej Sládkovič." }
       - { text: "Hájnikova žena – Andrej Sládkovič", why: "Hájnikova žena je Hviezdoslavova." }
       - { text: "Živý bič – Margita Figuli", why: "Živý bič je od Mila Urbana." }
-      - { text: "Suchá ratolesť – Ján Kalinčiak", why: "Suchú ratolesť napísal Svetozár Hurban-Vajanský." }
+      - { text: "Suchá ratolesť – Ján Kalinčiak", why: "Suchú ratolesť (1884) napísal Svetozár Hurban Vajanský." }
 
   - id: sturovci
     type: pick
     prompt: "Kto z týchto ľudí patril k štúrovcom?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Štúrovci
+    source: "https://studovnaliteratury.sav.sk/wp-content/uploads/ZAJAC_Stur_Sturovci_Romantici.pdf; https://www.juls.savba.sk/attachments/sturovske_kvizy/otazky.pdf; https://nbs.sk/_img/Documents/_BankovkyMince/Zberatelske/Sladkovic_200vyrocie/Sladkovic-a.pdf; https://sk.wikipedia.org/wiki/Štúrovci"
     note: "Ďalšie zdroje - sk.wikipedia.org/wiki/Ján_Botto, Pavol_Országh_Hviezdoslav, Martin_Kukučín, Ivan_Krasko, Anton_Bernolák, Janko_Jesenský, sk.wikipedia.org/wiki/Ľudovít_Štúr."
     tags: [štúrovci, literatúra]
     correct:
-      - { text: "Jozef Miloslav Hurban", why: "Spolu so Štúrom a Hodžom jadro štúrovskej generácie." }
-      - { text: "Michal Miloslav Hodža", why: "Tretí z trojice, ktorá dala dokopy spisovnú slovenčinu." }
+      - { text: "Jozef Miloslav Hurban", why: "Spolu so Štúrom a ďalším z trojice viedol štúrovské hnutie." }
+      - { text: "Michal Miloslav Hodža", why: "Tretí z trojice, ktorá stála pri kodifikácii štúrovskej slovenčiny." }
       - { text: "Andrej Sládkovič", why: "Autor Maríny a Detvana." }
       - { text: "Janko Kráľ", why: "Romantický básnik štúrovskej generácie." }
-      - { text: "Ján Botto", why: "Najmladší štúrovský básnik, autor Smrti Jánošíkovej." }
+      - { text: "Ján Botto", why: "Romantický básnik, autor Smrti Jánošíkovej." }
       - { text: "Samo Chalupka", why: "Autor Mor ho!, tiež štúrovec." }
-      - { text: "Janko Matúška", why: "Autor textu Nad Tatrou sa blýska." }
+      - { text: "Janko Matúška", why: "Žiak Ľudovíta Štúra, autor textu Nad Tatrou sa blýska." }
       - { text: "Ján Kalinčiak", why: "Prozaik štúrovskej generácie, autor Reštavrácie." }
-      - { text: "Samo Tomášik", why: "Básnik štúrovskej generácie, menej známy, ale patrí sem." }
+      - { text: "Samo Tomášik", why: "Cestopisec a básnik štúrovskej generácie, menej známy, ale patrí sem." }
     wrong:
-      - { text: "Anton Bernolák", why: "Narodil sa v roku 1762 a zomrel v roku 1813, ešte pred Štúrovým narodením (1815)." }
-      - { text: "Ján Hollý", why: "Bernolákovec; štúrovci ho v roku 1843 navštívili na Dobrej Vode po požehnanie." }
-      - { text: "Pavol Országh Hviezdoslav", why: "Narodil sa v roku 1849, keď štúrovci už mali to najdôležitejšie za sebou." }
-      - { text: "Martin Kukučín", why: "Narodil sa v roku 1860, je to realista." }
+      - { text: "Anton Bernolák", why: "Spísal gramatiku bernolákovskej slovenčiny, ešte pred príchodom štúrovskej slovenčiny." }
+      - { text: "Ján Hollý", why: "Bernolákovec; Štúr, Hurban a Hodža ho navštívili 17. júla 1843 na Dobrej Vode." }
+      - { text: "Pavol Országh Hviezdoslav", why: "Narodil sa v roku 1849, až v ďalšej generácii po štúrovcoch." }
+      - { text: "Martin Kukučín", why: "Narodil sa v roku 1860, až v ďalšej generácii po štúrovcoch." }
       - { text: "Ivan Krasko", why: "Narodil sa v roku 1876, patrí k moderne." }
-      - { text: "Janko Jesenský", why: "Narodil sa v roku 1874, tiež patrí k moderne." }
+      - { text: "Janko Jesenský", why: "Narodil sa v roku 1874, tiež dlho po štúrovcoch." }
 
   - id: vybrane-slova
     type: pick
     prompt: "V ktorých slovách patrí na miesto podčiarkovníka y alebo ý?"
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Vybrané_slová
+    source: "https://www.juls.savba.sk/ediela/psp2000/psp.pdf; https://sk.wikipedia.org/wiki/Vybrané_slová"
     note: "Ďalšie zdroje - pravopis nesprávnych možností overený v Pravidlách slovenského pravopisu (slovnik.aktuality.sk/pravopis)."
     tags: [pravopis, vybrané slová]
     correct:
       - { text: "kop_to", why: "Kopyto je vybrané slovo po p." }
-      - { text: "p_žamo", why: "Pyžamo je vybrané slovo po p, áno, aj to sme sa učili." }
+      - { text: "p_žamo", why: "Pyžamo je cudzie slovo, v ktorom sa y zachováva." }
       - { text: "r_ža", why: "Ryža je vybrané slovo po r." }
       - { text: "br_ndza", why: "Bryndza je vybrané slovo po r, aj keď sa to na prvý pohľad nezdá." }
       - { text: "kor_tnačka", why: "Korytnačka patrí k vybraným slovám po r ako koryto." }
@@ -106,19 +106,19 @@ questions:
       - { text: "jaz_k", why: "Jazyk je vybrané slovo po z." }
       - { text: "M_java", why: "Myjava je medzi vybranými slovami po m." }
     wrong:
-      - { text: "b_cykel", why: "Bicykel je cudzie slovo a píše sa s mäkkým i." }
+      - { text: "b_cykel", why: "Bicykel je cudzie slovo a píše sa s i." }
       - { text: "p_vnica", why: "Pivnica sa píše s i, pivo tiež." }
       - { text: "s_rup", why: "Sirup s i, so syrom nemá nič spoločné." }
       - { text: "v_dlička", why: "Vidlička s i, ako vidly." }
       - { text: "z_ma", why: "Zima s mäkkým i." }
-      - { text: "r_bezľa", why: "Ríbezľa s dlhým í, prišla z nemeckého Ribisel, nie od ryby." }
+      - { text: "r_bezľa", why: "Ríbezľa sa píše s dlhým í, nie od ryby." }
       - { text: "m_sa", why: "Misa s i, myš by v nej bola s y." }
 
   - id: slovne-druhy-ohybne
     type: pick
     prompt: "Ktoré slovné druhy sú ohybné?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Slovný_druh
+    source: "https://www.juls.savba.sk/ediela/msj/msj-lq.pdf; https://www.statpedu.sk/files/articles/dokumenty/statny-vzdelavaci-program/slovensky_jazyk_a_literatura_isced3.pdf; https://sk.wikipedia.org/wiki/Slovný_druh"
     tags: [gramatika, slovné druhy]
     correct:
       - { text: podstatné mená, why: "Skloňujú sa, menia pád aj číslo." }
@@ -127,7 +127,7 @@ questions:
       - { text: číslovky, why: "Dvaja, dvoch, dvom... aj číslovky sa skloňujú." }
       - { text: slovesá, why: "Časujú sa, teda menia osobu, číslo aj čas." }
     wrong:
-      - { text: príslovky, why: "Prvý z piatich neohybných slovných druhov." }
+      - { text: príslovky, why: "Neohybné: dnes, tu, veľmi." }
       - { text: predložky, why: "Neohybné, vždy rovnaké: na, v, pod." }
       - { text: spojky, why: "Neohybné: a, ale, lebo." }
       - { text: častice, why: "Neohybné: nech, vraj, áno." }
@@ -137,7 +137,7 @@ questions:
     type: pick
     prompt: "Ktoré z týchto čísel sú prvočísla?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Prvočíslo
+    source: "https://mathworld.wolfram.com/PrimeNumber.html; https://oeis.org/A000040; https://sk.wikipedia.org/wiki/Prvočíslo"
     tags: [matematika]
     correct:
       - { text: "2", why: "Jediné párne prvočíslo." }
@@ -165,7 +165,7 @@ questions:
     type: pick
     prompt: "Ktoré dvojice fyzikálnej veličiny a jej jednotky sú správne?"
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/SI_derived_unit
+    source: "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes; https://en.wikipedia.org/wiki/SI_derived_unit"
     tags: [fyzika, jednotky]
     correct:
       - { text: "sila – newton", why: "Newton (N) je jednotka sily aj tiaže." }
@@ -189,7 +189,7 @@ questions:
     type: pick
     prompt: "Ktoré dvojice chemickej značky a prvku sú správne?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Periodická_tabuľka_prvkov
+    source: "https://physics.nist.gov/cgi-bin/Elements/elInfo.pl?element=74; https://chem-textbook.ucalgary.ca/?p=6579; https://periodic-table.rsc.org/element/80/mercury; https://sk.wikipedia.org/wiki/Periodická_tabuľka_prvkov"
     note: "Ďalšie zdroje - en.wikipedia.org/wiki/Chemical_symbol."
     tags: [chémia, periodická tabuľka]
     correct:
@@ -198,10 +198,10 @@ questions:
       - { text: "Fe – železo", why: "Z latinského ferrum." }
       - { text: "Ag – striebro", why: "Z latinského argentum." }
       - { text: "Au – zlato", why: "Z latinského aurum." }
-      - { text: "Hg – ortuť", why: "Z latinského hydrargyrum." }
+      - { text: "Hg – ortuť", why: "Z latinizovaného gréckeho hydrargyrum, doslova „tekuté striebro“." }
       - { text: "Pb – olovo", why: "Z latinského plumbum." }
       - { text: "Cu – meď", why: "Latinsky cuprum, odtiaľ aj značka." }
-      - { text: "W – volfrám", why: "Volfrám má značku W, protónové číslo 74." }
+      - { text: "W – volfrám", why: "Značka W je z nemeckého Wolfram, podľa minerálu wolframit." }
     wrong:
       - { text: "S – sodík", why: "S je síra, sodík je Na." }
       - { text: "Ag – argón", why: "Argón je Ar, Ag je striebro." }
@@ -216,7 +216,7 @@ questions:
     type: pick
     prompt: "Ktoré dvojice chemického vzorca a látky sú správne?"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Dictionary_of_chemical_formulas
+    source: "https://pubchem.ncbi.nlm.nih.gov/compound/Water; https://pubchem.ncbi.nlm.nih.gov/compound/Carbon-dioxide; https://pubchem.ncbi.nlm.nih.gov/compound/Methane; https://pubchem.ncbi.nlm.nih.gov/compound/Sulfuric-acid; https://pubchem.ncbi.nlm.nih.gov/compound/Hydrochloric-acid; https://pubchem.ncbi.nlm.nih.gov/compound/Glucose; https://pubchem.ncbi.nlm.nih.gov/compound/Calcium-carbonate; https://pubchem.ncbi.nlm.nih.gov/compound/Ethanol; https://en.wikipedia.org/wiki/Dictionary_of_chemical_formulas"
     note: "Ďalšie zdroje - sk.wikipedia.org/wiki/Chlorid_sodný."
     tags: [chémia]
     correct:
@@ -240,7 +240,7 @@ questions:
     type: pick
     prompt: "Ktoré z týchto školských vzorcov sú správne?"
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Pytagorova_veta
+    source: "https://mathworld.wolfram.com/PythagoreanTheorem.html; https://mathworld.wolfram.com/Circle.html; https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/; https://www.aps.org/apsnews/2005/04/september-1905-energy-mass-equivalent; https://sk.wikipedia.org/wiki/Pytagorova_veta"
     note: "Ďalšie zdroje - sk.wikipedia.org/wiki/Ohmov_zákon, sk.wikipedia.org/wiki/Kruh, sk.wikipedia.org/wiki/Tlak, en.wikipedia.org/wiki/Newton%27s_laws_of_motion, en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence."
     tags: [matematika, fyzika]
     correct:
@@ -263,14 +263,14 @@ questions:
     type: pick
     prompt: "Ktoré z týchto živočíchov sú hmyz?"
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Článkonožce
+    source: "https://animaldiversity.org/accounts/Insecta/; https://animaldiversity.org/accounts/Formicidae/; https://animaldiversity.org/accounts/Odonata/; https://animaldiversity.org/accounts/Araneae/; https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods; https://sk.wikipedia.org/wiki/Článkonožce"
     note: "Ďalšie zdroje - sk.wikipedia.org/wiki/Hmyz, Mravcovité, Blanokrídlovce, Motýle, Chrobáky, sk.wikipedia.org/wiki/Kliešte."
     tags: [biológia]
     correct:
       - { text: mravec, why: "Mravcovité patria do radu blanokrídlovce." }
       - { text: včela, why: "Blanokrídly hmyz so šiestimi nohami." }
-      - { text: motýľ, why: "Motýle sú rad hmyzu s úplnou premenou." }
-      - { text: roháč, why: "Najväčší chrobák Slovenska, chrobáky sú asi najväčší rad hmyzu." }
+      - { text: motýľ, why: "Motýle (Lepidoptera) sú rad hmyzu." }
+      - { text: roháč, why: "Chrobák s mohutnými „parohmi“, teda hmyz." }
       - { text: vážka, why: "Vážky sú samostatný rad hmyzu." }
       - { text: podenka, why: "Podenky sú tiež rad hmyzu." }
       - { text: mucha, why: "Dvojkrídlovce sú hmyz." }
@@ -286,12 +286,12 @@ questions:
     type: pick
     prompt: "Čo platí o fotosyntéze?"
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Fotosyntéza
+    source: "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis; https://sk.wikipedia.org/wiki/Fotosyntéza"
     tags: [biológia]
     correct:
-      - { text: "prebieha v chloroplastoch", why: "Svetelná fáza na membránach tylakoidov, temnostná v stróme." }
+      - { text: "prebieha v chloroplastoch", why: "V chloroplastoch sú naskladané tylakoidy s chlorofylom." }
       - { text: "rastlina pri nej spotrebúva oxid uhličitý", why: "CO₂ sa zabudováva do organických látok." }
-      - { text: "rastlina pri nej spotrebúva vodu", why: "Voda je spolu s CO₂ surovinou." }
+      - { text: "rastlina pri nej spotrebúva vodu", why: "Voda je jednou zo základných surovín." }
       - { text: "uvoľňuje sa pri nej kyslík", why: "Vďaka nej máme čo dýchať." }
       - { text: "vzniká pri nej glukóza", why: "Hroznový cukor, ktorý si rastlina uloží alebo spotrebuje." }
       - { text: "zdrojom energie je svetlo", why: "Svetlo je primárny zdroj energie fotosyntézy." }
@@ -306,17 +306,17 @@ questions:
     type: pick
     prompt: "Čo platí o piesni Nad Tatrou sa blýska?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Nad_Tatrou_sa_blýska
+    source: "https://www.teraz.sk/magazin/pred-180-rokmi-vznikol-text-hymnickej-pi/778813-clanok.html; https://nbs.sk/_img/documents/_bankovkymince/zberatelske/matuska/matuska-a.pdf; https://www.minv.sk/swift_data/source/verejna_sprava/documents/statne_symboly/statne_symboly.pdf; https://sk.wikipedia.org/wiki/Nad_Tatrou_sa_blýska"
     note: "Ďalší zdroj - sk.wikipedia.org/wiki/Janko_Matúška."
     tags: [hymna, štúrovci]
     correct:
-      - { text: "text napísal Janko Matúška", why: "Štúrovec, ktorý ju napísal ako študent." }
-      - { text: "vznikla v roku 1844", why: "Po tom, ako Štúra zbavili miesta na bratislavskom lýceu." }
-      - { text: "vznikla na nápev ľudovej piesne Kopala studienku", why: "Ľudovú pieseň odporučil sám Matúška." }
-      - { text: "spievali ju študenti, ktorí na protest odišli z bratislavského lýcea", why: "Vo výprave smerovali do Levoče." }
-      - { text: "štátnou hymnou Slovenska je od 1. januára 1993", why: "Od vzniku samostatnej republiky." }
-      - { text: "oficiálnu hymnu tvoria prvé dve strofy", why: "Ostatné sa pri štátnych príležitostiach nespievajú." }
-      - { text: "od roku 1918 bola jej prvá strofa súčasťou československej hymny", why: "Spájala sa s českou piesňou Kde domov můj." }
+      - { text: "text napísal Janko Matúška", why: "Štúrovec a študent bratislavského lýcea." }
+      - { text: "vznikla v roku 1844", why: "Pôvodná verzia z 5. marca 1844 mala šesť strof." }
+      - { text: "vznikla na nápev ľudovej piesne Kopala studienku", why: "Text si napísal na známu ľudovú melódiu." }
+      - { text: "spievali ju študenti, ktorí na protest odišli z bratislavského lýcea", why: "Odišlo ich 22 a školský rok dokončili v Levoči." }
+      - { text: "hymnou samostatnej Slovenskej republiky je od 1. januára 1993", why: "Od vzniku samostatnej republiky." }
+      - { text: "oficiálnu hymnu tvoria prvé dve strofy", why: "Zákon o štátnych symboloch ju takto vymedzuje." }
+      - { text: "od roku 1918 bola jej časť súčasťou československej hymny", why: "Spájala sa s českou piesňou Kde domov můj." }
     wrong:
       - { text: "text napísal Ľudovít Štúr", why: "Napísal ho Janko Matúška." }
       - { text: "text napísal Samo Chalupka", why: "Chalupka napísal Mor ho!, hymnu Janko Matúška." }
@@ -329,46 +329,46 @@ questions:
     type: pick
     prompt: "Čo platí o Maríne, básni Andreja Sládkoviča?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Mar%C3%ADna_(Sl%C3%A1dkovi%C4%8D)
+    source: "https://nbs.sk/_img/Documents/_BankovkyMince/Zberatelske/Sladkovic_200vyrocie/Sladkovic-a.pdf; https://studovnaliteratury.sav.sk/marina/; https://www.sav.sk/journals/uploads/04061859slov_lit_02-21-vnutro-04.pdf; https://www.vypadni.sk/en/pischl-house-in-banska-stiavnica-marina-house; https://www.startitup.sk/?p=496403; https://sk.wikipedia.org/wiki/Marína_(Sládkovič)"
     note: "Ďalší zdroj - sk.wikipedia.org/wiki/Andrej_Sládkovič."
     tags: [literatúra, povinné čítanie]
     correct:
-      - { text: "knižne vyšla v roku 1846", why: "Napísal ju v zime 1844, knižne vyšla o dva roky neskôr v Pešti." }
-      - { text: "má 291 strof", why: "286 desaťveršových a 5 osemveršových." }
-      - { text: "inšpiráciou bola Mária Pišlová", why: "Sládkovič sa do nej zaľúbil v roku 1839." }
-      - { text: "spája sa s Banskou Štiavnicou", why: "Na dome Márie Pišlovej je tam pamätná tabuľa." }
-      - { text: "skutočná Marína si vzala bohatého perníkara", why: "Na želanie matky sa vydala za perníkara, nie za básnika." }
-      - { text: "uvádza sa ako najdlhšia ľúbostná báseň na svete", why: "Podľa World Record Academy." }
+      - { text: "knižne vyšla v roku 1846", why: "Napísal ju v zime 1844, knižne vyšla v Pešti u Jána Kadavého." }
+      - { text: "má 291 strof", why: "Pôvodne mala 219 strof, ďalších 72 Sládkovič dopísal neskôr." }
+      - { text: "inšpiráciou bola Mária Pišlová", why: "Spoznal ju, keď mimo školy učil; stala sa múzou básne." }
+      - { text: "spája sa s Banskou Štiavnicou", why: "Na dome v meste je pamätná tabuľa s veršami básne." }
+      - { text: "skutočnú Maríniu donútili vydať sa za iného muža", why: "Podľa Národnej banky Slovenska ju k sobášu s iným mužom donútili." }
+      - { text: "uvádza sa ako najdlhšia ľúbostná báseň na svete", why: "Od roku 2017 je podľa slovenských médií zapísaná vo World Record Academy." }
     wrong:
       - { text: "knižne vyšla v roku 1886", why: "Knižne vyšla v roku 1846 v Pešti, o 40 rokov skôr." }
       - { text: "má 30 strof", why: "Má ich 291, teda okolo 2 900 veršov." }
-      - { text: "Marína sa za Sládkoviča nakoniec vydala", why: "Vydala sa za perníkara." }
+      - { text: "Marína sa za Sládkoviča nakoniec vydala", why: "Vydali ju za iného muža." }
       - { text: "spája sa s Levočou", why: "Spája sa s Banskou Štiavnicou." }
-      - { text: "je to divadelná hra v próze", why: "Je to lyrická báseň vo veršoch." }
-      - { text: "je pokračovaním Detvana", why: "Detvan vznikol až v roku 1853." }
+      - { text: "je to divadelná hra v próze", why: "Je to básnická skladba vo veršoch." }
+      - { text: "je pokračovaním Detvana", why: "Detvan vyšiel až v roku 1853, Marína je staršia." }
 
   - id: krajne-body-slovenska
     type: pick
     prompt: "Ktoré tvrdenia o zemepise Slovenska sú pravdivé?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Geografia_Slovenska
+    source: "https://www.slovensko.sk/sk/lokality/_39fdeeeb-1d9d-4bd9-ae31-795454c311fe; https://www.slovensko.sk/sk/lokality/_a605599e-bbc3-4773-9f02-5a1cb854b4eb; https://www.teraz.sk/regiony/nova-sedlica-kremenec-unesco/147756-clanok.html; https://www.teraz.sk/magazin/sr-najnizsie-miesto-klin-nad-bodrogom/43321-clanok.html; https://www.teraz.sk/regiony/najzapadnejsia-obec-v-sr-bude-mat-nov/1002619-clanok.html; https://www.orava.sk/aktivity/aktivita/modralova-najsevernejsi-bod-slovenska-69/; https://beliana.sav.sk/heslo/cierny-vah-0; https://strbskepleso.sk/region-of-strba; https://sk.wikipedia.org/wiki/Geografia_Slovenska"
     note: "Ďalší zdroj - sk.wikipedia.org/wiki/Poprad_(rieka)."
     tags: [zemepis]
     correct:
-      - { text: "najjužnejší bod je v obci Patince", why: "Pri Dunaji neďaleko Komárna." }
-      - { text: "najvýchodnejší bod je vrch Kremenec pri Novej Sedlici", why: "Vrchol má 1 221 m; najvýchodnejšie miesto je trojmedzie s Poľskom a Ukrajinou (1 207,7 m)." }
-      - { text: "najsevernejší bod je vrch Beskydok pri Oravskej Polhore", why: "Vysoký 1 169 m." }
-      - { text: "najzápadnejší bod je na rieke Morava pri Záhorskej Vsi", why: "Uprostred toku Moravy." }
-      - { text: "najnižší bod je pri Kline nad Bodrogom", why: "Vo výške 94 m n. m." }
-      - { text: "najdlhšou riekou je Váh", why: "Meria 403 km." }
-      - { text: "rieka Poprad odvádza vodu do Baltského mora", why: "Cez Dunajec a Vislu." }
+      - { text: "najjužnejší bod je v obci Patince", why: "Leží na Podunajskej nížine pri Dunaji." }
+      - { text: "najvýchodnejší bod je vrch Kremenec pri Novej Sedlici", why: "Vrch s výškou 1 221 m stojí pri trojmedzí s Poľskom a Ukrajinou." }
+      - { text: "najsevernejší bod je pri Oravskej Polhore", why: "Leží na Orave pri hranici s Poľskom." }
+      - { text: "najzápadnejší bod je na rieke Morava pri Záhorskej Vsi", why: "Záhorská Ves je najzápadnejšia obec Slovenska." }
+      - { text: "najnižší bod je pri Kline nad Bodrogom", why: "Vo výške 94,3 m n. m., označuje ho žulový stĺpik." }
+      - { text: "najdlhšou riekou je Váh", why: "Je to najdlhšia slovenská rieka." }
+      - { text: "rieka Poprad odvádza vodu do Baltského mora", why: "Pri Štrbe prebieha európske rozvodie medzi Baltom a Čiernym morom." }
     wrong:
       - { text: "najjužnejší bod je v Štúrove", why: "Najjužnejšie sú Patince." }
       - { text: "najvýchodnejší bod je v Čiernej nad Tisou", why: "Najvýchodnejší je Kremenec pri Novej Sedlici." }
-      - { text: "najsevernejší bod je na vrchole Rysov", why: "Najsevernejší je Beskydok na Orave." }
+      - { text: "najsevernejší bod je na vrchole Rysov", why: "Najsevernejší je pri Oravskej Polhore na Orave." }
       - { text: "najnižší bod je pri Komárne", why: "Najnižší je pri Kline nad Bodrogom." }
       - { text: "najdlhšou riekou je Hron", why: "Najdlhší je Váh." }
-      - { text: "rieka Hron odvádza vodu do Baltského mora", why: "Hron tečie do Dunaja; do Baltu ide len Poprad, Dunajec a ich prítoky." }
+      - { text: "rieka Hron odvádza vodu do Baltského mora", why: "Hron je ľavostranný prítok Dunaja, teda smer Čierne more." }
 
   # ---------- order ----------
   - id: poradie-padov
@@ -377,9 +377,9 @@ questions:
     direction: asc
     unit: pád
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/P%C3%A1d_(jazykoveda)
+    source: "https://www.statpedu.sk/files/articles/dokumenty/statny-vzdelavaci-program/slovensky_jazyk_a_literatura_isced3.pdf; https://www.juls.savba.sk/ediela/msj/msj-lq.pdf; https://sk.wikipedia.org/wiki/P%C3%A1d_(jazykoveda)"
     tags: [gramatika, pády]
-    note: "Lokál je 6. a inštrumentál 7. pád, lebo 5. pádom bol vokatív."
+    note: "Lokál je 6. a inštrumentál 7. pád, lebo 5. pádom je vokatív (oslovenie)."
     items:
       - { text: nominatív, value: 1 }
       - { text: genitív, value: 2 }
@@ -393,7 +393,7 @@ questions:
     prompt: "Zoraď predpony jednotiek od najväčšieho násobku."
     direction: desc
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Metric_prefix
+    source: "https://www.nist.gov/pml/owm/metric-si-prefixes; https://en.wikipedia.org/wiki/Metric_prefix"
     tags: [fyzika, jednotky]
     items:
       - { text: "tera (T)", value: 1000000000000 }
@@ -411,7 +411,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Mar%C3%ADna_(Sl%C3%A1dkovi%C4%8D)
+    source: "https://studovnaliteratury.sav.sk/marina/; https://studovnaliteratury.sav.sk/smrt-janosikova/; https://studovnaliteratury.sav.sk/mor-ho/; https://studovnaliteratury.sav.sk/hajnikova-zena/; https://studovnaliteratury.sav.sk/tapakovci/; https://studovnaliteratury.sav.sk/zivy-bic/; https://studovnaliteratury.sav.sk/jozef-mak/; https://studovnaliteratury.sav.sk/tri-gastanove-kone/; https://sk.wikipedia.org/wiki/Mar%C3%ADna_(Sl%C3%A1dkovi%C4%8D)"
     note: "Ďalšie zdroje - sk.wikipedia.org/wiki/Ján_Botto, Samo_Chalupka, Pavol_Országh_Hviezdoslav, Timrava, Milo_Urban, Jozef_Cíger-Hronský, Margita_Figuli."
     tags: [literatúra]
     items:
@@ -430,14 +430,15 @@ questions:
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Veľká_Morava
+    source: "https://www.nbs.sk/_img/documents/_bankovkymince/zberatelske/pribina/pribina-en.pdf; https://dennikn.sk/minuta/3456748/; https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html; https://sk.wikipedia.org/wiki/Veľká_Morava"
     tags: [veľká morava, dejepis]
     items:
       - { text: "Mojmír I. vyhnal Pribinu z Nitry", value: 833 }
       - { text: "Konštantín a Metod prišli na Veľkú Moravu", value: 863 }
-      - { text: "Pápež Hadrián II. schválil staroslovienčinu v liturgii", value: 868 }
+      - { text: "Konštantín (Cyril) zomrel v Ríme", value: 869 }
+      - { text: "Pápež Ján VIII. schválil staroslovienčinu v liturgii", value: 880 }
       - { text: "Metod zomrel", value: 885 }
-      - { text: "Bitky pri Bratislave a koniec ústrednej moci Veľkej Moravy", value: 907 }
+      - { text: "Maďari zničili bavorské vojsko pri Brezalauspurcu (podľa tradície pri Bratislave)", value: 907 }
 
   - id: protonove-cisla
     type: order
@@ -445,7 +446,7 @@ questions:
     direction: asc
     unit: protónové číslo
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Periodická_tabuľka_prvkov
+    source: "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl; https://physics.nist.gov/cgi-bin/Elements/elInfo.pl?element=79; https://sk.wikipedia.org/wiki/Periodická_tabuľka_prvkov"
     tags: [chémia, periodická tabuľka]
     items:
       - { text: vodík, value: 1 }
@@ -465,9 +466,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 3
-    why: "Prijali ho 6. – 7. júna 1861 a žiadalo Hornouhorské slovenské okolie."
+    why: "Prijali ho 6. – 7. júna 1861 v Turčianskom Svätom Martine; 7. jún je dnes pamätný deň."
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Memorandum_národa_slovenského
+    source: "https://www.teraz.sk/magazin/od-prijatia-memoranda-naroda-slovenske/883805-clanok.html; https://nbs.sk/_img/documents/_bankovkymince/zberatelske/memorandum/memorandum-s.pdf; https://sk.wikipedia.org/wiki/Memorandum_národa_slovenského"
     tags: [dejepis, buditelia]
 
   - id: najnizsi-bod
@@ -477,9 +478,9 @@ questions:
     unit: m n. m.
     scale: log
     tolerance: 0.1
-    why: "Asi 94 m n. m. (94,3 m) v katastri obce Klin nad Bodrogom; najvyšší je Gerlachovský štít s 2 654,4 m n. m."
+    why: "Asi 94 m n. m. (94,3 m) v katastri obce Klin nad Bodrogom; miesto označuje žulový stĺpik pri rieke Bodrog."
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Klin_nad_Bodrogom
+    source: "https://www.teraz.sk/magazin/sr-najnizsie-miesto-klin-nad-bodrogom/43321-clanok.html; https://www.slovensko.sk/sk/lokality/_a605599e-bbc3-4773-9f02-5a1cb854b4eb; https://sk.wikipedia.org/wiki/Klin_nad_Bodrogom"
     note: "Ďalší zdroj - sk.wikipedia.org/wiki/Geografia_Slovenska."
     tags: [zemepis]
 
@@ -490,9 +491,9 @@ questions:
     unit: km/s
     scale: log
     tolerance: 0.05
-    why: "Presne 299 792 458 m/s; zo Slnka k nám svetlo letí asi 8,3 minúty."
+    why: "Presne 299 792 458 m/s; podľa tejto hodnoty je dnes definovaný meter."
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Speed_of_light
+    source: "https://physics.nist.gov/cgi-bin/cuu/Value?c; https://en.wikipedia.org/wiki/Speed_of_light"
     tags: [fyzika, konštanty]
 
   - id: sucet-uhlov-trojuholnika
@@ -504,7 +505,7 @@ questions:
     tolerance: 1
     why: "V rovinnej (euklidovskej) geometrii vždy 180°, nech je trojuholník akýkoľvek."
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Trojuholník
+    source: "https://mathworld.wolfram.com/Triangle.html; https://sk.wikipedia.org/wiki/Trojuholník"
     tags: [matematika]
 
   - id: marina-verse
@@ -514,9 +515,9 @@ questions:
     unit: veršov
     scale: log
     tolerance: 0.1
-    why: "291 strof, spolu okolo 2 900 veršov; uvádza sa ako najdlhšia ľúbostná báseň na svete."
+    why: "291 strof, spolu okolo 2 900 veršov; od roku 2017 je podľa slovenských médií zapísaná ako rekord vo World Record Academy."
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Mar%C3%ADna_(Sl%C3%A1dkovi%C4%8D)
+    source: "https://www.startitup.sk/?p=496403; https://www.sav.sk/journals/uploads/04061859slov_lit_02-21-vnutro-04.pdf; https://sk.wikipedia.org/wiki/Mar%C3%ADna_(Sl%C3%A1dkovi%C4%8D)"
     tags: [literatúra]
 
   - id: skupiny-periodickej-tabulky
@@ -528,15 +529,15 @@ questions:
     tolerance: 1
     why: "18 skupín a 7 periód (riadkov)."
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Periodická_tabuľka_prvkov
+    source: "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table; https://sk.wikipedia.org/wiki/Periodická_tabuľka_prvkov"
     tags: [chémia, periodická tabuľka]
 
   # ---------- choice ----------
   - id: vokativ
     type: choice
-    prompt: "Ktorý pád sa kedysi rátal ako 5. pád, ale dnes ho väčšinou za samostatný pád nepovažujeme?"
+    prompt: "Ktorý pád sa v škole ráta ako 5. pád, hoci sa na oslovenie dnes zvyčajne používa nominatív?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/P%C3%A1d_(jazykoveda)
+    source: "https://www.statpedu.sk/files/articles/dokumenty/statny-vzdelavaci-program/slovensky_jazyk_a_literatura_isced3.pdf; https://www.juls.savba.sk/ediela/msj/msj-lq.pdf; https://sk.wikipedia.org/wiki/P%C3%A1d_(jazykoveda)"
     tags: [gramatika, pády]
     correct: { text: vokatív, why: "Oslovenie (Pane!, Bože!); preto lokál zostal 6. a inštrumentál 7. pádom." }
     wrong:
@@ -548,32 +549,32 @@ questions:
     type: choice
     prompt: "Ktorá z týchto slovenských riek odvádza vodu do Baltského mora?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Poprad_(rieka)
+    source: "https://strbskepleso.sk/region-of-strba; https://beliana.sav.sk/heslo/hron; https://beliana.sav.sk/heslo/ipel-0; https://sk.wikipedia.org/wiki/Poprad_(rieka)"
     tags: [zemepis]
-    correct: { text: Poprad, why: "Vlieva sa do Dunajca v Poľsku, ten do Visly a tá do Baltu." }
+    correct: { text: Poprad, why: "Pri Štrbe prebieha európske rozvodie a Poprad tečie na severnú stranu, k Baltu." }
     wrong:
-      - { text: Hornád, why: "Do Baltu odvádzajú vodu len Poprad, Dunajec a ich prítoky; Hornád patrí k Čiernemu moru." }
-      - { text: Hron, why: "Vlieva sa do Dunaja, teda smer Čierne more." }
-      - { text: Ondava, why: "Patrí do povodia Bodrogu a k Čiernemu moru, nie k Baltu." }
+      - { text: Ipeľ, why: "Ipeľ je ľavostranný prítok Dunaja, teda smer Čierne more." }
+      - { text: Hron, why: "Hron je ľavostranný prítok Dunaja, teda smer Čierne more." }
+      - { text: Váh, why: "Pri Štrbe sa rozchádza s Popradom: Váh tečie k Čiernemu moru." }
 
   - id: newtonov-zakon-sily
     type: choice
     prompt: "Ako sa nazýva Newtonov zákon, ktorý vyjadruje vzťah F = m · a?"
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Newtonove_pohybové_zákony
+    source: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/; https://sk.wikipedia.org/wiki/Newtonove_pohybové_zákony"
     note: "Ďalšie zdroje - sk.wikipedia.org/wiki/Zákon_zachovania_energie."
     tags: [fyzika]
-    correct: { text: zákon sily, why: "Druhý Newtonov zákon; Newton ho publikoval v Principiách v roku 1687." }
+    correct: { text: zákon sily, why: "Druhý Newtonov zákon: zrýchlenie telesa závisí od sily a hmotnosti." }
     wrong:
-      - { text: zákon zotrvačnosti, why: "To je prvý zákon: teleso bez pôsobenia síl ostáva v pokoji alebo rovnomernom pohybe." }
+      - { text: zákon zotrvačnosti, why: "To je prvý zákon: teleso bez pôsobenia síl ostáva v pokoji alebo rovnomernom priamočiarom pohybe." }
       - { text: zákon akcie a reakcie, why: "To je tretí zákon." }
-      - { text: zákon zachovania energie, why: "Nie je medzi tromi Newtonovými zákonmi; na všetky formy energie ho v roku 1847 rozšíril Helmholtz." }
+      - { text: zákon zachovania energie, why: "Nepatrí medzi tri Newtonove zákony pohybu." }
 
   - id: prepona
     type: choice
     prompt: "Ako sa volá najdlhšia strana pravouhlého trojuholníka, oproti pravému uhlu?"
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Trojuholník
+    source: "https://mathworld.wolfram.com/Hypotenuse.html; https://sk.wikipedia.org/wiki/Trojuholník"
     tags: [matematika]
     correct: { text: prepona, why: "V Pytagorovej vete je to c." }
     wrong:

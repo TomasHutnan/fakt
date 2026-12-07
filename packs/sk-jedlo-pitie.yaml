@@ -11,14 +11,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto oblastí patria oficiálne medzi 6 vinohradníckych oblastí Slovenska?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Vinohradnícke_oblasti_Slovenska
+    source: "https://static.slov-lex.sk/static/SK/ZZ/2009/313/vyhlasene_znenie.html (§ 7 ods. 2); https://static.slov-lex.sk/static/SK/ZZ/2009/350/20200401.html (príloha 2: rajóny); https://sk.wikipedia.org/wiki/Vinohradnícke_oblasti_Slovenska"
     correct:
-      - { text: "Malokarpatská", why: "Najväčšia a najrozmanitejšia oblasť, ťahá sa od Bratislavy po Skalicu a má 12 rajónov." }
+      - { text: "Malokarpatská", why: "Oblasť s 12 rajónmi, patrí do nej napríklad Skalický, Pezinský a Modranský rajón." }
       - { text: "Južnoslovenská", why: "Oblasť pozdĺž Dunaja a južných hraníc, patrí do nej napríklad Strekov." }
       - { text: Nitrianska, why: Oblasť v povodí Nitry s 9 vinohradníckymi rajónmi. }
-      - { text: "Stredoslovenská", why: "Oblasť stredného Slovenska so 7 rajónmi, patrí do nej aj Gemerský rajón." }
-      - { text: "Východoslovenská", why: "Najvýchodnejšia z veľkých oblastí, má 4 rajóny." }
-      - { text: "Vinohradnícka oblasť Tokaj", why: "Najmenšia slovenská oblasť, nemá rozdelenie na rajóny." }
+      - { text: "Stredoslovenská", why: "Oblasť stredného Slovenska so 7 rajónmi, patrí do nej napríklad Ipeľský rajón." }
+      - { text: "Východoslovenská", why: "Oblasť na východe Slovenska so 4 rajónmi, patrí do nej napríklad Michalovský rajón." }
+      - { text: "Vinohradnícka oblasť Tokaj", why: "Uzavretá oblasť ohraničená katastrami siedmich obcí (napríklad Čerhov, Malá Tŕňa), v prílohe k vyhláške nemá rajóny." }
     wrong:
       - { text: "Záhorská", why: "Záhorský rajón je súčasťou Malokarpatskej oblasti, samostatná oblasť to nie je." }
       - { text: Pohronská, why: Takú vinohradnícku oblasť Slovensko oficiálne nemá. }
@@ -32,15 +32,15 @@ questions:
     type: pick
     prompt: Ktoré z týchto známych pív vznikli pôvodne na Slovensku (nie v Česku ani v zahraničí)?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Beer_in_Slovakia
+    source: "https://zlatybazant.sk/en/brewery/history; https://sita.sk/pivovary-topvar-si-odniesli-najviac-pivnych-koruniek/; https://www.noviny.sk/ekonomika/68887-pivovar-topvar-v-topolcanoch-konci; https://www.startitup.sk/cesi-nasli-najlepsie-slovenske-pivo-valcoval-necakany-pivovar/; https://sita.sk/znacka-corgon-oslavuje-hokejove-emocie-pre-fanusikov-hk-nitra-si-pripravila-specialnu-hokejovu-plechovku/; https://en.wikipedia.org/wiki/Beer_in_Slovakia"
     correct:
-      - { text: Zlatý Bažant, why: Pivovar v Hurbanove vyrába pivo od roku 1969 a v roku 1971 ako prvý v Československu plnil pivo do plechoviek. }
-      - { text: "Šariš", why: "Značka z pivovaru vo Veľkom Šariši pri Prešove, ktorý patrí k najväčším na Slovensku." }
-      - { text: Urpiner, why: Značka banskobystrického pivovaru. }
-      - { text: Steiger, why: Značka pivovaru vo Vyhniach pri Banskej Štiavnici. }
-      - { text: Corgoň, why: Slovenská značka spájaná s Nitrou. }
-      - { text: "Topvar", why: "Značka pôvodom z Topoľčian, dnes sa varí vo Veľkom Šariši." }
-      - { text: Smädný mních, why: Slovenská značka Pivovaru Šariš. }
+      - { text: Zlatý Bažant, why: "Pivovar v Hurbanove dokončili v roku 1969 a v roku 1971 tam spustili prvú linku na plnenie piva do plechoviek vo východnom bloku." }
+      - { text: "Šariš", why: "Pivo z Veľkého Šariša pri Prešove, v roku 2014 ho porotcovia Slovenskej pivnej korunky vyhlásili za najlepšie vo svojej kategórii." }
+      - { text: Urpiner, why: "Banskobystrické pivo, ktoré v minulosti opakovane víťazilo v českých degustáciách slovenských ležiakov." }
+      - { text: Steiger, why: "Pivovar vo Vyhniach stojí za značkami Stein, Sitňan či Palatín a v degustácii 2023 obsadil prvé štyri miesta." }
+      - { text: Corgoň, why: "Pivná značka spájaná s Nitrou, dlhoročný partner hokejistov HK Nitra." }
+      - { text: "Topvar", why: "Pivovar v Topoľčanoch varil pivo od roku 1964, potom sa výroba presunula inam a značka ostala." }
+      - { text: Smädný mních, why: "Slovenská značka s radlermi, ktorá získala ocenenia na súťaži Slovenská pivná korunka." }
     wrong:
       - { text: "Radegast", why: "Pivo z moravských Nošovíc, pomenované podľa slovanského boha." }
       - { text: Starobrno, why: Tradičný pivovar z moravskej metropoly Brno. }
@@ -54,18 +54,18 @@ questions:
     type: pick
     prompt: Ktoré z týchto známych sladkostí a nealko nápojov z čias Československa vznikli na území dnešného Slovenska?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Horalky
+    source: "https://sedita.sk/novinky/sedita-nasa-najstarsia-maskrta-ma-60-rokov-a-stale-ju-vyrabame/; https://www.startitup.sk/horalky-so-61-rocnou-historiou-sa-stali-slovenskou-legendou-prezili-socializmus-aj-obchod-za-stovky-milionov/; https://www.startitup.sk/pribeh-legendarnej-vinea-nealkoholicke-vino-nechybalo-v-ziadnom-podniku/; https://www.deva-sk.eu/en/the-story-of-deva; https://sk.wikipedia.org/wiki/Horalky"
     correct:
-      - { text: Horalky, why: Vyrába ich Sedita v Seredi; spočiatku sa volali Tatranky a v roku 1965 lieskovce nahradili arašidmi. }
-      - { text: Mila, why: Oblátková sladkosť od seredskej Sedity. }
-      - { text: Kávenky, why: Kávové rezy od seredskej Sedity. }
-      - { text: Lina, why: Oblátková tyčinka od seredskej Sedity. }
-      - { text: Vinea, why: Hroznový nápoj vymyslený na Slovensku v roku 1973 kolektívom okolo Jána Farkaša. }
-      - { text: "Deva", why: "Čokoládovňa v Trebišove, kde sa sladkosti vyrábajú od roku 1951." }
+      - { text: Horalky, why: "Vyrába ich Sedita v Seredi; vznikli v roku 1965, keď lieskovce v Tatrankách nahradili arašidmi." }
+      - { text: Mila, why: "Oblátková sladkosť, ktorú začali vyrábať v Pečivárňach Sereď v 60. rokoch." }
+      - { text: Kávenky, why: "Ich recept pochádza z roku 1961 a patria k najstarším pochúťkam z Pečivární Sereď." }
+      - { text: Lina, why: "Arašidová oblátka z Pečivární Sereď, prvá Lina vyšla z linky v roku 1988." }
+      - { text: Vinea, why: "Hroznový nápoj namiešal v roku 1973 tím výskumníkov pre Vinárske závody v Pezinku; recept vymyslel Ján Farkaš." }
+      - { text: "Deva", why: "Čokoládovňa v Trebišove, kde sa výroba sladkostí začala 1. mája 1951." }
     wrong:
-      - { text: "Kofola", why: "Sirup Kofo vyvinuli v Prahe v roku 1959, je to česká záležitosť." }
+      - { text: "Kofola", why: "Sirup Kofo vyvinul v Prahe tím okolo Zdeňka Blažka, je to česká záležitosť." }
       - { text: Fidorka, why: Oplátka v čokoláde pochádza z českej Opavy. }
-      - { text: Lentilky, why: Farebné dražé sa od roku 1907 vyrábajú v moravskom Holešove. }
+      - { text: Lentilky, why: "Farebné dražé sa od roku 1907 vyrábali v moravskom Holešove." }
       - { text: Margot, why: Kokosová tyčinka z českej čokoládovne Orion. }
       - { text: Studentská pečeť, why: Kultová čokoláda českej značky Orion. }
 
@@ -73,14 +73,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto jedál a pochúťok tradične patria na štedrovečerný stôl na Slovensku?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Slovenská_kuchyňa
+    source: "https://www.noviny.sk/slovensko/649930-stedra-vecera-podla-nasich-predkov-tieto-jedla-by-nemali-chybat-na-vasom-sviatocnom-stole; https://psk.sk/files/KRAJ/publikacie/tematicke-publikacie/tradicne-chute-tematicka-sk.pdf; https://sk.wikipedia.org/wiki/Slovenská_kuchyňa"
     correct:
-      - { text: "Kapustnica", why: "Hustá polievka z kyslej kapusty, v mnohých regiónoch so sušenými hríbmi, slivkami či klobásou." }
-      - { text: "Vianočné oblátky s medom", why: "Jedia sa na začiatku večere, často s medom a cesnakom." }
-      - { text: "Bobaľky (opekance)", why: "Malé pečené guľôčky z kysnutého cesta, podávané s makom alebo s kapustou." }
-      - { text: Vyprážaný kapor, why: Typická hlavná chuť štedrovečernej večere. }
-      - { text: Zemiakový šalát, why: Tradičná príloha ku kaprovi. }
-      - { text: "Štedrák", why: "Sladké vianočné pečivo, ktoré patrí k sviatočnému stolu." }
+      - { text: "Kapustnica", why: "V katolíckych rodinách bez mäsa, v evanjelických s klobásou, niekde aj so slivkami či smotanou." }
+      - { text: "Vianočné oblátky s medom", why: "Jedia sa po jablku a orechoch, v niektorých regiónoch s medom alebo cesnakom." }
+      - { text: "Bobaľky (opekance)", why: "Kysnuté pečivo, ktoré sa podáva s makom, mliekom a medom; opekance s makom sú typické pre stredné Slovensko." }
+      - { text: Vyprážaný kapor, why: "Ryba ako hlavné jedlo sa v dnešnej podobe objavila na štedrovečernom stole približne od druhej polovice 20. storočia." }
+      - { text: Zemiakový šalát, why: "Tradičná príloha k rybe na štedrovečernom stole." }
+      - { text: "Štedrák", why: "Kysnutý koláč, ktorý býval v minulosti typický pre Štedrý večer." }
     wrong:
       - { text: "Veľkonočná hrudka (syrek)", why: "Vaječno-mliečna špecialita patrí na Veľkú noc, nie na Vianoce." }
       - { text: Paska, why: Slávnostný koláč sa nosí svätiť v košíku na Veľkú noc. }
@@ -93,36 +93,35 @@ questions:
     type: pick
     prompt: Ktoré z týchto jedál a pochúťok sa na Slovensku tradične pripravujú na Veľkú noc?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Slovenská_kuchyňa
+    source: "https://www.noviny.sk/slovensko/907720-viete-co-je-syrek-alebo-paska-slovaci-si-taketo-jedla-davaju-pozehnat; https://sita.sk/jedla-aj-ukony-na-velkonocnu-nedelu-mali-posvatnu-funkciu-pripomina-etnologicka-babcakova/; https://www.teraz.sk/regiony/etnolog-princip-svatenia-velkonocnych/317009-clanok.html; https://sk.wikipedia.org/wiki/Slovenská_kuchyňa"
     correct:
-      - { text: "Hrudka (syrek)", why: "Vaječno-mliečna sladká alebo slaná špecialita, najmä na východe Slovenska." }
-      - { text: "Paska", why: "Kysnutý sviatočný koláč, súčasť posväteného košíka." }
-      - { text: Varená údená šunka, why: Hlavné mäsové jedlo po skončení štyridsaťdňového pôstu. }
-      - { text: "Strúhaný chren s cviklou", why: "Štipľavá príloha k šunke, klobáse a vajíčkam." }
-      - { text: Piškótový baranček, why: Pečivo v tvare baránka z dvojdielnej formy. }
-      - { text: Vajíčka uvarené natvrdo, why: Patria do veľkonočného košíka aj na sviatočný stôl. }
+      - { text: "Hrudka (syrek)", why: "Tradičný veľkonočný syrek, ktorý sa nosí svätiť v košíku." }
+      - { text: "Paska", why: "Okrúhly kysnutý sviatočný koláč, základ posväteného košíka." }
+      - { text: Varená údená šunka, why: "Do košíka patrí šunka a jedáva sa po skončení štyridsaťdňového pôstu." }
+      - { text: "Strúhaný chren s cviklou", why: "Cvikla a chren patria k tradičným veľkonočným pokrmom, do košíkov ich vkladali hlavne v rusínskych obciach." }
+      - { text: Vajíčka uvarené natvrdo, why: Vajíčka patria do veľkonočného košíka. }
     wrong:
       - { text: "Bobaľky (opekance)", why: "Patria na Štedrý večer, nie na Veľkú noc." }
       - { text: Vianočné oblátky, why: Tradičný začiatok štedrovečernej večere. }
       - { text: "Štedrák", why: "Sladké pečivo, ktoré sa spája s Vianocami." }
       - { text: "Vyprážaný kapor", why: "Vianočné jedlo, nie veľkonočné." }
       - { text: "Bryndzové halušky", why: "Slovenské národné jedlo na každý deň, nie veľkonočná špecialita." }
-      - { text: Zemiakové lokše, why: Spájajú sa skôr s jeseňou a husacími hodmi než s Veľkou nocou. }
+      - { text: Zemiakové lokše, why: "Spájajú sa skôr s jeseňou, husacími hodmi a vianočnou večerou než s Veľkou nocou." }
       - { text: "Treska v majonéze", why: "Šalát zo socialistického bufetu, bez väzby na veľkonočné zvyky." }
 
   - id: mineralne-vody-slovensko
     type: pick
     prompt: Ktoré z týchto prírodných minerálnych vôd pramenia na Slovensku?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Minerálna_voda
+    source: "https://www.noviny.sk/slovensko/544534-najznamejsou-mineralkou-u-slovakov-je-znacka-budis; https://www.startitup.sk/mineralny-liek-si-nacapujes-priamo-do-flase-na-slovensku-mame-najkvalitnejsie-pramene-uplne-zadarmo/; https://indprop.gov.sk/swift_data/source/pdf/specifikacie_op_oz/SPECIFIKACIA_Korytnica.pdf; https://sk.wikipedia.org/wiki/Minerálna_voda"
     correct:
-      - { text: "Budiš", why: "Slovenská minerálka z vrtu v obci Budiš v Turčianskej kotline, jedna z najznámejších." }
-      - { text: Fatra, why: Minerálna voda z vrtov v Martine. }
-      - { text: Gemerka, why: Pramení na Gemeri v oblasti Slovenského krasu. }
-      - { text: Korytnica, why: Minerálka z kúpeľov Korytnica pri Ružomberku. }
-      - { text: Sulínka, why: Pramení pri obci Sulín v údolí rieky Poprad. }
-      - { text: Mitická, why: Plní sa z prameňa v Trenčianskych Miticiach. }
-      - { text: Baldovská, why: Pramení v Baldovciach pri Spišskom Podhradí. }
+      - { text: "Budiš", why: "Minerálka vyvierajúca pri obci Budiš v okrese Turčianske Teplice, u Slovákov najznámejšia." }
+      - { text: Fatra, why: "Plní sa v obci Turiec; existuje prírodná verzia aj trikrát viac mineralizovaná liečivá extra." }
+      - { text: Gemerka, why: "Slovenská minerálka, ktorá sa propaguje pomerom horčíka a vápnika 1:3." }
+      - { text: Korytnica, why: "Chránená minerálka z okresu Ružomberok (Liptovská Osada), s najnižším obsahom sodíka zo všetkých slovenských minerálok." }
+      - { text: Sulínka, why: "Pramení pri obci Sulín v údolí rieky Poprad." }
+      - { text: Mitická, why: "Pramení pri Trenčianskych Miticiach, kde je prameň prístupný aj v obecnom altánku." }
+      - { text: Baldovská, why: "Pramení v Baldovciach na Spiši, ktoré boli v minulosti známou kúpeľnou oblasťou." }
     wrong:
       - { text: Mattoni, why: Slávna česká minerálka z Kyselky pri Karlových Varoch. }
       - { text: "Magnesia", why: "Česká minerálka zo západných Čiech, z oblasti Slavkovského lesa." }
@@ -136,14 +135,14 @@ questions:
     type: pick
     prompt: V ktorých z týchto tradičných slovenských jedál sú zemiaky základnou surovinou cesta alebo samotného pokrmu?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Slovenská_kuchyňa
+    source: "https://psk.sk/files/KRAJ/publikacie/tematicke-publikacie/tradicne-chute-tematicka-sk.pdf; https://bratislavskykraj.sk/wp-content/uploads/2022/09/tak-chuti-bratislavsky-kraj-finalna-verzia.pdf; https://www.startitup.sk/slovenska-kuchyna-dobyla-svet-nase-tradicne-jedlo-sa-stalo-2-najlepsim-zemiakovym-pokrmom-planety/; https://sk.wikipedia.org/wiki/Slovenská_kuchyňa"
     correct:
-      - { text: "Bryndzové halušky", why: "Cesto na halušky sa robí zo strúhaných zemiakov, múky a soli." }
-      - { text: Strapačky, why: Zemiakové halušky premiešané s dusenou kyslou kapustou. }
-      - { text: Zemiakové lokše, why: Tenké placky z varených zemiakov a múky pečené nasucho na platni. }
-      - { text: Haruľa (zemiaková placka), why: Placka zo strúhaných surových zemiakov; na Orave jej hovoria aj baba. }
-      - { text: Šúľance, why: Cesto na šúľance (napríklad s makom) sa pripravuje z varených zemiakov. }
-      - { text: "Džatky", why: "Spišské jedlo z drobných guliek zo zemiakov a múky, podáva sa so slaninou." }
+      - { text: "Bryndzové halušky", why: "Cesto sa robí zo strúhaných zemiakov, múky a soli (vajcia podľa receptu)." }
+      - { text: Strapačky, why: "Cesto zo strúhaných zemiakov, múky a vajec pretlačené cez sito, podávané napríklad s kyslou kapustou a slaninou." }
+      - { text: Zemiakové lokše, why: "Lokše sa robia zo zemiakového cesta a pečú sa na platni." }
+      - { text: Haruľa (zemiaková placka), why: "Placka z hustého cesta zo strúhaných zemiakov, vajec a múky; v nárečiach aj nalešník či lapčanik." }
+      - { text: Šúľance, why: "Cesto na makové či iné šúľance sa pripravuje zo zemiakov a múky." }
+      - { text: "Džatky", why: "Jedlo chudobných z varených zemiakov a hrubej múky, formuje sa na guľky a podáva sa so slaninou alebo tvarohom." }
     wrong:
       - { text: Bobaľky (opekance), why: Robia sa z kysnutého pšeničného cesta bez zemiakov. }
       - { text: "Štedrák", why: "Kysnuté cesto plnené makom, orechmi, tvarohom a lekvárom." }
@@ -179,14 +178,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto jedál obľúbených na Slovensku majú pôvod v maďarskej alebo uhorskej kuchyni?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Guláš
+    source: "https://www.nationalgeographic.com/travel/article/goulash-paprikas-food-tour-budapest; https://www.nationalgeographic.com/travel/article/flavours-hungary; https://sita.sk/byvaniehrou/zabudnite-na-polotovary-pravy-segedinsky-gulas-ako-od-babicky/; https://sk.wikipedia.org/wiki/Guláš"
     correct:
-      - { text: "Guláš", why: "Názov pochádza z maďarského gulyás, teda pastiera dobytka." }
-      - { text: Langoš, why: Maďarská vyprážaná placka z kysnutého cesta (lángos). }
-      - { text: "Lečo", why: "Zeleninové jedlo z papriky, paradajok a cibule pochádza z maďarskej kuchyne (lecsó)." }
-      - { text: "Halászlé", why: "Pikantná rybacia polievka s paprikou, typická pre povodie Dunaja a Tisy." }
-      - { text: Perkelt, why: Mäso dusené na cibuľovo-paprikovom základe (pörkölt). }
-      - { text: "Segedínsky guláš", why: "Napriek názvu nevznikol v Segedíne, ale v Pešti; ide o kapustový pokrm székelykáposzta." }
+      - { text: "Guláš", why: "V Maďarsku ide o polievku s mäsom, paprikou a zemiakmi, ktorú podávajú takmer v každej reštaurácii." }
+      - { text: Langoš, why: "Maďarský chlieb vyprážaný z kysnutého cesta; názov je od láng, teda plameň." }
+      - { text: "Lečo", why: "Maďarský národný základ z papriky, cibule a paradajok (lecsó), často prirovnávaný k ratatouille." }
+      - { text: "Halászlé", why: "Pikantná maďarská rybacia polievka z riečnych rýb s paprikou." }
+      - { text: Perkelt, why: "Maďarské mäso dusené na cibuli a paprike (pörkölt)." }
+      - { text: "Segedínsky guláš", why: "Napriek názvu nevznikol v Segedíne; v Maďarsku sa volá székelykáposzta a podľa rozšírenej verzie vznikol v 19. storočí v Budapešti." }
     wrong:
       - { text: Sviečková na smotane, why: Klasika českej kuchyne s knedľou. }
       - { text: Viedenský rezeň, why: Rakúska špecialita (Wiener Schnitzel). }
@@ -199,14 +198,13 @@ questions:
     type: pick
     prompt: Ktoré z týchto syrov a mliečnych špecialít sa vyrábajú z ovčieho mlieka alebo majú povinný výrazný podiel ovčieho (nie výhradne kravského)?
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Bryndza
+    source: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=uriserv:OJ.C_.2007.232.01.0017.01.ENG; https://eur-lex.europa.eu/legal-content/SK/TXT/HTML/?uri=uriserv:OJ.C_.2007.249.01.0026.01.SLK; https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1030; https://www.roquefort.fr/; https://sk.wikipedia.org/wiki/Bryndza"
     correct:
-      - { text: Slovenská bryndza, why: Musí obsahovať viac než polovicu ovčieho hrudkového syra. }
-      - { text: Slovenská parenica, why: Pri zmesi s kravským mliekom musí byť ovčieho najmenej 50 %. }
-      - { text: "Žinčica", why: "Nápoj zo srvátky, ktorá zostane po výrobe ovčieho syra." }
-      - { text: "Grécka feta", why: "Chránený grécky syr z ovčieho mlieka, prípadne s malým podielom kozieho." }
-      - { text: "Talianske pecorino", why: "Názov pochádza z talianskeho pecora, ovca." }
-      - { text: Francúzsky roquefort, why: Slávny modrý syr sa vyrába zo surového ovčieho mlieka. }
+      - { text: Slovenská bryndza, why: Podiel ovčieho hrudkového syra v nej musí byť väčší ako 50 %. }
+      - { text: Slovenská parenica, why: "Vyrába sa z ovčieho mlieka alebo zo zmesi s kravským, kde ovčieho musí byť najmenej 50 %." }
+      - { text: "Grécka feta", why: "Chránený grécky syr z ovčieho mlieka alebo zo zmesi ovčieho a kozieho." }
+      - { text: "Talianske pecorino", why: "Pecorino Romano sa vyrába výhradne z čerstvého plnotučného ovčieho mlieka." }
+      - { text: Francúzsky roquefort, why: Slávny modrý syr sa vyrába zo surového plnotučného mlieka oviec plemena Lacaune. }
     wrong:
       - { text: Tekovský salámový syr, why: Chránený syr z Tekova sa vyrába z kravského mlieka. }
       - { text: Olomoucké syrečky, why: Moravský syr z kravského tvarohu. }
@@ -278,15 +276,15 @@ questions:
     type: pick
     prompt: Ktoré z týchto odrôd viniča boli vyšľachtené na Slovensku?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Dorota_Pospíšilová
+    source: "https://sites.google.com/site/itebio/odrody/vini%C4%8D-hroznorod%C3%BD (cituje Listinu registrovaných odrôd, Vestník MPRV SR 2011); https://en.wikipedia.org/wiki/Dorota_Pospíšilová"
     correct:
-      - { text: Devín, why: Slovenská odroda vyšľachtená v Bratislave. }
-      - { text: Dunaj, why: Slovenská modrá odroda vyšľachtená v Bratislave. }
-      - { text: "Hron", why: "Slovenská modrá odroda, súrodenec odrôd Nitranka a Rimava." }
-      - { text: "Nitranka", why: "Slovenská modrá odroda, súrodenec odrôd Hron a Rimava." }
-      - { text: Rimava, why: Slovenská modrá odroda zo šľachtenia Doroty Pospíšilovej. }
-      - { text: Torysa, why: Slovenská modrá odroda pomenovaná po východoslovenskej rieke. }
-      - { text: Rosa, why: Slovenská modrá odroda zapísaná v slovenskom zozname odrôd. }
+      - { text: Devín, why: "Biela muštová odroda vyšľachtená v Bratislave, v štátnych odrodových skúškach od roku 1991." }
+      - { text: Dunaj, why: "Modrá muštová odroda vyšľachtená v Bratislave krížením s Oportom a Svätovavrineckým." }
+      - { text: "Hron", why: "Muštová modrá odroda z bratislavského výskumného ústavu, kríženec odrôd Castets a Abouriou noir." }
+      - { text: "Nitranka", why: "Muštová modrá odroda zo šľachtenia VÚVV Bratislava, udržiava ju Chateau Modra." }
+      - { text: Rimava, why: "Slovenská modrá muštová odroda zo šľachtenia vo VÚVV Bratislava." }
+      - { text: Torysa, why: "Muštová modrá odroda z bratislavského ústavu, pomenovaná po východoslovenskej rieke." }
+      - { text: Rosa, why: "Muštová modrá odroda s farebnou dužinou, vyšľachtená vo VÚVV Bratislava." }
     wrong:
       - { text: Pálava, why: Česká biela odroda zo šľachtenia na Morave (Tramín x Müller-Thurgau). }
       - { text: Cabernet Moravia, why: Česká odroda vyšľachtená na Morave. }
@@ -304,13 +302,13 @@ questions:
     source: https://www.mpsr.sk/politikakvality/?go=8&offset=7
     correct:
       - { text: Skalický trdelník bol prvou slovenskou potravinou s chráneným označením EÚ, why: Do európskeho registra CHZO ho zapísali v decembri 2007. }
-      - { text: "Horalky sa pôvodne volali Tatranky", why: "Pod názvom Tatranky sa predávali od roku 1959, v roku 1965 lieskovce nahradili arašidmi." }
-      - { text: Prvú manufaktúru na bryndzu na Slovensku založil v roku 1787 Ján Vagač v Detve, why: Pochádzal zo Starej Turej a v Detve postavil Vagačov dom. }
+      - { text: "Horalky vznikli v roku 1965 náhradou lieskovcov za arašidy v Tatrankách", why: "Podľa Sedity prišli Horalky na svet v roku 1965; vznikli z núdze, lebo chýbali lieskové orechy." }
+      - { text: Prvú manufaktúru na bryndzu na Slovensku založil v roku 1787 Ján Vagač v Detve, why: Detva sa spája so vznikom výroby jemnej bryndze z ovčieho syra. }
       - { text: Muránske buchty získali európske chránené označenie (CHZO) v roku 2025, why: Pridali sa k ďalším slovenským výrobkom v registri EÚ. }
       - { text: Spišská borovička má zemepisné označenie liehovín EÚ, why: Je to dlhoročný slovenský chránený názov. }
       - { text: Trenčianska borovička Juniperus získala ochranu EÚ v roku 2024, why: Komisia ju zapísala v máji 2024 ako zemepisné označenie liehovín. }
     wrong:
-      - { text: Kofola vznikla v slovenskom závode v Rajeckej Lesnej, why: Vyvinuli ju v roku 1959 v Prahe. }
+      - { text: Kofola vznikla v slovenskom závode v Rajeckej Lesnej, why: "Sirup Kofo vyvinul v Prahe tím okolo Zdeňka Blažka, na trh prišla v roku 1960 v Česku." }
       - { text: Bratislavský rožok má v EÚ chránené označenie pôvodu (CHOP), why: Má štatút Zaručenej tradičnej špeciality (ZTŠ). }
       - { text: Všetky slovenské vinohradnícke oblasti ležia na západnom Slovensku, why: Existuje aj Východoslovenská a Tokajská oblasť. }
       - { text: Slovenská bryndza má v EÚ štatút Zaručenej tradičnej špeciality, why: Má chránené zemepisné označenie (CHZO). }
@@ -322,7 +320,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Kofola
+    source: "https://www.echo24.cz/a/SHKnq/konec-vice-nez-stolete-ery-v-cesku-se-prestanou-vyrabet-lentilky; https://www.deva-sk.eu/en/the-story-of-deva; https://english.radio.cz/node/8768448; https://sedita.sk/novinky/sedita-nasa-najstarsia-maskrta-ma-60-rokov-a-stale-ju-vyrabame/; https://www.startitup.sk/pribeh-legendarnej-vinea-nealkoholicke-vino-nechybalo-v-ziadnom-podniku/; https://sk.wikipedia.org/wiki/Kofola"
     items:
       - { text: Lentilky, value: 1907 }
       - { text: Deva (závod v Trebišove), value: 1951 }
@@ -337,9 +335,9 @@ questions:
     unit: zložiek
     scale: linear
     tolerance: 1
-    why: Sirup Kofo vyvinuli v roku 1959 v Prahe a presný recept sa drží v tajnosti.
+    why: Sirup Kofo vyvinul v Prahe tím okolo Zdeňka Blažka a presný recept sa drží v tajnosti.
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Kofola
+    source: "https://english.radio.cz/node/8768448; https://sk.wikipedia.org/wiki/Kofola"
 
   - id: treska-rok-vzniku
     type: number
@@ -361,7 +359,7 @@ questions:
     tolerance: 2
     why: Receptúru namiešali v roku 1973 a vyrábať sa začala v roku 1974.
     difficulty: 2
-    source: https://sk.wikipedia.org/wiki/Vinea
+    source: "https://www.startitup.sk/pribeh-legendarnej-vinea-nealkoholicke-vino-nechybalo-v-ziadnom-podniku/; https://sk.wikipedia.org/wiki/Vinea"
 
   - id: prvy-chraneny-vyrobok-eu
     type: choice
@@ -377,7 +375,7 @@ questions:
   - id: prva-bryndziaren-mesto
     type: choice
     prompt: V ktorom slovenskom meste založil Ján Vagač v roku 1787 prvú manufaktúru na bryndzu?
-    correct: { text: Detva, why: Vagačov dom v Detve stál pri zrode výroby jemnej bryndze z ovčieho syra. }
+    correct: { text: Detva, why: Výroba jemnej bryndze z ovčieho syra sa spája práve s Detvou. }
     wrong:
       - { text: "Liptovský Mikuláš", why: "Liptov je známy salašníctvom, ale Vagač pôsobil v Detve." }
       - { text: "Zvolen", why: "Vagač pôsobil v neďalekej Detve, nie vo Zvolene." }

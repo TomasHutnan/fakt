@@ -12,14 +12,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto diel vytvoril Leonardo da Vinci?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Leonardo_da_Vinci
+    source: "https://www.nationalgallery.org.uk/artists/leonardo-da-vinci; https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-virgin-of-the-rocks; https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
     tags: [maliarstvo, renesancia]
     correct:
-      - { text: Mona Lisa, why: "Maľoval ju roky a nikdy ju nedodal objednávateľovi; napokon ju odviezol do Francúzska." }
-      - { text: Posledná večera, why: "Nástenná maľba v refektári milánskeho kláštora, nie klasická freska, preto začala chátrať ešte za jeho života." }
+      - { text: Mona Lisa, why: "Portrét manželky florentského úradníka, slávny záhadným výrazom tváre." }
+      - { text: Posledná večera, why: "Namaľoval ju na stenu refektára kláštora Santa Maria delle Grazie v Miláne." }
       - { text: Dáma s hranostajom, why: "Portrét Cecilie Gallerani z konca 15. storočia." }
-      - { text: Madona v skalách, why: "Existujú dve verzie: v Louvri (od roku 1483) a v Londýne, dokončená okolo roku 1508." }
-      - { text: Vitruviánsky muž, why: "Kresba mužskej postavy vpísanej do kruhu a štvorca, okolo roku 1490." }
+      - { text: Madona v skalách, why: "Existujú dve verzie: staršia je v Louvri, mladšia, dokončená roku 1508, v Londýne." }
+      - { text: Vitruviánsky muž, why: "Kresba mužskej postavy vpísanej do kruhu a štvorca." }
     wrong:
       - { text: Stvorenie Adama, why: "Maľba na strope Sixtínskej kaplnky od Michelangela." }
       - { text: Aténska škola, why: "Freska z Vatikánu od Raffaela." }
@@ -32,34 +32,34 @@ questions:
     type: pick
     prompt: Ktoré z týchto diel vytvoril Michelangelo?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Michelangelo
+    source: "https://www.nationalgallery.org.uk/artists/michelangelo; https://www.accademia.org/explore-museum/artworks/michelangelos-david/; https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html; https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/giudizio-universale.html; https://en.wikipedia.org/wiki/Michelangelo"
     tags: [sochárstvo, renesancia]
     correct:
-      - { text: socha Dávid, why: "Vytesal ju z jedného bloku mramoru v rokoch 1501 až 1504; dnes stojí vo Florencii." }
-      - { text: Pieta v Bazilike svätého Petra, why: "Dokončil ju okolo roku 1499, ešte pred 25. narodeninami." }
-      - { text: Stvorenie Adama, why: "Časť maľby na strope Sixtínskej kaplnky; slávny je dotyk prstov Boha a Adama." }
-      - { text: Posledný súd, why: "Obrovská freska na oltárnej stene Sixtínskej kaplnky." }
-      - { text: Madona z Brúgg, why: "Mramorová socha z rokov 1501 až 1504, ktorá sa dostala do Belgicka a stojí tam dodnes." }
+      - { text: socha Dávid, why: "Mramorová socha vysoká vyše päť metrov, vznikla v rokoch 1501 až 1504; dnes stojí vo Florencii." }
+      - { text: Pieta v Bazilike svätého Petra, why: "Vytesal ju v Ríme, kam odišiel v roku 1496 ako mladý sochár." }
+      - { text: Stvorenie Adama, why: "Jedna z deviatich centrálnych scén z Knihy Genezis na strope Sixtínskej kaplnky, ktorý maľoval v rokoch 1508 až 1512." }
+      - { text: Posledný súd, why: "Obrovská freska, ktorú maľoval v rokoch 1536 až 1541." }
+      - { text: Madona z Brúgg, why: "Mramorová socha, ktorá sa dostala do Belgicka a stojí v Brugách dodnes." }
     wrong:
       - { text: Zrodenie Venuše, why: "Botticelli, nie Michelangelo." }
       - { text: Mona Lisa, why: "Leonardo da Vinci." }
       - { text: Mysliteľ, why: "Bronzová socha Augusta Rodina z 19. storočia." }
       - { text: Vitruviánsky muž, why: "Leonardova kresba." }
       - { text: Aténska škola, why: "Raffaelova freska, tiež z Vatikánu, ale z inej ruky." }
-      - { text: Nočná hliadka, why: "Rembrandt, takmer 80 rokov po Michelangelovej smrti." }
+      - { text: Nočná hliadka, why: "Rembrandt sa narodil až v roku 1606, vyše štyri desaťročia po Michelangelovej smrti (1564)." }
 
   - id: van-gogh-diela
     type: pick
     prompt: Ktoré z týchto obrazov namaľoval Vincent van Gogh?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Vincent_van_Gogh
+    source: "https://www.vangoghmuseum.nl/en/collection/s0047V1962; https://www.vangoghmuseum.nl/en/collection/s0005V1962; https://www.vangoghmuseum.nl/en/collection/s0149V1962; https://www.nationalgallery.org.uk/artists/vincent-van-gogh; https://en.wikipedia.org/wiki/Vincent_van_Gogh"
     tags: [maliarstvo, postimpresionizmus]
     correct:
       - { text: Hviezdna noc, why: "Vznikla v roku 1889 počas jeho pobytu v liečebni v Saint-Rémy." }
-      - { text: Slnečnice, why: "Maľoval ich v sériách; jedna z verzií vznikla už v roku 1887." }
-      - { text: Spálňa v Arles, why: "Obraz z roku 1888 zobrazuje jeho izbu v Žltom dome; namaľoval ju trikrát." }
-      - { text: Pšeničné pole s havranmi, why: "Z posledného roka jeho života, 1890." }
-      - { text: Jedáci zemiakov, why: "Tmavý obraz chudobných roľníkov z roku 1885, zo začiatku jeho kariéry." }
+      - { text: Slnečnice, why: "Slávnu sériu slnečníc maľoval v Arles v roku 1888; žltá pre neho symbolizovala šťastie." }
+      - { text: Spálňa v Arles, why: "Obraz z októbra 1888 zobrazuje jeho izbu v Žltom dome v Arles; jasné farby mali vyjadrovať pokoj a spánok." }
+      - { text: Pšeničné pole s havranmi, why: "Namaľoval ho v júli 1890 v Auvers-sur-Oise, krátko pred smrťou." }
+      - { text: Jedáci zemiakov, why: "Tmavý obraz chudobných roľníkov z Nuenenu, 1885; sám ho považoval za dôležitú ukážku svojich schopností." }
     wrong:
       - { text: Výkrik, why: "Edvard Munch, nórsky maliar." }
       - { text: "Impresia, východ slnka", why: "Obraz Clauda Moneta, podľa ktorého dostal impresionizmus meno." }
@@ -72,12 +72,11 @@ questions:
     type: pick
     prompt: Ktorí z týchto maliarov a grafikov sa narodili na území dnešného Holandska?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Johannes_Vermeer
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Rembrandt, /Vincent_van_Gogh, /Frans_Hals, /Piet_Mondrian, /M._C._Escher, /Hieronymus_Bosch, /Peter_Paul_Rubens"
+    source: "https://www.nationalgallery.org.uk/artists/rembrandt; https://www.nationalgallery.org.uk/artists/johannes-vermeer; https://www.nationalgallery.org.uk/artists/frans-hals; https://www.nationalgallery.org.uk/artists/peter-paul-rubens; https://www.nationalgallery.org.uk/artists/hieronymus-bosch; https://www.theartstory.org/artist/van-gogh-vincent/; https://www.theartstory.org/artist/mondrian-piet/; https://mcescher.com/about/biography/; https://en.wikipedia.org/wiki/Johannes_Vermeer"
     tags: [maliarstvo]
     correct:
       - { text: Rembrandt, why: "Narodil sa v Leidene a väčšinu života prežil v Amsterdame." }
-      - { text: Johannes Vermeer, why: "Celý život strávil v Delfte a namaľoval len niečo vyše tridsať obrazov." }
+      - { text: Johannes Vermeer, why: "Narodil sa v Delfte a pripisuje sa mu len asi 35 obrazov." }
       - { text: Vincent van Gogh, why: "Narodil sa v Zunderte v provincii Severný Brabant." }
       - { text: Piet Mondrian, why: "Narodil sa v Amersfoorte; známy obrazmi z farebných štvorcov a čiernych čiar." }
       - { text: M. C. Escher, why: "Narodil sa v Leeuwardene; slávny nemožnými schodiskami a premenami obrazcov." }
@@ -95,14 +94,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto diel napísal Ludwig van Beethoven?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Ludwig_van_Beethoven
+    source: "https://classicfm.com/composers/beethoven/guides/beethoven-20-facts-about-great-composer/eroica-dedication-napoleon; https://www.classicfm.com/composers/beethoven/guides/beethoven-20-facts-about-great-composer/moonlight/; https://www.classical-music.com/features/works/fidelio; https://www.beethoven.de/en/work/view/4984496705241088; https://european-union.europa.eu/principles-countries-history/symbols/european-anthem_en; https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
     tags: [hudba, klasicizmus]
     correct:
-      - { text: Eroica (3. symfónia), why: "Pôvodne ju venoval Napoleonovi, no po jeho vyhlásení za cisára venovanie vraj zoškrabal." }
-      - { text: Mesačná sonáta, why: "Meno Mesačná jej dal až po jeho smrti básnik Ludwig Rellstab, ktorý ju v roku 1832 prirovnal k mesačnému svitu na Luzernskom jazere." }
-      - { text: Fidelio, why: "Jeho jediná opera, premiéra bola v roku 1805." }
-      - { text: Missa solemnis, why: "Omša, ktorú dokončil v roku 1823." }
-      - { text: 9. symfónia s Ódou na radosť, why: "Do finále zaradil zbor a sólistov; hymna Európskej únie z nej preberá melódiu." }
+      - { text: Eroica (3. symfónia), why: "Pôvodne ju venoval Napoleonovi, no po jeho vyhlásení za cisára mu meno vraj zoškrabal z titulnej strany." }
+      - { text: Mesačná sonáta, why: "Poetickú prezývku Mesačná dostala až v roku 1832, päť rokov po Beethovenovej smrti." }
+      - { text: Fidelio, why: "Jeho jediná opera; premiéra bola 20. novembra 1805 vo Viedni, ktorú vtedy obsadila francúzska armáda." }
+      - { text: Missa solemnis, why: "Rozsiahla omša pre zbor, sólistov a orchester." }
+      - { text: 9. symfónia s Ódou na radosť, why: "Do finále zaradil zbor a sólistov; hymna Európskej únie z nej preberá melódiu Ódy na radosť." }
       - { text: Pre Elišku, why: "Malá klavírna skladba, ktorú pozná takmer každý." }
     wrong:
       - { text: Malá nočná hudba, why: "Mozart, rok 1787." }
@@ -116,15 +115,15 @@ questions:
     type: pick
     prompt: Ktoré z týchto diel skomponoval Wolfgang Amadeus Mozart?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
+    source: "https://www.eno.org/operas/the-marriage-of-figaro/; https://www.eno.org/operas/cosi-fan-tutte/; https://www.eno.org/operas/the-magic-flute/; https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/; https://readingsymphony.org/25-26-classics-2-program-notes/; https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
     tags: [hudba, klasicizmus]
     correct:
       - { text: Figarova svadba, why: "Opera podľa Beaumarchaisovej hry, v origináli Le nozze di Figaro." }
       - { text: Don Giovanni, why: "Opera o zvodcovi, ktorú napísal podľa libreta Lorenza da Ponteho." }
-      - { text: Così fan tutte, why: "Tretia opera, ktorú urobil s Da Pontem; premiéra bola v roku 1790." }
-      - { text: Čarovná flauta, why: "Nemecký singspiel; Ária Kráľovnej noci letí aj na Voyageroch do vesmíru." }
-      - { text: Malá nočná hudba, why: "Serenádu Eine kleine Nachtmusik dokončil v roku 1787, vydali ju až po jeho smrti." }
-      - { text: Jupiterova symfónia, why: "Jeho posledná symfónia, 41., z leta 1788." }
+      - { text: Così fan tutte, why: "Tretia opera, ktorú urobil s libretistom Da Pontem; premiéra bola vo Viedni 26. januára 1790." }
+      - { text: Čarovná flauta, why: "Napísal ju v roku 1791, tri mesiace pred smrťou; ária Kráľovnej noci letí aj na zlatých platniach sond Voyager do vesmíru." }
+      - { text: Malá nočná hudba, why: "Serenádu Eine kleine Nachtmusik dokončil v auguste 1787, keď mal 31 rokov." }
+      - { text: Jupiterova symfónia, why: "Jeho 41. symfónia, ktorá dostala prezývku Jupiterova." }
     wrong:
       - { text: Fidelio, why: "Beethovenova opera." }
       - { text: La traviata, why: "Verdi." }
@@ -137,14 +136,14 @@ questions:
     type: pick
     prompt: Ktoré z týchto diel napísal Pjotr Iľjič Čajkovskij?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky
+    source: "http://en.tchaikovsky-research.net/pages/Swan_Lake; http://en.tchaikovsky-research.net/pages/The_Nutcracker; http://en.tchaikovsky-research.net/pages/The_Sleeping_Beauty; http://en.tchaikovsky-research.net/pages/Eugene_Onegin; http://en.tchaikovsky-research.net/pages/The_Queen_of_Spades; http://en.tchaikovsky-research.net/pages/1812_Overture; https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky"
     tags: [hudba, romantizmus]
     correct:
-      - { text: Labutie jazero, why: "Balet, ktorý pri prvom uvedení v Moskve roku 1877 dopadol skôr neúspešne." }
+      - { text: Labutie jazero, why: "Prvé uvedenie bolo 4. marca 1877 v moskovskom Veľkom divadle; sám skladateľ ho neskôr nepovažoval za dokonalé." }
       - { text: Luskáčik, why: "Vianočný balet s Tancom cukrovej víly." }
-      - { text: Spiaca krasavica, why: "Balet podľa rozprávky, jeho druhý veľký." }
+      - { text: Spiaca krasavica, why: "Balet podľa rozprávky Charlesa Perraulta." }
       - { text: Eugen Onegin, why: "Opera podľa Puškinovho veršovaného románu." }
-      - { text: Predohra 1812, why: "Sám ju označil za hlučnú a bez vrúcneho citu; hrá sa so skutočnými delami." }
+      - { text: Predohra 1812, why: "V partitúre je part pre delo a voliteľne aj pre vojenskú kapelu, preto sa často hráva s paľbou." }
       - { text: Piková dáma, why: "Opera podľa Puškinovej poviedky." }
     wrong:
       - { text: Peter a vlk, why: "Detská symfonická rozprávka Sergeja Prokofieva." }
@@ -158,16 +157,16 @@ questions:
     type: pick
     prompt: Ktoré z týchto opier napísal Giuseppe Verdi?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Giuseppe_Verdi
+    source: "https://www.eno.org/operas/la-traviata/; https://www.eno.org/operas/rigoletto/; https://www.eno.org/operas/aida/; https://en.wikipedia.org/wiki/Giuseppe_Verdi"
     tags: [hudba, opera]
     correct:
-      - { text: Nabucco, why: "Zbor Va, pensiero z nej sa stal neoficiálnou hymnou talianskeho zjednotenia." }
-      - { text: Rigoletto, why: "Z roku 1851; obsahuje slávnu áriu La donna è mobile." }
-      - { text: Trubadúr, why: "Il trovatore, z roku 1853, rovnako ako La traviata." }
-      - { text: La traviata, why: "Premiéra bola v Benátkach v roku 1853." }
-      - { text: Aida, why: "Z roku 1871; odohráva sa v starovekom Egypte." }
-      - { text: Otello, why: "Posledná tragédia, 1887, podľa Shakespeara." }
-      - { text: Macbeth, why: "Z roku 1847; zvyčajne sa považuje za jeho prvé veľké majstrovské dielo." }
+      - { text: Nabucco, why: "Zbor otrokov Va, pensiero patrí k najznámejším operným zborom." }
+      - { text: Rigoletto, why: "Premiéra bola 11. marca 1851 v benátskej Fenice; obsahuje slávnu áriu La donna è mobile." }
+      - { text: Trubadúr, why: "Il trovatore, opera o trubadúrovi a jeho súperovi v láske." }
+      - { text: La traviata, why: "Premiéra v benátskej Fenice v roku 1853 nemala úspech, no dnes patrí k jeho najznámejším dielam." }
+      - { text: Aida, why: "Odohráva sa v starovekom Egypte a prvýkrát zaznela práve v Egypte." }
+      - { text: Otello, why: "Tragédia podľa Shakespeara o benátskom vojvodcovi." }
+      - { text: Macbeth, why: "Opera podľa Shakespearovej hry o škótskom kráľovi." }
     wrong:
       - { text: Carmen, why: "Francúz Georges Bizet." }
       - { text: Tosca, why: "Giacomo Puccini." }
@@ -180,8 +179,7 @@ questions:
     type: pick
     prompt: Ktorí z týchto vedcov dostali Nobelovu cenu?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Marie_Curie
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Albert_Einstein, /Niels_Bohr, /Max_Planck, /Ivan_Pavlov, /Enrico_Fermi, /Werner_Heisenberg"
+    source: "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/; https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/; https://www.nobelprize.org/prizes/physics/1921/einstein/facts/; https://www.nobelprize.org/prizes/physics/1922/bohr/facts/; https://www.nobelprize.org/prizes/physics/1918/planck/facts/; https://www.nobelprize.org/prizes/medicine/1904/pavlov/facts/; https://www.nobelprize.org/prizes/physics/1938/fermi/biographical/; https://www.nobelprize.org/prizes/physics/1932/heisenberg/facts/; https://en.wikipedia.org/wiki/Marie_Curie"
     tags: [veda, nobelovka]
     correct:
       - { text: Maria Curieová-Skłodowská, why: "Dostala ju dvakrát: za fyziku v roku 1903 a za chémiu v roku 1911." }
@@ -204,14 +202,14 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o Nikolovi Teslovi sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Nikola_Tesla
+    source: "https://ethw.org/Nikola_Tesla; https://patents.google.com/patent/US613809A/en; https://en.wikipedia.org/wiki/Nikola_Tesla"
     tags: [veda, vynálezy]
     correct:
       - { text: Narodil sa v Smiljane v dnešnom Chorvátsku, why: "V čase jeho narodenia, v roku 1856, to bolo Rakúske cisárstvo." }
-      - { text: Krátko pracoval pre Thomasa Edisona, why: "Po príchode do USA v roku 1884; asi po pol roku od neho odišiel." }
+      - { text: Krátko pracoval pre Thomasa Edisona, why: "Po príchode do New Yorku v roku 1884 sa u Edisona zamestnal hneď, no jeho prácu na oblúkovom osvetlení nechcel podporiť." }
       - { text: Vyvinul striedavý indukčný motor, why: "Patenty na motory na viacfázový striedavý prúd sú jeho najznámejším dielom." }
-      - { text: V roku 1898 predviedol čln riadený rádiom, why: "Predvádzal ho v New Yorku a chcel ho predávať ako riadený torpédový čln." }
-      - { text: Podľa neho je pomenovaná cievka vysokého napätia, why: "Teslova cievka, ktorá tvorí fialové blesky." }
+      - { text: V roku 1898 si patentoval rádiové riadenie plavidiel, why: "Patent na diaľkové ovládanie plavidiel a vozidiel podal 1. júla 1898." }
+      - { text: Podľa neho je pomenovaná cievka vysokého napätia, why: "Teslov transformátor, ktorý mení nízke napätie na vysoké, dnes vyrába aj efektné blesky." }
       - { text: Zomrel v New Yorku v roku 1943, why: "Mal 86 rokov." }
     wrong:
       - { text: Vynašiel žiarovku, why: "Žiarovky vyvíjalo viac vynálezcov, najznámejší sú Edison a Swan, Tesla medzi nimi nebol." }
@@ -224,18 +222,18 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o Napoleonovi Bonapartovi sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Napoleon
+    source: "https://www.napoleon.org/en/history-of-the-two-empires/biographies/napoleon-i/; https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-coronation-of-napoleon-i/; https://history.state.gov/milestones/1801-1829/louisiana-purchase; https://en.wikipedia.org/wiki/Napoleon"
     tags: [panovnici, napoleonske-vojny]
     correct:
       - { text: Narodil sa na Korzike, why: "V Ajacciu v roku 1769." }
       - { text: Vyhral bitku pri Slavkove (Austerlitz), why: "2. decembra 1805 porazil rakúsko-ruské vojská pri dnešnom Slavkove u Brna." }
-      - { text: V roku 1803 predal Louisianu USA, why: "Územie takmer zdvojnásobilo rozlohu Spojených štátov." }
-      - { text: V roku 1804 sa sám korunoval za cisára, why: "Korunu vzal z oltára a nasadil si ju sám, v prítomnosti pápeža Pia VII." }
-      - { text: Bol vyhnaný na ostrov Elba, why: "V roku 1814; z ostrova o rok neskôr ušiel." }
-      - { text: Zomrel na ostrove Svätá Helena, why: "Rok 1821, v južnom Atlantiku, ďaleko od Európy." }
-      - { text: Bitku pri Waterloo prehral v júni 1815, why: "Porazili ho vojská Británie a Pruska." }
+      - { text: V roku 1803 predal Louisianu USA, why: "USA tak získali územie o rozlohe 530 miliónov akrov." }
+      - { text: V roku 1804 sa sám korunoval za cisára, why: "Korunovácia bola 2. decembra 1804 v Notre-Dame; Napoleon si korunu nasadil sám." }
+      - { text: Bol vyhnaný na ostrov Elba, why: "Na Elbu pricestoval v máji 1814; z ostrova ušiel vo februári 1815." }
+      - { text: Zomrel na ostrove Svätá Helena, why: "Zomrel tam 5. mája 1821, ďaleko od Európy." }
+      - { text: Bitku pri Waterloo prehral v júni 1815, why: "Francúzska porážka 18. júna 1815 znamenala koniec jeho vlády; o štyri dni neskôr abdikoval." }
     wrong:
-      - { text: Vyhral námornú bitku pri Trafalgare, why: "Vyhral ju Nelson, francúzsko-španielske loďstvo bolo porazené." }
+      - { text: Vyhral námornú bitku pri Trafalgare, why: "Pri Trafalgare v októbri 1805 bolo francúzsko-španielske loďstvo porazené." }
       - { text: Predal USA Aljašku, why: "Aljašku predalo USA v roku 1867 Rusko." }
       - { text: Zomrel v bitke pri Waterloo, why: "Z Waterloo odišiel živý, zomrel o šesť rokov neskôr v exile." }
       - { text: Cisárom ho korunoval pápež, why: "Pápež pri korunovácii v roku 1804 bol, ale korunu si Napoleon nasadil sám." }
@@ -245,15 +243,15 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o Alexandrovi Veľkom sú pravdivé?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Alexander_the_Great
+    source: "https://classics.mit.edu/Plutarch/alexandr.html; https://www.livius.org/articles/person/alexander-the-great/; https://en.wikipedia.org/wiki/Alexander_the_Great"
     tags: [panovnici, starovek]
     correct:
-      - { text: Jeho učiteľom bol Aristoteles, why: "Učil ho približne do veku 16 rokov." }
-      - { text: Bol macedónsky kráľ, why: "Nastúpil na trón ako dvadsaťročný po zavraždení otca Filipa II." }
-      - { text: Jeho koňom bol Bucefalos, why: "Meno znamená volská hlava; kôň ho vraj niesol až do Indie." }
-      - { text: Zomrel v Babylone, why: "V júni 323 pred Kristom, príčina smrti je dodnes sporná." }
-      - { text: Zomrel vo veku 32 rokov, why: "Za necelých trinásť rokov vlády dobyl Perziu." }
-      - { text: Založil egyptskú Alexandriu, why: "Z viac než dvadsiatich miest, ktoré založil, je najznámejšia." }
+      - { text: Jeho učiteľom bol Aristoteles, why: "Učil ho pri Mieze, kde ukazovali Aristotelove kamenné lavice ešte dlho po ňom." }
+      - { text: Bol macedónsky kráľ, why: "Vládol v rokoch 336 až 323 pred Kristom." }
+      - { text: Jeho koňom bol Bucefalos, why: "Obchodník ho ponúkal jeho otcovi za trinásť talentov; kôň bol taký divoký, že ho nikto nevládal osedlať." }
+      - { text: Zomrel v Babylone, why: "Zomrel v roku 323 pred Kristom, príčina smrti je dodnes sporná." }
+      - { text: Zomrel vo veku 32 rokov, why: "Narodil sa v roku 356 a vládol asi trinásť rokov, v ktorých dobyl Perziu." }
+      - { text: Založil egyptskú Alexandriu, why: "Je najznámejšia zoska miest, ktoré pomenoval po sebe." }
     wrong:
       - { text: Narodil sa v Aténach, why: "Narodil sa v macedónskej Pelle." }
       - { text: Jeho učiteľom bol Sokrates, why: "Sokrates zomrel o vyše štyridsať rokov pred jeho narodením." }
@@ -265,20 +263,18 @@ questions:
     type: pick
     prompt: Ktorí z týchto moreplavcov a objaviteľov sa narodili v Portugalsku?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Ferdinand_Magellan
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Vasco_da_Gama, /Bartolomeu_Dias, /Pedro_Álvares_Cabral, /Henry_the_Navigator, /Christopher_Columbus, /James_Cook, /Roald_Amundsen, /Marco_Polo"
+    source: "https://exploration.marinersmuseum.org/subject/ferdinand-magellan/; https://exploration.marinersmuseum.org/subject/vasco-da-gama/; https://exploration.marinersmuseum.org/subject/bartolomeu-dias/; https://exploration.marinersmuseum.org/subject/pedro-alvares-cabral/; https://exploration.marinersmuseum.org/subject/christopher-columbus/; https://exploration.marinersmuseum.org/subject/james-cook/; https://exploration.marinersmuseum.org/subject/roald-amundsen/; https://exploration.marinersmuseum.org/subject/marco-polo/; https://en.wikipedia.org/wiki/Ferdinand_Magellan"
     tags: [objavitelia]
     correct:
-      - { text: Vasco da Gama, why: "V roku 1498 doplával do Indie okolo Afriky." }
-      - { text: Bartolomeu Dias, why: "V roku 1488 ako prvý Európan obišiel Mys Dobrej nádeje." }
-      - { text: Fernão de Magalhães (Magellan), why: "Portugalčan v španielskych službách; jeho výprava ako prvá obplávala svet." }
-      - { text: Pedro Álvares Cabral, why: "V roku 1500 dorazil k brazílskym brehom." }
-      - { text: Henrich Moreplavec, why: "Portugalský princ, ktorý financoval objavné plavby pozdĺž Afriky." }
+      - { text: Vasco da Gama, why: "Do Indie dorazil 20. mája 1498." }
+      - { text: Bartolomeu Dias, why: "V roku 1488 dokázal, že morská obchodná cesta z Európy do Ázie je možná." }
+      - { text: Fernão de Magalhães (Magellan), why: "Portugalčan v španielskych službách; jeho výprava ako prvá obplávala svet, hoci on sám sa nevrátil." }
+      - { text: Pedro Álvares Cabral, why: "Narodil sa v meste Belmonte; v roku 1500 viedol výpravu, ktorá dorazila k brazílskym brehom." }
     wrong:
       - { text: Krištof Kolumbus, why: "Narodil sa v Janove." }
       - { text: Hernán Cortés, why: "Španiel z Extremadury." }
       - { text: James Cook, why: "Angličan." }
-      - { text: Roald Amundsen, why: "Nór, dobyvateľ južného pólu." }
+      - { text: Roald Amundsen, why: "Nór, ktorý dosiahol južný pól 14. decembra 1911." }
       - { text: Marco Polo, why: "Benátčan." }
       - { text: Abel Tasman, why: "Holanďan." }
 
@@ -286,15 +282,15 @@ questions:
     type: pick
     prompt: Ktoré z týchto kníh napísal Fiodor Dostojevskij?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Fyodor_Dostoevsky
+    source: "https://www.gutenberg.org/ebooks/search/?query=Dostoyevsky; https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
     tags: [literatura]
     correct:
-      - { text: Zločin a trest, why: "Román o študentovi Raskoľnikovovi z roku 1866." }
-      - { text: Bratia Karamazovovci, why: "Jeho posledný román, vyšiel v roku 1880, niekoľko mesiacov pred jeho smrťou v roku 1881." }
-      - { text: Idiot, why: "Z roku 1869, o dobrosrdečnom kniežati Myškinovi." }
-      - { text: Besi, why: "V angličtine známe aj ako Demons." }
-      - { text: Hráč, why: "Napísal ho za 26 dní, pretože mal dlhy z hazardu." }
-      - { text: Zápisky z podzemia, why: "Krátky román z roku 1864, často sa považuje za prvý existenciálny." }
+      - { text: Zločin a trest, why: "Román o chudobnom študentovi Raskoľnikovovi." }
+      - { text: Bratia Karamazovovci, why: "Jeho posledný román, vyšiel niekoľko mesiacov pred jeho smrťou." }
+      - { text: Idiot, why: "Román o dobrosrdečnom kniežati Myškinovi." }
+      - { text: Besi, why: "V angličtine sa volá Demons alebo The Devils." }
+      - { text: Hráč, why: "Napísal ho pod tlakom termínu a dlhov z hazardu; sám bol zapáleným hráčom rulety." }
+      - { text: Zápisky z podzemia, why: "Krátky román o zatrpknutom úradníkovi, ktorý sa uzavrel pred svetom." }
     wrong:
       - { text: Anna Kareninová, why: "Lev Nikolajevič Tolstoj." }
       - { text: Vojna a mier, why: "Tolstoj." }
@@ -305,17 +301,16 @@ questions:
 
   - id: grecki-mysitelia
     type: pick
-    prompt: Ktorí z týchto mysliteľov a vedcov žili v starovekom Grécku?
+    prompt: Ktorí z týchto mysliteľov a vedcov patrili do starovekého gréckeho sveta?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Hippocrates
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Socrates, /Plato, /Aristotle, /Archimedes, /Pythagoras, /Seneca_the_Younger, /Marcus_Aurelius, /Cicero"
+    source: "https://plato.stanford.edu/entries/socrates/; https://plato.stanford.edu/entries/plato/; https://plato.stanford.edu/entries/aristotle/; https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/; https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/; https://pmc.ncbi.nlm.nih.gov/articles/PMC11526839; https://en.wikipedia.org/wiki/Hippocrates"
     tags: [starovek, filozofia]
     correct:
-      - { text: Sokrates, why: "Nenapísal nič, o jeho myšlienkach vieme hlavne od Platóna." }
-      - { text: Platón, why: "Žiak Sokrata, zakladateľ Akadémie." }
-      - { text: Aristoteles, why: "Platónov žiak a učiteľ Alexandra Veľkého." }
-      - { text: Archimedes, why: "Z gréckeho mesta Syrakúzy na Sicílii; známy zákonom o vztlaku." }
-      - { text: Pytagoras, why: "Pochádzal z ostrova Samos, jeho veta o trojuholníku je známa dodnes." }
+      - { text: Sokrates, why: "Sám nenapísal nič, o jeho myšlienkach vieme od jeho žiakov." }
+      - { text: Platón, why: "Viedol v Aténach slávnu Akadémiu." }
+      - { text: Aristoteles, why: "V sedemnástich prišiel do Atén študovať a neskôr učil trinásťročného Alexandra Veľkého." }
+      - { text: Archimedes, why: "Z gréckeho mesta Syrakúzy na Sicílii; napísal aj spis O plávajúcich telesách." }
+      - { text: Pytagoras, why: "Pochádzal z ostrova Samos; po ňom sa volá slávna veta o pravouhlom trojuholníku." }
       - { text: Hippokrates, why: "Z ostrova Kos; je po ňom pomenovaná lekárska prísaha." }
     wrong:
       - { text: Cicero, why: "Rímsky rečník a politik." }
@@ -329,16 +324,15 @@ questions:
     type: pick
     prompt: Ktoré z týchto žien vládli ako panovníčky z vlastného práva, nie ako manželky panovníka?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Catherine_the_Great
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Maria_Theresa, /Queen_Victoria, /Elizabeth_I, /Cleopatra, /Elizabeth_II, /Joan_of_Arc, /Marie_Antoinette"
+    source: "https://www.ebsco.com/research-starters/history/catherine-great/; https://www.habsburger.net/en/persons/habsburg-emperor/maria-theresa; https://www.royal.uk/queen-victoria; https://www.royal.uk/elizabeth-i; https://www.ebsco.com/research-starters/history/cleopatra-vii/; https://api.parliament.uk/regnal-years/monarchs/1; https://en.wikipedia.org/wiki/Catherine_the_Great"
     tags: [panovnici]
     correct:
-      - { text: Mária Terézia, why: "Vládla habsburskej monarchii v rokoch 1740 až 1780, ako uhorská kráľovná sa dala korunovať v Bratislave." }
-      - { text: Katarína II. Veľká, why: "Ruská cárovná v rokoch 1762 až 1796; k moci sa dostala prevratom proti manželovi s pomocou gardy." }
-      - { text: Viktória, why: "Britská kráľovná od roku 1837, vládla vyše 63 rokov." }
+      - { text: Mária Terézia, why: "Ako uhorská a česká kráľovná vládla habsburskej monarchii v rokoch 1740 až 1780." }
+      - { text: Katarína II. Veľká, why: "Ruská cárovná v rokoch 1762 až 1796; k moci sa dostala v júni 1762 prevratom proti manželovi s podporou gardy." }
+      - { text: Viktória, why: "Britská kráľovná od roku 1837 do roku 1901; jej vláda trvala takmer 64 rokov." }
       - { text: Alžbeta I., why: "Anglická kráľovná v rokoch 1558 až 1603, posledná panovníčka z rodu Tudorovcov." }
-      - { text: Kleopatra VII., why: "Posledná panovníčka helenistického Egypta, časť vlády formálne so spoluvládcami." }
-      - { text: Alžbeta II., why: "Vládla 70 rokov a 214 dní, najdlhšie zo všetkých britských panovníkov." }
+      - { text: Kleopatra VII., why: "Posledná aktívna panovníčka Ptolemaiovského Egypta." }
+      - { text: Alžbeta II., why: "Vládla od 6. februára 1952 do 8. septembra 2022, teda 70 rokov a 214 dní." }
     wrong:
       - { text: Jana z Arku, why: "Vojačka a mučenica, žiadnej krajine nevládla." }
       - { text: Margaret Thatcherová, why: "Britská premiérka, nie panovníčka." }
@@ -351,16 +345,16 @@ questions:
     type: pick
     prompt: Čo z toho má na svedomí Isaac Newton?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Isaac_Newton
+    source: "https://www.newtonproject.ox.ac.uk/his-life-and-work-at-a-glance; https://discovery.nationalarchives.gov.uk/details/c/F257055; https://pictures.royalsociety.org/image-rs-8462; https://en.wikipedia.org/wiki/Isaac_Newton"
     tags: [veda, fyzika]
     correct:
-      - { text: Zákon všeobecnej gravitácie, why: "Podľa legendy ho inšpiroval padajúci kus ovocia, jablko mu ale nespadlo na hlavu." }
-      - { text: Tri pohybové zákony, why: "Základ klasickej mechaniky z roku 1687." }
-      - { text: Kniha Principia, why: "Philosophiae Naturalis Principia Mathematica vyšla v roku 1687." }
-      - { text: Rozklad bieleho svetla hranolom, why: "Ukázal, že biele svetlo sa skladá z farieb dúhy." }
-      - { text: Základy diferenciálneho a integrálneho počtu, why: "Rozvinul ho súčasne s Leibnizom, spor o prvenstvo trval roky." }
-      - { text: Zrkadlový ďalekohľad, why: "Zostrojil ho okolo roku 1668." }
-      - { text: Bol správcom Kráľovskej mincovne, why: "Od roku 1696 pôsobil v Kráľovskej mincovni, od roku 1699 do smrti ju viedol." }
+      - { text: Zákon všeobecnej gravitácie, why: "Jeden zákon, ktorý spája pád predmetov na Zemi s obehom planét okolo Slnka." }
+      - { text: Tri pohybové zákony, why: "Základ klasickej mechaniky." }
+      - { text: Kniha Principia, why: "Philosophiæ naturalis principia mathematica vyšla v júli 1687, na Halleyho naliehanie a náklady." }
+      - { text: Rozklad bieleho svetla hranolom, why: "Ukázal, že biele svetlo sa dá rozložiť na lúče rôznych farieb." }
+      - { text: Základy diferenciálneho a integrálneho počtu, why: "Rozvinul ho súčasne s Leibnizom a o prvenstvo sa viedol dlhý spor." }
+      - { text: Zrkadlový ďalekohľad, why: "Prvý zostrojil v roku 1668; väčšina ďalekohľadov v observatóriách sa dnes opiera o zrkadlá." }
+      - { text: Bol správcom Kráľovskej mincovne, why: "V mincovni bol od roku 1696 dozorcom a od Vianoc 1699 správcom až do smrti; boj proti korupcii bral veľmi vážne." }
     wrong:
       - { text: Teória relativity, why: "Einstein, 1905 a 1915." }
       - { text: Evolúcia prirodzeným výberom, why: "Charles Darwin." }
@@ -373,21 +367,20 @@ questions:
     type: pick
     prompt: Ktorí z týchto maliarov boli Španieli?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Pablo_Picasso
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Salvador_Dalí, /Francisco_Goya, /Diego_Velázquez, /Joan_Miró, /Claude_Monet, /Henri_Matisse, /Peter_Paul_Rubens"
+    source: "https://www.nationalgallery.org.uk/artists/pablo-picasso; https://www.nationalgallery.org.uk/artists/francisco-de-goya; https://www.nationalgallery.org.uk/artists/diego-velazquez; https://www.nationalgallery.org.uk/artists/bartolome-esteban-murillo; https://www.nationalgallery.org.uk/artists/claude-monet; https://www.nationalgallery.org.uk/artists/peter-paul-rubens; https://www.salvador-dali.org/en/dali/; https://en.wikipedia.org/wiki/Pablo_Picasso"
     tags: [maliarstvo]
     correct:
-      - { text: Pablo Picasso, why: "Narodil sa v Málage, väčšinu života však prežil vo Francúzsku." }
-      - { text: Salvador Dalí, why: "Z Figueres; slávny rozteknutými hodinami a fúzami." }
-      - { text: Francisco Goya, why: "Dvorný maliar, ktorý maľoval aj hrôzy vojny." }
-      - { text: Diego Velázquez, why: "Dvorný maliar Filipa IV., autor Dvorných dám." }
-      - { text: Joan Miró, why: "Katalánsky surrealista z Barcelony." }
-      - { text: Bartolomé Esteban Murillo, why: "Maliar zo Sevilly zo 17. storočia." }
+      - { text: Pablo Picasso, why: "Narodil sa v Málage; väčšinu života však prežil vo Francúzsku." }
+      - { text: Salvador Dalí, why: "Z Figueres, kde stojí aj jeho Divadlo-múzeum; slávny rozteknutými hodinami a fúzami." }
+      - { text: Francisco Goya, why: "Dvorný maliar španielskych kráľov, ktorý zaznamenal aj hrôzy vojny." }
+      - { text: Diego Velázquez, why: "Dvorný maliar Filipa IV.; jeho najslávnejším dielom je Las Meninas (Dvorné dámy)." }
+      - { text: Joan Miró, why: "Katalánsky maliar a sochár." }
+      - { text: Bartolomé Esteban Murillo, why: "Vedúci maliar Sevilly druhej polovice 17. storočia." }
     wrong:
       - { text: Claude Monet, why: "Francúz." }
       - { text: Henri Matisse, why: "Francúz." }
       - { text: Gustav Klimt, why: "Rakúšan." }
-      - { text: Peter Paul Rubens, why: "Flámsky maliar, pracoval aj pre španielsky dvor, ale Španiel nebol." }
+      - { text: Peter Paul Rubens, why: "Narodil sa v nemeckom Siegene a vyrastal v Antverpách, nie v Španielsku." }
       - { text: Caravaggio, why: "Talian." }
       - { text: Rembrandt, why: "Holanďan." }
 
@@ -395,16 +388,15 @@ questions:
     type: pick
     prompt: Ktorí z týchto maliarov patrili k impresionistom?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Claude_Monet
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Pierre-Auguste_Renoir, /Edgar_Degas, /Camille_Pissarro, /Alfred_Sisley, /Berthe_Morisot, /Gustave_Caillebotte, /Vincent_van_Gogh"
+    source: "https://www.nationalgallery.org.uk/artists/claude-monet; https://www.nationalgallery.org.uk/artists/pierre-auguste-renoir; https://www.nationalgallery.org.uk/artists/edgar-degas; https://www.nationalgallery.org.uk/artists/camille-pissarro; https://www.nationalgallery.org.uk/artists/alfred-sisley; https://www.nationalgallery.org.uk/artists/berthe-morisot; https://www.nationalgallery.org.uk/artists/vincent-van-gogh; https://www.marmottan.fr/en/impression-soleil-levant; https://en.wikipedia.org/wiki/Claude_Monet"
     tags: [maliarstvo, impresionizmus]
     correct:
-      - { text: Claude Monet, why: "Podľa jeho obrazu Impresia, východ slnka dostal umelecký smer meno." }
-      - { text: Pierre-Auguste Renoir, why: "Maľoval hlavne ľudí, tanec a záhradné slávnosti." }
-      - { text: Edgar Degas, why: "Slávny baletkami a dostihmi." }
-      - { text: Camille Pissarro, why: "Vystavoval na všetkých ôsmich výstavách impresionistov." }
-      - { text: Alfred Sisley, why: "Britský maliar žijúci vo Francúzsku, špecialista na krajiny." }
-      - { text: Berthe Morisotová, why: "Jedna z mála žien medzi nimi." }
+      - { text: Claude Monet, why: "Jeho obraz Impresia, východ slnka z roku 1872 dal smeru meno." }
+      - { text: Pierre-Auguste Renoir, why: "Maľoval krajiny a postavy; narodil sa v Limoges." }
+      - { text: Edgar Degas, why: "Slávny scénami zo súčasného života, najmä tanečnicami." }
+      - { text: Camille Pissarro, why: "Narodil sa na ostrove Svätý Tomáš v Karibiku, vtedy dánskom, a väčšinu života žil pri Paríži." }
+      - { text: Alfred Sisley, why: "Narodil sa v Paríži britským rodičom; maľoval hlavne krajiny." }
+      - { text: Berthe Morisotová, why: "Zakladajúca členka smeru; vystavovala na všetkých okrem jednej z ôsmich výstav impresionistov." }
     wrong:
       - { text: Vincent van Gogh, why: "Zaraďuje sa k postimpresionistom, nie k samotnému smeru." }
       - { text: Pablo Picasso, why: "Kubizmus, 20. storočie." }
@@ -417,16 +409,16 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o maliarke Fride Kahlovej sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Frida_Kahlo
+    source: "https://www.museofridakahlo.org.mx/wp/wp-content/uploads/2022/08/Biografias-Frida-Kahlo-ingles.pdf; https://nmwa.org/art/artists/frida-kahlo/; https://en.wikipedia.org/wiki/Frida_Kahlo"
     tags: [maliarstvo]
     correct:
-      - { text: Narodila sa v mexickom Coyoacáne, why: "Dnes je to časť Mexico City; žila tam aj vo svojom modrom dome." }
-      - { text: Maľovala veľa autoportrétov, why: "Vo svojich dielach sa často zobrazovala; obrazy bývajú malé." }
-      - { text: Ťažko sa zranila pri nehode autobusu, why: "V roku 1925, v 18 rokoch; následky ju sprevádzali po celý život." }
-      - { text: Jej manželom bol maliar Diego Rivera, why: "Preslávili sa aj ako pár; Rivera bol známy veľkými nástennými maľbami." }
+      - { text: Narodila sa v mexickom Coyoacáne, why: "Dnes je to štvrť Mexico City; stojí tam aj jej Modrý dom, dnes múzeum." }
+      - { text: Maľovala veľa autoportrétov, why: "Autoportréty patria k jej najznámejším dielam; hovorila, že maľuje seba, lebo seba pozná najlepšie." }
+      - { text: Ťažko sa zranila pri nehode autobusu, why: "Električka narazila do jej autobusu 17. septembra 1925, keď mala 18 rokov." }
+      - { text: Jej manželom bol maliar Diego Rivera, why: "Vzali sa v roku 1929; Rivera bol známy veľkými nástennými maľbami." }
       - { text: Zomrela v roku 1954, why: "Mala 47 rokov." }
     wrong:
-      - { text: Narodila sa v Španielsku, why: "Mala španielske korene, ale narodila sa v Mexiku." }
+      - { text: Narodila sa v Španielsku, why: "Narodila sa v Mexiku." }
       - { text: Jej manželom bol Pablo Picasso, why: "Manželom bol mexický maliar Diego Rivera." }
       - { text: Salvador Dalí bol jej manžel, why: "Nebol; manželom bol Diego Rivera." }
       - { text: Bola zakladateľkou kubizmu, why: "Kubizmus vznikol v Paríži okolo Picassa a Braqua." }
@@ -436,16 +428,15 @@ questions:
     type: pick
     prompt: Ktorí z týchto panovníkov patrili k rodu Habsburgovcov?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Francis_Joseph_I_of_Austria
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Joseph_II,_Holy_Roman_Emperor, /Leopold_II,_Holy_Roman_Emperor, /Charles_VI,_Holy_Roman_Emperor, /Ferdinand_I_of_Austria, /Matthias_Corvinus, /Charles_IV,_Holy_Roman_Emperor, /Napoleon_III, /Louis_II_of_Hungary"
+    source: "https://www.habsburger.net/en/persons/habsburg-emperor/franz-joseph-i; https://www.habsburger.net/en/persons/habsburg-emperor/joseph-ii; https://www.habsburger.net/en/persons/habsburg-emperor/leopold-ii; https://www.habsburger.net/en/persons/habsburg-emperor/charles-vi; https://www.habsburger.net/en/persons/habsburg-emperor/ferdinand-i-0; https://www.habsburger.net/en/persons/habsburg-emperor/karl-i; https://en.wikipedia.org/wiki/Francis_Joseph_I_of_Austria"
     tags: [panovnici, habsburgovci]
     correct:
-      - { text: František Jozef I., why: "Vládol takmer 68 rokov, od revolúcie 1848 do smrti v roku 1916." }
-      - { text: Jozef II., why: "Syn Márie Terézie, osvietený cisár, ktorý zrušil nevoľníctvo." }
-      - { text: Leopold II., why: "Brat Jozefa II. a cisár od roku 1790 do 1792." }
-      - { text: Karol VI., why: "Otec Márie Terézie, posledný muž rodu v hlavnej línii." }
-      - { text: Ferdinand I. Dobrotivý, why: "Cisár, ktorý v roku 1848 abdikoval." }
-      - { text: Karol I. (posledný cisár), why: "Cisár v rokoch 1916 až 1918, posledný Habsburgovec na rakúskom tróne." }
+      - { text: František Jozef I., why: "Vládol od revolúcie 1848 do smrti v roku 1916, takmer 68 rokov." }
+      - { text: Jozef II., why: "Syn Márie Terézie; po jej smrti v roku 1780 vládol sám, predtým bol dlho jej spoluregentom." }
+      - { text: Leopold II., why: "Predtým veľkovojvoda toskánsky; cisárom bol od roku 1790 do svojej smrti v roku 1792." }
+      - { text: Karol VI., why: "Otec Márie Terézie; vládol od roku 1711 do 1740 a bol posledným Habsburgovcom v priamej mužskej línii." }
+      - { text: Ferdinand I. Dobrotivý, why: "Cisár v rokoch 1835 až 1848; po abdikácii sa uchýlil do Prahy." }
+      - { text: Karol I. (posledný cisár), why: "Cisár a uhorský kráľ v rokoch 1916 až 1918; zomrel v roku 1922 na Madeire." }
     wrong:
       - { text: Napoleon III., why: "Bonaparte, cisár Francúzov." }
       - { text: Matej Korvín, why: "Uhorský kráľ z rodu Hunyadiovcov." }
@@ -461,13 +452,12 @@ questions:
     direction: asc
     unit: rok narodenia
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Leonardo_da_Vinci
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Michelangelo, /Rembrandt, /Claude_Monet, /Vincent_van_Gogh, /Pablo_Picasso"
+    source: "https://www.nationalgallery.org.uk/artists/leonardo-da-vinci; https://www.nationalgallery.org.uk/artists/michelangelo; https://www.nationalgallery.org.uk/artists/rembrandt; https://www.nationalgallery.org.uk/artists/claude-monet; https://www.nationalgallery.org.uk/artists/vincent-van-gogh; https://www.nationalgallery.org.uk/artists/pablo-picasso"
     items:
-      - { text: Leonardo da Vinci, value: 1452, why: "Narodil sa 15. apríla 1452 pri Vinci." }
+      - { text: Leonardo da Vinci, value: 1452, why: "Renesančný maliar, sochár, architekt aj vedec." }
       - { text: Michelangelo, value: 1475, why: "O dvadsaťtri rokov mladší než Leonardo." }
-      - { text: Rembrandt, value: 1606, why: "Zlatý vek holandského maliarstva." }
-      - { text: Claude Monet, value: 1840, why: "Zakladateľ impresionizmu." }
+      - { text: Rembrandt, value: 1606, why: "Narodil sa v Leidene v roku 1606." }
+      - { text: Claude Monet, value: 1840, why: "Narodil sa v Paríži a vyrastal v Le Havre." }
       - { text: Vincent van Gogh, value: 1853, why: "Zomrel už v roku 1890." }
       - { text: Pablo Picasso, value: 1881, why: "Zomrel v roku 1973 ako 91-ročný." }
 
@@ -477,10 +467,9 @@ questions:
     direction: asc
     unit: rok narodenia
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Johann_Sebastian_Bach
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart, /Ludwig_van_Beethoven, /Frédéric_Chopin, /Pyotr_Ilyich_Tchaikovsky, /Igor_Stravinsky"
+    source: "https://www.classicfm.com/composers/bach/; https://www.classicfm.com/composers/mozart/; https://www.classicfm.com/composers/beethoven/; https://www.classicfm.com/composers/chopin/; http://en.tchaikovsky-research.net/pages/Swan_Lake; https://www.classicfm.com/composers/stravinsky/"
     items:
-      - { text: Johann Sebastian Bach, value: 1685, why: "Baroko; narodil sa v Eisenachu." }
+      - { text: Johann Sebastian Bach, value: 1685, why: "Barokový majster; narodil sa v Eisenachu." }
       - { text: Wolfgang Amadeus Mozart, value: 1756, why: "Narodil sa v Salzburgu." }
       - { text: Ludwig van Beethoven, value: 1770, why: "Narodil sa v Bonne, pokrstený bol 17. decembra 1770." }
       - { text: Frédéric Chopin, value: 1810, why: "Poľský klavirista a skladateľ." }
@@ -493,14 +482,13 @@ questions:
     direction: desc
     unit: rokov
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Pablo_Picasso, /Johann_Sebastian_Bach, /Ludwig_van_Beethoven, /Frédéric_Chopin, /Vincent_van_Gogh"
+    source: "https://www.classicfm.com/composers/mozart/; https://www.classicfm.com/composers/bach/; https://www.classicfm.com/composers/beethoven/; https://www.classicfm.com/composers/chopin/; https://www.nationalgallery.org.uk/artists/vincent-van-gogh; https://www.nationalgallery.org.uk/artists/pablo-picasso"
     items:
-      - { text: Pablo Picasso, value: 91, why: "Pracoval takmer do konca, zomrel v roku 1973." }
+      - { text: Pablo Picasso, value: 91, why: "Zomrel v roku 1973." }
       - { text: Johann Sebastian Bach, value: 65, why: "Zomrel v Lipsku v roku 1750." }
       - { text: Ludwig van Beethoven, value: 56, why: "Zomrel vo Viedni v marci 1827." }
-      - { text: Frédéric Chopin, value: 39, why: "Zomrel v Paríži v roku 1849 na tuberkulózu." }
-      - { text: Vincent van Gogh, value: 37, why: "Za niečo vyše desať rokov vytvoril okolo 2 100 diel, z toho asi 860 olejomalieb." }
+      - { text: Frédéric Chopin, value: 39, why: "Zomrel v Paríži v roku 1849." }
+      - { text: Vincent van Gogh, value: 37, why: "Maľovať začal až ako dospelý, a za pár rokov stihol vytvoriť stovky obrazov." }
       - { text: Wolfgang Amadeus Mozart, value: 35, why: "Zomrel vo Viedni v decembri 1791." }
 
   - id: dlzka-vlady
@@ -509,13 +497,12 @@ questions:
     direction: desc
     unit: rokov
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Louis_XIV
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Elizabeth_II, /Francis_Joseph_I_of_Austria, /Queen_Victoria, /Elizabeth_I, /Maria_Theresa"
+    source: "https://www.ebsco.com/research-starters/history/louis-xiv; https://api.parliament.uk/regnal-years/monarchs/1; https://www.habsburger.net/en/persons/habsburg-emperor/franz-joseph-i; https://www.royal.uk/queen-victoria; https://www.royal.uk/elizabeth-i; https://www.habsburger.net/en/persons/habsburg-emperor/maria-theresa; https://en.wikipedia.org/wiki/Louis_XIV"
     items:
-      - { text: Ľudovít XIV., value: 72, why: "Kráľ Slnko vládol od roku 1643 do 1715, je medzi najdlhšie vládnucimi panovníkmi histórie." }
-      - { text: Alžbeta II., value: 70, why: "Vládla 70 rokov a 214 dní." }
-      - { text: František Jozef I., value: 67, why: "Takmer 68 rokov, 1848 až 1916." }
-      - { text: Kráľovná Viktória, value: 63, why: "Vládla 63 rokov a 216 dní." }
+      - { text: Ľudovít XIV., value: 72, why: "Kráľ Slnko vládol od roku 1643 do 1715; niektoré zdroje počítajú 72, iné 73 rokov a hovoria o najdlhšej známej vláde." }
+      - { text: Alžbeta II., value: 70, why: "Od 6. februára 1952 do 8. septembra 2022: 70 rokov a 214 dní." }
+      - { text: František Jozef I., value: 67, why: "Takmer 68 rokov, od roku 1848 do jeho smrti v roku 1916." }
+      - { text: Kráľovná Viktória, value: 63, why: "Od roku 1837 do roku 1901; takmer 64 rokov." }
       - { text: Alžbeta I., value: 44, why: "Vládla od roku 1558 do 1603." }
       - { text: Mária Terézia, value: 40, why: "Od roku 1740 do 1780." }
 
@@ -525,14 +512,13 @@ questions:
     direction: asc
     unit: rok narodenia
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Galileo_Galilei
-    note: "Ďalšie zdroje: en.wikipedia.org/wiki/Isaac_Newton, /Charles_Darwin, /Nikola_Tesla, /Marie_Curie, /Albert_Einstein"
+    source: "https://sci.esa.int/web/xmm-newton/-/13605-galileo-galilei; https://www.newtonproject.ox.ac.uk/his-life-and-work-at-a-glance; https://darwin-online.org.uk/timeline.html; https://ethw.org/Nikola_Tesla; https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/; https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"
     items:
       - { text: Galileo Galilei, value: 1564, why: "Narodil sa v Pise." }
-      - { text: Isaac Newton, value: 1643, why: "Narodil sa rok po Galileovej smrti." }
-      - { text: Charles Darwin, value: 1809, why: "Rovnaký rok ako Abraham Lincoln." }
+      - { text: Isaac Newton, value: 1643, why: "Narodil sa 4. januára 1643 podľa gregoriánskeho kalendára, na Vianoce 1642 podľa vtedajšieho anglického." }
+      - { text: Charles Darwin, value: 1809, why: "Narodil sa 12. februára 1809 v Shrewsbury." }
       - { text: Nikola Tesla, value: 1856, why: "Narodil sa v Smiljane." }
-      - { text: Maria Curieová-Skłodowská, value: 1867, why: "Narodená vo Varšave." }
+      - { text: Maria Curieová-Skłodowská, value: 1867, why: "Narodená vo Varšave, ako dcéra stredoškolského učiteľa." }
       - { text: Albert Einstein, value: 1879, why: "Narodil sa v Ulme." }
 
   # ================================================================ NUMBER
@@ -543,9 +529,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 2
-    why: "Bitka bola 18. júna 1815; Napoleona potom poslali na Svätú Helenu."
+    why: "Bitka bola 18. júna 1815; Napoleon štyri dni nato abdikoval a v októbri dorazil na Svätú Helenu."
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Napoleon
+    source: "https://www.napoleon.org/en/history-of-the-two-empires/biographies/napoleon-i/; https://en.wikipedia.org/wiki/Napoleon"
 
   - id: terezia-deti
     type: number
@@ -554,9 +540,9 @@ questions:
     unit: detí
     scale: linear
     tolerance: 1
-    why: "Za 19 rokov, od roku 1737 do 1756; trinásť prežilo dojčenský vek a desať sa dožilo dospelosti; jednou z dcér bola Mária Antoinetta."
+    why: "Jedenásť dcér a päť synov za necelých dvadsať rokov; do dospelosti sa dožilo desať z nich, jednou z dcér bola Mária Antoinetta."
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Maria_Theresa
+    source: "https://www.habsburger.net/en/chapter/maria-theresas-children; https://en.wikipedia.org/wiki/Maria_Theresa"
 
   - id: bach-deti
     type: number
@@ -565,9 +551,9 @@ questions:
     unit: detí
     scale: linear
     tolerance: 2
-    why: "Sedem s prvou manželkou Mariou Barbarou a zvyšok s druhou, Annou Magdalenou; štyria synovia sa stali známymi skladateľmi."
+    why: "Z dvoch manželstiev; prvé dieťa sa narodilo v roku 1708, posledné v roku 1742."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Johann_Sebastian_Bach
+    source: "https://www.classicfm.com/composers/bach/guides/children/; https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
 
   - id: origin-rok
     type: number
@@ -576,9 +562,9 @@ questions:
     unit: rok
     scale: linear
     tolerance: 3
-    why: "Celé prvé vydanie, 1 250 kusov, kníhkupci rozobrali hneď pri novembrovom predaji roku 1859."
+    why: "Celé prvé vydanie, 1 250 kusov, sa podľa odbornej štúdie vypredalo už v prvý deň."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Charles_Darwin
+    source: "https://darwin-online.org.uk/timeline.html; https://pmc.ncbi.nlm.nih.gov/articles/PMC2672905/; https://en.wikipedia.org/wiki/Charles_Darwin"
 
   - id: magellan-okolo-sveta
     type: number
@@ -587,39 +573,39 @@ questions:
     unit: rok
     scale: linear
     tolerance: 3
-    why: "Samotný Magellan sa nevrátil, zomrel v roku 1521 na Filipínach; loď doviedol domov Juan Sebastián Elcano."
+    why: "Samotný Magellan sa nevrátil, zomrel 27. apríla 1521 na Filipínach; loď Victoria s Juanom Sebastiánom Elcanom dorazila 6. septembra 1522 len s 18 mužmi."
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Ferdinand_Magellan
+    source: "https://exploration.marinersmuseum.org/subject/ferdinand-magellan/; https://en.wikipedia.org/wiki/Ferdinand_Magellan"
 
   # ================================================================ CHOICE
   - id: vivaldi-obdobia
     type: choice
     prompt: Kto skomponoval Štyri ročné obdobia?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Antonio_Vivaldi
-    correct: { text: Antonio Vivaldi, why: "Benátčan, ktorý ich napísal pre husle okolo roku 1720; pre ryšavé vlasy ho volali Červený kňaz." }
+    source: "https://www.classicfm.com/composers/vivaldi/; https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+    correct: { text: Antonio Vivaldi, why: "Benátčan (1678 až 1741), ktorý bol vysvätený za kňaza a prezývali ho Červený kňaz." }
     wrong:
-      - { text: Johann Sebastian Bach, why: "Skomponoval Brandenburské koncerty, nie Ročné obdobia." }
-      - { text: Georg Friedrich Händel, why: "Autor Vodnej hudby a Mesiáša." }
-      - { text: Joseph Haydn, why: "Svoje oratórium Ročné obdobia napísal, ale je iné a o osemdesiat rokov neskoršie." }
+      - { text: Johann Sebastian Bach, why: "Napísal veľa koncertov, no Štyri ročné obdobia nie sú jeho." }
+      - { text: Georg Friedrich Händel, why: "Autor Mesiáša." }
+      - { text: Joseph Haydn, why: "Svoje oratórium Ročné obdobia napísal, ale je to iné dielo." }
 
   - id: vermeer-dievca
     type: choice
     prompt: Kto namaľoval Dievča s perlovou náušnicou?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Johannes_Vermeer
-    correct: { text: Johannes Vermeer, why: "Delftský maliar; obraz sa niekedy nazýva holandská Mona Lisa." }
+    source: "https://www.theartstory.org/artist/vermeer-johannes/; https://www.nationalgallery.org.uk/artists/johannes-vermeer; https://en.wikipedia.org/wiki/Johannes_Vermeer"
+    correct: { text: Johannes Vermeer, why: "Delftský maliar; obraz sa nazýva aj Mona Lisa severu." }
     wrong:
       - { text: Rembrandt, why: "Maľoval skôr dramatické portréty a skupinové obrazy." }
       - { text: Frans Hals, why: "Majster uvoľnených portrétov." }
-      - { text: Vincent van Gogh, why: "O dvesto rokov neskôr." }
+      - { text: Vincent van Gogh, why: "Žil o vyše dvesto rokov neskôr." }
 
   - id: prvy-rimsky-cisar
     type: choice
     prompt: Kto bol prvým rímskym cisárom?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Augustus
-    correct: { text: Augustus, why: "Pôvodne Octavianus, Caesarov adoptívny syn; cisárom bol od roku 27 pred Kristom do smrti v roku 14." }
+    source: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus*.html; https://en.wikipedia.org/wiki/Augustus"
+    correct: { text: Augustus, why: "Pôvodne Octavius, po adopcii Gaius Caesar; meno Augustus dostal neskôr a zomrel v Nole v auguste roku 14, 35 dní pred 76. narodeninami." }
     wrong:
       - { text: Július Caesar, why: "Bol diktátor, ale titul cisára nikdy nemal." }
       - { text: Nero, why: "Posledný z rodu Júliovcov a Claudiovcov." }
@@ -629,8 +615,8 @@ questions:
     type: choice
     prompt: Kto v roku 1928 objavil penicilín?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Alexander_Fleming
-    correct: { text: Alexander Fleming, why: "Škótsky bakteriológ si všimol, že pleseň na miske zabila baktérie." }
+    source: "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/; https://www.nobelprize.org/prizes/medicine/1945/fleming/biographical/; https://en.wikipedia.org/wiki/Alexander_Fleming"
+    correct: { text: Alexander Fleming, why: "Škótsky bakteriológ si v roku 1928 všimol, že pleseň na miske zabránila rastu baktérií okolo seba." }
     wrong:
       - { text: Louis Pasteur, why: "Vynašiel pasterizáciu a vakcínu proti besnote." }
       - { text: Robert Koch, why: "Objavil pôvodcu tuberkulózy." }

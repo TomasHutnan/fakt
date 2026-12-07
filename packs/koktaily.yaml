@@ -16,8 +16,8 @@ questions:
     correct:
       - { text: "Biely rum", why: "Základ mojita, IBA predpisuje 45 ml bieleho kubánskeho rumu." }
       - { text: "Limetková šťava", why: "Čerstvo vytlačená, 20 ml." }
-      - { text: "Mäta", why: "Vetvičky mäty sa jemne roztlačia s cukrom a limetkou." }
-      - { text: "Biely trstinový cukor", why: "Dve lyžičky, ktoré sa rozmiešajú s mätou a limetkou." }
+      - { text: "Mäta", why: "Vetvičky sa jemne roztlačia, aby uvoľnili vôňu." }
+      - { text: "Biely trstinový cukor", why: "Dve lyžičky, ktoré sa v pohári rozmiešajú so zvyškom." }
       - { text: "Sóda", why: "Mojito sa dolieva sódou, preto je také osviežujúce." }
     wrong:
       - { text: "Tonik", why: "Tonik patrí do ginu s tonikom, mojito sa dolieva sódou." }
@@ -92,12 +92,12 @@ questions:
     source: https://iba-world.com/iba-cocktail/bloody-mary/
     correct:
       - { text: "Vodka", why: "Základ, 45 ml." }
-      - { text: "Paradajkový džús", why: "Dvojnásobok vodky, 90 ml." }
+      - { text: "Paradajkový džús", why: "Tvorí väčšinu drinku, 90 ml." }
       - { text: "Citrónová šťava", why: "IBA uvádza 15 ml čerstvej citrónovej šťavy." }
       - { text: "Worcesterská omáčka", why: "Dva streky pre slanú a pikantnú chuť." }
       - { text: "Tabasco", why: "Pálivá omáčka podľa chuti." }
       - { text: "Zelerová soľ", why: "Spolu so zelerom na ozdobu dáva typickú chuť." }
-      - { text: "Korenie", why: "Mleté čierne korenie podľa chuti." }
+      - { text: "Čierne korenie", why: "Mleté, podľa chuti." }
     wrong:
       - { text: "Gin", why: "Verzia s ginom sa volá Red Snapper." }
       - { text: "Tequila", why: "S tequilou je to Bloody Maria." }
@@ -111,7 +111,7 @@ questions:
     type: pick
     prompt: Ktoré suroviny patria do drinku Hugo?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Hugo_(cocktail)
+    source: "https://www.diffordsguide.com/cocktails/recipe/5039/hugo-spritz; https://en.wikipedia.org/wiki/Hugo_(cocktail)"
     correct:
       - { text: "Prosecco", why: "Hugo je postavený na talianskom šumivom víne." }
       - { text: "Bazový sirup alebo likér", why: "Pôvodne sa robil so sirupom z medovky, ten neskôr nahradila baza." }
@@ -139,7 +139,7 @@ questions:
       - { text: "Gin", why: "Aj gin patrí do tejto bomby." }
       - { text: "Cointreau", why: "Pomarančový likér je piaty alkohol." }
       - { text: "Citrónová šťava", why: "25 ml citrónovej šťavy." }
-      - { text: "Kola", why: "Dolieva sa ňou a vďaka nej drink vyzerá ako čaj." }
+      - { text: "Kola", why: "Dolieva sa ňou a dáva drinku typickú hnedú farbu." }
     wrong:
       - { text: "Čaj", why: "Žiadny čaj v ňom nie je, ľadový čaj len pripomína farbou." }
       - { text: "Whisky", why: "Whisky medzi piatimi alkoholmi nie je." }
@@ -265,7 +265,7 @@ questions:
     correct:
       - { text: "Aperol Spritz", why: "IBA: 90 ml prosecca, 60 ml Aperolu a strek sódy." }
       - { text: "Bellini", why: "Prosecco s pyré z bielych broskýň." }
-      - { text: "Mimosa", why: "Pomarančový džús a prosecco pol na pol." }
+      - { text: "Mimosa", why: "Pomarančový džús a šumivé víno pol na pol." }
       - { text: "Hugo", why: "Prosecco s bazou, mätou a sódou." }
       - { text: "French 75", why: "Gin s citrónom dolievaný šampanským." }
       - { text: "Kir Royal", why: "Likér z čiernych ríbezlí so šampanským." }
@@ -283,10 +283,10 @@ questions:
     type: pick
     prompt: Ktoré z týchto koktailov vznikli podľa najrozšírenejšej verzie na Kube?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Mojito
+    source: "https://www.diffordsguide.com/g.1228/mojito-cocktail/mojito-cocktail-history; https://www.diffordsguide.com/g/1083/daiquiri-cocktail/story; https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre; https://en.wikipedia.org/wiki/Mojito"
     correct:
       - { text: "Mojito", why: "Za jeho rodisko sa považuje Havana, hoci presný pôvod je sporný." }
-      - { text: "Daiquiri", why: "Vymyslel ho americký banský inžinier Jennings Cox na Kube, meno má po pláži pri Santiagu de Cuba." }
+      - { text: "Daiquiri", why: "Vymyslel ho americký banský inžinier Jennings Cox na Kube, meno má po lokalite Daiquirí s baňami pri Santiagu de Cuba." }
       - { text: "Cuba Libre", why: "Vznikol na Kube začiatkom 20. storočia po španielsko-americkej vojne." }
     wrong:
       - { text: "Piña colada", why: "Pochádza z Portorika, ktoré ju v roku 1978 vyhlásilo za svoj oficiálny nápoj." }
@@ -302,13 +302,13 @@ questions:
     type: pick
     prompt: Ktoré z týchto drinkov vznikli v Taliansku?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Negroni
+    source: "https://www.diffordsguide.com/g/1078/negroni-cocktail/history; https://www.diffordsguide.com/cocktails/recipe/5039/hugo-spritz; https://www.diffordsguide.com/g/1255/spritz/history; https://en.wikipedia.org/wiki/Negroni"
     correct:
       - { text: "Negroni", why: "Podľa najznámejšej verzie ho v roku 1919 namiešali vo florentskej kaviarni Casoni pre grófa Camilla Negroniho." }
       - { text: "Bellini", why: "Vymyslel ho Giuseppe Cipriani v benátskom Harry's Bar." }
       - { text: "Americano", why: "Prvýkrát ho podávali v bare Gaspara Campariho v Miláne." }
       - { text: "Hugo", why: "Vymyslel ho barman Roland Gruber v Naturns v Južnom Tirolsku." }
-      - { text: "Spritz", why: "Vznikol v Benátsku v 19. storočí, keď tam vládli Habsburgovci." }
+      - { text: "Spritz", why: "Vznikol v 19. storočí v Benátsku, keď patrilo Rakúskemu cisárstvu." }
     wrong:
       - { text: "Mojito", why: "Za rodisko mojita sa považuje Havana." }
       - { text: "Cuba Libre", why: "Vznikol na Kube." }
@@ -344,22 +344,22 @@ questions:
 
   - id: nazov-miesto
     type: pick
-    prompt: Ktoré z týchto koktailov majú v názve zemepisné miesto (mesto, ostrov, krajinu alebo pláž)?
+    prompt: Ktoré z týchto koktailov majú v názve zemepisné miesto (mesto, ostrov, krajinu či lokalitu)?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Daiquiri
+    source: "https://www.diffordsguide.com/g/1083/daiquiri-cocktail/story; https://www.diffordsguide.com/g/1221/manhattan-cocktail/history; https://www.diffordsguide.com/cocktails/recipe/1366/moscow-mule; https://www.danspapers.com/2022/07/hamptons-inventing-long-island-iced-tea; https://en.wikipedia.org/wiki/Daiquiri"
     correct:
-      - { text: "Manhattan", why: "Newyorský obvod; drink vraj vznikol v tamojšom Manhattan Clube." }
+      - { text: "Manhattan", why: "Newyorský obvod; podľa jednej, nepotvrdenej legendy drink vznikol v tamojšom Manhattan Clube." }
       - { text: "Long Island Iced Tea", why: "Ostrov v štáte New York, kde ho údajne v roku 1972 vymyslel Robert Butt." }
       - { text: "Moscow Mule", why: "Moskva je v názve, hoci drink vznikol v USA." }
       - { text: "Cuba Libre", why: "Znamená „Slobodná Kuba“, heslo kubánskeho boja za nezávislosť." }
-      - { text: "Daiquiri", why: "Daiquirí je pláž a bývalá železná baňa pri Santiagu de Cuba." }
+      - { text: "Daiquiri", why: "Daiquirí je lokalita s baňami pri Santiagu de Cuba, kde pracoval vynálezca drinku." }
     wrong:
       - { text: "Negroni", why: "Nesie meno grófa Camilla Negroniho." }
       - { text: "Bellini", why: "Pomenovaný po benátskom maliarovi Giovannim Bellinim." }
       - { text: "Mai Tai", why: "Podľa tahitského slova pre „dobrý“ či „výborný“." }
       - { text: "Margarita", why: "Po španielsky „sedmokráska“, možno aj ženské meno." }
       - { text: "Mimosa", why: "Pomenovaná podľa žltých kvetov mimózy (akácie)." }
-      - { text: "Caipirinha", why: "Zdrobnenina slova caipira, ktorým sa označujú ľudia zo štátu São Paulo." }
+      - { text: "Caipirinha", why: "Zdrobnenina slova caipira, ktorým sa označujú vidiečania, pôvodne z vnútrozemia štátu São Paulo." }
       - { text: "Cosmopolitan", why: "Podľa jednej legendy prvý ochutnávač zvolal „aké kozmopolitné“." }
       - { text: "Hugo", why: "Mužské meno, nie miesto." }
 
@@ -367,9 +367,9 @@ questions:
     type: pick
     prompt: Ktoré z týchto drinkov nesú meno slávneho umelca (maliara, skladateľa či spisovateľa)?
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Rossini_(cocktail)
+    source: "https://iba-world.com/iba-cocktail/bellini/; https://www.diffordsguide.com/encyclopedia/2869/people/giuseppe-cipriani; https://en.wikipedia.org/wiki/Rossini_(cocktail)"
     correct:
-      - { text: "Bellini", why: "Ružová farba pripomínala Ciprianimu obraz benátskeho maliara Giovanniho Belliniho." }
+      - { text: "Bellini", why: "Giuseppe Cipriani ho pomenoval po benátskom maliarovi Giovannim Bellinim." }
       - { text: "Rossini", why: "Prosecco s jahodovým pyré, pomenované po skladateľovi Gioachinovi Rossinim." }
       - { text: "Puccini", why: "Prosecco s mandarínkovou šťavou, nesie meno skladateľa opery Tosca." }
       - { text: "Tintoretto", why: "Šumivé víno s granátovým jablkom, meno má po benátskom maliarovi." }
@@ -380,7 +380,7 @@ questions:
       - { text: "Margarita", why: "Španielsky „sedmokráska“, žiadna umelkyňa." }
       - { text: "Manhattan", why: "Nesie meno newyorského obvodu." }
       - { text: "Mai Tai", why: "Tahitsky „dobrý“." }
-      - { text: "Daiquiri", why: "Nesie meno pláže na Kube." }
+      - { text: "Daiquiri", why: "Nesie meno lokality na Kube." }
       - { text: "Cosmopolitan", why: "Znamená „svetobežnícky“, nie je to meno." }
 
   - id: rok-vzniku-koktailov
@@ -389,7 +389,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 3
-    source: https://en.wikipedia.org/wiki/Mai_Tai
+    source: "https://www.diffordsguide.com/g/1078/negroni-cocktail/history; https://www.diffordsguide.com/encyclopedia/1257/cocktails/mai-tai-cocktail-and-its-history; https://stories.hilton.com/hilton-history/the-birthplace-of-the-pia-colada; https://www.danspapers.com/2022/07/hamptons-inventing-long-island-iced-tea; https://www.diffordsguide.com/cocktails/recipe/725/espresso-martini; https://en.wikipedia.org/wiki/Mai_Tai"
     note: "Negroni 1919 Florencia; Mai Tai 1944 Trader Vic's; Piña colada 1954 Caribe Hilton; Long Island 1972 (Robert Butt); Espresso Martini okolo 1983 (Soho Brasserie)."
     items:
       - { text: "Negroni", value: 1919 }
@@ -403,8 +403,9 @@ questions:
     prompt: Zoraď likéry a bitters podľa obsahu alkoholu od najsilnejšieho.
     direction: desc
     unit: "% obj."
+    asOf: "2026-12"
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Becherovka
+    source: "https://www.becherovka.com/en/nutritional-information/; https://www.diffordsguide.com/beer-wine-spirits/868/cointreau-liqueur; https://pressemappe.mast-jaegermeister.de/download/66/seiten-en/1029/1_jm-pressekit_en_history.pdf; https://www.diffordsguide.com/beer-wine-spirits/526/baileys-original-irish-cream-liqueur-; https://www.aperol.com/our-products/aperol/; https://en.wikipedia.org/wiki/Becherovka"
     note: "Cointreau 40 %, Becherovka 38 %, Jägermeister 35 %, Baileys 17 %, Aperol 11 % (en.wikipedia)."
     items:
       - { text: "Cointreau", value: 40 }
@@ -419,7 +420,7 @@ questions:
     direction: asc
     unit: rok
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Campari
+    source: "https://www.becherovka.com/cs/historie; https://www.campari.com/our-history/; https://www.aperol.com/; https://pressemappe.mast-jaegermeister.de/download/58/downloads/2551/history_facsheet_20250619_en.pdf; https://www.diffordsguide.com/beer-wine-spirits/526/baileys-original-irish-cream-liqueur-; https://en.wikipedia.org/wiki/Campari"
     note: "Becherovka 1807, Campari 1860, Aperol 1919, Jägermeister 1935 (vyvinutý 1934), Baileys 1974 (en.wikipedia)."
     items:
       - { text: "Becherovka", value: 1807 }
@@ -448,7 +449,7 @@ questions:
     tolerance: 3
     why: Ian Fleming v ňom dal Bondovi recept na tri miery ginu Gordon's, jednu vodky a pol miery Kina Lillet.
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Vesper_(cocktail)
+    source: "https://www.diffordsguide.com/cocktails/recipe/2597/vesper-dry-martini; https://en.wikipedia.org/wiki/Vesper_(cocktail)"
 
   - id: espresso-martini-zrnka
     type: number
@@ -465,7 +466,7 @@ questions:
     type: choice
     prompt: Čo dostanete, keď si v českom bare objednáte „Bavoráka“?
     difficulty: 1
-    source: https://cs.wikipedia.org/wiki/Fernet_Stock
+    source: "https://www.stockspirits.com/brands/6/fernet_stock/10/fernet_stock; https://cs.wikipedia.org/wiki/Fernet_Stock"
     correct: { text: "Fernet s tonikom", why: "Tak sa v Česku hovorí fernetu s tonikom." }
     wrong:
       - { text: "Becherovku s tonikom", why: "Becherovka s tonikom sa volá Beton." }
@@ -476,7 +477,7 @@ questions:
     type: choice
     prompt: Ako sa ľudovo volá Becherovka s tonikom?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Becherovka
+    source: "https://www.diffordsguide.com/cocktails/recipe/188/be-ton; https://punchdrink.com/articles/beton-becherovka-tonic-cocktail-czech-republic/; https://en.wikipedia.org/wiki/Becherovka"
     correct: { text: "Beton", why: "Becherovka s tonikom, po česky aj po slovensky jednoducho betón." }
     wrong:
       - { text: "Bavorák", why: "Bavorák je fernet s tonikom." }
@@ -487,8 +488,8 @@ questions:
     type: choice
     prompt: Po kom je pomenovaný koktail Bellini z benátskeho Harry's Bar?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Bellini_(cocktail)
-    correct: { text: "Po maliarovi Giovannim Bellinim", why: "Ružová farba drinku pripomínala Ciprianimu farby na obraze tohto benátskeho maliara z 15. storočia." }
+    source: "https://www.diffordsguide.com/encyclopedia/2869/people/giuseppe-cipriani; https://en.wikipedia.org/wiki/Bellini_(cocktail)"
+    correct: { text: "Po maliarovi Giovannim Bellinim", why: "Giuseppe Cipriani ho pomenoval po tomto benátskom maliarovi z 15. storočia." }
     wrong:
       - { text: "Po skladateľovi Vincenzovi Bellinim", why: "Autor opery Norma s drinkom nesúvisí, po skladateľovi Rossinim je pomenovaný jeho jahodový variant Rossini." }
       - { text: "Po herečke Monice Bellucci", why: "Bellini vznikol najneskôr v roku 1948, ešte predtým, ako sa narodila." }
@@ -498,7 +499,7 @@ questions:
     type: choice
     prompt: Čo znamená názov Cuba Libre?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Cuba_Libre
+    source: "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre; https://en.wikipedia.org/wiki/Cuba_Libre"
     correct: { text: "Slobodná Kuba", why: "Bolo to heslo kubánskeho hnutia za nezávislosť." }
     wrong:
       - { text: "Kubánska noc", why: "Libre znamená po španielsky slobodný." }
