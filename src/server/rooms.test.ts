@@ -157,6 +157,17 @@ describe("creating rooms", () => {
     expect(create(hub, "J", SETTINGS, "7.7.7.7").seat).not.toBeNull();
   });
 
+  it("counts only creations that made a room", () => {
+    const h = new Hub();
+    for (let i = 0; i < h.limits.createsPerWindow + 2; i++) {
+      const c = new FakeConn(h, "4.4.4.4");
+      c.msg({ t: "create", v: PROTOCOL, name: "J", settings: SETTINGS, packs: [], seen: [] });
+      expect(c.lastError).toBe("badPacks");
+    }
+    expect(create(h, "J", SETTINGS, "4.4.4.4").seat).not.toBeNull();
+    h.close();
+  });
+
   it("limits connections in total and per address", () => {
     const h = new Hub({ connectionsPerIp: 3, maxConnections: 5 });
     const a = [1, 2, 3].map(() => new FakeConn(h, "5.5.5.5"));
