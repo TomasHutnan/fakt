@@ -310,7 +310,7 @@ questions:
   # ================================================================ ORDER
   - id: ba-order-obrazy
     type: order
-    prompt: Zoraď diela podľa ceny na aukcii od najdrahšieho.
+    prompt: Zoraď diela podľa ceny na aukcii v čase predaja, od najdrahšieho.
     direction: desc
     unit: mil. USD
     difficulty: 2

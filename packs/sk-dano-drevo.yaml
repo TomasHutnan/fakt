@@ -24,7 +24,7 @@ questions:
       - { text: Ľudo Kolman – Severus Snape, why: "Prísny profesor, ktorý chce chlapcov za trest oholiť a hrá Travian." }
       - { text: Paťo Synek – bazilisk, why: "Had, ktorý sa skrýva pod školou a vraždí študentov Rokfortu." }
       - { text: Ctibor – Ginny Weasleyová, why: "Sestra ryšavého kamaráta, ktorú unesú do Tajomnej komnaty." }
-      - { text: Braňo Mojsej – Lucius Malfoy, why: "Otec Danovho školského nepriateľa; na konci sa vyhlási za pána škriatka, kým ten nedostane ponožku." }
+      - { text: Braňo Mojsej – Lucius Malfoy, why: "Otec Danovho školského nepriateľa; na konci sa vyhlási za pána svojho sluhu, kým ten nedostane ponožku." }
     wrong:
       - { text: Starý Jano – Severus Snape, why: "Starý Jano je riaditeľ, teda Dumbledore." }
       - { text: Ľudo Kolman – Albus Dumbledore, why: "Kolman je Snape; riaditeľom je Starý Jano." }
@@ -241,7 +241,7 @@ questions:
 
   - id: dd-kim
     type: pick
-    prompt: Čo všetko sa v oboch filmoch stane Kim?
+    prompt: Čo všetko sa vo filmoch stane Kim?
     difficulty: 2
     source: "Dano Drevo a tajomná komnata (titulky, 00:40:33, 00:51:40, 01:03:20, 01:36:04, 02:26:51); Dano Drevo a turnaj Mekyho Žbirku (titulky, 00:00:09–00:00:27, 01:24:37)"
     correct:

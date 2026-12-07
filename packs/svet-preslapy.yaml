@@ -176,7 +176,7 @@ questions:
     source: "https://edition.cnn.com/2013/09/03/world/europe/uk-london-building-melts-car; https://www.evergreenmuseum.org/exhibit/the-spruce-goose/; https://www.futura-sciences.com/en/in-1980-a-texaco-crew-drilling-in-louisianas-lake-peigneur-punched-into-a-salt-mine-below-within-hours-the-whole-lake-drained-into-it-and-all-55-miners-got-out-alive_903751/; https://en.wikipedia.org/wiki/20_Fenchurch_Street https://en.wikipedia.org/wiki/Hughes_H-4_Hercules https://en.wikipedia.org/wiki/Lake_Peigneur https://telex.hu/english/2023/05/08/the-canopy-walkway-without-a-canopy-built-from-eu-funds https://en.wikipedia.org/wiki/Genesis_(spacecraft)"
     correct:
       - { text: "Odraz slnka od londýnskeho mrakodrapu roztavil časti zaparkovaného auta", why: "Majiteľovi zaplatili 946 libier za opravu; budove začali hovoriť Walkie-Scorchie." }
-      - { text: "Novinár usmažil pod tým istým mrakodrapom vajce na chodníku", why: "Lúč odrazený od fasády bol až šesťkrát silnejší ako priame slnko." }
+      - { text: "Novinár usmažil pod mrakodrapom Walkie-Talkie vajce na panvici na chodníku", why: "Lúč odrazený od fasády bol až šesťkrát silnejší ako priame slnko." }
       - { text: "Obrovské drevené lietadlo Spruce Goose vzlietlo jediný raz", why: "V roku 1947 letelo necelú minútu tesne nad hladinou prístavu." }
       - { text: "Celé jazero v Louisiane vytieklo do soľnej bane", why: "V roku 1980 prerazil vrták strop bane; pri spätnom prúdení vznikol 50-metrový vodopád." }
       - { text: "V Maďarsku postavili z eurofondov chodník v korunách stromov, pri ktorom stromy nie sú", why: "Les pri obci Nyírmártonfalva vyrúbali v roku 2022; starosta sľúbil novú výsadbu." }

@@ -244,7 +244,7 @@ questions:
     source: https://www.nfa.cz/cs/29831-perinbaba; https://www.ceskatelevize.cz/porady/10162017173-perinbaba/tvurci/; https://sfu.sk/en/films/perinbaba-two-realms/; https://www.teraz.sk/kultura/od-svetovej-premiery-perinbaby-v-benat/498855-clanok.html; https://en.wikipedia.org/wiki/Perinbaba
     correct:
       - { text: Režíroval ju Juraj Jakubisko, why: "Je to rozprávka, bez ktorej si mnohí Slováci nevedia predstaviť Vianoce." }
-      - { text: Perinbabu hrala Giulietta Masina, why: "Bol to jej návrat na plátno po dvadsiatich rokoch." }
+      - { text: Perinbabu hrala Giulietta Masina, why: "Bol to jej návrat na filmové plátno po dlhých rokoch." }
       - { text: Hudbu zložil Petr Hapka, why: "Český skladateľ." }
       - { text: Vznikla v koprodukcii so západonemeckým partnerom, why: "Vďaka tomu mohli zahraniční herci dostať niektoré roly." }
       - { text: Vychádza z rozprávky bratov Grimmovcov, why: "Nemci ju tiež spájajú s Vianocami." }
