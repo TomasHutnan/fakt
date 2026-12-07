@@ -61,7 +61,13 @@ export function RoomScreen({
   useEffect(() => {
     if (!waiting || stuck) return;
     let t: ReturnType<typeof setTimeout>;
-    const check = () => (client.sending ? (t = setTimeout(check, 2000)) : setStuck(true));
+    let wasSending = false;
+    // After an upload the server's answer gets the full timeout again.
+    const check = () => {
+      if (client.sending) (wasSending = true), (t = setTimeout(check, 2000));
+      else if (wasSending) (wasSending = false), (t = setTimeout(check, CONNECT_TIMEOUT_MS));
+      else setStuck(true);
+    };
     t = setTimeout(check, CONNECT_TIMEOUT_MS);
     return () => clearTimeout(t);
   }, [waiting, stuck, client]);
