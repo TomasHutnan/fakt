@@ -94,7 +94,7 @@ questions:
       - text: Po špargli môže zvláštne zapáchať
         why: Harvard píše o moči po špargli, že sa niekedy zafarbí do zelenkava a má výrazný zápach.
       - text: Po cvikle môže zružovieť
-        why: Volá sa to beetúria a je to neškodné.
+        why: Za farbu môže pigment betanín z cvikly.
       - text: Rímski súkenníci ním čistili a bielili vlnu
         why: Moč sa rozkladá na amoniak, ktorý rozpúšťal mastnotu z odevov.
       - text: Rimania vyberali daň z obchodu s močom
@@ -164,7 +164,7 @@ questions:
       - text: Ušný maz vyrábajú upravené apokrinné žľazy
         why: Upravené apokrinné žľazy sú aj mliečne žľazy.
       - text: Ľudia s mokrým ušným mazom mávajú výraznejší pach z podpazušia
-        why: Súvislosť s pachom podpazušia sa pozorovala už pred približne 70 rokmi.
+        why: Súvislosť s pachom podpazušia vedci pozorovali už v minulom storočí.
     wrong:
       - text: Pot páchne hneď, ako vyjde z kože
         why: Zápach vzniká až rozkladom baktériami.
@@ -192,9 +192,9 @@ questions:
       - text: Vatové tyčinky tlačia maz hlbšie do ucha
         why: Tlačia ho smerom k bubienku.
       - text: Mokrý ušný maz je dominantný typ
-        why: Mokrý majú nositelia aspoň jednej „mokrej“ verzie génu, suchý len tí s dvoma „suchými“.
+        why: Mokrý maz sa prejaví už pri jednej „mokrej“ verzii génu.
       - text: Suchý ušný maz je bežný u Východoázijcov
-        why: V ostatných populáciách prevláda mokrý.
+        why: Medzi nimi je väčšinový.
       - text: Ušné sviečky sú na odstraňovanie mazu neúčinné
         why: Cleveland Clinic ich nepovažuje za účinné.
     wrong:
@@ -216,7 +216,7 @@ questions:
     note: "Nočné erekcie a vek: Schiavi a Schreiner-Engel 1988, J Gerontol (40 mužov vo veku 23 až 73 rokov)."
     correct:
       - text: Trhnutie celým telom pri zaspávaní zažije aspoň raz za život asi 70 % ľudí
-        why: Volá sa hypnický záškub a je neškodný.
+        why: Je to neškodný svalový záškub pri prechode do spánku.
       - text: V REM spánku nemožno kýchnuť
         why: Príslušné svaly sú v tejto fáze spánku neaktívne.
       - text: Muži mávajú počas noci niekoľko erekcií
@@ -286,7 +286,7 @@ questions:
       - text: Semenníky sa vedia približovať k telu a oddiaľovať od neho
         why: Robí to zdvíhač semenníka (cremaster), aby udržal ideálnu teplotu.
       - text: Spermie tvoria len asi 1 až 5 % objemu ejakulátu
-        why: Zvyšok sú tekutiny zo semenných mechúrikov a prostaty.
+        why: Zvyšok sú tekutiny z prídavných žliaz.
       - text: Ejakulát obsahuje fruktózu
         why: Pridávajú ju semenné mechúriky ako zdroj energie pre spermie.
       - text: V mililitri ejakulátu je zvyčajne desiatky až stovky miliónov spermií
@@ -492,15 +492,15 @@ questions:
     unit: mm za mesiac
     difficulty: 2
     tags: [chlpy, nechty]
-    source: https://en.wikipedia.org/wiki/Human_hair_growth
-    note: "Nechty: https://pubmed.ncbi.nlm.nih.gov/19744178/ (3,47 a 1,62 mm za mesiac). Hodnoty pre hrubý a tenký vlas čakajú na zdroj (rozpätie vlasov podľa Medical News Today je 5 až 17 mm za mesiac)."
+    source: "https://www.unsw.edu.au/newsroom/news/2025/01/why-do-some-peoples-hair-and-nails-grow-quicker-than-mine; https://www.keratin.com/hair-biology/differences-in-human-hair-follicle-growth-rates-what-varies-why-it-varies-and-why-it-matters; https://pubmed.ncbi.nlm.nih.gov/19744178/; https://en.wikipedia.org/wiki/Human_hair_growth"
+    note: "Vlasy 1 cm za mesiac (UNSW; asi 0,34 mm za deň). Obočie 0,16 mm za deň, teda asi 4,8 mm za mesiac (keratin.com podľa Myersa a Hamiltona). Nechty: 3,47 a 1,62 mm za mesiac (PubMed 19744178)."
     items:
-      - text: hrubý vlas
-        value: 11.4
-        why: Asi 11,4 mm za mesiac.
-      - text: tenký vlas
-        value: 7.6
-        why: Asi 7,6 mm za mesiac.
+      - text: vlasy na hlave
+        value: 10
+        why: Asi 1 cm za mesiac.
+      - text: obočie
+        value: 4.8
+        why: Asi 0,16 mm za deň, teda zhruba 4,8 mm za mesiac.
       - text: necht na ruke
         value: 3.5
         why: Asi 3,5 mm za mesiac.
@@ -515,7 +515,8 @@ questions:
     unit: vlasov
     difficulty: 2
     tags: [chlpy]
-    source: https://en.wikipedia.org/wiki/Human_hair_growth
+    source: "https://www.healthline.com/health/how-many-hairs-on-a-human-head; https://en.wikipedia.org/wiki/Human_hair_growth"
+    note: "Healthline ich uvádza ako odhady (blondiak 150 000, hnedovlasý 110 000, čiernovlasý 100 000, ryšavý 90 000); zdroje sa v poradí líšia."
     items:
       - text: blondiak
         value: 150000
@@ -619,15 +620,15 @@ questions:
 
   - id: stolica-za-den
     type: number
-    prompt: Koľko gramov stolice vylúči zdravý človek priemerne za deň?
+    prompt: Koľko gramov stolice vylúči zdravý človek typicky (medián) za deň?
     answer: 128
     unit: g
     scale: log
     tolerance: 0.25
-    why: V priemere 128 g čerstvej stolice, z ktorej asi 75 % je voda.
+    why: Medián je 128 g čerstvej stolice za deň (rozpätie je široké a závisí od vlákniny), z ktorej asi 75 % je voda.
     difficulty: 2
     tags: [stolica]
-    source: https://en.wikipedia.org/wiki/Human_feces
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4500995/; https://en.wikipedia.org/wiki/Human_feces"
 
   - id: prdy-za-den
     type: number
