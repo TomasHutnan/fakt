@@ -104,7 +104,7 @@ questions:
 
   - id: stereo-caj-viac-nez-cina
     type: pick
-    prompt: "Ktoré z týchto krajín vypijú podľa zoznamu z roku 2016 viac čaju na obyvateľa než Čína (asi 0,57 kg suchého čaju za rok)?"
+    prompt: "Ktoré z týchto krajín vypijú podľa prehľadu WorldAtlas za rok 2016 viac čaju na obyvateľa než Čína (asi 0,57 kg suchého čaju za rok)?"
     difficulty: 2
     tags: [stereotypy, nápoje]
     asOf: "2016"
@@ -233,7 +233,7 @@ questions:
 
   - id: stereo-poradie-caj
     type: order
-    prompt: "Zoraď krajiny podľa spotreby čaju na obyvateľa v roku 2016 (od najvyššej)."
+    prompt: "Zoraď krajiny podľa spotreby čaju na obyvateľa podľa prehľadu WorldAtlas za rok 2016 (od najvyššej)."
     direction: desc
     unit: "kg na osobu ročne"
     difficulty: 2
