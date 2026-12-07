@@ -92,7 +92,7 @@ async function externalLinks(props: string[], qids: string[], refresh: boolean, 
       const item = r.item!.value.split("/").pop()!;
       const list = out.get(item) ?? out.set(item, []).get(item)!;
       ps.forEach((p, k) => {
-        const id = r[`x${k}`]?.value;
+        const id = r[`x${k}`]?.type === "literal" ? r[`x${k}`]!.value : undefined; // not an "unknown value" blank node
         const url = id && extUrl(p, id);
         if (url && !list.includes(url)) list.push(url);
       });
@@ -243,6 +243,7 @@ async function generate(t: Topic, flags: { minFame?: number; refresh: boolean; v
     `version: 1`,
     `questions:`,
   ];
+  if (!cards.length) headLines[headLines.length - 1] = "questions: []";
   const yaml = [...headLines, ...cards.map((c) => c.lines.join("\n"))].join("\n") + "\n";
   const res = validatePack(parse(yaml));
   const kinds = cards.reduce<Record<string, number>>((m, c) => ((m[/^ {4}type: (\w+)/m.exec(c.lines.join("\n"))?.[1] ?? "?"] = (m[/^ {4}type: (\w+)/m.exec(c.lines.join("\n"))?.[1] ?? "?"] ?? 0) + 1), m), {});
