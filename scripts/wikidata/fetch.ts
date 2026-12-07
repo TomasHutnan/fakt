@@ -65,8 +65,9 @@ export async function pageviews(wiki: string, titles: string[], refresh: boolean
   mkdirSync(CACHE_DIR, { recursive: true });
   const { start, end } = pageviewRange();
   const file = join(CACHE_DIR, `pv-${wiki}-${start}-${end}.json`);
-  const cache: Record<string, number> = !refresh && existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {};
-  const todo = [...new Set(titles)].filter((t) => !(t in cache));
+  // The file is shared by every call of a run: --refresh refetches this call's titles but keeps the rest.
+  const cache: Record<string, number> = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {};
+  const todo = [...new Set(titles)].filter((t) => refresh || !(t in cache));
   if (todo.length) console.error(`  fetching ${wiki}.wikipedia pageviews for ${todo.length} articles...`);
   let next = 0, done = 0;
   const worker = async () => {

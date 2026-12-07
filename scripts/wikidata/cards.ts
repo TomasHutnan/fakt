@@ -140,7 +140,12 @@ export function collectItems(t: Topic, rows: Binding[]): Item[] {
     const first = rs[0]!;
     const warnings: string[] = [];
     let value: number | undefined, year: number | undefined, note: string | undefined;
-    const cands = rs.filter((r) => r.val).map((r) => ({ v: Number(r.val!.value) * (t.scale ?? 1), t: r.t ? Date.parse(r.t.value) : -Infinity }));
+    // Unknown values come back as blank nodes and odd dates do not parse: both are skipped, not NaN.
+    const cands = rs
+      .filter((r) => r.val)
+      .map((r) => ({ v: Number(r.val!.value) * (t.scale ?? 1), t: r.t ? Date.parse(r.t.value) : NaN }))
+      .filter((c) => Number.isFinite(c.v))
+      .map((c) => ({ v: c.v, t: Number.isFinite(c.t) ? c.t : -Infinity }));
     if (cands.length && t.years) {
       const ys = [...new Set(cands.map((c) => c.v))].sort((a, b) => a - b);
       value = ys[0];

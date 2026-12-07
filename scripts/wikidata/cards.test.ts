@@ -72,3 +72,13 @@ describe("byRelCard", () => {
     expect(used.get(theirs[1]!.qid)).toBe(1);
   });
 });
+
+describe("collectItems with odd values", () => {
+  it("skips unparseable values and dates instead of losing the item's value", () => {
+    const t = topic({ years: false });
+    const [i] = collectItems(t, [row("Q1", { val: "t123" }), row("Q1", { val: "50", t: "garbage" }), row("Q1", { val: "60", t: "2020-01-01T00:00:00Z" })]);
+    expect(i!.value).toBe(60);
+    const [j] = collectItems(t, [row("Q2", { val: "70", t: "garbage" })]);
+    expect(j!.value).toBe(70);
+  });
+});

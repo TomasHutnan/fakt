@@ -72,6 +72,7 @@ async function relations(prop: string, qids: string[], refresh: boolean, log: (s
       OPTIONAL { ?rel rdfs:label ?lmul FILTER(lang(?lmul) = "mul") } OPTIONAL { ?rel rdfs:label ?len FILTER(lang(?len) = "en") } OPTIONAL { ?rel wdt:P21 ?g } }`.replace(/\s+/g, " "), refresh, log);
     for (const r of rows) {
       const item = r.item!.value.split("/").pop()!, qid = r.rel!.value.split("/").pop()!;
+      if (!/^Q\d+$/.test(qid)) continue; // "unknown value" blank node
       const list = out.get(item) ?? out.set(item, []).get(item)!;
       if (list.some((x) => x.qid === qid)) continue;
       const l = pickLabel(r);
