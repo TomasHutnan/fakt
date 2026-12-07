@@ -31,13 +31,14 @@ const wikisOf = (t: Topic) => [...new Set(["sk", "cs", ...(t.fame.wikis ?? [])])
 
 function poolQuery(t: Topic, country?: string): string {
   const wikis = wikisOf(t);
-  return `SELECT ?item ?lsk ?lcs ?len ?sl ?val ?t ?grp ?grpl ${wikis.map((w) => `?w${w}`).join(" ")} WHERE {
+  return `SELECT ?item ?lsk ?lcs ?lmul ?len ?sl ?val ?t ?grp ?grpl ${wikis.map((w) => `?w${w}`).join(" ")} WHERE {
   { SELECT DISTINCT ?item ?sl ?val ?t ?grp ?grpl WHERE {
     ${country ? t.body.replace("%CTY%", "wd:" + country) : t.body}
     ?item wikibase:sitelinks ?sl . FILTER(?sl >= ${t.fetchMin ?? 3})
   } }
   OPTIONAL { ?item rdfs:label ?lsk FILTER(lang(?lsk) = "sk") }
   OPTIONAL { ?item rdfs:label ?lcs FILTER(lang(?lcs) = "cs") }
+  OPTIONAL { ?item rdfs:label ?lmul FILTER(lang(?lmul) = "mul") }
   OPTIONAL { ?item rdfs:label ?len FILTER(lang(?len) = "en") }
   ${wikis.map((w) => `OPTIONAL { ?w${w} schema:about ?item ; schema:isPartOf <https://${w}.wikipedia.org/> }`).join("\n  ")}
 } LIMIT 20000`.replace(/\s+/g, " ");
@@ -66,9 +67,9 @@ const chunks = <T>(xs: T[]) => Array.from({ length: Math.ceil(xs.length / CHUNK)
 async function relations(prop: string, qids: string[], refresh: boolean, log: (s: string) => void): Promise<Map<string, Ref[]>> {
   const out = new Map<string, Ref[]>();
   {
-    const rows = await chunked(qids, (part) => `SELECT ?item ?rel ?lsk ?lcs ?len ?g WHERE { ${values(part)} ?item wdt:${prop} ?rel .
+    const rows = await chunked(qids, (part) => `SELECT ?item ?rel ?lsk ?lcs ?lmul ?len ?g WHERE { ${values(part)} ?item wdt:${prop} ?rel .
       OPTIONAL { ?rel rdfs:label ?lsk FILTER(lang(?lsk) = "sk") } OPTIONAL { ?rel rdfs:label ?lcs FILTER(lang(?lcs) = "cs") }
-      OPTIONAL { ?rel rdfs:label ?len FILTER(lang(?len) = "en") } OPTIONAL { ?rel wdt:P21 ?g } }`.replace(/\s+/g, " "), refresh, log);
+      OPTIONAL { ?rel rdfs:label ?lmul FILTER(lang(?lmul) = "mul") } OPTIONAL { ?rel rdfs:label ?len FILTER(lang(?len) = "en") } OPTIONAL { ?rel wdt:P21 ?g } }`.replace(/\s+/g, " "), refresh, log);
     for (const r of rows) {
       const item = r.item!.value.split("/").pop()!, qid = r.rel!.value.split("/").pop()!;
       const list = out.get(item) ?? out.set(item, []).get(item)!;

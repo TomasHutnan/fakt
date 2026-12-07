@@ -3,7 +3,8 @@
 import type { Category } from "../../src/content/types.ts";
 import type { Binding } from "./fetch.ts";
 
-export type Lang = "sk" | "cs" | "en" | "qid";
+/** mul = Wikidata's language-neutral label (names and titles the same in every language). */
+export type Lang = "sk" | "cs" | "mul" | "en" | "qid";
 export interface Ref { qid: string; name: string; labelLang: Lang; /** P21 female, for "hral" / "hrala". */ female?: boolean }
 
 export interface Item {
@@ -118,8 +119,9 @@ const qidOf = (b: { value: string } | undefined) => b?.value.split("/").pop() ??
 export const articleTitle = (url: string) => decodeURIComponent(url.split("/wiki/")[1] ?? "");
 
 export function pickLabel(b: Binding, prefix = "l"): { name?: string; lang: Lang } {
-  for (const lang of ["sk", "cs", "en"] as const) {
-    const v = b[`${prefix}${lang}`]?.value;
+  for (const lang of ["sk", "cs", "mul", "en"] as const) {
+    // Labels sometimes keep a Wikipedia disambiguation: "Špecialisti (TV seriál)".
+    const v = b[`${prefix}${lang}`]?.value.replace(/\s+\([^()]*\)$/, "");
     if (v) return { name: v, lang };
   }
   return { lang: "qid" };
@@ -380,6 +382,8 @@ export function byRelCard(t: Topic, spec: Extract<CardSpec, { kind: "byRel" }>, 
   const wrong = famous
     .filter((i) => !subject.items.includes(i) && !names.has(i.name))
     .filter((i) => (i.rels[spec.rel]?.length ?? 0) >= (spec.minRelCount ?? 1))
+    // A self-titled decoy ("Lucie" by Lucie) names its own answer.
+    .filter((i) => !i.rels[spec.rel]!.some((r) => r.name.toLowerCase() === i.name.toLowerCase()))
     .sort((a, b) => Math.floor(eraDistance(a, era) / 10) - Math.floor(eraDistance(b, era) / 10) || (used.get(a.qid) ?? 0) - (used.get(b.qid) ?? 0) || byFame(a, b))
     .slice(0, spec.each);
   if (correct.length < 3 || wrong.length < 3 || correct.length + wrong.length < 10) return null;
