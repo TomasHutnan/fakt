@@ -220,7 +220,7 @@ questions:
     correct:
       - { text: "Bitcoinov môže existovať najviac 21 miliónov", why: "Vydávanie sa po dosiahnutí stropu úplne zastaví." }
       - { text: "Počet nových bitcoinov vytvorených za rok sa v čase automaticky zmenšuje na polovicu", why: "Až kým vydávanie úplne neskončí." }
-      - { text: "Prvá známa obchodná transakcia s bitcoinom bola 22. mája 2010", why: "Kúpa za bitcoiny, ktorá sa dnes oslavuje ako Bitcoin Pizza Day." }
+      - { text: "Prvá známa obchodná transakcia s bitcoinom bola 22. mája 2010", why: "Ten deň si komunita bitcoinu každý rok pripomína ako sviatok." }
       - { text: "Hanyecz ponúkol 10 000 bitcoinov za dve veľké pizze", why: "Vtedy mali tie bitcoiny hodnotu okolo 41 dolárov." }
       - { text: "Pizze pre Hanyecza objednal iný používateľ fóra Bitcointalk a zaplatil 25 dolárov", why: "Hanyecz mu poslal bitcoiny." }
     wrong:
