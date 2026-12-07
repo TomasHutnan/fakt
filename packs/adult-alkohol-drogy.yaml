@@ -12,20 +12,20 @@ questions:
     type: pick
     prompt: Ktoré z týchto nápojov vznikajú destiláciou, teda sú to pálenky či liehoviny?
     difficulty: 1
-    source: https://sk.wikipedia.org/wiki/Destilát
+    source: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0787; https://www.crt.org.mx/?p=4715; https://www.nippon.com/en/guide-to-japan/gu002002/; https://sk.wikipedia.org/wiki/Destilát"
     correct:
       - text: borovička
         why: Je to destilát z plodov borievky obyčajnej.
       - text: slivovica
-        why: Destilát zo skvasených sliviek, pitná sila 40 až 55 %.
+        why: Destilát zo skvasených sliviek.
       - text: tequila
-        why: Destiluje sa z modrého agáve.
+        why: Destiluje sa zo skvasenej šťavy modrého agáve.
       - text: vodka
         why: Najčastejšie sa destiluje z obilia alebo zemiakov.
       - text: rum
-        why: Destiluje sa z cukrovej trstiny alebo z melasy.
+        why: Destiluje sa z melasy, z cukrovej trstiny alebo z jej šťavy.
       - text: whisky
-        why: Destilát zo sladu a obilnín, dozrieva v sudoch.
+        why: Destilát z obilného kvasu, v EÚ musí dozrievať aspoň tri roky v drevených sudoch.
       - text: gin
         why: Destilát ochutený hlavne borievkou.
     wrong:
@@ -318,13 +318,13 @@ questions:
     source: "https://www.arecenze.cz/clanky/dvanactku-od-desitky-odlisuje-epm/; https://www.denik.cz/veda/pivo-desitka-dvanactka-rozdily/; https://en.wikipedia.org/wiki/Beer_in_Slovakia"
     correct:
       - text: Meria sa v stupňoch Plato
-        why: Ide o množstvo rozpustených látok pred kvasením.
+        why: Ide o údaj o množstve rozpustených látok.
       - text: Desiatka nemá 10 % alkoholu
         why: Je to častý omyl, stupeň nie je percento alkoholu.
       - text: Stupne naznačujú, koľko alkoholu pivo približne bude mať
-        why: Viac extraktu pred kvasením, viac alkoholu po ňom, no záleží aj na prekvasení.
+        why: Viac extraktu dáva viac alkoholu, no záleží aj na prekvasení.
       - text: Vyššie stupne zvyčajne znamenajú plnšie pivo
-        why: Plnosť chuti sa odvíja od množstva extraktu v pôvodnej mladine.
+        why: Plnosť chuti sa odvíja od množstva extraktu.
       - text: Stupne sa počítajú z pôvodnej mladiny, teda ešte pred kvasením
         why: Ide o cukry, z ktorých kvasením vzniká alkohol.
     wrong:
@@ -383,29 +383,27 @@ questions:
     type: pick
     prompt: Ktoré z týchto tvrdení o pive sú pravdivé?
     difficulty: 2
-    source: https://en.wikipedia.org/wiki/Beer
+    source: "https://www.nationalgeographic.com/history/article/giza-pyramids; https://etcsl.orinst.ox.ac.uk/section4/tr4231.htm; https://blogs.loc.gov/law/2016/04/500-year-anniversary-of-the-bavarian-beer-purity-law-of-1516-reinheitsgebot/; https://en.wikipedia.org/wiki/Beer"
     correct:
-      - text: Robotníci stavajúci egyptské pyramídy dostávali denne štyri až päť litrov piva
-        why: Pivo bolo zároveň jedlom aj občerstvením.
-      - text: Mezopotámska báseň Hymnus na Ninkasi obsahuje recept na pivo
-        why: Patrí k najstarším písomným zmienkam o pive.
+      - text: Robotníci stavajúci egyptské pyramídy dostávali pivo ako súčasť každodennej stravy
+        why: Chlieb a pivo patrili k ich základnej strave.
+      - text: Mezopotámska báseň Hymnus na Ninkasi opisuje postup varenia piva
+        why: Spomína pečenie pivného chleba, namáčanie sladu aj cezenie hotového piva.
       - text: Bavorský zákon čistoty piva pochádza z roku 1516
-        why: Diskutuje sa o ňom dodnes, aj po 500 rokoch.
+        why: Jeho 500. výročie sa pripomínalo v roku 2016.
       - text: Zákon čistoty z roku 1516 nespomína kvasnice
-        why: Kvasnice sa používali, hoci o nich ešte nevedeli.
-      - text: Pivo je najrozšírenejší alkoholický nápoj na svete
-        why: Pije sa ho viac než ktoréhokoľvek iného alkoholického nápoja.
+        why: Do zoznamu povolených surovín sa dostali až v roku 1906.
     wrong:
       - text: Egyptskí robotníci dostávali pivo len počas sviatkov
-        why: Dostávali ho denne, ako súčasť stravy.
+        why: Pivo patrilo k ich každodennej strave.
       - text: Zákon čistoty piva vydal Napoleon
         why: Vydali ho bavorskí vojvodovia Viliam IV. a Ľudovít X. v roku 1516.
       - text: Zákon čistoty z roku 1516 povoľoval do piva aj cukor a korenie
         why: Povoľoval len vodu, chmeľ a jačmeň.
+      - text: Zákon čistoty z roku 1516 povoľoval aj pšenicu
+        why: Povoľoval len jačmeň, chmeľ a vodu.
       - text: Najstaršia známa pivná báseň pochádza z Írska
         why: Hymnus na Ninkasi je z Mezopotámie.
-      - text: Najrozšírenejší alkoholický nápoj na svete je víno
-        why: Pivo ho predbieha.
       - text: Zákon čistoty piva vznikol až v 19. storočí
         why: Pochádza z roku 1516.
 
@@ -463,61 +461,53 @@ questions:
     type: pick
     prompt: Ktoré tvrdenia o slivovici sú pravdivé?
     difficulty: 3
-    source: https://sk.wikipedia.org/wiki/Slivovica
+    source: "https://www.diffordsguide.com/encyclopedia/137/bws/slivovitz-plum-brandy; https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0787; https://sk.wikipedia.org/wiki/Slivovica"
     correct:
-      - text: Prvý zakalený destilát sa volá luter
-        why: Opakovaným pálením sa zahusťuje a čistí.
-      - text: Niektoré pálenice ju vypália na 60 až 75 % a riedia vodou
-        why: Na pitných 40 až 55 %.
-      - text: Najlepšia dozrieva v dubových alebo nerezových sudoch
-        why: Zrenie v sude zjemní chuť.
-      - text: Vyrába sa aj v Rakúsku, Česku a bývalej Juhoslávii
+      - text: Pálí sa zvyčajne dvakrát
+        why: Pri pálení sa oddeľuje začiatok a koniec destilátu, ktoré majú nežiaduce látky a zlú chuť.
+      - text: Často dozrieva v drevených sudoch z dubu, agátu či moruše
+        why: Zrenie jej zjemní chuť a dá jantárovú farbu.
+      - text: Vyrába sa aj v Srbsku, Česku a Chorvátsku
         why: Nie je to len slovenský nápoj.
       - text: Zmes liehu a esencie sa nemá volať slivovica
-        why: Pravá musí byť z fermentovaných sliviek.
-      - text: Vo výrobe sa niekedy používajú dovezené slivky
-        why: Sú sladšie a lacnejšie.
+        why: Pravá musí vzniknúť len kvasením a destiláciou sliviek.
+      - text: Niektoré sa pália aj s kôstkami
+        why: Kôstky dodávajú pálenke mandľovú horkastú chuť.
+      - text: Pitná sila býva zvyčajne 40 až 50 %
+        why: Pálenka sa pred plnením riedi na pitnú silu.
     wrong:
       - text: Vyrába sa z jabĺk
         why: Z jabĺk je calvados.
       - text: Pije sa neriedená, približne 75 %
-        why: Riedi sa na 40 až 55 %.
+        why: Pitná sila je okolo 40 až 50 %.
       - text: Vyrába sa len v Srbsku
-        why: Vyrába sa aj inde.
-      - text: Luter je číry 96 % lieh
-        why: Je zakalený a slabší.
-      - text: Čím mladšia, tým lepšia
-        why: Staršia je cenenejšia.
+        why: Vyrába sa aj v Česku, na Slovensku a inde.
       - text: Typicky má okolo 20 %
-        why: Pitná sila 40 až 55 %.
+        why: Pitná sila je okolo 40 až 50 %.
 
   - id: pripitky
     type: pick
     prompt: Ktoré tvrdenia o prípitkoch sú pravdivé?
     difficulty: 1
-    source: https://en.wikipedia.org/wiki/Toast_(honor)
+    source: "https://www.cbsnews.com/minnesota/news/what-does-skol-actually-mean; https://punchdrink.com/articles/around-the-world-in-a-dozen-toasts/; https://www.dwds.de/wb/prost; https://www.roadscholar.org/blog/toasting-traditions-around-the-world/; https://rna-norwich.org.uk/2022/10/21-october-trafalgar-night/; https://www.teanglann.ie/en/fgb/sl%C3%A1inte; https://en.wikipedia.org/wiki/Toast_(honor)"
     correct:
       - text: Škandinávske skål doslova znamená miska
         why: Odkazuje na staršie pitné nádoby.
-      - text: Taliansky cin cin napodobňuje zvuk pohárov
-        why: Je to onomatopoja.
       - text: Japonské kanpai doslova znamená vypi do dna
-        why: Skoro ako náš „do dna“.
+        why: Doslova „suchý pohár“, skoro ako náš „do dna“.
       - text: Nemecké prost pochádza z latinského prosit
         why: Znamená „nech to prospeje“.
       - text: V Nemecku sa pri prípitku pozerá do očí
-        why: Inak vraj hrozí sedem rokov smoly.
+        why: Inak vraj hrozí sedem rokov smoly v posteli.
       - text: V Royal Navy sa nikdy nepripíja vodou
-        why: Oslávenec by vraj skončil vo vodnom hrobe.
+        why: Oslávenec by vraj skončil utopený.
       - text: Írske sláinte znamená zdravie
         why: Podobne ako naše na zdravie.
     wrong:
-      - text: Cinkanie vzniklo, aby sa pri otrave zmiešali nápoje
-        why: Skutočný dôkaz tohto pôvodu neexistuje.
       - text: Kanpai znamená dlhý život
         why: Je to vypi do dna.
-      - text: Salud je taliansky prípitok
-        why: Je španielsky, taliansky je cin cin.
+      - text: Salud je nemecký prípitok
+        why: Je španielsky, Nemci vravia prost.
       - text: Prost je pôvodom ruské slovo
         why: Z latinského prosit.
       - text: V Royal Navy sa najradšej pripíja vodou
