@@ -143,6 +143,7 @@ export class Hub {
   connect(conn: Conn): { message: (raw: string) => void; close: () => void } {
     const perIp = this.connections.get(conn.ip) ?? 0;
     if (this.connectionCount >= this.limits.maxConnections || perIp >= this.limits.connectionsPerIp) {
+      console.warn(`fakt: busy (connections ${this.connectionCount}, ${perIp} from ${conn.ip})`);
       conn.send(JSON.stringify({ t: "error", error: "busy" } satisfies ServerMessage));
       conn.close(CLOSE.busy, "busy");
       return { message: () => {}, close: () => {} };
@@ -216,8 +217,11 @@ export class Hub {
   private create(c: Client, msg: Extract<ClientMessage, { t: "create" }>): void {
     if (msg.v !== PROTOCOL) return this.fail(c, "proto");
     if (c.room) return this.fail(c, "invalid");
-    if (this.rooms.size >= this.limits.maxRooms || this.roomsOf(c.conn.ip) >= this.limits.roomsPerIp || !this.allowCreate(c.conn.ip))
+    const busy = this.createBlocked(c.conn.ip);
+    if (busy) {
+      console.warn(`fakt: busy (${busy}, ${c.conn.ip})`);
       return this.fail(c, "busy");
+    }
     const settings = cleanSettings(msg.settings);
     if (!settings || typeof msg.name !== "string") return this.fail(c, "invalid");
     if (!Array.isArray(msg.seen) || msg.seen.length > this.limits.maxSeen || !msg.seen.every((k) => typeof k === "string" && k.length <= 200))
@@ -228,8 +232,12 @@ export class Hub {
     const state = createRoom({ code: this.newCode(), hostId, hostName: msg.name, settings, packs: cleaned, seen: msg.seen, seed: randomInt(2 ** 32) });
     if (!state) return this.fail(c, joinError(emptyRoom(), msg.name) ?? "noQuestions");
     const interned = this.intern(cleaned);
-    if (!interned) return this.fail(c, "busy");
+    if (!interned) {
+      console.warn(`fakt: busy (pack memory ${this.packBytes} bytes)`);
+      return this.fail(c, "busy");
+    }
     const now = Date.now();
+    this.noteCreate(c.conn.ip, now);
     const room: Room = {
       state,
       packs: interned.packs,
@@ -245,16 +253,20 @@ export class Hub {
     this.seat(c, room, hostId);
   }
 
-  private allowCreate(ip: string): boolean {
+  /** Why a new room is refused, or null. */
+  private createBlocked(ip: string): string | null {
+    if (this.rooms.size >= this.limits.maxRooms) return `${this.rooms.size} rooms`;
+    if (this.roomsOf(ip) >= this.limits.roomsPerIp) return `${this.roomsOf(ip)} rooms from one address`;
     const now = Date.now();
     const recent = (this.creates.get(ip) ?? []).filter((t) => now - t < this.limits.createWindowMs);
-    if (recent.length >= this.limits.createsPerWindow) {
-      this.creates.set(ip, recent);
-      return false;
-    }
-    recent.push(now);
     this.creates.set(ip, recent);
-    return true;
+    if (recent.length >= this.limits.createsPerWindow) return `${recent.length} creations from one address in the window`;
+    return null;
+  }
+
+  /** Counts a creation against the address once the room exists (failed attempts do not count). */
+  private noteCreate(ip: string, now: number): void {
+    this.creates.set(ip, [...(this.creates.get(ip) ?? []), now]);
   }
 
   private roomsOf(ip: string): number {

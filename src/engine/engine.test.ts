@@ -383,9 +383,19 @@ describe("validator", () => {
   it("warns about stale asOf", () => {
     const res = validatePack(
       { ...pack, questions: [{ ...pack.questions[3], asOf: "2019" }] },
-      new Date("2026-11-13"),
+      { now: new Date("2026-11-13") },
     );
     expect(res.warnings.length).toBe(1);
+  });
+
+  it("checks pick reasons for named options only when asked (the server and importer skip it)", () => {
+    const q = {
+      id: "s", type: "pick", prompt: "Ktoré?", difficulty: 1, source: "x",
+      correct: [{ text: "Hron", why: "Dlhší ako Váh." }, { text: "Ipeľ", why: "Hraničná rieka." }],
+      wrong: ["Váh", "Dunaj", "Morava", "Tisa", "Odra", "Visla", "Labe", "Rýn"].map((text) => ({ text, why: "Nie." })),
+    };
+    expect(validatePack({ ...pack, questions: [q] }).warnings).toEqual([]);
+    expect(validatePack({ ...pack, questions: [q] }, { spoilers: true }).warnings.join()).toContain("Váh");
   });
 });
 

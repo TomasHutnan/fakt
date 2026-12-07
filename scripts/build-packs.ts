@@ -37,7 +37,7 @@ for (const file of files) {
     failed++;
     continue;
   }
-  const { pack, errors, warnings } = validatePack(data);
+  const { pack, errors, warnings } = validatePack(data, { spoilers: true });
   for (const w of warnings) console.warn(`  ! ${name}: ${w}`);
   if (!pack) {
     console.error(`✗ ${name}`);

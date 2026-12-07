@@ -19,7 +19,15 @@ type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => typeof v === "object" && v !== null && !Array.isArray(v);
 const str = (v: unknown): string | null => (typeof v === "string" && v.trim() ? v.trim() : null);
 
-export function validatePack(input: unknown, now: Date = new Date()): ValidationResult {
+export interface ValidateOptions {
+  now?: Date;
+  /** Also warn when a correct pick option's reason names another option. An authoring lint for
+   *  packs:check: it builds a Unicode regex per option pair and takes seconds for all packs, so the
+   *  room server (on every room creation) and the importer leave it off. */
+  spoilers?: boolean;
+}
+
+export function validatePack(input: unknown, { now = new Date(), spoilers = false }: ValidateOptions = {}): ValidationResult {
   const errors: string[] = [];
   const warnings: string[] = [];
   const err = (path: string, msg: string) => errors.push(`${path}: ${msg}`);
@@ -63,7 +71,7 @@ export function validatePack(input: unknown, now: Date = new Date()): Validation
     const seen = new Set<string>();
     input.questions.forEach((q, i) => {
       const where = `questions[${i}]${isObj(q) && typeof q.id === "string" ? ` (${q.id})` : ""}`;
-      const res = validateQuestion(q, where, now);
+      const res = validateQuestion(q, where, now, spoilers);
       errors.push(...res.errors);
       warnings.push(...res.warnings);
       if (res.question) {
@@ -94,7 +102,7 @@ export function validatePack(input: unknown, now: Date = new Date()): Validation
   return { pack, errors, warnings };
 }
 
-function validateQuestion(q: unknown, where: string, now: Date) {
+function validateQuestion(q: unknown, where: string, now: Date, spoilers: boolean) {
   const errors: string[] = [];
   const warnings: string[] = [];
   const err = (msg: string) => errors.push(`${where}: ${msg}`);
@@ -177,7 +185,7 @@ function validateQuestion(q: unknown, where: string, now: Date) {
       if (correct.length + wrong.length < 10) err("pick potrebuje spolu aspoň 10 možností");
       noDuplicates([...correct, ...wrong].map((o) => o.text));
       const texts = [...correct, ...wrong].map((o) => o.text);
-      for (const c of correct) {
+      for (const c of spoilers ? correct : []) {
         const named = namedOptions(c.why, c.text, texts);
         if (named.length) warnings.push(`${where}: vysvetlenie „${c.text}“ prezrádza ďalšie možnosti: ${named.join(", ")}`);
       }

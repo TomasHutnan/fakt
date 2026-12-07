@@ -103,6 +103,11 @@ export class RoomClient {
     this.open();
   }
 
+  /** Bytes are still on their way to the server (the create message carries every enabled pack). */
+  get sending(): boolean {
+    return (this.ws?.bufferedAmount ?? 0) > 0;
+  }
+
   private set(patch: Partial<ClientState>): void {
     this.state = { ...this.state, ...patch };
     for (const fn of this.listeners) fn(this.state);
@@ -131,7 +136,8 @@ export class RoomClient {
       if (this.pingTimer) clearInterval(this.pingTimer);
       this.pingTimer = setInterval(() => {
         // No word from the server for a while: the connection is dead even if the browser has not noticed.
-        if (Date.now() - this.lastMessage > 45_000) return ws.close();
+        // A big create message (all enabled packs) can take a minute on a slow uplink: still sending is not dead.
+        if (Date.now() - this.lastMessage > 45_000 && ws.bufferedAmount === 0) return ws.close();
         this.raw({ t: "ping" });
       }, 15_000);
     };

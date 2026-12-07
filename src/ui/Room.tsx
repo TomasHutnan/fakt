@@ -54,12 +54,15 @@ export function RoomScreen({
   useEffect(() => {
     if (myName) onNameRef.current?.(myName);
   }, [myName]);
-  // A first connection that never opens: offer a retry instead of waiting forever.
+  // A first connection that never opens: offer a retry instead of waiting forever. While the packs
+  // are still uploading (slow mobile uplink) the connection is working, so keep waiting.
   const [stuck, setStuck] = useState(false);
   const waiting = !state.view && !state.error;
   useEffect(() => {
     if (!waiting || stuck) return;
-    const t = setTimeout(() => setStuck(true), CONNECT_TIMEOUT_MS);
+    let t: ReturnType<typeof setTimeout>;
+    const check = () => (client.sending ? (t = setTimeout(check, 2000)) : setStuck(true));
+    t = setTimeout(check, CONNECT_TIMEOUT_MS);
     return () => clearTimeout(t);
   }, [waiting, stuck, client]);
   useWakeLock();
