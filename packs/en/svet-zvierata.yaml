@@ -1,0 +1,740 @@
+id: svet-zvierata
+title: "Animals"
+description: "Who can really fly, who has how many legs, who lives where, who is already extinct and who only sounds like a bear."
+category: zemepis
+lang: en
+adult: false
+version: 1
+questions:
+  - id: zv-naozaj-lietaju
+    basis: "c8391c1c"
+    adapted: "The sugar glider is called by its other English name, lesser flying phalanger (Mammal Diversity Database), because 'glider' answers the question."
+    type: pick
+    prompt: "Which of these animals can really fly, rather than just glide through the air?"
+    difficulty: 2
+    source: "https://animals.sandiegozoo.org/animals/bat; https://en.wikipedia.org/wiki/Flying_and_gliding_animals; https://www.mammaldiversity.org/taxon/1000344"
+    correct:
+      - text: "bat"
+        why: "Bats are the only mammals capable of sustained flight."
+      - text: "flying fox"
+        why: "A large fruit-eating flyer which, despite its name, is no fox."
+      - text: "hummingbird"
+        why: "The smallest birds in the world live only in the Americas."
+      - text: "dragonfly"
+        why: "An insect with four see-through wings and huge eyes."
+      - text: "ladybird"
+        why: "It keeps thin membranous wings folded under its hard wing cases."
+      - text: "mosquito"
+        why: "An insect with one pair of wings; the second pair has turned into tiny club-shaped balancers."
+    wrong:
+      - text: "flying fish"
+        why: "It leaps out of the water and glides on its large pectoral fins, but does not flap them."
+      - text: "flying squirrel"
+        why: "It has a flap of skin between its limbs and only glides from tree to tree."
+      - text: "colugo"
+        why: "Also called the flying lemur; it lives in south-east Asia and only glides."
+      - text: "lesser flying phalanger"
+        why: "A small Australian marsupial, also called the sugar glider, that glides like a flying squirrel."
+      - text: "flying snake"
+        why: "An Asian snake that glides from trees through the air but cannot fly."
+      - text: "flying frog"
+        why: "It only glides from tree to tree."
+      - text: "flying dragon"
+        why: "An Asian lizard that only glides from tree to tree."
+
+  - id: zv-nelietave-vtaky
+    basis: "2ccf30c7"
+    type: pick
+    prompt: "Which of these birds cannot fly?"
+    difficulty: 1
+    source: "https://animals.sandiegozoo.org/animals/ostrich; https://animals.sandiegozoo.org/animals/kiwi; https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/; https://en.wikipedia.org/wiki/Flightless_bird"
+    correct:
+      - text: "ostrich"
+        why: "It cannot fly, but it runs at up to 70 km/h."
+      - text: "emu"
+        why: "Australia's tallest native bird."
+      - text: "kiwi"
+        why: "A symbol of New Zealand; the male often sits on the huge egg, for as long as 75 to 85 days."
+      - text: "penguin"
+        why: "Its wings serve as flippers under water."
+      - text: "cassowary"
+        why: "It wears a horny 'helmet' on its head, and in the rainforest it is best left alone."
+      - text: "rhea"
+        why: "A tall runner of the South American pampas."
+      - text: "kakapo"
+        why: "A large nocturnal parrot from New Zealand that does not fly."
+      - text: "takahe"
+        why: "A New Zealand bird thought to be extinct until it was rediscovered in 1948, after almost 50 years."
+    wrong:
+      - text: "peacock"
+        why: "It flies; the long train of feathers does not stop it."
+      - text: "wild turkey"
+        why: "One of the heaviest flying birds in the world."
+      - text: "mute swan"
+        why: "It too is among the heaviest birds that can still fly."
+      - text: "flamingo"
+        why: "It flies well; zoos often clip its wings so that it does not escape."
+      - text: "pelican"
+        why: "A heavy bird with an enormous bill, and yet it flies."
+      - text: "Andean condor"
+        why: "Its wingspan is up to 3.2 metres."
+
+  - id: zv-hmyz
+    basis: "05c991b3"
+    type: pick
+    prompt: "Which of these creatures are insects?"
+    difficulty: 1
+    source: "https://australian.museum/learn/animals/insects/; https://australian.museum/learn/animals/spiders/; https://en.wikipedia.org/wiki/Insect"
+    correct:
+      - text: "ant"
+        why: "Like every insect, it has three pairs of legs."
+      - text: "termite"
+        why: "It builds massive nests of soil and saliva, up to several metres high."
+      - text: "cockroach"
+        why: "Six legs and antennae: a textbook insect."
+      - text: "flea"
+        why: "A wingless insect with superb jumping legs."
+      - text: "mosquito"
+        why: "A two-winged insect, related to flies."
+      - text: "dragonfly"
+        why: "An insect with four wings and huge compound eyes."
+    wrong:
+      - text: "spider"
+        why: "It has eight legs; it is an arachnid."
+      - text: "tick"
+        why: "An adult tick has eight legs and belongs to the arachnids."
+      - text: "scorpion"
+        why: "It too is an arachnid with eight legs."
+      - text: "centipede"
+        why: "It has 30 to 382 legs, so it is no insect."
+      - text: "millipede"
+        why: "It has tens to hundreds of legs, the record holder over a thousand."
+      - text: "woodlouse"
+        why: "A small land crustacean, closer to crabs than to beetles."
+
+  - id: zv-naozaj-ryby
+    basis: "b9cba656"
+    type: pick
+    prompt: "Which of these sea creatures are really fish?"
+    difficulty: 1
+    source: "https://oceanservice.noaa.gov/facts/seahorse.html; https://oceanservice.noaa.gov/facts/starfish.html; https://oceanservice.noaa.gov/facts/dolphin.html; https://oceanservice.noaa.gov/facts/jellyfish.html; https://en.wikipedia.org/wiki/Fish"
+    correct:
+      - text: "seahorse"
+        why: "It looks like a chess piece, but it is a fish; the male even carries the eggs in a pouch."
+      - text: "shark"
+        why: "A fish whose skeleton is made of cartilage, not bone."
+      - text: "ray"
+        why: "A flat fish that swims by flapping its huge pectoral fins."
+      - text: "flying fish"
+        why: "A fish that can glide on its fins above the surface."
+      - text: "eel"
+        why: "It looks like a snake, but it is a fish."
+      - text: "tuna"
+        why: "A fast predatory fish of the open sea."
+    wrong:
+      - text: "starfish"
+        why: "An echinoderm without a backbone, related to sea urchins."
+      - text: "jellyfish"
+        why: "A stinging animal with no brain, blood or heart."
+      - text: "cuttlefish"
+        why: "A cephalopod, related to the octopus."
+      - text: "dolphin"
+        why: "A mammal that breathes air and suckles its young."
+      - text: "manatee"
+        why: "A marine mammal also known as the sea cow."
+      - text: "sea cucumber"
+        why: "An echinoderm like the starfish, neither a fish nor a vegetable."
+
+  - id: zv-len-amerika
+    basis: "6bbde4b9"
+    adapted: "The Andean condor is called just condor, because 'Andean' answers the question."
+    type: pick
+    prompt: "Which of these animals are native only to the Americas in the wild?"
+    difficulty: 2
+    source: "https://animals.sandiegozoo.org/animals/armadillo; https://animals.sandiegozoo.org/animals/hummingbird; https://animals.sandiegozoo.org/animals/jaguar; https://animals.sandiegozoo.org/animals/condor; https://animals.sandiegozoo.org/animals/opossum; https://en.wikipedia.org/wiki/Armadillo"
+    correct:
+      - text: "armadillo"
+        why: "All species of armadillo come from the Americas."
+      - text: "sloth"
+        why: "It lives in the rainforests of Central and South America."
+      - text: "giant anteater"
+        why: "It catches ants and termites with its long sticky tongue."
+      - text: "hummingbird"
+        why: "Hummingbirds live only in the Americas."
+      - text: "capybara"
+        why: "The largest rodent in the world, which likes spending time in water."
+      - text: "jaguar"
+        why: "The largest cat in the Americas and the third largest in the world."
+      - text: "condor"
+        why: "Its largest species is the national bird of Bolivia, Colombia, Chile and Ecuador."
+      - text: "opossum"
+        why: "An American marsupial; you will not find it in the wild in Australia."
+    wrong:
+      - text: "tapir"
+        why: "It lives in South America, but also in south-east Asia."
+      - text: "alligator"
+        why: "Besides the American one, there is also the Chinese alligator."
+      - text: "flamingo"
+        why: "Flamingos also live in Africa, Asia and southern Europe."
+      - text: "camel"
+        why: "Camels come from Africa and Asia; their relatives, the llamas, live in the Americas."
+      - text: "leopard"
+        why: "It lives in Africa and Asia; the big American cat is the jaguar."
+
+  - id: zv-australia
+    basis: "a2e95fc5"
+    type: pick
+    prompt: "Which of these animals live in the wild in Australia?"
+    difficulty: 1
+    source: "https://australian.museum/learn/animals/birds/emu/; https://australian.museum/learn/animals/mammals/dingo/; https://animals.sandiegozoo.org/animals/cockatoo; https://en.wikipedia.org/wiki/Fauna_of_Australia"
+    correct:
+      - text: "kangaroo"
+        why: "Australia's best-known marsupial."
+      - text: "emu"
+        why: "Australia's tallest native bird."
+      - text: "dingo"
+        why: "Australia's wild dog, which according to the Australian Museum arrived about 4,000 years ago."
+      - text: "cockatoo"
+        why: "Cockatoo parrots live in Australia, New Guinea and the surrounding islands."
+      - text: "Tasmanian devil"
+        why: "In the wild it lives almost only on Tasmania, which is part of Australia."
+      - text: "wombat"
+        why: "A stocky Australian marsupial and a master tunnel digger."
+    wrong:
+      - text: "kiwi"
+        why: "It lives only in New Zealand, not in Australia."
+      - text: "jaguar"
+        why: "It lives in the Americas."
+      - text: "opossum"
+        why: "A marsupial, but an American one."
+      - text: "hummingbird"
+        why: "It lives only in the Americas."
+      - text: "okapi"
+        why: "It lives only in the rainforests of the Congo."
+
+  - id: zv-arktida
+    basis: "adbd6289"
+    adapted: "The Arctic fox is called white fox (IFAW), because its usual name answers the question; the wandering albatross is called by its other name, snowy albatross (One Earth)."
+    type: pick
+    prompt: "Which of these animals live in the Arctic?"
+    difficulty: 2
+    source: "https://kids.nationalgeographic.com/animals/mammals/facts/walrus; https://kids.nationalgeographic.com/animals/mammals/facts/narwhal; https://kids.nationalgeographic.com/animals/mammals/facts/beluga-whale; https://kids.nationalgeographic.com/animals/mammals/facts/arctic-fox; https://www.audubon.org/field-guide/bird/snowy-owl; https://en.wikipedia.org/wiki/Arctic; https://www.ifaw.org/animals/arctic-foxes; https://oneearth.org/species-of-the-week-snowy-albatross"
+    correct:
+      - text: "walrus"
+        why: "Its long tusks help it haul its huge body out of the water onto the ice."
+      - text: "muskox"
+        why: "A shaggy plant-eater of the Arctic tundra."
+      - text: "white fox"
+        why: "In winter it is wrapped in a thick white coat that hides it in the snow."
+      - text: "narwhal"
+        why: "A whale with a long spiral tusk in Arctic waters."
+      - text: "beluga"
+        why: "A white whale with an unusually flexible neck."
+      - text: "snowy owl"
+        why: "A large white owl of the Arctic tundra."
+      - text: "reindeer"
+        why: "It lives all around the North Pole."
+      - text: "orca"
+        why: "It lives in all the oceans, from the Arctic to the Antarctic."
+    wrong:
+      - text: "emperor penguin"
+        why: "Penguins live almost entirely in the southern hemisphere; polar bears never meet them."
+      - text: "Weddell seal"
+        why: "It lives around Antarctica."
+      - text: "leopard seal"
+        why: "A predatory seal of Antarctica."
+      - text: "snowy albatross"
+        why: "It roams the Southern Ocean around Antarctica."
+
+  - id: zv-madagaskar
+    basis: "e463d943"
+    type: pick
+    prompt: "Which of these animals live in the wild only in Madagascar?"
+    difficulty: 2
+    source: "https://lemur.duke.edu/discover/meet-the-lemurs/ring-tailed-lemur/; https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye/; https://lemur.duke.edu/discover/meet-the-lemurs/coquerels-sifaka/; https://animals.sandiegozoo.org/animals/fossa; https://en.wikipedia.org/wiki/Ring-tailed_lemur"
+    correct:
+      - text: "ring-tailed lemur"
+        why: "It lives in the dry forests of south-western Madagascar and is the best known of its whole group."
+      - text: "sifaka"
+        why: "It bounds strangely in an upright position, using only the power of its hind legs."
+      - text: "aye-aye"
+        why: "A nocturnal primate with a long bony finger and incisors that grow all its life."
+      - text: "fossa"
+        why: "A cat-like carnivore that is actually closer to mongooses; the island's largest mammalian predator."
+    wrong:
+      - text: "galago"
+        why: "It looks like a small lemur, but lives on the African mainland."
+      - text: "chimpanzee"
+        why: "It lives in equatorial Africa, not in Madagascar."
+      - text: "meerkat"
+        why: "It lives in southern Africa."
+      - text: "mandrill"
+        why: "An African monkey with a colourful face."
+      - text: "okapi"
+        why: "It lives only in the rainforests of the Democratic Republic of the Congo."
+      - text: "gorilla"
+        why: "It lives only in the rainforests of equatorial Africa."
+
+  - id: zv-len-afrika
+    basis: "2cec02cc"
+    type: pick
+    prompt: "Which of these animals live in the wild only in Africa?"
+    difficulty: 2
+    source: "https://animals.sandiegozoo.org/animals/zebra; https://animals.sandiegozoo.org/animals/okapi; https://animals.sandiegozoo.org/animals/chimpanzee; https://animals.sandiegozoo.org/animals/meerkat; https://animals.sandiegozoo.org/animals/gorilla; https://en.wikipedia.org/wiki/Zebra"
+    correct:
+      - text: "zebra"
+        why: "All three species of zebra are African."
+      - text: "gorilla"
+        why: "It lives only in the rainforests of equatorial Africa."
+      - text: "chimpanzee"
+        why: "It lives in the rainforests and mountain forests of West and Central Africa."
+      - text: "okapi"
+        why: "The giraffe's only close living relative, hidden in the forests of the Congo."
+      - text: "meerkat"
+        why: "A mongoose of the deserts and semi-deserts of southern Africa."
+      - text: "wildebeest"
+        why: "An African antelope famous for its great migrations."
+    wrong:
+      - text: "lion"
+        why: "A small population of lions also lives in India."
+      - text: "cheetah"
+        why: "A handful of critically endangered cheetahs still live in Iran."
+      - text: "leopard"
+        why: "It lives in Africa and in Asia."
+      - text: "rhinoceros"
+        why: "Three of the five species live in southern and south-east Asia."
+      - text: "striped hyena"
+        why: "It also lives in the Middle East, Central Asia and India."
+
+  - id: zv-vyhynute
+    basis: "b3fa92e4"
+    type: pick
+    prompt: "Which of these animals are now completely extinct?"
+    difficulty: 2
+    source: "https://publicdomainreview.org/collection/extinct-animals/; https://www.lindahall.org/about/news/scientist-of-the-day/martha-the-pigeon/; https://www.livescience.com/animals/extinct-species/it-was-clearly-a-human-assault-on-the-species-the-fate-of-the-great-auk; https://www.ascleiden.nl/news/quaggas-and-diamonds-possible-relationship-between-diamond-mining-and-species-extinction; https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html; https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/; https://en.wikipedia.org/wiki/Dodo"
+    correct:
+      - text: "dodo"
+        why: "A flightless bird from Mauritius whose official end is dated to 1662."
+      - text: "passenger pigeon"
+        why: "Once North America's most numerous bird, with an estimated 3 to 5 billion individuals."
+      - text: "thylacine"
+        why: "The Tasmanian tiger, a carnivorous marsupial; the last known one died at Hobart Zoo."
+      - text: "great auk"
+        why: "A flightless seabird of the North Atlantic; the last breeding pair was killed off Iceland in 1844."
+      - text: "aurochs"
+        why: "The wild ancestor of cattle; the last cow died in Poland in 1627."
+      - text: "quagga"
+        why: "A South African zebra striped only at the front; the last one died in Amsterdam."
+    wrong:
+      - text: "coelacanth"
+        why: "A fish thought to have been extinct for 70 million years until one was caught in 1938."
+      - text: "takahe"
+        why: "Rediscovered in New Zealand in 1948, after almost 50 years."
+      - text: "Przewalski's horse"
+        why: "It died out in the wild, but was brought back to Mongolia from zoos."
+      - text: "kakapo"
+        why: "Critically endangered, but still alive."
+      - text: "platypus"
+        why: "It looks like one of nature's jokes, but it is alive in Australia."
+
+  - id: zv-telo-pravda
+    basis: "a545d74a"
+    type: pick
+    prompt: "Which of these statements about animal bodies are true?"
+    difficulty: 2
+    source: "https://animals.sandiegozoo.org/animals/giraffe; https://polarbearsinternational.org/polar-bears/polar-bear-facts/adaptations-characteristics/; https://animals.sandiegozoo.org/animals/flamingo; https://www.fisheries.noaa.gov/national/outreach-and-education/fun-facts-about-shocking-sharks; https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses; https://animals.sandiegozoo.org/animals/kiwi; https://en.wikipedia.org/wiki/Cervical_vertebrae"
+    correct:
+      - text: "A giraffe has seven neck vertebrae, the same as a human"
+        why: "Its neck is long because the vertebrae are long; each can be more than 25 cm long."
+      - text: "A polar bear has black skin"
+        why: "The hairs are see-through hollow tubes that only look white; the skin underneath is black."
+      - text: "Flamingos are pink because of their food"
+        why: "The colour comes from carotenoids in the plankton they eat."
+      - text: "A shark's skeleton is made of cartilage, not bone"
+        why: "Sharks belong to the cartilaginous fish."
+      - text: "Horses cannot vomit"
+        why: "That is why digestive problems are so dangerous for them."
+      - text: "A kiwi's egg can weigh as much as a fifth of the female's weight"
+        why: "The egg can weigh up to 20% of the female's weight, which is huge for her size."
+    wrong:
+      - text: "A camel stores water in its humps"
+        why: "The humps are stores of fat, not water."
+      - text: "A goldfish can only remember things for three seconds"
+        why: "It remembers for at least three months and can tell shapes, colours and sounds apart."
+      - text: "Bats are blind"
+        why: "They see well; flying foxes rely on excellent eyesight when looking for food."
+      - text: "Hippos sweat blood"
+        why: "They secrete a reddish slime that protects their skin; it is neither blood nor true sweat."
+      - text: "An octopus has ten arms"
+        why: "It has eight arms; cuttlefish and squid have eight arms and two tentacles."
+
+  - id: zv-vajcia
+    basis: "4c6c65d4"
+    type: pick
+    prompt: "Which of these animals lay eggs?"
+    difficulty: 2
+    source: "https://animals.sandiegozoo.org/animals/platypus; https://animals.sandiegozoo.org/animals/echidna; https://animals.sandiegozoo.org/animals/python; https://animals.sandiegozoo.org/animals/anaconda; https://en.wikipedia.org/wiki/Monotreme"
+    correct:
+      - text: "platypus"
+        why: "A mammal that lays eggs, and the male also has a venomous spur."
+      - text: "echidna"
+        why: "A spiny mammal that lays a single grape-sized egg into a pouch on its belly."
+      - text: "python"
+        why: "The female even keeps the eggs warm until they hatch."
+      - text: "crocodile"
+        why: "All crocodiles lay their eggs on land."
+      - text: "sea turtle"
+        why: "It returns to sandy beaches to lay them."
+    wrong:
+      - text: "green anaconda"
+        why: "A boa that does not lay eggs but gives birth to live young."
+      - text: "slow worm"
+        why: "The young break out of a thin membrane right at birth."
+      - text: "dolphin"
+        why: "A mammal that gives birth to live young."
+      - text: "bat"
+        why: "It gives birth to live young and suckles them."
+      - text: "kangaroo"
+        why: "It gives birth to a tiny baby that finishes growing in the pouch."
+
+  - id: zv-otcovia
+    basis: "90d9987a"
+    type: pick
+    prompt: "In which of these animals is it mainly the male that looks after the eggs or young?"
+    difficulty: 3
+    source: "https://oceanservice.noaa.gov/facts/seahorse.html; https://kids.nationalgeographic.com/animals/birds/facts/emperor-penguin; https://animals.sandiegozoo.org/animals/emu; https://animals.sandiegozoo.org/animals/cassowary; https://animals.sandiegozoo.org/animals/kiwi; https://animals.sandiegozoo.org/animals/giant-panda; https://en.wikipedia.org/wiki/Seahorse"
+    correct:
+      - text: "seahorse"
+        why: "The female moves her eggs into the male's pouch, and he carries them for several weeks until he 'gives birth'."
+      - text: "emperor penguin"
+        why: "The male holds the egg on his feet for about 65 days while the female hunts at sea."
+      - text: "emu"
+        why: "The male sits on the eggs for about eight weeks and hardly eats."
+      - text: "rhea"
+        why: "The male may incubate dozens of eggs from several females."
+      - text: "cassowary"
+        why: "The male incubates the eggs for about 50 days and then leads the chicks for several months."
+      - text: "brown kiwi"
+        why: "The male sits on the huge egg."
+    wrong:
+      - text: "common cuckoo"
+        why: "Neither the male nor the female cares for the eggs: they dump them on other birds."
+      - text: "giant panda"
+        why: "The female raises the cubs alone."
+      - text: "polar bear"
+        why: "The cubs stay with their mother for up to two and a half years."
+      - text: "orangutan"
+        why: "The mother carries the baby, feeds it and puts it to sleep in her nest."
+
+  - id: zv-plazy
+    basis: "2f278158"
+    adapted: "Tree frog is replaced by axolotl (San Diego Zoo), because the word 'frog' answers the question."
+    type: pick
+    prompt: "Which of these animals are reptiles?"
+    difficulty: 2
+    source: "https://australian.museum/learn/animals/reptiles/; https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/; https://animals.sandiegozoo.org/animals/chameleon; https://en.wikipedia.org/wiki/Reptile; https://animals.sandiegozoo.org/animals/axolotl"
+    correct:
+      - text: "crocodile"
+        why: "The closest living relatives of crocodiles are birds."
+      - text: "turtle"
+        why: "A reptile that carries its own house of bone."
+      - text: "tuatara"
+        why: "A New Zealand reptile, the last living member of a whole order from the age of the dinosaurs."
+      - text: "gharial"
+        why: "A reptile of Indian rivers with a long, narrow snout for catching fish."
+      - text: "chameleon"
+        why: "A lizard that hunts with a sticky tongue."
+      - text: "slow worm"
+        why: "It looks like a snake, but it is a legless lizard."
+    wrong:
+      - text: "newt"
+        why: "An amphibian, not a reptile."
+      - text: "salamander"
+        why: "An amphibian with moist skin, not a reptile."
+      - text: "caecilian"
+        why: "A legless amphibian that resembles an earthworm."
+      - text: "olm"
+        why: "A blind cave amphibian, related to newts."
+      - text: "axolotl"
+        why: "A Mexican salamander, so an amphibian."
+
+  - id: zv-naozaj-medvede
+    basis: "7df06ec1"
+    type: pick
+    prompt: "Which of these animals are really bears?"
+    difficulty: 2
+    source: "https://animals.sandiegozoo.org/animals/sun-bear; https://animals.sandiegozoo.org/animals/sloth-bear; https://animals.sandiegozoo.org/animals/koala; https://animals.sandiegozoo.org/animals/red-panda; https://en.wikipedia.org/wiki/Bear"
+    correct:
+      - text: "giant panda"
+        why: "Although it eats bamboo, it is a bear."
+      - text: "sun bear"
+        why: "The smallest bear, found in south-east Asia."
+      - text: "sloth bear"
+        why: "It lives in southern Asia and sucks up termites."
+      - text: "spectacled bear"
+        why: "The only living bear of South America."
+      - text: "grizzly"
+        why: "A North American brown bear."
+      - text: "American black bear"
+        why: "It lives in North America."
+    wrong:
+      - text: "koala bear"
+        why: "A popular name, but the animal is a marsupial."
+      - text: "red panda"
+        why: "It is not closely related to the giant panda; it has a family of its own."
+      - text: "raccoon"
+        why: "It belongs to the raccoon family, not the bear family."
+      - text: "water bear"
+        why: "A microscopic animal, also called a tardigrade."
+
+  - id: zv-primaty
+    basis: "65151024"
+    type: pick
+    prompt: "Which of these animals are primates, the group that includes monkeys and humans?"
+    difficulty: 3
+    source: "https://www.sciencedaily.com/releases/2007/11/071101145003.htm; https://animals.sandiegozoo.org/animals/mandrill; https://animals.sandiegozoo.org/animals/orangutan; https://animals.sandiegozoo.org/animals/kinkajou; https://en.wikipedia.org/wiki/Primate"
+    correct:
+      - text: "ring-tailed lemur"
+        why: "A primate from Madagascar with a striped tail."
+      - text: "galago"
+        why: "A small nocturnal primate from Africa."
+      - text: "gibbon"
+        why: "A small ape from Asia."
+      - text: "mandrill"
+        why: "An African monkey with a colourful face."
+      - text: "marmoset"
+        why: "A tiny South American monkey."
+      - text: "orangutan"
+        why: "A great ape from Borneo and Sumatra."
+    wrong:
+      - text: "colugo"
+        why: "Called the flying lemur, it is the closest relative of primates, but not one of them."
+      - text: "treeshrew"
+        why: "It looks like a squirrel and has its own order of mammals."
+      - text: "kinkajou"
+        why: "It belongs to the raccoon family."
+      - text: "sloth"
+        why: "A relative of anteaters and armadillos."
+      - text: "meerkat"
+        why: "A mongoose, so a member of the carnivores."
+
+  - id: zv-vackovce
+    basis: "25886397"
+    type: pick
+    prompt: "Which of these animals are marsupials?"
+    difficulty: 2
+    source: "https://animals.sandiegozoo.org/animals/koala; https://animals.sandiegozoo.org/animals/wombat; https://animals.sandiegozoo.org/animals/opossum; https://australian.museum/learn/animals/mammals/red-kangaroo/; https://en.wikipedia.org/wiki/Marsupial"
+    correct:
+      - text: "kangaroo"
+        why: "The baby is born tiny and finishes growing in the pouch."
+      - text: "koala"
+        why: "An Australian marsupial and no bear at all."
+      - text: "wombat"
+        why: "An Australian marsupial that digs burrows."
+      - text: "Tasmanian devil"
+        why: "The largest carnivorous marsupial alive today."
+      - text: "opossum"
+        why: "An American marsupial."
+      - text: "brushtail possum"
+        why: "An Australian marsupial that also lives in the suburbs."
+      - text: "sugar glider"
+        why: "A gliding marsupial that loves to feast on sap and nectar."
+    wrong:
+      - text: "platypus"
+        why: "An egg-laying mammal, not a marsupial."
+      - text: "echidna"
+        why: "It lays eggs too and, like the platypus, is a monotreme."
+      - text: "dingo"
+        why: "An Australian wild dog, a placental mammal."
+      - text: "armadillo"
+        why: "An armoured American mammal with no pouch."
+      - text: "flying fox"
+        why: "A bat, not a marsupial."
+
+  - id: zv-poradie-vyhynutia
+    basis: "04b5c903"
+    type: order
+    prompt: "Order these extinct animals by the year the last one was reliably seen alive (earliest first)."
+    direction: asc
+    difficulty: 3
+    source: "https://publicdomainreview.org/collection/extinct-animals/; https://www.livescience.com/animals/extinct-species/it-was-clearly-a-human-assault-on-the-species-the-fate-of-the-great-auk; https://www.ascleiden.nl/news/quaggas-and-diamonds-possible-relationship-between-diamond-mining-and-species-extinction; https://www.scientificamerican.com/blog/history-of-geology/september-7-1936-the-last-thylacine/; https://worldanimalrescuenetwork.org/wildlife-guides/extinct-animals/pyrenean-ibex/; https://en.wikipedia.org/wiki/Steller%27s_sea_cow"
+    items:
+      - { text: "aurochs", value: 1627, why: "The last cow died in the Jaktorów Forest in Poland." }
+      - { text: "dodo", value: 1662, why: "The last reliable sighting on Mauritius." }
+      - { text: "Steller's sea cow", value: 1768, why: "Officially extinct 27 years after Steller discovered it." }
+      - { text: "great auk", value: 1844, why: "Fishermen killed the last breeding pair off the coast of Iceland." }
+      - { text: "quagga", value: 1883, why: "The last one died at Artis Zoo in Amsterdam." }
+      - { text: "thylacine", value: 1936, why: "The last known one died at Hobart Zoo." }
+      - { text: "Pyrenean ibex", value: 2000, why: "The last female, Celia, was killed by a falling tree." }
+
+  - id: zv-poradie-dozitie
+    basis: "a94ca872"
+    type: order
+    prompt: "Order these animals by the greatest age ever recorded (longest-lived first)."
+    direction: desc
+    unit: "years"
+    difficulty: 1
+    source: "https://genomics.senescence.info/species/entry.php?species=Balaena_mysticetus"
+    items:
+      - { text: "bowhead whale", value: 211, why: "A figure from the wild." }
+      - { text: "Galápagos giant tortoise", value: 177, why: "It lived this long in captivity." }
+      - { text: "human", value: 122.5, why: "Jeanne Calment." }
+      - { text: "Asian elephant", value: 79.6, why: "The oldest elephant in captivity." }
+      - { text: "horse", value: 57, why: "The oldest horse in captivity." }
+      - { text: "domestic cat", value: 30, why: "Unconfirmed records claim up to 37 years." }
+      - { text: "house mouse", value: 4, why: "The oldest mouse in captivity." }
+
+  - id: zv-poradie-gravidita
+    basis: "e43d7a38"
+    type: order
+    prompt: "Order these mammals by the length of pregnancy (longest first)."
+    direction: desc
+    unit: "days"
+    difficulty: 2
+    source: "https://genomics.senescence.info/species/entry.php?species=Loxodonta_africana"
+    items:
+      - { text: "African elephant", value: 670, why: "Almost 22 months." }
+      - { text: "giraffe", value: 457, why: "More than 15 months." }
+      - { text: "horse", value: 337, why: "About 11 months." }
+      - { text: "human", value: 280, why: "Nine months, or roughly 40 weeks." }
+      - { text: "hippopotamus", value: 234, why: "Despite its size, shorter than in humans." }
+      - { text: "dog", value: 63, why: "About two months." }
+      - { text: "house mouse", value: 19, why: "Not quite three weeks." }
+
+  - id: zv-poradie-hmotnost
+    basis: "d8086cf4"
+    type: order
+    prompt: "Order these animals by the average weight of an adult (heaviest first)."
+    direction: desc
+    unit: "kg"
+    difficulty: 2
+    source: "https://genomics.senescence.info/species/entry.php?species=Ceratotherium_simum"
+    items:
+      - { text: "white rhinoceros", value: 2175, why: "More than two tonnes." }
+      - { text: "walrus", value: 1012, why: "About a tonne." }
+      - { text: "American bison", value: 630, why: "More than half a tonne." }
+      - { text: "polar bear", value: 475, why: "The largest bear and the largest land carnivore." }
+      - { text: "lion", value: 175, why: "Males are considerably heavier than lionesses." }
+      - { text: "ostrich", value: 111, why: "The heaviest living bird." }
+      - { text: "red kangaroo", value: 55, why: "The largest kangaroo and Australia's largest native land mammal." }
+
+  - id: zv-poradie-nohy
+    basis: "c1593153"
+    type: order
+    prompt: "Order these animals by the number of legs (most first)."
+    direction: desc
+    unit: "legs"
+    difficulty: 1
+    source: "https://www.fisheries.noaa.gov/species/american-lobster; https://australian.museum/learn/animals/spiders/; https://australian.museum/learn/animals/insects/; https://en.wikipedia.org/wiki/Decapoda"
+    items:
+      - { text: "lobster", value: 10, why: "Ten legs, two of which are big claws." }
+      - { text: "spider", value: 8, why: "Every arachnid has four pairs of legs." }
+      - { text: "ant", value: 6, why: "Three pairs of legs, like all insects." }
+      - { text: "dog", value: 4, why: "On all fours, like most mammals." }
+      - { text: "hen", value: 2, why: "Birds walk on two; their wings are modified front limbs." }
+
+  - id: zv-najviac-noh
+    basis: "1fa8cc1c"
+    type: number
+    prompt: "A female Eumillipes persephone holds the record for the most legs of any animal on Earth. How many did she have?"
+    answer: 1306
+    unit: "legs"
+    scale: log
+    tolerance: 0.15
+    why: "She was found in 2020 in an Australian drill hole 60 metres underground: the first millipede that really has more than a thousand legs."
+    difficulty: 3
+    source: "https://www.nature.com/articles/s41598-021-02447-0; https://en.wikipedia.org/wiki/Eumillipes"
+
+  - id: zv-martha
+    basis: "655ddead"
+    type: number
+    prompt: "In which year did Martha, the world's last passenger pigeon, die at Cincinnati Zoo?"
+    answer: 1914
+    scale: linear
+    tolerance: 10
+    why: "1 September 1914, the end of a species that once numbered billions."
+    difficulty: 3
+    source: "https://www.lindahall.org/about/news/scientist-of-the-day/martha-the-pigeon/; https://en.wikipedia.org/wiki/Martha_(passenger_pigeon)"
+
+  - id: zv-rybar-km
+    basis: "91f3a8a0"
+    type: number
+    prompt: "How many kilometres do Arctic terns from Greenland fly in a year on their zigzag journey to Antarctica and back?"
+    answer: 71000
+    unit: "km"
+    scale: log
+    tolerance: 0.2
+    why: "The Arctic tern enjoys two summers every year; one tracked bird flew 96,000 km in 2016."
+    difficulty: 3
+    source: "https://www.nationalgeographic.com/animals/article/100111-worlds-longest-migration-arctic-tern-bird; https://www.nwf.org/Educational-Resources/Wildlife-Guide/Birds/Arctic-Tern; https://en.wikipedia.org/wiki/Arctic_tern"
+
+  - id: zv-panda-mlada
+    basis: "e07c6368"
+    type: number
+    prompt: "How many grams does a newborn giant panda cub weigh?"
+    answer: 110
+    unit: "g"
+    scale: log
+    tolerance: 0.25
+    why: "Just 85 to 142 grams, about as much as a bar of soap. It is pink, covered in short white fur and helpless."
+    difficulty: 2
+    source: "https://animals.sandiegozoo.org/animals/giant-panda; https://en.wikipedia.org/wiki/Giant_panda"
+
+  - id: zv-latimeria-rok
+    basis: "95c3e91a"
+    type: number
+    prompt: "In which year was the first living coelacanth, a fish thought to have died out with the dinosaurs, caught off South Africa?"
+    answer: 1938
+    scale: linear
+    tolerance: 10
+    why: "22 December 1938; until then it was thought to have been extinct for about 70 million years."
+    difficulty: 3
+    source: "https://www.lindahall.org/about/news/scientist-of-the-day/marjorie-courtenay-latimer/; https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html; https://en.wikipedia.org/wiki/Coelacanth"
+
+  - id: zv-chobotnica-srdcia
+    basis: "859fc17f"
+    type: choice
+    prompt: "How many hearts does an octopus have?"
+    difficulty: 1
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6899024/; https://en.wikipedia.org/wiki/Octopus"
+    correct: { text: "three", why: "One drives blood round the body and two pump it through the gills." }
+    wrong:
+      - { text: "one", why: "One is the main one, but it also has two gill hearts." }
+      - { text: "two", why: "It has two at the gills only, plus a main heart." }
+      - { text: "eight", why: "It has eight arms, not hearts." }
+
+  - id: zv-hroch-pribuzny
+    basis: "b09e0d0f"
+    type: choice
+    prompt: "Which animals are the closest living relatives of the hippopotamus?"
+    difficulty: 2
+    source: "https://www.rom.on.ca/blogs/hippos-and-whales-unlikely-cousins; https://www.abc.net.au/science/articles/2005/01/25/1288325.htm; https://en.wikipedia.org/wiki/Hippopotamus"
+    correct: { text: "whales and dolphins", why: "Both genes and fossils confirm it." }
+    wrong:
+      - { text: "pigs", why: "They look similar, but whales are closer to the hippo." }
+      - { text: "rhinoceroses", why: "Rhinos are odd-toed hoofed animals, related to horses." }
+      - { text: "elephants", why: "Elephants belong to a completely different branch of mammals." }
+
+  - id: zv-tucniaky-kontinent
+    basis: "9e89cdb6"
+    type: choice
+    prompt: "On which of these continents do penguins live in the wild?"
+    difficulty: 2
+    source: "https://animals.sandiegozoo.org/animals/african-penguin; https://en.wikipedia.org/wiki/African_penguin"
+    correct: { text: "Africa", why: "The African penguin lives along the rocky coast of southern Africa." }
+    wrong:
+      - { text: "Europe", why: "Penguins live almost entirely in the southern hemisphere." }
+      - { text: "Asia", why: "Penguins never made it to Asia." }
+      - { text: "North America", why: "The northernmost penguin, the Galápagos penguin, lives on the Galápagos near the equator." }
+
+  - id: zv-stonozka-100
+    basis: "a710c7ca"
+    type: choice
+    prompt: "Which of these numbers of legs can no centipede have?"
+    difficulty: 3
+    source: "https://australian.museum/learn/animals/centipedes/; https://en.wikipedia.org/wiki/Centipede"
+    correct: { text: "100", why: "A centipede always has an odd number of pairs of legs, so none has exactly 100." }
+    wrong:
+      - { text: "30", why: "15 pairs is the smallest number an adult centipede has." }
+      - { text: "42", why: "Many large centipedes have 21 pairs of legs." }
+      - { text: "46", why: "Some large centipedes have 23 pairs of legs." }
