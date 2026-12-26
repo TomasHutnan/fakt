@@ -51,7 +51,7 @@ const MEASURES: Record<string, string> = Object.fromEntries(
     thousand: "tis. tisíc tisíce thousand",
     million: "mil. milión milióny milióna miliónov million",
     billion: "mld. miliarda miliardy miliárd billion",
-    year: "rokov roky ročne year years yearly",
+    year: "rok rokov roky ročne year years yearly",
     month: "mesiac mesiacov month months",
     day: "deň dni dní day days",
     hour: "h hodina hodiny hodín hour hours",
@@ -59,11 +59,10 @@ const MEASURES: Record<string, string> = Object.fromEntries(
     s: "s sekunda sekundy sekúnd second seconds",
     mm: "mm", cm: "cm", m: "m meter metre metrov metres", km: "km kilometrov kilometres",
     "km²": "km² km2", "m²": "m² m2", "m³": "m³ m3", ha: "ha hektárov hectares",
-    "km/h": "km/h", "km/s": "km/s", "m/s": "m/s",
     mg: "mg", g: "g gramov grams", kg: "kg", t: "t ton tonne tonnes",
     ml: "ml", l: "l litrov liter litre litres", kcal: "kcal", "°C": "°C", "°": "° degrees stupňov", "%": "% percent",
     W: "W", kW: "kW", MW: "MW", GW: "GW", kWh: "kWh", MWh: "MWh", kB: "kB", MB: "MB", GB: "GB", TB: "TB",
-    EUR: "€ eur euro euros", eurocent: "eurocentov cents", USD: "USD $ dolárov dollars", GBP: "GBP £ libier pounds", CZK: "Kč CZK", CSK: "Kčs", SKK: "Sk korún koruna korunas", BTC: "BTC",
+    EUR: "€ eur euro euros", eurocent: "eurocentov cents", USD: "USD $ dolárov dollars", GBP: "GBP £ libier pounds", CZK: "Kč CZK", CSK: "Kčs", SKK: "Sk", BTC: "BTC",
     SHU: "SHU",
   }).flatMap(([name, words]) => [name, ...words.split(" ")].map((w) => [w, name])),
 );
@@ -72,8 +71,8 @@ const MEASURES: Record<string, string> = Object.fromEntries(
 export function unitKey(unit: string): string {
   return unit
     .replace(/\bm n\. m\./, "m")
-    .split(/\s+|\/(?=rok|year)/)
-    .map((w) => MEASURES[w] ?? (w === "rok" ? "year" : ""))
+    .split(/\s+|\//)
+    .map((w) => MEASURES[w] ?? "")
     .filter(Boolean)
     .join(" ");
 }

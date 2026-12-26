@@ -48,9 +48,9 @@ describe("English packs against their Slovak originals", () => {
       const other = pack("en", [{ ...enCard, unit: en } as Question]);
       return !compareTranslation(pack("sk", [card]), other, extras({ basis: { hory: basisOf(card) } })).errors.length;
     };
-    for (const [sk, en] of [["m n. m.", "m"], ["km2", "km²"], ["mil. km2", "million km²"], ["obyvateľov", "people"], ["pásiem", "time zones"], ["rok"], ["rok narodenia"], ["l/rok", "l/year"], ["mil. eur", "million €"], ["min.", "minutes"], ["hodín ročne", "hours yearly"], ["mil. eur", "million EUR"], ["Sk", "SKK"], ["€/rok", "€/year"], []])
+    for (const [sk, en] of [["m n. m.", "m"], ["km2", "km²"], ["mil. km2", "million km²"], ["obyvateľov", "people"], ["pásiem", "time zones"], ["rok"], ["rok narodenia"], ["l/rok", "l/year"], ["mil. eur", "million €"], ["min.", "minutes"], ["hodín ročne", "hours yearly"], ["mil. eur", "million EUR"], ["Sk", "SKK"], ["€/rok", "€/year"], ["km/h", "km/h"], ["l/ročne", "l/yearly"], []])
       expect(ok(sk, en), `${sk} → ${en}`).toBe(true);
-    for (const [sk, en] of [["m", "km"], ["mil. km2", "km²"], ["mld. USD", "million USD"], ["mil. USD", "million EUR"], ["min", "hours"], ["dní", "years"], ["GW", "MW"], ["Kčs", "SKK"], ["km"], ["obyvateľov"], ["Sk", "EUR"], ["m³/rok", "m²/year"], [undefined, "km"], [undefined, "years"]])
+    for (const [sk, en] of [["m", "km"], ["mil. km2", "km²"], ["mld. USD", "million USD"], ["mil. USD", "million EUR"], ["min", "hours"], ["dní", "years"], ["GW", "MW"], ["Kčs", "SKK"], ["km"], ["obyvateľov"], ["Sk", "EUR"], ["m³/rok", "m²/year"], ["km/h", "km/s"], ["m³/s", "l/s"], [undefined, "km"], [undefined, "years"]])
       expect(ok(sk, en), `${sk} → ${en}`).toBe(false);
     const en = pack("en", [{ ...enCard, unit: "km" } as Question]);
     const sk = num({ unit: "m n. m." });
