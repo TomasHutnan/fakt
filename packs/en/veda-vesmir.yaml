@@ -627,7 +627,7 @@ questions:
         why: "A compound of carbon and oxygen, CO2."
 
   - id: skleniove-plyny
-    basis: "d45ee276"
+    basis: "ba1c4710"
     type: pick
     prompt: "Which of these gases are greenhouse gases?"
     difficulty: 2

@@ -57,7 +57,7 @@ questions:
       - { text: "The power station had only two reactors", why: "It had four reactors, with two more under construction." }
 
   - id: katastrofy-bhopal
-    basis: "aac46e4b"
+    basis: "b3694bbd"
     type: pick
     prompt: "Which statements about the 1984 disaster in Bhopal, India, are true?"
     difficulty: 2

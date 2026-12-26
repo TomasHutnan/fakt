@@ -82,8 +82,7 @@ questions:
         why: "She is from Nagpur in India; the shortest man, Chandra Bahadur Dangi, was from Nepal."
 
   - id: slovaci-cesi-rekordy
-    basis: "7ed55341"
-    adapted: "The 800 m record is called the oldest outdoor one, to exclude older indoor (short track) records."
+    basis: "c2d195ac"
     type: pick
     prompt: "Which of these records really belong to Slovak or Czech athletes?"
     difficulty: 3
@@ -155,8 +154,7 @@ questions:
         why: "It held the record from 2011 to 2019, before Ed Sheeran, Elton John and Taylor Swift passed it."
 
   - id: sportovi-rekordmani
-    basis: "1e1e7847"
-    adapted: "International goals and pole vault are labelled as men's records, as the cited sources do; women's records differ."
+    basis: "04116068"
     type: pick
     prompt: "Which of these sporting records are paired with the right record holder?"
     difficulty: 2
@@ -425,8 +423,7 @@ questions:
       - { text: "U2 – 360° Tour", value: 735, why: "The record holder around 2011." }
 
   - id: rok-rekordov
-    basis: "3572883d"
-    adapted: "The 800 m record is called the oldest outdoor one, to exclude older indoor (short track) records."
+    basis: "a44d35bd"
     type: order
     prompt: "Put these still-standing records in order of the year they were set, earliest first."
     direction: asc

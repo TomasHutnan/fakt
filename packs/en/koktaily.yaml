@@ -227,8 +227,7 @@ questions:
       - { text: "Whiskey Sour", why: "As the name suggests, it is made with whisky." }
 
   - id: zaklad-gin
-    basis: "b003249d"
-    adapted: "Gin Fizz swapped for Clover Club: the old name gave the answer away."
+    basis: "203506ca"
     type: pick
     prompt: "Which of these cocktails are based on gin, according to the IBA recipes?"
     difficulty: 2
@@ -251,8 +250,7 @@ questions:
       - { text: "Espresso Martini", why: "Despite the name, it is vodka with coffee, not gin." }
 
   - id: zaklad-whisky
-    basis: "5773fc3f"
-    adapted: "Whiskey Sour swapped for Mint Julep: the old name gave the answer away."
+    basis: "759881a6"
     type: pick
     prompt: "Which of these cocktails are based on whisky, according to the IBA recipes?"
     difficulty: 2

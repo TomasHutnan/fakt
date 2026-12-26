@@ -92,7 +92,7 @@ questions:
     prompt: "Ktoré tvrdenia o londýnskom moste Millennium a americkom moste Tacoma Narrows sú pravdivé?"
     difficulty: 1
     tags: [stavby, mosty]
-    source: "https://www.citybridgefoundation.org.uk/news-and-blog/its-25-up-for-londons-iconic-millennium-bridge; https://www.sciencedaily.com/releases/2005/11/051103080801.htm; https://www.wsdot.wa.gov/tnbhistory/collapse.htm; https://www.wsdot.wa.gov/tnbhistory/; https://www.historylink.org/file/5048; https://en.wikipedia.org/wiki/Millennium_Bridge,_London; https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+    source: "https://www.citybridgefoundation.org.uk/news-and-blog/its-25-up-for-londons-iconic-millennium-bridge; https://www.sciencedaily.com/releases/2005/11/051103080801.htm; https://www.wsdot.wa.gov/tnbhistory/collapse.htm; https://www.wsdot.wa.gov/tnbhistory/; https://www.historylink.org/file/5048; http://news.bbc.co.uk/2/hi/uk_news/741512.stm; https://en.wikipedia.org/wiki/Millennium_Bridge,_London; https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
     correct:
       - { text: "Most Millennium museli zatvoriť do troch dní po otvorení", why: "Otvorili ho v sobotu 10. júna 2000; Londýnčania mu začali hovoriť Wobbly Bridge, kolísavý most." }
       - { text: "Most Millennium rozkývali samotní chodci", why: "Nevedomky prispôsobovali krok jeho kývaniu, čím ho rozkývali ešte viac." }
@@ -105,7 +105,7 @@ questions:
       - { text: "Most Millennium museli zbúrať a postaviť nanovo", why: "Opravili ho tlmičmi a vo februári 2002 znovu otvorili." }
       - { text: "Most Millennium je určený aj pre autá", why: "Je to oceľová visutá lávka len pre chodcov." }
       - { text: "Na mieste mosta Tacoma už nikdy nepostavili nový", why: "Nový most otvorili na tom istom mieste v roku 1950." }
-      - { text: "Most Millennium otvorili presne načas", why: "Otvorili ho 10. júna 2000 a hneď sa ukázalo, že sa kýve." }
+      - { text: "Most Millennium otvorili presne načas", why: "Otvorili ho 10. júna 2000, asi o mesiac neskôr." }
 
   - id: preslapy-produkty
     type: pick
@@ -268,7 +268,7 @@ questions:
 
   - id: preslapy-pepsi
     type: pick
-    prompt: "Reklama Pepsi z roku 1996 ukazovala, že za zbierané Pepsi body sa dá získať stíhačka Harrier. Ktoré tvrdenia o tomto prípade sú pravdivé?"
+    prompt: "Reklama Pepsi z roku 1996 ukazovala, že za zbierané Pepsi body sa dá získať vojenské lietadlo. Ktoré tvrdenia o tomto prípade sú pravdivé?"
     difficulty: 2
     tags: [reklama, súd]
     source: "https://www.cbsnews.com/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet/; https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc."
@@ -276,10 +276,10 @@ questions:
       - { text: "Body sa dali dokúpiť za 10 centov kus", why: "To si všimol 21-ročný študent a od investorov zohnal 700 000 dolárov." }
       - { text: "Prípad skončil na súde", why: "Súd rozhodol, že nijaký rozumný človek nemohol ponuku brať vážne." }
       - { text: "Pepsi tvrdila, že reklama bola len vtip", why: "Podľa jej hovorcu ju „pochopili a zasmiali sa“ desiatky miliónov ľudí." }
-      - { text: "Pepsi neskôr reklamu upravila a cenu stíhačky zvýšila", why: "V novej verzii stála 700 miliónov bodov." }
+      - { text: "Pepsi neskôr reklamu upravila a cenu lietadla zvýšila", why: "V novej verzii stála 700 miliónov bodov." }
       - { text: "O prípade natočil Netflix dokumentárny seriál", why: "Pepsi, Where's My Jet? vyšiel v roku 2022." }
     wrong:
-      - { text: "Študent stíhačku nakoniec dostal", why: "Pepsi odmietla a súd jej dal za pravdu." }
+      - { text: "Študent lietadlo nakoniec dostal", why: "Pepsi odmietla a súd jej dal za pravdu." }
       - { text: "Za body sa dali získať len nápoje", why: "Menili sa aj za tričká či kožené bundy." }
       - { text: "Súdilo sa v Londýne", why: "Súdil americký federálny súd." }
       - { text: "Reklama ponúkala vrtuľník Apache", why: "Bola to stíhačka Harrier s kolmým štartom." }

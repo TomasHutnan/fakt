@@ -218,11 +218,11 @@ questions:
     type: pick
     prompt: Ktoré z týchto koktailov sú podľa receptov IBA postavené na gine?
     difficulty: 2
-    source: https://iba-world.com/cocktails/all-cocktails/
+    source: "https://iba-world.com/cocktails/all-cocktails/; https://iba-world.com/iba-cocktail/clover-club/"
     correct:
       - { text: "Negroni", why: "Gin, Campari a sladký vermút v pomere jedna k jednej k jednej." }
       - { text: "Dry Martini", why: "60 ml ginu a len 10 ml suchého vermútu." }
-      - { text: "Gin Fizz", why: "Gin s citrónom, sirupom a sódou." }
+      - { text: "Clover Club", why: "Gin s citrónom, malinovým sirupom a trochou bielka." }
       - { text: "French 75", why: "Gin s citrónom, dolievaný šampanským." }
       - { text: "Bramble", why: "Gin s citrónom a černicovým likérom na drvenom ľade." }
     wrong:
@@ -240,11 +240,11 @@ questions:
     type: pick
     prompt: Ktoré z týchto koktailov sú podľa receptov IBA postavené na whisky?
     difficulty: 2
-    source: https://iba-world.com/cocktails/all-cocktails/
+    source: "https://iba-world.com/cocktails/all-cocktails/; https://iba-world.com/iba-cocktail/mint-julep/"
     correct:
       - { text: "Manhattan", why: "Ražná whisky so sladkým vermútom a angosturou." }
       - { text: "Old Fashioned", why: "Bourbon alebo ražná whisky s kockou cukru a angosturou." }
-      - { text: "Whiskey Sour", why: "Bourbon s citrónom a sirupom, voliteľne s bielkom." }
+      - { text: "Mint Julep", why: "Bourbon s mätou, cukrom, vodou a drveným ľadom." }
       - { text: "Irish Coffee", why: "Írska whisky s horúcou kávou a smotanou." }
     wrong:
       - { text: "Horse's Neck", why: "Ten je podľa IBA z koňaku so zázvorovou limonádou." }

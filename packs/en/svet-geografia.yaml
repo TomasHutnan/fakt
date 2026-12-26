@@ -603,7 +603,7 @@ questions:
       - { text: "Ireland", why: "Vertical stripes, but green, white and orange." }
 
   - id: vlavo-jazda
-    basis: "3ae40ac4"
+    basis: "56d9e2a4"
     type: pick
     prompt: "In which countries do people drive on the left?"
     difficulty: 1
@@ -637,7 +637,7 @@ questions:
       - text: "Brazil"
         why: "Traffic keeps right."
       - text: "China (mainland)"
-        why: "Traffic keeps right."
+        why: "Mainland China drives on the right, Hong Kong and Macau on the left."
       - text: "Mexico"
         why: "Traffic keeps right."
 

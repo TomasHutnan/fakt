@@ -131,7 +131,7 @@ questions:
 
   - id: musaka-suroviny
     type: pick
-    prompt: Čo patrí do klasickej gréckej musaky s bešamelom?
+    prompt: Čo patrí do klasickej gréckej musaky?
     difficulty: 2
     source: "https://secretgreek.com/moussaka-a-multi-layered-origin-story/; https://en.wikipedia.org/wiki/Moussaka"
     correct:

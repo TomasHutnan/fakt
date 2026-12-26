@@ -138,8 +138,7 @@ questions:
       - { text: "custard", why: "A custard-based filling is a cheap imitation." }
 
   - id: musaka-suroviny
-    basis: "1c174b90"
-    adapted: "The prompt no longer says \"with béchamel\", because béchamel is one of the answers."
+    basis: "eff7d9b1"
     type: pick
     prompt: "What goes into a classic Greek moussaka?"
     difficulty: 2

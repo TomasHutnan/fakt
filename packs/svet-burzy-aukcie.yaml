@@ -270,20 +270,20 @@ questions:
 
   - id: ba-pravda-banksy
     type: pick
-    prompt: Ktoré tvrdenia o Banksyho obraze Girl with Balloon (Love is in the Bin) sú pravdivé?
+    prompt: Ktoré tvrdenia o Banksyho obraze Girl with Balloon sú pravdivé?
     difficulty: 2
     tags: [aukcie, umenie]
-    source: "https://www.sothebys.com/en/articles/sothebys-gets-banksyed-at-contemporary-art-auction-in-london https://www.npr.org/2021/10/14/1046134451/banksy-shredded-auction-sold-record"
+    source: "https://www.sothebys.com/en/articles/sothebys-gets-banksyed-at-contemporary-art-auction-in-london https://www.npr.org/2021/10/14/1046134451/banksy-shredded-auction-sold-record https://www.theartnewspaper.com/2018/10/17/banksy-sellers-stringent-instructions-for-sothebys-revealed"
     correct:
       - { text: "V októbri 2018 sa v Sotheby's v Londýne predal za 1 042 000 libier", why: "To je okolo 1,4 milióna dolárov." }
       - { text: "Skartovačka ukrytá v ráme sa spustila hneď po konci dražby", why: "Obraz sa čiastočne rozrezal." }
       - { text: "Po rozrezaní dostal názov Love is in the Bin", why: "Banksy dielo premenoval." }
       - { text: "V roku 2021 sa v Sotheby's predal znova za približne 25,4 milióna dolárov", why: "Bol to rekord pre tohto umelca." }
-      - { text: "Banksy na Instagrame potvrdil, že obraz sa naozaj skartoval a aukčný dom o tom nevedel", why: "Aukčný dom tvrdí to isté." }
+      - { text: "Banksy poprel, že by bol s aukčným domom vopred dohodnutý", why: "Aj Sotheby's uviedlo, že o ničom vopred nevedelo." }
     wrong:
       - { text: "Obraz po dražbe rozrezala galéria na žiadosť kupujúceho", why: "Skartovačka bola zabudovaná priamo v ráme." }
       - { text: "Skartovačka sa spustila až týždeň po dražbe v galérii", why: "Spustila sa hneď po dražbe." }
-      - { text: "Sotheby's o skartovačke vedelo vopred a zinscenovalo ju", why: "Aukčný dom tvrdí, že nič nevedel; Banksy to potvrdil." }
+      - { text: "Sotheby's o skartovačke vedelo vopred a zinscenovalo ju", why: "Sotheby's uviedlo, že o ničom vopred nevedelo, a Banksy poprel akúkoľvek dohodu." }
       - { text: "Po rozrezaní kupujúci obraz vrátil a cena pri ďalšom predaji bola nižšia", why: "Obraz sa neskôr predal za oveľa viac." }
       - { text: "V roku 2021 sa predal za približne 2,5 milióna dolárov", why: "Predal sa za približne 25,4 milióna dolárov." }
 

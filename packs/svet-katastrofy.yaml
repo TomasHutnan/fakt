@@ -61,7 +61,7 @@ questions:
       - { text: "Stala sa v noci z 2. na 3. decembra 1984", why: "Plyn unikol v noci a zasiahol obyvateľov okolia závodu." }
       - { text: "Unikol metylizokyanát", why: "Je to jedovatý medziprodukt, ktorý sa pri výrobe karbarylu používal." }
       - { text: "Závod stál v Bhópále, hlavnom meste štátu Madhjapradéš", why: "Bhópál leží v strednej Indii." }
-      - { text: "Vyrábali v ňom pesticídy", why: "Z karbarylu sa vyrábali rôzne pesticídy a herbicídy." }
+      - { text: "Vyrábali v ňom pesticídy", why: "Závod postavili na výrobu pesticídov a herbicídov na báze karbarylu." }
       - { text: "Do nádrže sa dostala voda a spustila prudkú reakciu", why: "Britský úrad HSE uvádza, že presné miesto vniknutia vody je neisté." }
       - { text: "Americká materská spoločnosť držala v indickej pobočke 50,9 % akcií", why: "Zvyšok patril indickým investorom." }
     wrong:

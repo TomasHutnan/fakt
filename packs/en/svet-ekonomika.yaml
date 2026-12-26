@@ -9,7 +9,7 @@ version: 1
 questions:
 
   - id: ek-top10-hdp
-    basis: "458e4683"
+    basis: "e75cf026"
     type: pick
     prompt: "Which of these countries are among the world's 10 largest economies by GDP at current prices (World Bank, 2025)?"
     difficulty: 1
@@ -592,10 +592,9 @@ questions:
     why: "The latest to join was Bulgaria, on 1 January 2026."
 
   - id: ek-vyber-auta-na-hlavu
-    basis: "77b6a182"
+    basis: "ac6191af"
     type: choice
     prompt: "Which country made the most cars per head of population in the world in 2024?"
-    adapted: "Asks about 2024 only: the sources cover 2007 and 2024, not every year between them."
     difficulty: 3
     asOf: "2024"
     tags: ["cars", "industry"]

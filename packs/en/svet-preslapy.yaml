@@ -91,7 +91,7 @@ questions:
       - { text: "The tilt now grows year after year", why: "After the work of 1993–2001, the tilt has in fact been slowly decreasing." }
 
   - id: preslapy-mosty
-    basis: "86f95e28"
+    basis: "e51de06a"
     type: pick
     prompt: "Which statements about London's Millennium Bridge and America's Tacoma Narrows Bridge are true?"
     difficulty: 1
@@ -279,8 +279,7 @@ questions:
       - { text: "The French trains had to be returned to the manufacturer", why: "The trains stayed; it was the platforms that were rebuilt." }
 
   - id: preslapy-pepsi
-    basis: "8f1f53fc"
-    adapted: "The prompt and options say military aircraft instead of Harrier jet, which would answer the Apache option."
+    basis: "9c7f98fe"
     type: pick
     prompt: "A 1996 Pepsi advert showed that collecting Pepsi Points could get you a military aircraft. Which statements about the case are true?"
     difficulty: 2

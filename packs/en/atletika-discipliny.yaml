@@ -172,7 +172,7 @@ questions:
         why: "The hammer is not in any of the usual combined events."
 
   - id: halove-ms-discipliny
-    basis: "d83b1363"
+    basis: "6da06769"
     type: pick
     prompt: "Which events are contested at the World Athletics Indoor Championships?"
     difficulty: 2

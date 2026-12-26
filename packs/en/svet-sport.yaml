@@ -628,7 +628,7 @@ questions:
         why: "It has Japanese roots in jujutsu, but as a separate sport it arose in Brazil."
 
   - id: sporty-z-usa
-    basis: "75ce38b1"
+    basis: "57495998"
     type: pick
     prompt: "Which of these sports originated in the USA?"
     difficulty: 1

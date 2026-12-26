@@ -409,12 +409,11 @@ questions:
         why: "It is from 1952."
 
   - id: ba-pravda-banksy
-    basis: "d0158ba5"
+    basis: "bcffd840"
     type: pick
     prompt: "Which statements about Banksy's work Girl with Balloon are true?"
     difficulty: 2
     source: "https://www.sothebys.com/en/articles/sothebys-gets-banksyed-at-contemporary-art-auction-in-london https://www.npr.org/2021/10/14/1046134451/banksy-shredded-auction-sold-record https://www.theartnewspaper.com/2018/10/17/banksy-sellers-stringent-instructions-for-sothebys-revealed"
-    adapted: "The last true option gives what Banksy and Sotheby's said, as reported by The Art Newspaper (source added)."
     correct:
       - text: "It sold for £1,042,000 at Sotheby's in London in October 2018"
         why: "That is around $1.4 million."
