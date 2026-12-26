@@ -1,0 +1,298 @@
+id: sk-firmy
+title: Firmy na Slovensku
+description: "Kto predá viac, kto naozaj zarába a kto skončil v strate: Lidl, Kaufland, Volkswagen, Martinus, McDonald's aj Horalky."
+category: peniaze
+lang: sk
+adult: false
+version: 1
+questions:
+  # Figures are for 2025 (or the business year closest to it) and need a yearly update.
+  # Bank profits are for the bank alone, without its subsidiaries, so that they compare.
+  # ================================================================ ORDER
+  - id: trzby-obchody
+    type: order
+    prompt: Zoraď obchody podľa ročných tržieb na Slovensku, od najvyšších.
+    direction: desc
+    unit: mil. €
+    difficulty: 1
+    asOf: "2025"
+    tags: [tržby, obchody]
+    source: "https://www.interez.sk/o-kupu-tesca-sa-vraj-zaujima-aj-majitel-lidla-v-hre-o-jeho-predajne-su-aj-dalsie-zname-retazce/; https://www.podnikajte.sk/financny-manazment/rebricek-top-50-najvacsich-firiem-na-slovensku-za-rok-2025; https://www.ecommerceslovakia.sk/slovenske-e-shopy-v-roku-2025-trzby-im-rastli-o-8-zisk-takmer-dvojnasobne-kto-patri-medzi-vitazov/; https://register.peniaze.sk/35849436-ikea-bratislava-s-r-o"
+    items:
+      - { text: "Lidl", value: 2280, why: "Jednotka medzi reťazcami, tržby mu stúpli o 5,6 %." }
+      - { text: "Kaufland", value: 1970, why: "Rástol najrýchlejšie z veľkých reťazcov, asi o 6 %." }
+      - { text: "Tesco", value: 1730, why: "Kedysi slovenská jednotka, dnes trojka." }
+      - { text: "Billa", value: 923, why: "Tržby stúpli o 5 %, no rok skončila v strate." }
+      - { text: "Alza", value: 617.5, why: "Najväčší e-shop na Slovensku, medziročne o 14,5 % viac." }
+      - { text: "GymBeam", value: 208, why: "Košický e-shop s výživou pre športovcov vyrástol o štvrtinu." }
+      - { text: "IKEA", value: 144.8, why: "Tržby spoločnosti IKEA Bratislava." }
+      - { text: "Martinus", value: 57.8, why: "Kníhkupectvo, ktorému tržby stúpli asi o desatinu." }
+
+  - id: zisk-obchody
+    type: order
+    prompt: Zoraď obchody a reštaurácie podľa čistého zisku na Slovensku, od najvyššieho.
+    direction: desc
+    unit: mil. €
+    difficulty: 3
+    asOf: "2025"
+    tags: [zisk, obchody]
+    source: "https://www.interez.sk/o-kupu-tesca-sa-vraj-zaujima-aj-majitel-lidla-v-hre-o-jeho-predajne-su-aj-dalsie-zname-retazce/; https://www.interez.sk/znamy-fastfood-skoncil-v-strate-mcdonalds-zarobil-miliony-takto-dopadol-suboj-velkych-znaciek/; https://register.peniaze.sk/35849436-ikea-bratislava-s-r-o; https://register.peniaze.sk/45503249-martinus-s-r-o; https://register.peniaze.sk/31443923-panta-rhei-s-r-o"
+    items:
+      - { text: "Lidl", value: 90.9, why: "V rekordnom roku 2023 to bolo takmer 160 miliónov." }
+      - { text: "Tesco", value: 26.4, why: "V roku 2023 malo zisk vyše 82 miliónov." }
+      - { text: "McDonald's", value: 14.4, why: "Pri tržbách iba 57 miliónov." }
+      - { text: "IKEA", value: 6.3, why: "Medziročne o 24 % menej." }
+      - { text: "Martinus", value: 1.3, why: "Takmer dvojnásobok oproti predošlému roku." }
+      - { text: "Panta Rhei", value: -0.2, why: "Mierna strata, asi 206-tisíc eur." }
+      - { text: "Billa", value: -8, why: "Strata napriek tržbám vyše 900 miliónov." }
+
+  - id: najvacsie-firmy-trzby
+    type: order
+    prompt: Zoraď slovenské firmy podľa tržieb, od najvyšších.
+    direction: desc
+    unit: mil. €
+    difficulty: 2
+    asOf: "2025"
+    tags: [tržby]
+    source: "https://www.podnikajte.sk/financny-manazment/rebricek-top-50-najvacsich-firiem-na-slovensku-za-rok-2025"
+    items:
+      - { text: "Volkswagen Slovakia", value: 12023.9, why: "Najväčšia firma na Slovensku." }
+      - { text: "Kia (Žilina)", value: 7117.6, why: "Tržby klesli o 12 %, no druhé miesto udržala." }
+      - { text: "Slovnaft", value: 5612.8, why: "Bratislavská rafinéria je tretia v rebríčku." }
+      - { text: "Stellantis (Trnava)", value: 4431.4, why: "Tržby trnavskej automobilky sa viac než zdvojnásobili." }
+      - { text: "Slovenské elektrárne", value: 3756.4, why: "Podľa tržieb piate, podľa zisku prvé." }
+      - { text: "U. S. Steel Košice", value: 2396.8, why: "Oceliari skončili v strate 56 miliónov." }
+      - { text: "Samsung (Galanta)", value: 1733.5, why: "Jedenáste miesto v rebríčku." }
+      - { text: "ESET", value: 740.2, why: "Najväčšia IT firma v prvej päťdesiatke." }
+
+  - id: najvacsie-firmy-zisk
+    type: order
+    prompt: Zoraď slovenské firmy podľa čistého zisku, od najvyššieho.
+    direction: desc
+    unit: mil. €
+    difficulty: 3
+    asOf: "2025"
+    tags: [zisk]
+    source: "https://www.podnikajte.sk/financny-manazment/rebricek-top-50-najvacsich-firiem-na-slovensku-za-rok-2025; https://www.teraz.sk/ekonomika/najvyssi-zisk-za-rok-2025-dosiahli-sl/976156-clanok.html; https://www.mediaguru.cz/rust-medialniho-byznysu-na-slovensku-zpomalil"
+    items:
+      - { text: "Slovenské elektrárne", value: 979, why: "Najziskovejšia firma v krajine." }
+      - { text: "Kia (Žilina)", value: 451, why: "Zisk jej klesol o tretinu, a aj tak je druhá." }
+      - { text: "Slovenská sporiteľňa", value: 299.3, why: "Najziskovejšia banka." }
+      - { text: "Volkswagen Slovakia", value: 226.5, why: "Tržby najvyššie v krajine, zisk nie." }
+      - { text: "Slovnaft", value: 195.8, why: "Zisk medziročne klesol takmer o polovicu." }
+      - { text: "Slovak Telekom", value: 124.3, why: "Najziskovejší z telefónnych operátorov." }
+      - { text: "ESET", value: 63.9, why: "Pri tržbách 740 miliónov." }
+      - { text: "Markíza", value: 26.8, why: "Najziskovejšia mediálna firma na Slovensku." }
+
+  - id: banky-zisk
+    type: order
+    prompt: Zoraď banky na Slovensku podľa čistého zisku, od najvyššieho.
+    direction: desc
+    unit: mil. €
+    difficulty: 2
+    asOf: "2025"
+    tags: [zisk, banky]
+    source: "https://www.podnikajte.sk/financny-manazment/rebricek-top-50-najvacsich-firiem-na-slovensku-za-rok-2025; https://www.interez.sk/vub-ani-tatra-banka-to-nie-su-bankovy-trh-ma-noveho-skokana-roka-banky-zverejnili-svoje-zisky/"
+    note: "Samotné banky bez dcérskych firiem. Banky samy uvádzajú vyššie čísla za celú skupinu (napr. Slovenská sporiteľňa 310,3 mil. €)."
+    items:
+      - { text: "Slovenská sporiteľňa", value: 299.3, why: "Z veľkých bánk zarobila najviac." }
+      - { text: "VÚB", value: 268.6, why: "Zisk stúpol asi o 7 %." }
+      - { text: "Tatra banka", value: 240.1, why: "Zisk stúpol o 11 %." }
+      - { text: "ČSOB", value: 72.8, why: "Zisk klesol o 19 %." }
+      - { text: "Prima banka", value: 46.1, why: "Zisk vyskočil o polovicu." }
+
+  # ================================================================ NUMBER
+  - id: lidl-zisk
+    type: number
+    prompt: Lidl mal na Slovensku ročné tržby 2 280 miliónov eur. Koľko miliónov mu z nich zostalo ako čistý zisk?
+    answer: 91
+    unit: mil. €
+    scale: log
+    tolerance: 0.1
+    difficulty: 2
+    asOf: "2025"
+    tags: [zisk, obchody]
+    why: "Zo 100 eur v pokladnici zostali Lidlu asi 4 eurá. V roku 2023 mal zisk takmer 160 miliónov."
+    source: "https://www.interez.sk/lidl-roky-kraloval-kaufland-tento-rok-prekvapil-hlasi-rekordny-zisk-a-avizuje-dalsiu-expanziu/"
+
+  - id: kaufland-trzby
+    type: number
+    prompt: Kaufland na Slovensku za rok čisto zarobil 90,7 milióna eur. Koľko miliónov eur mal tržby?
+    answer: 1970
+    unit: mil. €
+    scale: log
+    tolerance: 0.1
+    difficulty: 3
+    asOf: "2025"
+    tags: [tržby, obchody]
+    why: "Zisk bol asi 4,60 eura z každých 100 eur tržieb. Lidl zarobil skoro na chlp rovnako."
+    source: "https://www.interez.sk/o-kupu-tesca-sa-vraj-zaujima-aj-majitel-lidla-v-hre-o-jeho-predajne-su-aj-dalsie-zname-retazce/"
+
+  - id: volkswagen-zisk
+    type: number
+    prompt: Volkswagen Slovakia mal v roku 2025 tržby 12 024 miliónov eur. Aký mal čistý zisk?
+    answer: 226.5
+    unit: mil. €
+    scale: log
+    tolerance: 0.1
+    difficulty: 3
+    asOf: "2025"
+    tags: [zisk, autá]
+    why: "Zo 100 eur tržieb mu zostali necelé 2 eurá. Kia mala tržby oveľa nižšie, no zarobila dvakrát toľko."
+    source: "https://www.podnikajte.sk/financny-manazment/rebricek-top-50-najvacsich-firiem-na-slovensku-za-rok-2025"
+
+  - id: martinus-zisk
+    type: number
+    prompt: Kníhkupectvo Martinus malo ročné tržby 57,8 milióna eur. Koľko tisíc eur z toho bol čistý zisk?
+    answer: 1316
+    unit: tis. €
+    scale: log
+    tolerance: 0.15
+    difficulty: 3
+    asOf: "2025"
+    tags: [zisk, knihy]
+    why: "Asi 2,30 eura zo 100 eur tržieb. O rok skôr to bola len polovica."
+    source: "https://register.peniaze.sk/45503249-martinus-s-r-o; https://www.ecommerceslovakia.sk/slovenske-e-shopy-v-roku-2025-trzby-im-rastli-o-8-zisk-takmer-dvojnasobne-kto-patri-medzi-vitazov/"
+
+  - id: mcdonalds-zisk
+    type: number
+    prompt: Firma McDonald's Slovakia mala v roku 2025 tržby 57 miliónov eur. Koľko miliónov z toho bol čistý zisk?
+    answer: 14.4
+    unit: mil. €
+    scale: log
+    tolerance: 0.1
+    difficulty: 2
+    asOf: "2025"
+    tags: [zisk, jedlo]
+    why: "Štvrtina tržieb! KFC na Slovensku skončilo podľa poslednej závierky v strate 1,6 milióna."
+    source: "https://www.interez.sk/znamy-fastfood-skoncil-v-strate-mcdonalds-zarobil-miliony-takto-dopadol-suboj-velkych-znaciek/"
+
+  - id: markiza-zisk
+    type: number
+    prompt: Televízia Markíza mala v roku 2025 tržby 162 miliónov eur. Koľko miliónov čisto zarobila?
+    answer: 26.8
+    unit: mil. €
+    scale: log
+    tolerance: 0.1
+    difficulty: 2
+    asOf: "2025"
+    tags: [zisk, televízia]
+    why: "Zo 100 eur tržieb jej zostalo asi 16,60 eura. Zisk aj tak klesol o 4 %."
+    source: "https://www.mediaguru.cz/rust-medialniho-byznysu-na-slovensku-zpomalil"
+
+  - id: slovan-trzby
+    type: number
+    prompt: V roku 2024 hral Slovan Bratislava Ligu majstrov a mal tržby 39,6 milióna eur. Koľko miliónov to bolo o rok neskôr, bez nej?
+    answer: 28.1
+    unit: mil. €
+    scale: log
+    tolerance: 0.08
+    difficulty: 2
+    asOf: "2025"
+    tags: [tržby, futbal]
+    why: "O vyše 11 miliónov menej. Rekordný zisk 7,8 milióna vystriedala strata asi milión."
+    source: "https://sportweb.pravda.sk/futbal/nike-liga/clanok/796425-nike-liga-sk-slovan-bratislava-ivan-kmotrik-vladimir-weiss-tehelne-pole-dunajska-streda/; https://sportnet.sme.sk/spravy/futbal-slovan-bratislava-hospodarenie-rok-2025-hodnotenie-nike-liga-2025-2026/"
+
+  - id: horalky-kusy
+    type: number
+    prompt: Koľko miliónov Horaliek vyrobia v Seredi za rok?
+    answer: 250
+    unit: mil. kusov
+    scale: log
+    tolerance: 0.1
+    difficulty: 2
+    asOf: "2026"
+    tags: [jedlo]
+    why: "To je skoro 700-tisíc kusov denne. Napriek tomu bol výrobca v roku 2025 v miernej strate."
+    source: "https://www.bratislavak.sk/clanky/14387/vyrobca-horaliek-prvykrat-po-zmene-majitela-skoncil-v-strate-znamena-to-pre-oblubene-keksiky-problem"
+
+  - id: dm-nakupy
+    type: number
+    prompt: Koľko tisíc nákupov denne urobia Slováci v drogérii dm?
+    answer: 101
+    unit: tis. nákupov
+    scale: log
+    tolerance: 0.1
+    difficulty: 2
+    asOf: "2026-09"
+    tags: [obchody]
+    why: "Za obchodný rok to bolo 37 miliónov nákupov a obrat 634 miliónov eur."
+    source: "https://sita.sk/dm-drogerie-markt-hlasi-rekordne-vysledky-slovaci-v-jej-predajniach-nakupili-37-milionov-raz-firma-prekvapila-aj-vyvojom-cien/"
+
+  # ================================================================ PICK
+  - id: v-strate
+    type: pick
+    prompt: Ktoré z týchto firiem skončili rok 2025 v strate?
+    difficulty: 3
+    asOf: "2025"
+    tags: [zisk]
+    source: "https://www.podnikajte.sk/financny-manazment/rebricek-top-50-najvacsich-firiem-na-slovensku-za-rok-2025; https://www.teraz.sk/ekonomika/najvyssi-zisk-za-rok-2025-dosiahli-sl/976156-clanok.html; https://www.startitup.sk/slovensky-milionar-predal-vyrobcu-horaliek-na-vrchole-firma-sa-potom-prepadla-zo-zisku-175-miliona-eur-do-straty-475-tisic-eur/; https://sportweb.pravda.sk/futbal/nike-liga/clanok/796425-nike-liga-sk-slovan-bratislava-ivan-kmotrik-vladimir-weiss-tehelne-pole-dunajska-streda/; https://www.startitup.sk/jedna-slovenska-firma-zarobila-979-milionov-eur-prekonala-4-automobilky-dokopy/; https://www.interez.sk/znamy-fastfood-skoncil-v-strate-mcdonalds-zarobil-miliony-takto-dopadol-suboj-velkych-znaciek/; https://www.mediaguru.cz/rust-medialniho-byznysu-na-slovensku-zpomalil; https://register.peniaze.sk/35849436-ikea-bratislava-s-r-o"
+    correct:
+      - { text: "Billa", why: "Strata asi 8 miliónov eur pri tržbách 923 miliónov." }
+      - { text: "U. S. Steel Košice", why: "Strata 56 miliónov eur." }
+      - { text: "Tatry Mountain Resorts (lyžiarske strediská)", why: "Strata 58 miliónov eur, druhá najväčšia na Slovensku." }
+      - { text: "I.D.C. Holding (výrobca Horaliek)", why: "Strata asi 475-tisíc eur, o rok skôr zisk 17,5 milióna." }
+      - { text: "Slovan Bratislava (futbal)", why: "Strata asi milión eur po rekordnom roku s Ligou majstrov." }
+      - { text: "Metro (veľkoobchod)", why: "Strata 1,8 milióna eur." }
+      - { text: "Volvo Car Slovakia", why: "Strata 36,8 milióna eur; továreň pri Košiciach ešte nemala tržby." }
+    wrong:
+      - { text: "Lidl", why: "Zisk 90,9 milióna eur." }
+      - { text: "McDonald's Slovakia", why: "Zisk 14,4 milióna eur." }
+      - { text: "Markíza", why: "Zisk 26,8 milióna eur." }
+      - { text: "Volkswagen Slovakia", why: "Zisk 226,5 milióna eur." }
+      - { text: "Kia (Žilina)", why: "Zisk 451 miliónov eur." }
+      - { text: "Orange Slovensko", why: "Zisk 90,5 milióna eur." }
+      - { text: "ESET", why: "Zisk 63,9 milióna eur." }
+      - { text: "Alza", why: "Zisk 5,4 milióna eur." }
+      - { text: "IKEA Bratislava", why: "Zisk 6,3 milióna eur." }
+
+  - id: trzby-nad-miliardu
+    type: pick
+    prompt: Ktoré z týchto firiem mali na Slovensku v roku 2025 tržby nad miliardu eur?
+    difficulty: 2
+    asOf: "2025"
+    tags: [tržby]
+    source: "https://www.podnikajte.sk/financny-manazment/rebricek-top-50-najvacsich-firiem-na-slovensku-za-rok-2025; https://www.interez.sk/o-kupu-tesca-sa-vraj-zaujima-aj-majitel-lidla-v-hre-o-jeho-predajne-su-aj-dalsie-zname-retazce/; https://sita.sk/dm-drogerie-markt-hlasi-rekordne-vysledky-slovaci-v-jej-predajniach-nakupili-37-milionov-raz-firma-prekvapila-aj-vyvojom-cien/; https://register.peniaze.sk/35849436-ikea-bratislava-s-r-o; https://www.mediaguru.cz/rust-medialniho-byznysu-na-slovensku-zpomalil"
+    correct:
+      - { text: "Lidl", why: "2,28 miliardy eur." }
+      - { text: "Tesco", why: "1,73 miliardy eur." }
+      - { text: "Kia (Žilina)", why: "7,1 miliardy eur." }
+      - { text: "Slovnaft", why: "5,6 miliardy eur." }
+      - { text: "Slovenské elektrárne", why: "3,8 miliardy eur." }
+      - { text: "Samsung (Galanta)", why: "1,7 miliardy eur." }
+      - { text: "Continental (pneumatiky, Púchov)", why: "1,8 miliardy eur." }
+      - { text: "Slovenská sporiteľňa", why: "1,2 miliardy eur." }
+    wrong:
+      - { text: "Billa", why: "Tesne pod: 923 miliónov eur." }
+      - { text: "Slovak Telekom", why: "864,5 milióna eur." }
+      - { text: "ESET", why: "740 miliónov eur." }
+      - { text: "dm drogerie", why: "Obrat 634 miliónov eur za obchodný rok 2025/2026." }
+      - { text: "Alza", why: "617,5 milióna eur." }
+      - { text: "Orange Slovensko", why: "583,5 milióna eur." }
+      - { text: "Markíza", why: "162 miliónov eur." }
+      - { text: "IKEA Bratislava", why: "145 miliónov eur." }
+
+  - id: marza-nad-desat
+    type: pick
+    prompt: Ktorým firmám zostalo v roku 2025 z každých 100 eur tržieb viac ako 10 eur čistého zisku?
+    difficulty: 3
+    asOf: "2025"
+    tags: [zisk]
+    source: "https://www.podnikajte.sk/financny-manazment/rebricek-top-50-najvacsich-firiem-na-slovensku-za-rok-2025; https://www.interez.sk/znamy-fastfood-skoncil-v-strate-mcdonalds-zarobil-miliony-takto-dopadol-suboj-velkych-znaciek/; https://www.interez.sk/o-kupu-tesca-sa-vraj-zaujima-aj-majitel-lidla-v-hre-o-jeho-predajne-su-aj-dalsie-zname-retazce/; https://www.mediaguru.cz/rust-medialniho-byznysu-na-slovensku-zpomalil; https://register.peniaze.sk/35849436-ikea-bratislava-s-r-o; https://register.peniaze.sk/45503249-martinus-s-r-o"
+    correct:
+      - { text: "Slovenské elektrárne", why: "Asi 26 eur zo 100." }
+      - { text: "McDonald's Slovakia", why: "Asi 25 eur zo 100." }
+      - { text: "Markíza", why: "Asi 16,60 eura zo 100." }
+      - { text: "Orange Slovensko", why: "Asi 15,50 eura zo 100." }
+      - { text: "Slovak Telekom", why: "Asi 14,40 eura zo 100." }
+      - { text: "Continental (pneumatiky, Púchov)", why: "Asi 12 eur zo 100." }
+    wrong:
+      - { text: "Volkswagen Slovakia", why: "Necelé 2 eurá zo 100." }
+      - { text: "Kia (Žilina)", why: "Asi 6,30 eura zo 100." }
+      - { text: "Lidl", why: "Asi 4 eurá zo 100." }
+      - { text: "Tesco", why: "Asi 1,50 eura zo 100." }
+      - { text: "Slovnaft", why: "Asi 3,50 eura zo 100." }
+      - { text: "Alza", why: "Menej ako 1 euro zo 100." }
+      - { text: "Martinus", why: "Asi 2,30 eura zo 100." }
+      - { text: "IKEA Bratislava", why: "Asi 4,40 eura zo 100." }
+      - { text: "Samsung (Galanta)", why: "Asi 3,40 eura zo 100." }
