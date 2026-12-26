@@ -433,38 +433,6 @@ questions:
       - text: Míchov
         why: Obec v Česku, v okrese Blansko; od Mníchova ju delí jediné písmeno a jedna krajina.
 
-  - id: staty-stan
-    type: pick
-    prompt: Ktoré štáty majú slovenský názov končiaci na -stan?
-    difficulty: 1
-    source: "https://wordorigins.org/big-list-entries/-stan-istan; https://en.wikipedia.org/wiki/-stan"
-    correct:
-      - text: Afganistan
-        why: Štát s názvom končiacim na -stan.
-      - text: Pakistan
-        why: Štát s názvom končiacim na -stan.
-      - text: Kazachstan
-        why: Štát s názvom končiacim na -stan.
-      - text: Uzbekistan
-        why: Stredoázijský štát.
-      - text: Tadžikistan
-        why: Stredoázijský štát.
-    wrong:
-      - text: Mongolsko
-        why: Názov nekončí na -stan.
-      - text: Azerbajdžan
-        why: Názov nekončí na -stan.
-      - text: Arménsko
-        why: Po arménsky sa volá Hayastan, ale po slovensky Arménsko.
-      - text: Irán
-        why: Názov nekončí na -stan.
-      - text: Irak
-        why: Názov nekončí na -stan.
-      - text: Nepál
-        why: Názov nekončí na -stan.
-      - text: Bangladéš
-        why: Názov nekončí na -stan.
-
   - id: rovnik-staty
     type: pick
     prompt: Cez ktoré štáty prechádza rovník po súši?

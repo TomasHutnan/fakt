@@ -43,7 +43,7 @@ questions:
       - { text: "McDonald's", value: 14.4, why: "Pri tržbách iba 57 miliónov." }
       - { text: "IKEA", value: 6.3, why: "Medziročne o 24 % menej." }
       - { text: "Martinus", value: 1.3, why: "Takmer dvojnásobok oproti predošlému roku." }
-      - { text: "Panta Rhei", value: -0.2, why: "Mierna strata, asi 206-tisíc eur." }
+      - { text: "Panta Rhei", value: -0.2, why: "Strata asi 206-tisíc eur v obchodnom roku do júna 2026." }
       - { text: "Billa", value: -8, why: "Strata napriek tržbám vyše 900 miliónov." }
 
   - id: najvacsie-firmy-trzby
@@ -164,8 +164,8 @@ questions:
     difficulty: 2
     asOf: "2025"
     tags: [zisk, jedlo]
-    why: "Štvrtina tržieb! KFC na Slovensku skončilo podľa poslednej závierky v strate 1,6 milióna."
-    source: "https://www.interez.sk/znamy-fastfood-skoncil-v-strate-mcdonalds-zarobil-miliony-takto-dopadol-suboj-velkych-znaciek/"
+    why: "Štvrtina tržieb! KFC na Slovensku v tom istom roku prerobilo 3,4 milióna."
+    source: "https://www.interez.sk/znamy-fastfood-skoncil-v-strate-mcdonalds-zarobil-miliony-takto-dopadol-suboj-velkych-znaciek/; https://www.interez.sk/popularna-siet-na-slovensku-prerobila-34-miliona-vo-fastfoodoch-vsak-slovaci-utracaju-coraz-viac/"
 
   - id: markiza-zisk
     type: number
@@ -234,7 +234,7 @@ questions:
       - { text: "I.D.C. Holding (výrobca Horaliek)", why: "Strata asi 475-tisíc eur, o rok skôr zisk 17,5 milióna." }
       - { text: "Slovan Bratislava (futbal)", why: "Strata asi milión eur po rekordnom roku s Ligou majstrov." }
       - { text: "Metro (veľkoobchod)", why: "Strata 1,8 milióna eur." }
-      - { text: "Volvo Car Slovakia", why: "Strata 36,8 milióna eur; továreň pri Košiciach ešte nemala tržby." }
+      - { text: "Volvo Car Slovakia", why: "Strata 36,8 milióna eur; továreň pri Košiciach ešte nepredala ani jedno auto." }
     wrong:
       - { text: "Lidl", why: "Zisk 90,9 milióna eur." }
       - { text: "McDonald's Slovakia", why: "Zisk 14,4 milióna eur." }

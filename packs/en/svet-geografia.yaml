@@ -6,7 +6,6 @@ lang: en
 version: 3
 omitted:
   exonyma-nemecke-mesta: about Slovak names of German cities
-  staty-stan: "the option names themselves show which countries end in -stan, so there is nothing to guess"
 questions:
   - id: hlavne-mesta-miesanie
     basis: "b0189a2d"
