@@ -173,7 +173,15 @@ export function Formats({ id, off, usable, onChange }: { id: string; off: Format
       {off.length > 0 && (
         <div class="row row--between">
           <span class="field__hint" id={`${id}-count`}>{on === 1 ? ui.formatsLast : ui.formatsOn(on, FORMATS.length)}</span>
-          <button type="button" class="btn btn--ghost btn--small" onClick={() => onChange([])}>
+          <button
+            type="button"
+            class="btn btn--ghost btn--small"
+            onClick={(e) => {
+              // This button goes away: keep the keyboard focus in the group.
+              e.currentTarget.closest("fieldset")?.querySelector<HTMLElement>(".segmented__opt:not(:disabled)")?.focus();
+              onChange([]);
+            }}
+          >
             {ui.formatsAll}
           </button>
         </div>

@@ -646,6 +646,21 @@ describe("snapshots from disk", () => {
     h.close();
   });
 
+  it("turns the Classic mode of an older room into pick cards only", () => {
+    const code = create(hub).seat!.code;
+    const snap = JSON.parse(JSON.stringify(hub.snapshot()));
+    const restored = (mode: string) => {
+      snap.rooms[0].state.settings = { ...snap.rooms[0].state.settings, mode, offFormats: undefined };
+      const h = new Hub({}, snap);
+      const settings = h.room(code)!.settings;
+      h.close();
+      return settings;
+    };
+    expect(restored("classic").offFormats).toEqual(allBut("pick"));
+    expect(restored("mix").offFormats).toBeUndefined();
+    expect(restored("classic")).not.toHaveProperty("mode");
+  });
+
   it("skips broken rooms instead of failing to start", () => {
     const good = create(hub);
     const snap = JSON.parse(JSON.stringify(hub.snapshot()));

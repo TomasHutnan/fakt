@@ -521,6 +521,8 @@ export class Hub {
         ? r.packKeys.map((k) => (Object.hasOwn(shared, k) ? shared[k] : null))
         : null;
     if (!packs || !packs.length || packs.some((p) => !p)) return;
+    // Rooms from before question types could be chosen had a mode; Classic was pick cards only.
+    const { mode, ...settings } = (r.state.settings ?? {}) as RoomState["settings"] & { mode?: string };
     // Everyone reconnects; questions get some extra time back for the restart.
     // Rooms saved by an older version lack the newer fields.
     let state: RoomState = {
@@ -530,12 +532,7 @@ export class Hub {
       pickedBy: r.state.pickedBy ?? null,
       tiebreak: r.state.tiebreak ?? null,
       paused: r.state.paused ?? null,
-      settings: {
-        ...r.state.settings,
-        lastPicks: r.state.settings?.lastPicks ?? false,
-        // Rooms from before question types could be chosen had a Classic mode with pick cards only.
-        ...((r.state.settings as { mode?: string } | undefined)?.mode === "classic" ? { offFormats: allBut("pick") } : {}),
-      },
+      settings: { ...settings, lastPicks: settings.lastPicks ?? false, ...(mode === "classic" ? { offFormats: allBut("pick") } : {}) },
       players: r.state.players.map((p) => ({ ...p, connected: false })),
     };
     if ((state.phase === "question" || state.phase === "bet" || state.phase === "choosePack" || state.phase === "reveal") && state.deadline != null) state = { ...state, deadline: Math.max(state.deadline, now + 15_000) };

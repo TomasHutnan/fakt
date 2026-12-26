@@ -466,6 +466,8 @@ function loadSettings(): Settings {
   const chosen = load(KEYS.mixDefault, false);
   if (!demo && !chosen) save(KEYS.mixDefault, true);
   if (mode === "classic" && chosen) saved.offFormats = allBut("pick");
+  // Without the mode, so the next visit does not read it again.
+  if (!demo && mode !== undefined) save(KEYS.settings, saved);
   const off: unknown = saved.offFormats;
   return { ...DEFAULT_SETTINGS, ...saved, offFormats: Array.isArray(off) ? FORMATS.filter((f) => off.includes(f)) : [] };
 }
