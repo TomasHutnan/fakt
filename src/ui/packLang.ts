@@ -11,7 +11,7 @@ export const isForeign = (p: Pick<Pack, "lang">, lang: Lang): boolean => (lang =
 export const startsOn = (p: Pack, lang: Lang): boolean => onByDefault(p) && !isForeign(p, lang);
 
 /**
- * First visit in another language: packs that exist in both follow the choice already made in
+ * While no choice has been made in this language: packs that exist in both follow the choice already made in
  * the other language, the rest get their default. Null when no choice was made there.
  */
 export function carryOver(list: Pack[], lang: Lang, saved: unknown, known: unknown): string[] | null {

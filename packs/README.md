@@ -1,5 +1,7 @@
 # Question packs
 
+This folder holds the Slovak originals. English versions live in [`en/`](en/README.md).
+
 One YAML file per pack. `npm run packs:check` validates all packs; `npm run packs` also builds them to `public/packs/`.
 
 Packs are **CC0-1.0** unless a pack sets its own `license`. Never copy question text from other quizzes, apps or chart sites. Facts are free to use; the wording and the choice of wrong options must be our own.

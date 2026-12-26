@@ -40,7 +40,22 @@ export function numbersIn(raw: string, lang: "sk" | "en"): string[] {
     lang === "sk"
       ? text.replace(/(\d)[\s\u00a0\u202f](?=\d{3}(?!\d))/g, "$1").replace(/(\d),(?=\d)/g, "$1.")
       : text.replace(/(\d),(?=\d{3}(?!\d))/g, "$1");
-  return (t.match(/\d+(?:\.\d+)?/g) ?? []).sort();
+  // A minus counts only before a number that starts a word: "10-20" and "1990 – 1999" are ranges.
+  return (t.match(/(?:(?<![^\s(])[-−–])?\d+(?:\.\d+)?/g) ?? []).map((n) => n.replace(/^[−–]/, "-")).sort();
+}
+
+const SCALES: Record<string, string> = { "tis.": "thousand", tisíc: "thousand", "mil.": "million", milión: "million", miliónov: "million", "mld.": "billion", miliárd: "billion" };
+
+/** What a unit measures, comparable across languages: its scale word and symbol. Plain words ("obyvateľov") only count as "a word". */
+export function unitKey(unit: string | undefined, lang: "sk" | "en"): string {
+  if (!unit || unit === "rok") return ""; // English year cards have no unit
+  const u = unit.replace(/\bm n\. m\./, "m").replace(/\b(k?m)([23])\b/g, (_, m: string, n: string) => m + (n === "2" ? "²" : "³"));
+  return u
+    .split(/\s+/)
+    .map((w) => (lang === "sk" ? (SCALES[w] ?? w) : w))
+    .map((w) => (/^(thousand|million|billion)$/.test(w) || /^[^\p{L}]+$/u.test(w) || /^°?(k|c|m)?(m|g|l|h|s|t|W|C|Hz)[²³]?(\/(h|s))?$/.test(w) ? w : "word"))
+    .filter((w, i, all) => w !== all[i - 1])
+    .join(" ");
 }
 
 const options = (q: Question): Option[] =>
@@ -61,6 +76,10 @@ function factErrors(sk: Question, en: Question): string[] {
     if (JSON.stringify(a) !== JSON.stringify(b)) out.push(`${what}: ${JSON.stringify(b)}, the Slovak card has ${JSON.stringify(a)}`);
   };
   same("asOf", sk.asOf, en.asOf);
+  if ("unit" in sk || "unit" in en) {
+    const [a, b] = [sk, en].map((q) => ("unit" in q ? q.unit : undefined));
+    if (unitKey(a, "sk") !== unitKey(b, "en")) same("unit", a, b);
+  }
   if (sk.type === "number" && en.type === "number") {
     same("answer", sk.answer, en.answer);
     same("scale", sk.scale, en.scale);

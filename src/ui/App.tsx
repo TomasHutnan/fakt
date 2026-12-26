@@ -90,7 +90,8 @@ export function App() {
             setEnabled(ids);
             save(langKey(KEYS.enabledPacks), ids);
           }
-        } else if (saved === null && known === null) {
+        } else if (saved === null) {
+          // No choice made in this language yet: follow the one made in the other language.
           const other = lang === "sk" ? "en" : "sk";
           const ids = carryOver(list, lang, load(langKey(KEYS.enabledPacks, other), null), load(langKey(KEYS.knownPacks, other), null));
           if (ids) {

@@ -29,7 +29,9 @@ function currentLang(): Lang {
   const asked = params.get("lang");
   // The design gallery shows a Slovak sample pack.
   if (params.has("demo")) return isLang(asked) ? asked : "sk";
-  const picked = isLang(asked) ? asked : pickLang(load(KEYS.lang, null), load(KEYS.knownPacks, null) !== null, navigator.languages ?? []);
+  // A ?lang= link applies to that address only; the saved choice stays.
+  if (isLang(asked)) return asked;
+  const picked = pickLang(load(KEYS.lang, null), load(KEYS.knownPacks, null) !== null, navigator.languages ?? []);
   // Remembered, so that a new visitor's later visits do not count as a returning Slovak player's.
   save(KEYS.lang, picked);
   return picked;

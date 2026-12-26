@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Pack, Question } from "../src/content/types.ts";
-import { basisOf, compareTranslation, extrasOf, numbersIn } from "./translation.ts";
+import { basisOf, compareTranslation, extrasOf, numbersIn, unitKey } from "./translation.ts";
 
 const num = (extra: Partial<Extract<Question, { type: "number" }>> = {}): Question => ({
   id: "hory", type: "number", prompt: "Koľko metrov?", difficulty: 1, source: "https://a.sk", answer: 2655, scale: "linear", tolerance: 10,
@@ -41,6 +41,18 @@ describe("English packs against their Slovak originals", () => {
     expect(numbersIn("1 234,5 km a 3 roky", "sk")).toEqual(numbersIn("1,234.5 km and 3 years", "en"));
     expect(numbersIn("v roku 2024 a 100 dní", "sk")).toEqual(["100", "2024"]);
     expect(numbersIn("17 mil. km2", "sk")).toEqual(numbersIn("17 million km²", "en"));
+  });
+  it("notices a changed unit or sign", () => {
+    for (const [sk, en] of [["m n. m.", "m"], ["km2", "km²"], ["mil. km2", "million km²"], ["obyvateľov", "people"], ["časových pásiem", "time zones"], ["rok", undefined], ["%", "%"]] as const)
+      expect(unitKey(sk, "sk"), sk).toBe(unitKey(en, "en"));
+    for (const [sk, en] of [["m", "km"], ["mil. km2", "km²"], ["mil. km2", "billion km²"], ["km", undefined], ["obyvateľov", undefined]] as const)
+      expect(unitKey(sk, "sk"), sk).not.toBe(unitKey(en, "en"));
+    const en = pack("en", [{ ...enCard, unit: "km" } as Question]);
+    const sk = num({ unit: "m n. m." });
+    expect(compareTranslation(pack("sk", [sk]), en, extras({ basis: { hory: basisOf(sk) } })).errors[0]).toContain("unit");
+    expect(numbersIn("−10 °C", "sk")).toEqual(numbersIn("-10 °C", "en"));
+    expect(numbersIn("-10 °C", "sk")).not.toEqual(numbersIn("10 °C", "en"));
+    expect(numbersIn("1990 – 1999", "sk")).toEqual(numbersIn("1990–1999", "en"));
   });
   it("reads the authoring keys from raw YAML data", () => {
     expect(extrasOf({ omitted: { a: "b" }, questions: [{ id: "x", basis: 12345678, adapted: "y" }] })).toEqual({
