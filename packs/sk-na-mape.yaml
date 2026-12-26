@@ -222,7 +222,7 @@ questions:
     place: "Kremnica"
     lat: 48.7044
     lon: 18.9183
-    why: "Kremnica, staré banské mesto na strednom Slovensku. Tunajšia mincovňa vyrába mince nepretržite od roku 1328."
+    why: "Kremnica, staré banské mesto na strednom Slovensku. Prvé mince tu začali raziť už po roku 1328, keď mesto dostalo kráľovské výsady."
     difficulty: 1
     source: "https://podnikam.sk/?p=105272; https://www.mint.sk/en/about-us"
 
@@ -244,7 +244,7 @@ questions:
     place: "Svit"
     lat: 49.0583
     lon: 20.2025
-    why: "Svit, hneď vedľa Popradu. Vzniklo v roku 1934 okolo Baťovho závodu a rozlohou patrí k najmenším mestám na Slovensku."
+    why: "Svit, hneď vedľa Popradu. Vznikol v roku 1934 okolo Baťovho závodu a rozlohou patrí k najmenším mestám na Slovensku."
     difficulty: 2
     source: "https://www.teraz.sk/regiony/svit-najmladsie-mesto-vznik-bata/128416-clanok.html; https://en.wikipedia.org/wiki/Svit"
 
@@ -311,14 +311,14 @@ questions:
     place: "Košice"
     lat: 48.7167
     lon: 21.25
-    why: "Košice, metropola východného Slovenska. Listinu z roku 1369 mu vydal kráľ Ľudovít Veľký a dodnes ju chráni mestský archív."
+    why: "Košice, metropola východného Slovenska. Listinu z roku 1369 im vydal kráľ Ľudovít Veľký a dodnes ju chráni mestský archív."
     difficulty: 1
     source: "https://www.teraz.sk/regiony/erbova-listina-mesta-kosice/93347-clanok.html"
 
   - id: kde-presov
     type: map
     map: slovakia
-    prompt: "V ktorom meste kedysi varili soľ v pamiatke zvanej Solivar?"
+    prompt: "V ktorom meste sa soľ kedysi varila v soľovare, ktorý je dnes pamiatkou?"
     place: "Prešov"
     lat: 49.0
     lon: 21.2333
@@ -340,7 +340,7 @@ questions:
   - id: kde-cierna-nad-tisou
     type: map
     map: slovakia
-    prompt: "V ktorom pohraničnom meste rokoval v roku 1968 Dubček s Brežnevom vo vagóne?"
+    prompt: "V ktorom pohraničnom meste rokoval Dubček s Brežnevom tri týždne pred vpádom vojsk v roku 1968?"
     place: "Čierna nad Tisou"
     lat: 48.417
     lon: 22.0887
