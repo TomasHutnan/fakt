@@ -26,16 +26,16 @@ const basis = new Map(sk.questions.map((q) => [q.id, basisOf(q)]));
 const done: string[] = [];
 
 const out: string[] = [];
-const lines = text.split("\n");
-for (let i = 0; i < lines.length; i++) {
-  const line = lines[i]!;
-  out.push(line);
+let stamping = false; // inside a card that gets a new basis: its old line is dropped
+for (const line of text.split(/\r?\n/)) {
   const id = /^( *)- id: *["']?([a-z0-9-]+)["']? *$/.exec(line);
-  if (!id || !basis.has(id[2]!)) continue;
-  if (only.length ? !only.includes(id[2]!) : known[id[2]!]) continue;
-  if (/^ *basis:/.test(lines[i + 1] ?? "")) i++; // replaced
-  out.push(`${id[1]}  basis: "${basis.get(id[2]!)}"`);
-  done.push(id[2]!);
+  if (id) stamping = basis.has(id[2]!) && (only.length ? only.includes(id[2]!) : !known[id[2]!]);
+  else if (stamping && /^ *basis:/.test(line)) continue;
+  out.push(line);
+  if (id && stamping) {
+    out.push(`${id[1]}  basis: "${basis.get(id[2]!)}"`);
+    done.push(id[2]!);
+  }
 }
 writeFileSync(file, out.join("\n"));
 console.log(`${packId}: stamped ${done.length} card(s)${done.length ? `: ${done.join(", ")}` : ""}`);

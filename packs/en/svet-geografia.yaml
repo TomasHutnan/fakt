@@ -28,7 +28,7 @@ questions:
       - text: "Astana"
         why: "Kazakhstan's capital since 1997; from 2019 to 2022 it was called Nur-Sultan."
       - text: "Dodoma"
-        why: "Tanzania's capital; after decades of plans, the government moved there from a city on the coast."
+        why: "Tanzania's capital; after decades of planning, the government moved there from a city on the coast."
     wrong:
       - text: "Sydney"
         why: "Australia's largest city, but the capital is Canberra."
@@ -84,7 +84,7 @@ questions:
       - text: "Slovenia"
         why: "No shared border: Austria is in the way."
       - text: "Liechtenstein"
-        why: "No shared border: Austria and Switzerland keep them apart."
+        why: "No shared border: Austria and Switzerland lie in between."
 
   - id: susedia-madarska
     basis: "4d26a00c"
@@ -222,7 +222,7 @@ questions:
         why: "An archipelago in the Pacific Ocean."
     wrong:
       - text: "Denmark"
-        why: "Most of the country lies on the Jutland peninsula, so it is not an island country."
+        why: "Most of the country lies on the Jutland Peninsula, so it is not an island country."
       - text: "Malaysia"
         why: "Part of the country is on the Asian mainland, so it is not an island country."
       - text: "Italy"
@@ -345,7 +345,7 @@ questions:
       - text: "Hungary"
         why: "It uses the forint."
       - text: "Romania"
-        why: "In the EU, but does not have the euro yet."
+        why: "In the EU, but it does not have the euro yet."
 
   - id: seversky-kriz
     basis: "3466e72f"
@@ -369,7 +369,7 @@ questions:
       - text: "Switzerland"
         why: "There is a cross, but it is symmetrical and on a square flag."
       - text: "Greece"
-        why: "Its cross sits only in the top corner, next to the stripes."
+        why: "Its cross sits only in the top-left corner, next to the stripes."
       - text: "United Kingdom"
         why: "The Union Jack combines several crosses, but none of them is off-centre like this."
       - text: "Estonia"
@@ -596,7 +596,7 @@ questions:
     prompt: "Which country has a flag of three vertical stripes in green, white and red, with no emblem at all?"
     difficulty: 1
     source: "https://crwflags.com/fotw/flags/it.html; https://crwflags.com/fotw/flags/hu.html; https://crwflags.com/fotw/flags/mx.html; https://crwflags.com/fotw/flags/ie.html; https://en.wikipedia.org/wiki/Flag_of_Italy"
-    correct: { text: "Italy", why: "A vertical tricolour inspired by the French one; the republic adopted its present form on 19 June 1946." }
+    correct: { text: "Italy", why: "A vertical tricolour inspired by the French one; the republic adopted this design on 19 June 1946." }
     wrong:
       - { text: "Hungary", why: "Its flag is red, white and green, but the stripes are horizontal." }
       - { text: "Mexico", why: "The stripes match, but there is a national coat of arms with an eagle in the middle." }
@@ -850,7 +850,7 @@ questions:
     source: "https://www.worldatlas.com/articles/doubly-landlocked-countries.html; https://en.wikipedia.org/wiki/Liechtenstein"
     correct: { text: "Liechtenstein", why: "Its only neighbours are Switzerland and Austria; the other doubly landlocked country is Uzbekistan." }
     wrong:
-      - { text: "Luxembourg", why: "It also borders Belgium and France, which have coasts." }
+      - { text: "Luxembourg", why: "It borders Belgium and France, which have coasts." }
       - { text: "Slovakia", why: "It borders Poland and Ukraine, which have access to the sea." }
       - { text: "Hungary", why: "It borders Croatia and Romania, which have coasts." }
 

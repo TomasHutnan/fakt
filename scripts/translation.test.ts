@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Pack, Question } from "../src/content/types.ts";
-import { basisOf, compareTranslation, extrasOf, numbersIn, unitKey } from "./translation.ts";
+import { basisOf, compareTranslation, extrasOf, numbersIn } from "./translation.ts";
 
 const num = (extra: Partial<Extract<Question, { type: "number" }>> = {}): Question => ({
   id: "hory", type: "number", prompt: "Koľko metrov?", difficulty: 1, source: "https://a.sk", answer: 2655, scale: "linear", tolerance: 10,
@@ -43,10 +43,15 @@ describe("English packs against their Slovak originals", () => {
     expect(numbersIn("17 mil. km2", "sk")).toEqual(numbersIn("17 million km²", "en"));
   });
   it("notices a changed unit or sign", () => {
-    for (const [sk, en] of [["m n. m.", "m"], ["km2", "km²"], ["mil. km2", "million km²"], ["obyvateľov", "people"], ["časových pásiem", "time zones"], ["rok", undefined], ["%", "%"]] as const)
-      expect(unitKey(sk, "sk"), sk).toBe(unitKey(en, "en"));
-    for (const [sk, en] of [["m", "km"], ["mil. km2", "km²"], ["mil. km2", "billion km²"], ["km", undefined], ["obyvateľov", undefined]] as const)
-      expect(unitKey(sk, "sk"), sk).not.toBe(unitKey(en, "en"));
+    const ok = (sk?: string, en?: string) => {
+      const card = num({ unit: sk });
+      const other = pack("en", [{ ...enCard, unit: en } as Question]);
+      return !compareTranslation(pack("sk", [card]), other, extras({ basis: { hory: basisOf(card) } })).errors.length;
+    };
+    for (const [sk, en] of [["m n. m.", "m"], ["km2", "km²"], ["mil. km2", "million km²"], ["obyvateľov", "people"], ["pásiem", "time zones"], ["rok"], ["rok narodenia"], ["l/rok", "l/year"], ["mil. eur", "million €"], ["min.", "minutes"], ["hodín ročne", "hours yearly"], []])
+      expect(ok(sk, en), `${sk} → ${en}`).toBe(true);
+    for (const [sk, en] of [["m", "km"], ["mil. km2", "km²"], ["mld. USD", "million USD"], ["mil. USD", "million EUR"], ["min", "hours"], ["dní", "years"], ["GW", "MW"], ["Kčs", "SKK"], ["km"], ["obyvateľov"], [undefined, "km"]])
+      expect(ok(sk, en), `${sk} → ${en}`).toBe(false);
     const en = pack("en", [{ ...enCard, unit: "km" } as Question]);
     const sk = num({ unit: "m n. m." });
     expect(compareTranslation(pack("sk", [sk]), en, extras({ basis: { hory: basisOf(sk) } })).errors[0]).toContain("unit");

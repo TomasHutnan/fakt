@@ -55,6 +55,8 @@ function build(files: string[], label: string): { index: PackMeta[]; outputs: [s
     if (pack && !pack.category) errors.push(`built-in packs need a category (${CATEGORIES.join(", ")})`);
     if (pack && ids.has(pack.id)) errors.push(`pack id "${pack.id}" is used by another file`);
     if (pack && (pack.lang === "en") !== english) errors.push(`lang is ${pack.lang}: English packs live in packs/en/, the others in packs/`);
+    // The Slovak original is found by file name, so a different name would skip the comparison.
+    if (pack && english && basename(file) !== `${pack.id}.yaml`) errors.push(`the file must be named ${pack.id}.yaml`);
     if (pack && english) {
       const original = join(srcDir, basename(file));
       // An English pack without a Slovak original stands on its own.

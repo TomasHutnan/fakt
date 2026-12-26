@@ -44,18 +44,44 @@ export function numbersIn(raw: string, lang: "sk" | "en"): string[] {
   return (t.match(/(?:(?<![^\s(])[-−–])?\d+(?:\.\d+)?/g) ?? []).map((n) => n.replace(/^[−–]/, "-")).sort();
 }
 
-const SCALES: Record<string, string> = { "tis.": "thousand", tisíc: "thousand", "mil.": "million", milión: "million", miliónov: "million", "mld.": "billion", miliárd: "billion" };
+// Words that measure something, by canonical name. Counted things ("gólov", "štátov") are not
+// listed: whether they are translated well is for the reviewer, not for this check.
+const MEASURES: Record<string, string> = Object.fromEntries(
+  Object.entries({
+    thousand: "tis. tisíc tisíce thousand",
+    million: "mil. milión milióny milióna miliónov million",
+    billion: "mld. miliarda miliardy miliárd billion",
+    year: "rokov roky ročne year years yearly",
+    month: "mesiac mesiacov month months",
+    day: "deň dni dní day days",
+    hour: "h hodina hodiny hodín hour hours",
+    min: "min min. minúta minúty minút minute minutes",
+    s: "s sekunda sekundy sekúnd second seconds",
+    mm: "mm", cm: "cm", m: "m meter metre metrov metres", km: "km kilometrov kilometres",
+    "km²": "km² km2", "m²": "m² m2", "m³": "m³ m3", ha: "ha hektárov hectares",
+    "km/h": "km/h", "km/s": "km/s", "m/s": "m/s",
+    mg: "mg", g: "g gramov grams", kg: "kg", t: "t ton tonne tonnes",
+    ml: "ml", l: "l litrov liter litre litres", kcal: "kcal", "°C": "°C", "°": "° degrees stupňov", "%": "% percent",
+    W: "W", kW: "kW", MW: "MW", GW: "GW", kWh: "kWh", MWh: "MWh", kB: "kB", MB: "MB", GB: "GB", TB: "TB",
+    EUR: "€ eur euro euros", eurocent: "eurocentov cents", USD: "USD $ dolárov dollars", GBP: "GBP £ libier pounds", CZK: "Kč CZK", CSK: "Kčs", SKK: "Sk korún koruna korunas", BTC: "BTC",
+    SHU: "SHU",
+  }).flatMap(([name, words]) => words.split(" ").map((w) => [w, name])),
+);
 
-/** What a unit measures, comparable across languages: its scale word and symbol. Plain words ("obyvateľov") only count as "a word". */
-export function unitKey(unit: string | undefined, lang: "sk" | "en"): string {
-  if (!unit || unit === "rok") return ""; // English year cards have no unit
-  const u = unit.replace(/\bm n\. m\./, "m").replace(/\b(k?m)([23])\b/g, (_, m: string, n: string) => m + (n === "2" ? "²" : "³"));
-  return u
-    .split(/\s+/)
-    .map((w) => (lang === "sk" ? (SCALES[w] ?? w) : w))
-    .map((w) => (/^(thousand|million|billion)$/.test(w) || /^[^\p{L}]+$/u.test(w) || /^°?(k|c|m)?(m|g|l|h|s|t|W|C|Hz)[²³]?(\/(h|s))?$/.test(w) ? w : "word"))
-    .filter((w, i, all) => w !== all[i - 1])
+/** The measures in a unit, in canonical names: "mil. km2" and "million km²" are both "million km²". */
+export function unitKey(unit: string): string {
+  return unit
+    .replace(/\bm n\. m\./, "m")
+    .split(/\s+|(?<=\p{L}{1,2})\/(?=rok|year)/u)
+    .map((w) => MEASURES[w] ?? (w === "rok" ? "year" : ""))
+    .filter(Boolean)
     .join(" ");
+}
+
+function unitError(sk: string | undefined, en: string | undefined): boolean {
+  // A year card ("rok", "rok narodenia") needs no unit in English.
+  if (!sk || /^rok( |$)/.test(sk)) return !!en && unitKey(en).replace(/^year$/, "") !== "";
+  return !en || unitKey(sk) !== unitKey(en);
 }
 
 const options = (q: Question): Option[] =>
@@ -78,7 +104,7 @@ function factErrors(sk: Question, en: Question): string[] {
   same("asOf", sk.asOf, en.asOf);
   if ("unit" in sk || "unit" in en) {
     const [a, b] = [sk, en].map((q) => ("unit" in q ? q.unit : undefined));
-    if (unitKey(a, "sk") !== unitKey(b, "en")) same("unit", a, b);
+    if (unitError(a, b)) same("unit", a, b);
   }
   if (sk.type === "number" && en.type === "number") {
     same("answer", sk.answer, en.answer);
