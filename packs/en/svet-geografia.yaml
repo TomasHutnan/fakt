@@ -3,7 +3,7 @@ title: World geography
 description: Capitals, borders, rivers, mountains, flags, money and famous landmarks from around the world.
 category: zemepis
 lang: en
-version: 1
+version: 2
 omitted:
   exonyma-nemecke-mesta: about Slovak names of German cities
   staty-stan: "the option names themselves show which countries end in -stan, so there is nothing to guess"
@@ -889,3 +889,116 @@ questions:
       - { text: "New Guinea", why: "The second-largest, shared by Indonesia and Papua New Guinea." }
       - { text: "Borneo", why: "The third-largest, shared by three countries." }
       - { text: "Madagascar", why: "The fourth-largest island in the world." }
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-reykjavik
+    basis: "917a7737"
+    type: map
+    map: europe
+    prompt: "Where is Reykjavík?"
+    place: "Reykjavík"
+    lat: 64.1475
+    lon: -21.935
+    difficulty: 1
+    why: "In south-west Iceland. It is the northernmost capital of any sovereign state."
+    source: "https://www.ebsco.com/research-starters/geography-and-cartography/reykjavik-iceland; https://www.wikidata.org/wiki/Q1764"
+  - id: mapa-santorini
+    basis: "e37b3a64"
+    type: map
+    map: europe
+    prompt: "Where is Santorini?"
+    place: "Santorini"
+    lat: 36.415
+    lon: 25.4325
+    difficulty: 2
+    why: "In the Aegean Sea north of Crete. It is what is left of a volcano that blew itself apart some 3,600 years ago."
+    source: "https://science.nasa.gov/earth/earth-observatory/santorini-volcano-greece-8872/; https://science.nasa.gov/earth/earth-observatory/santorini-greece-88926/; https://www.wikidata.org/wiki/Q129296"
+  - id: mapa-loch-ness
+    basis: "9ace2044"
+    type: map
+    map: europe
+    prompt: "Where is Loch Ness?"
+    place: "Loch Ness"
+    lat: 57.3
+    lon: -4.45
+    difficulty: 1
+    why: "In Scotland. It holds more water than all the lakes of England and Wales together, so the monster has room to swim."
+    source: "https://www.nature.scot/landscapes-and-habitats/habitat-types/lochs-rivers-and-wetlands/freshwater-lochs; https://www.wikidata.org/wiki/Q49650"
+  - id: mapa-gibraltarsky-prieliv
+    basis: "02c36ace"
+    type: map
+    map: europe
+    prompt: "Where is the Strait of Gibraltar?"
+    place: "Strait of Gibraltar"
+    lat: 35.9739
+    lon: -5.5161
+    difficulty: 1
+    why: "It links the Atlantic with the Mediterranean, and at its narrowest only 14 km separate Europe from Africa."
+    source: "https://science.nasa.gov/earth/earth-observatory/blooming-gibraltar-90058/; https://www.wikidata.org/wiki/Q36124"
+  - id: mapa-bajkal
+    basis: "50c075bf"
+    type: map
+    map: world
+    prompt: "Where is Lake Baikal?"
+    place: "Lake Baikal"
+    lat: 53.3028
+    lon: 108.0047
+    difficulty: 2
+    why: "In south-east Siberia. The world's deepest lake holds about a fifth of all the unfrozen surface fresh water on Earth."
+    source: "https://whc.unesco.org/en/list/754/; https://www.wikidata.org/wiki/Q5513"
+  - id: mapa-atacama
+    basis: "5a2cba2f"
+    type: map
+    map: world
+    prompt: "Where is the Atacama Desert?"
+    place: "Atacama Desert"
+    lat: -24.5
+    lon: -69.25
+    tolerance: 500
+    difficulty: 2
+    why: "In northern Chile along the Andes. Some places get no rain at all, yet after heavy rain the desert can burst into flower."
+    source: "https://science.nasa.gov/earth/earth-observatory/atacama-greening-144989/; https://www.wikidata.org/wiki/Q47141"
+  - id: mapa-timbuktu
+    basis: "40d77d60"
+    type: map
+    map: world
+    prompt: "Where is Timbuktu?"
+    place: "Timbuktu"
+    lat: 16.7733
+    lon: -2.9994
+    difficulty: 3
+    why: "In Mali, at the gateway to the Sahara. More than a byword for the middle of nowhere, it once had 180 Koranic schools."
+    source: "https://whc.unesco.org/en/list/119/; https://www.wikidata.org/wiki/Q9427"
+  - id: mapa-galapagy
+    basis: "cb840cbf"
+    type: map
+    map: world
+    prompt: "Where are the Galápagos Islands?"
+    place: "Galápagos Islands"
+    lat: -0.6667
+    lon: -90.55
+    difficulty: 2
+    why: "In the Pacific, about 1,000 km off the coast of Ecuador, which owns them. Their animals inspired Darwin's theory of evolution."
+    source: "https://whc.unesco.org/en/list/1/; https://www.wikidata.org/wiki/Q38095"
+  - id: mapa-kilimandzaro
+    basis: "088085fd"
+    type: map
+    map: world
+    prompt: "Where is Kilimanjaro?"
+    place: "Kilimanjaro"
+    lat: -3.0667
+    lon: 37.3592
+    difficulty: 1
+    why: "In Tanzania. At 5,895 m it is the highest point in Africa."
+    source: "https://whc.unesco.org/en/list/403/; https://www.wikidata.org/wiki/Q7296"
+  - id: mapa-mauricius
+    basis: "b253de67"
+    type: map
+    map: world
+    prompt: "Where is Mauritius?"
+    place: "Mauritius"
+    lat: -20.2
+    lon: 57.5
+    difficulty: 3
+    why: "In the Indian Ocean, east of Madagascar. It was the only home of the dodo, until people turned up."
+    source: "https://www.ebsco.com/research-starters/geography-and-cartography/mauritius; https://learningzone.oumnh.ox.ac.uk/dodo; https://www.wikidata.org/wiki/Q1027"

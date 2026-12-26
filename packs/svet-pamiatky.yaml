@@ -5,7 +5,7 @@ category: zemepis
 lang: sk
 license: CC0-1.0
 adult: false
-version: 3
+version: 4
 questions:
   # ================================================================ ZÁZRAKY SVETA
   - id: pam-novych-7-zazrakov
@@ -564,3 +564,105 @@ questions:
       - { text: "Drážďany", why: "O status prišli už skôr pre stavbu mosta Waldschlösschen cez dolinu Labe." }
       - { text: "Viedeň", why: "Bola ohrozená pre výškové projekty, no status ju neopustil." }
       - { text: "Dubrovník", why: "Bol len dočasne na zozname ohrozených pamiatok po vojne v 90. rokoch; zo zoznamu ohrozených ho vyradili v roku 1998." }
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-stonehenge
+    type: map
+    map: europe
+    prompt: "Kde stojí Stonehenge?"
+    place: "Stonehenge"
+    lat: 51.1789
+    lon: -1.8261
+    difficulty: 1
+    why: "V anglickom grófstve Wiltshire. Menšie „modré“ kamene sem dopravili až z Walesu."
+    source: "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/; https://whc.unesco.org/en/list/373/; https://www.wikidata.org/wiki/Q39671"
+  - id: mapa-neuschwanstein
+    type: map
+    map: europe
+    prompt: "Kde stojí zámok Neuschwanstein?"
+    place: "Neuschwanstein"
+    lat: 47.5575
+    lon: 10.7494
+    difficulty: 2
+    why: "V Bavorsku v Alpách. Plachý kráľ ho staval, aby mal pokoj od ľudí, no sedem týždňov po jeho smrti ho otvorili verejnosti."
+    source: "https://www.neuschwanstein.de/englisch/palace/; https://whc.unesco.org/en/list/1726/; https://www.wikidata.org/wiki/Q4152"
+  - id: mapa-meteora
+    type: map
+    map: europe
+    prompt: "Kde sú kláštory Meteora?"
+    place: "Meteora"
+    lat: 39.7125
+    lon: 21.6267
+    difficulty: 3
+    why: "V strednom Grécku. Mnísi si ich postavili na takmer neprístupných skalných stĺpoch."
+    source: "https://whc.unesco.org/en/list/455/; https://www.wikidata.org/wiki/Q3125051"
+  - id: mapa-alhambra
+    type: map
+    map: europe
+    prompt: "Kde stojí Alhambra?"
+    place: "Alhambra"
+    lat: 37.1763
+    lon: -3.5882
+    difficulty: 2
+    why: "V Granade na juhu Španielska. Opevnené palácové mesto tu mali moslimskí emiri, ktorí tejto časti Španielska kedysi vládli."
+    source: "https://whc.unesco.org/en/list/314/; https://www.wikidata.org/wiki/Q47476"
+  - id: mapa-mont-saint-michel
+    type: map
+    map: europe
+    prompt: "Kde je Mont-Saint-Michel?"
+    place: "Mont-Saint-Michel"
+    lat: 48.6358
+    lon: -1.5103
+    difficulty: 2
+    why: "Vo Francúzsku medzi Normandiou a Bretónskom. Opátstvo stojí na skale uprostred piesočných plytčín, ktoré zalieva silný príliv."
+    source: "https://whc.unesco.org/en/list/80/; https://www.ot-montsaintmichel.com/en/tide-schedules/; https://www.wikidata.org/wiki/Q20892"
+  - id: mapa-uluru
+    type: map
+    map: world
+    prompt: "Kde je skala Uluru?"
+    place: "Uluru"
+    lat: -25.345
+    lon: 131.0361
+    difficulty: 1
+    why: "V strednej Austrálii. Je to len špička obrovskej skalnej dosky, ktorá pod zemou pokračuje až 6 km."
+    source: "https://uluru.gov.au/discover/nature/geology/; https://whc.unesco.org/en/list/447/; https://www.wikidata.org/wiki/Q33910"
+  - id: mapa-velkonocny-ostrov
+    type: map
+    map: world
+    prompt: "Kde leží Veľkonočný ostrov?"
+    place: "Veľkonočný ostrov"
+    lat: -27.12
+    lon: -109.35
+    difficulty: 2
+    why: "V Tichom oceáne. Patrí Čile, hoci od jeho pobrežia ho delí vyše 3 500 km vody."
+    source: "https://whc.unesco.org/en/list/715/; https://science.nasa.gov/earth/earth-observatory/easter-island-rapa-nui-5366/; https://www.wikidata.org/wiki/Q14452"
+  - id: mapa-chichen-itza
+    type: map
+    map: world
+    prompt: "Kde je mayské mesto Chichén Itzá?"
+    place: "Chichén Itzá"
+    lat: 20.6831
+    lon: -88.5686
+    difficulty: 2
+    why: "Na polostrove Yucatán v Mexiku. Meno dostalo podľa prírodných studní, z ktorých brali vodu."
+    source: "https://whc.unesco.org/en/list/483/; https://www.wikidata.org/wiki/Q5859"
+  - id: mapa-petra
+    type: map
+    map: world
+    prompt: "Kde leží skalné mesto Petra?"
+    place: "Petra"
+    lat: 30.3289
+    lon: 35.4403
+    difficulty: 2
+    why: "V Jordánsku medzi Červeným a Mŕtvym morom. Nabatejci ho sčasti postavili a sčasti vytesali priamo do skaly."
+    source: "https://whc.unesco.org/en/list/326/; https://www.wikidata.org/wiki/Q5788"
+  - id: mapa-angkor-vat
+    type: map
+    map: world
+    prompt: "Kde stojí chrám Angkor Vat?"
+    place: "Angkor Vat"
+    lat: 13.4125
+    lon: 103.8667
+    difficulty: 2
+    why: "V Kambodži v provincii Siem Reap. Chrám je taký slávny, že ho majú aj na štátnej vlajke."
+    source: "https://whc.unesco.org/en/list/668/; https://crwflags.com/fotw/flags/kh.html; https://www.wikidata.org/wiki/Q43473"

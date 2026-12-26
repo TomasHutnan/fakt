@@ -3,7 +3,7 @@ title: Svet a zemepis
 description: Hlavné mestá, susedia, rieky, vrchy, vlajky, meny a slávne pamiatky z celého sveta.
 category: zemepis
 lang: sk
-version: 3
+version: 4
 questions:
   - id: hlavne-mesta-miesanie
     type: pick
@@ -912,3 +912,106 @@ questions:
       - { text: "Nová Guinea", why: "Druhý najväčší, delia sa oň Indonézia a Papua-Nová Guinea." }
       - { text: "Borneo", why: "Tretí najväčší, delia sa oň tri štáty." }
       - { text: "Madagaskar", why: "Štvrtý najväčší ostrov sveta." }
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-reykjavik
+    type: map
+    map: europe
+    prompt: "Kde leží Reykjavík?"
+    place: "Reykjavík"
+    lat: 64.1475
+    lon: -21.935
+    difficulty: 1
+    why: "Na juhozápade Islandu. Je to najsevernejšie hlavné mesto nezávislého štátu na svete."
+    source: "https://www.ebsco.com/research-starters/geography-and-cartography/reykjavik-iceland; https://www.wikidata.org/wiki/Q1764"
+  - id: mapa-santorini
+    type: map
+    map: europe
+    prompt: "Kde leží Santorini?"
+    place: "Santorini"
+    lat: 36.415
+    lon: 25.4325
+    difficulty: 2
+    why: "V Egejskom mori severne od Kréty. Je to zvyšok sopky, ktorú asi pred 3 600 rokmi roztrhal obrovský výbuch."
+    source: "https://science.nasa.gov/earth/earth-observatory/santorini-volcano-greece-8872/; https://science.nasa.gov/earth/earth-observatory/santorini-greece-88926/; https://www.wikidata.org/wiki/Q129296"
+  - id: mapa-loch-ness
+    type: map
+    map: europe
+    prompt: "Kde je jazero Loch Ness?"
+    place: "Loch Ness"
+    lat: 57.3
+    lon: -4.45
+    difficulty: 1
+    why: "V Škótsku. Je v ňom viac vody než vo všetkých jazerách Anglicka a Walesu dokopy, takže príšera má kde plávať."
+    source: "https://www.nature.scot/landscapes-and-habitats/habitat-types/lochs-rivers-and-wetlands/freshwater-lochs; https://www.wikidata.org/wiki/Q49650"
+  - id: mapa-gibraltarsky-prieliv
+    type: map
+    map: europe
+    prompt: "Kde je Gibraltársky prieliv?"
+    place: "Gibraltársky prieliv"
+    lat: 35.9739
+    lon: -5.5161
+    difficulty: 1
+    why: "Spája Atlantik so Stredozemným morom a v najužšom mieste delí Európu od Afriky len 14 km."
+    source: "https://science.nasa.gov/earth/earth-observatory/blooming-gibraltar-90058/; https://www.wikidata.org/wiki/Q36124"
+  - id: mapa-bajkal
+    type: map
+    map: world
+    prompt: "Kde leží jazero Bajkal?"
+    place: "Bajkal"
+    lat: 53.3028
+    lon: 108.0047
+    difficulty: 2
+    why: "Na juhovýchode Sibíri. Najhlbšie jazero sveta drží asi pätinu všetkej nezamrznutej povrchovej sladkej vody na Zemi."
+    source: "https://whc.unesco.org/en/list/754/; https://www.wikidata.org/wiki/Q5513"
+  - id: mapa-atacama
+    type: map
+    map: world
+    prompt: "Kde je púšť Atacama?"
+    place: "Atacama"
+    lat: -24.5
+    lon: -69.25
+    tolerance: 500
+    difficulty: 2
+    why: "Na severe Čile popri Andách. Niekde tam neprší vôbec, no po výdatnom daždi vie púšť rozkvitnúť."
+    source: "https://science.nasa.gov/earth/earth-observatory/atacama-greening-144989/; https://www.wikidata.org/wiki/Q47141"
+  - id: mapa-timbuktu
+    type: map
+    map: world
+    prompt: "Kde leží Timbuktu?"
+    place: "Timbuktu"
+    lat: 16.7733
+    lon: -2.9994
+    difficulty: 3
+    why: "V Mali pri bráne do Sahary. Dnes symbol konca sveta, no v časoch slávy tu bolo 180 koránových škôl."
+    source: "https://whc.unesco.org/en/list/119/; https://www.wikidata.org/wiki/Q9427"
+  - id: mapa-galapagy
+    type: map
+    map: world
+    prompt: "Kde ležia Galapágy?"
+    place: "Galapágy"
+    lat: -0.6667
+    lon: -90.55
+    difficulty: 2
+    why: "V Tichom oceáne asi 1 000 km od pobrežia Ekvádoru, ktorému patria. Tamojšie zvieratá inšpirovali Darwinovu teóriu evolúcie."
+    source: "https://whc.unesco.org/en/list/1/; https://www.wikidata.org/wiki/Q38095"
+  - id: mapa-kilimandzaro
+    type: map
+    map: world
+    prompt: "Kde stojí Kilimandžáro?"
+    place: "Kilimandžáro"
+    lat: -3.0667
+    lon: 37.3592
+    difficulty: 1
+    why: "V Tanzánii. So svojimi 5 895 metrami je to najvyšší bod Afriky."
+    source: "https://whc.unesco.org/en/list/403/; https://www.wikidata.org/wiki/Q7296"
+  - id: mapa-mauricius
+    type: map
+    map: world
+    prompt: "Kde leží Maurícius?"
+    place: "Maurícius"
+    lat: -20.2
+    lon: 57.5
+    difficulty: 3
+    why: "V Indickom oceáne východne od Madagaskaru. Bol to jediný domov vtáka dodo, kým tam neprišli ľudia."
+    source: "https://www.ebsco.com/research-starters/geography-and-cartography/mauritius; https://learningzone.oumnh.ox.ac.uk/dodo; https://www.wikidata.org/wiki/Q1027"

@@ -5,7 +5,7 @@ category: historia
 lang: sk
 license: CC0-1.0
 adult: false
-version: 2
+version: 3
 questions:
   - id: unesco-slovensko
     type: pick
@@ -633,3 +633,95 @@ questions:
       - { text: "Žilina", why: "Leží neďaleko, ale sídlom Matice nie je." }
     difficulty: 1
     source: "https://www.teraz.sk/kultura/slovensko-zalozenie-matice-slovenskej/209870-clanok.html; https://en.wikipedia.org/wiki/Matica_slovensk%C3%A1"
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-spissky-hrad
+    type: map
+    map: slovakia
+    prompt: "Kde stojí Spišský hrad?"
+    place: "Spišský hrad"
+    lat: 49.0006
+    lon: 20.7683
+    difficulty: 1
+    why: "Nad Spišským Podhradím, na východ od Levoče. S rozlohou vyše 4 hektárov patrí k najväčším hradným zrúcaninám."
+    source: "https://slovakia.travel/spissky-hrad; https://whc.unesco.org/en/list/620; https://www.wikidata.org/wiki/Q205558"
+  - id: mapa-bojnicky-zamok
+    type: map
+    map: slovakia
+    prompt: "Kde stojí Bojnický zámok?"
+    place: "Bojnický zámok"
+    lat: 48.78
+    lon: 18.5777
+    difficulty: 1
+    why: "V Bojniciach pri Prievidzi. Pod zámkom je jaskyňa, do ktorej vedie 26 metrov hlboká hradná studňa."
+    source: "https://slovakia.travel/bojnicky-zamok; https://www.wikidata.org/wiki/Q1520849"
+  - id: mapa-banska-stiavnica
+    type: map
+    map: slovakia
+    prompt: "Kde leží Banská Štiavnica?"
+    place: "Banská Štiavnica"
+    lat: 48.4586
+    lon: 18.8931
+    difficulty: 1
+    why: "V Štiavnických vrchoch na strednom Slovensku. V roku 1735 tu založili najstaršiu banícku školu v Uhorsku."
+    source: "https://slovakia.travel/banska-stiavnica; https://www.wikidata.org/wiki/Q208110"
+  - id: mapa-cachticky-hrad
+    type: map
+    map: slovakia
+    prompt: "Kde stojí Čachtický hrad?"
+    place: "Čachtický hrad"
+    lat: 48.7247
+    lon: 17.7608
+    difficulty: 2
+    why: "V Malých Karpatoch, v okrese Nové Mesto nad Váhom. V roku 1614 tu zomrela „čachtická pani“ Alžbeta Bátoriová."
+    source: "https://sita.sk/cachticka-pani-alzbeta-bathoryova-zomrela-pred-400-rokmi/; https://cachtickyhrad.eu/historia-hradu/; https://cachtickyhrad.eu/priroda-a-okolie/; https://www.wikidata.org/wiki/Q612364"
+  - id: mapa-bradlo
+    type: map
+    map: slovakia
+    prompt: "Kde stojí Štefánikova mohyla na Bradle?"
+    place: "Mohyla na Bradle"
+    lat: 48.6796
+    lon: 17.5637
+    difficulty: 2
+    why: "Pri Brezovej pod Bradlom, nad Košariskami, kde sa Štefánik narodil. Navrhol ju Dušan Jurkovič a odhalili ju v roku 1928."
+    source: "https://www.teraz.sk/slovensko/historia-od-odhalenia-mohyly-m-r-st/350043-clanok.html; https://www.teraz.sk/slovensko/pred-100-rokmi-polozili-zakladny-kame/792403-clanok.html; https://www.wikidata.org/wiki/Q7342257"
+  - id: mapa-krasna-horka
+    type: map
+    map: slovakia
+    prompt: "Kde stojí hrad Krásna Hôrka?"
+    place: "Krásna Hôrka"
+    lat: 48.6582
+    lon: 20.6003
+    difficulty: 2
+    why: "Na Gemeri, pri Rožňave. V roku 2012 ho ťažko poškodil požiar, ktorý sa začal v tráve na hradnom kopci."
+    source: "https://www.teraz.sk/regiony/slovenske-narodne-muzeum-pripravuje/983198-clanok.html; https://en.wikipedia.org/wiki/Kr%C3%A1sna_H%C3%B4rka_Castle; https://www.wikidata.org/wiki/Q592319"
+  - id: mapa-dukla
+    type: map
+    map: slovakia
+    prompt: "Kde stojí pamätník na Dukle?"
+    place: "Pamätník na Dukle"
+    lat: 49.4147
+    lon: 21.6986
+    difficulty: 2
+    why: "Pri Vyšnom Komárniku v okrese Svidník, kúsok od poľskej hranice. Na jeseň 1944 tu prebiehali jedny z najťažších bojov druhej svetovej vojny na našom území."
+    source: "https://slovakia.travel/en/the-memorial-and-the-cemetery-of-the-czechoslovak-army-in-dukla; https://www.wikidata.org/wiki/Q911014"
+  - id: mapa-vlkolinec
+    type: map
+    map: slovakia
+    prompt: "Kde leží Vlkolínec?"
+    place: "Vlkolínec"
+    lat: 49.0397
+    lon: 19.2784
+    difficulty: 3
+    why: "Patrí k Ružomberku, no od mesta je asi 7 kilometrov v horách. Od roku 1993 je v zozname UNESCO."
+    source: "https://whc.unesco.org/en/list/622; https://www.wikidata.org/wiki/Q392365"
+  - id: mapa-hronsek
+    type: map
+    map: slovakia
+    prompt: "Kde stojí drevený artikulárny kostol v Hronseku?"
+    place: "Kostol v Hronseku"
+    lat: 48.6489
+    lon: 19.1549
+    difficulty: 3
+    why: "Medzi Banskou Bystricou a Zvolenom. Kostol z roku 1726 patrí do UNESCO a má okolo 1 100 miest na sedenie."
+    source: "https://slovakia.travel/en/hronsek-articled-church; https://www.teraz.sk/regiony/hronsek-kostol-mos-zaujimavosti/262111-clanok.html; https://www.wikidata.org/wiki/Q595992"

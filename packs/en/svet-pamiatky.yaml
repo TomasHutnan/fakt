@@ -5,7 +5,7 @@ category: zemepis
 lang: en
 license: CC0-1.0
 adult: false
-version: 1
+version: 2
 omitted:
   pam-pocet-unesco-slovensko: "asks only about the number of sites in Slovakia, which is home-country knowledge"
 questions:
@@ -551,3 +551,114 @@ questions:
       - { text: "Vienna", why: "It was in danger because of high-rise projects, but did not lose its status." }
       - { text: "Dubrovnik", why: "It was only temporarily on the list of sites in danger after the war in the 1990s, and was taken off that list in 1998." }
 
+  # ---------------------------------------------------------------- map
+  - id: mapa-stonehenge
+    basis: "da2996c3"
+    type: map
+    map: europe
+    prompt: "Where is Stonehenge?"
+    place: "Stonehenge"
+    lat: 51.1789
+    lon: -1.8261
+    difficulty: 1
+    why: "In the English county of Wiltshire. The smaller “bluestones” were brought all the way from Wales."
+    source: "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/; https://whc.unesco.org/en/list/373/; https://www.wikidata.org/wiki/Q39671"
+  - id: mapa-neuschwanstein
+    basis: "f9c23630"
+    type: map
+    map: europe
+    prompt: "Where is Neuschwanstein Castle?"
+    place: "Neuschwanstein"
+    lat: 47.5575
+    lon: 10.7494
+    difficulty: 2
+    why: "In the Bavarian Alps. A shy king built it to get away from people, and seven weeks after his death it opened to the public."
+    source: "https://www.neuschwanstein.de/englisch/palace/; https://whc.unesco.org/en/list/1726/; https://www.wikidata.org/wiki/Q4152"
+  - id: mapa-meteora
+    basis: "3fe4b4f3"
+    type: map
+    map: europe
+    prompt: "Where are the Meteora monasteries?"
+    place: "Meteora"
+    lat: 39.7125
+    lon: 21.6267
+    difficulty: 3
+    why: "In central Greece. Monks built them on top of almost inaccessible pillars of rock."
+    source: "https://whc.unesco.org/en/list/455/; https://www.wikidata.org/wiki/Q3125051"
+  - id: mapa-alhambra
+    basis: "70cd8990"
+    type: map
+    map: europe
+    prompt: "Where is the Alhambra?"
+    place: "Alhambra"
+    lat: 37.1763
+    lon: -3.5882
+    difficulty: 2
+    why: "In Granada in southern Spain. It was the fortified palace city of the Muslim emirs who once ruled this part of Spain."
+    source: "https://whc.unesco.org/en/list/314/; https://www.wikidata.org/wiki/Q47476"
+  - id: mapa-mont-saint-michel
+    basis: "bf5e16a0"
+    type: map
+    map: europe
+    prompt: "Where is Mont-Saint-Michel?"
+    place: "Mont-Saint-Michel"
+    lat: 48.6358
+    lon: -1.5103
+    difficulty: 2
+    why: "In France, between Normandy and Brittany. The abbey stands on a rock amid vast sandbanks swept by powerful tides."
+    source: "https://whc.unesco.org/en/list/80/; https://www.ot-montsaintmichel.com/en/tide-schedules/; https://www.wikidata.org/wiki/Q20892"
+  - id: mapa-uluru
+    basis: "ad5f024e"
+    type: map
+    map: world
+    prompt: "Where is Uluru?"
+    place: "Uluru"
+    lat: -25.345
+    lon: 131.0361
+    difficulty: 1
+    why: "In central Australia. It is only the tip of a huge slab of rock that carries on underground for up to 6 km."
+    source: "https://uluru.gov.au/discover/nature/geology/; https://whc.unesco.org/en/list/447/; https://www.wikidata.org/wiki/Q33910"
+  - id: mapa-velkonocny-ostrov
+    basis: "25ab81be"
+    type: map
+    map: world
+    prompt: "Where is Easter Island?"
+    place: "Easter Island"
+    lat: -27.12
+    lon: -109.35
+    difficulty: 2
+    why: "In the Pacific. It belongs to Chile, although more than 3,500 km of water lie between them."
+    source: "https://whc.unesco.org/en/list/715/; https://science.nasa.gov/earth/earth-observatory/easter-island-rapa-nui-5366/; https://www.wikidata.org/wiki/Q14452"
+  - id: mapa-chichen-itza
+    basis: "f2a1b943"
+    type: map
+    map: world
+    prompt: "Where is the Maya city of Chichén Itzá?"
+    place: "Chichén Itzá"
+    lat: 20.6831
+    lon: -88.5686
+    difficulty: 2
+    why: "On Mexico's Yucatán peninsula. It is named after the natural wells that supplied its water."
+    source: "https://whc.unesco.org/en/list/483/; https://www.wikidata.org/wiki/Q5859"
+  - id: mapa-petra
+    basis: "baa52391"
+    type: map
+    map: world
+    prompt: "Where is the rock city of Petra?"
+    place: "Petra"
+    lat: 30.3289
+    lon: 35.4403
+    difficulty: 2
+    why: "In Jordan, between the Red Sea and the Dead Sea. The Nabataeans half built it and half carved it into the rock."
+    source: "https://whc.unesco.org/en/list/326/; https://www.wikidata.org/wiki/Q5788"
+  - id: mapa-angkor-vat
+    basis: "bf8ea4fe"
+    type: map
+    map: world
+    prompt: "Where is the temple of Angkor Wat?"
+    place: "Angkor Wat"
+    lat: 13.4125
+    lon: 103.8667
+    difficulty: 2
+    why: "In Siem Reap province in Cambodia. The temple is so famous that it is on the national flag."
+    source: "https://whc.unesco.org/en/list/668/; https://crwflags.com/fotw/flags/kh.html; https://www.wikidata.org/wiki/Q43473"

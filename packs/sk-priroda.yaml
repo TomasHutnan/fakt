@@ -5,7 +5,7 @@ category: zemepis
 lang: sk
 license: CC0-1.0
 adult: false
-version: 2
+version: 3
 questions:
   # ---------------------------------------------------------------- pick
   - id: ryby-povodne
@@ -654,3 +654,95 @@ questions:
         why: Jedovatý hlavne za surova; za častú príčinu smrteľných otráv sa nepovažuje.
       - text: hríb žlčový
         why: Je nejedlý pre horkosť, nie jedovatý.
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-krivan
+    type: map
+    map: slovakia
+    prompt: "Kde sa týči Kriváň?"
+    place: "Kriváň"
+    lat: 49.1628
+    lon: 20.0
+    difficulty: 1
+    why: "Vo Vysokých Tatrách. V auguste 1841 naň vystúpil aj Ľudovít Štúr a odvtedy sa tradícia národných výstupov naplno rozbehla."
+    source: "https://slovakia.travel/en/national-ascent-of-krivan; https://www.teraz.sk/slovensko/historia-tradicia-narodnych-vystup/212340-clanok.html; https://www.wikidata.org/wiki/Q845990"
+  - id: mapa-zemplinska-sirava
+    type: map
+    map: slovakia
+    prompt: "Kde je Zemplínska šírava?"
+    place: "Zemplínska šírava"
+    lat: 48.7833
+    lon: 22.0367
+    difficulty: 1
+    why: "Pri Michalovciach na Východoslovenskej nížine. Vybudovali ju proti povodniam, dnes ju volajú aj východoslovenské more."
+    source: "https://slovakia.travel/en/zemplinska-sirava; https://www.teraz.sk/regiony/zemplinska-sirava-priehrada-povodne/49389-clanok.html; https://www.wikidata.org/wiki/Q189395"
+  - id: mapa-vah-dunaj
+    type: map
+    map: slovakia
+    prompt: "Kde sa Váh vlieva do Dunaja?"
+    place: "Sútok Váhu a Dunaja"
+    lat: 47.7498
+    lon: 18.1465
+    difficulty: 1
+    why: "V Komárne na juhu Slovenska. Mesto má aj pevnosť, najväčšiu pamiatku svojho druhu u nás."
+    source: "https://slovakia.travel/en/komarno; https://slovakia.travel/en/the-fortress-komarno; https://www.wikidata.org/wiki/Q210796"
+  - id: mapa-herliansky-gejzir
+    type: map
+    map: slovakia
+    prompt: "Kde strieka Herliansky gejzír?"
+    place: "Herliansky gejzír"
+    lat: 48.8011
+    lon: 21.4775
+    difficulty: 2
+    why: "V Herľanoch neďaleko Košíc. Studený gejzír navŕtali v 70. rokoch 19. storočia, keď pre kúpele hľadali ďalší prameň minerálky."
+    source: "https://slovakia.travel/en/the-geyser-of-herlany; https://www.kosiceregion.com/en/poi/geyser-of-herlany/; https://www.wikidata.org/wiki/Q12019526"
+  - id: mapa-domica
+    type: map
+    map: slovakia
+    prompt: "Kde je jaskyňa Domica?"
+    place: "Domica"
+    lat: 48.4786
+    lon: 20.4728
+    difficulty: 2
+    why: "V Slovenskom krase pri Rožňave, 2 km od Maďarska. V mladšej dobe kamennej v nej bývali ľudia a tečie ňou podzemná riečka Styx."
+    source: "https://www.ssj.sk/sk/jaskyna/7-domica; https://www.wikidata.org/wiki/Q908287"
+  - id: mapa-sitno
+    type: map
+    map: slovakia
+    prompt: "Kde sa týči vrch Sitno?"
+    place: "Sitno"
+    lat: 48.4031
+    lon: 18.8775
+    difficulty: 2
+    why: "Najvyšší vrch Štiavnických vrchov pri Banskej Štiavnici. Podľa povesti v ňom čakajú rytieri, ktorí vyjdú, keď bude Slovákom najhoršie."
+    source: "https://slovakia.travel/en/the-castle-of-sitno; https://www.wikidata.org/wiki/Q1621423"
+  - id: mapa-morske-oko
+    type: map
+    map: slovakia
+    prompt: "Kde leží jazero Morské oko?"
+    place: "Morské oko"
+    lat: 48.9156
+    lon: 22.1983
+    difficulty: 2
+    why: "Vo Vihorlate, ďaleko na východe. More nikde: jazero vzniklo, keď dolinu potoka zahradil obrovský zosuv."
+    source: "https://www.rusyn.sk/morske-oko-perla-vihorlatskych-vrchov/; https://www.e-obce.sk/obec/remetskehamre/3-priroda.html; https://www.wikidata.org/wiki/Q2639347"
+  - id: mapa-driny
+    type: map
+    map: slovakia
+    prompt: "Kde je jaskyňa Driny?"
+    place: "Driny"
+    lat: 48.5006
+    lon: 17.4039
+    difficulty: 3
+    why: "Pri Smoleniciach v Malých Karpatoch. Je to jediná sprístupnená jaskyňa na západnom Slovensku."
+    source: "https://www.ssj.sk/sk/jaskyna/8-driny; https://www.wikidata.org/wiki/Q1259107"
+  - id: mapa-somoska
+    type: map
+    map: slovakia
+    prompt: "Kde je kamenný vodopád Šomoška?"
+    place: "Šomoška"
+    lat: 48.1714
+    lon: 19.8569
+    difficulty: 3
+    why: "Pri Šiatorskej Bukovinke v okrese Lučenec, tesne pri maďarskej hranici. Namiesto vody tu „padajú“ čadičové stĺpy."
+    source: "https://slovakia.travel/en/the-somoska-castle; https://www.noviny.sk/slovensko/537103-tip-na-vylet-od-tv-joj-navstivte-tento-svetovy-unikat; https://www.wikidata.org/wiki/Q748687"
