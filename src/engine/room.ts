@@ -378,7 +378,11 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       if (typeof a.id !== "string" || a.by !== controllerId(s) || a.id === a.by || !s.players.some((p) => p.id === a.id)) return s;
       const { [a.id]: _gone, ...answers } = s.answers;
       const { [a.id]: _draft, ...drafts } = s.drafts ?? {};
-      const bets = Object.fromEntries(Object.entries(s.bets ?? {}).filter(([by, on]) => by !== a.id && on !== a.id));
+      // Bets on their guess go to whoever guessed the same, or back to the players who placed them.
+      const same = s.bets ? roomTiles(s).find((t) => t.players.includes(a.id))?.players.find((id) => id !== a.id) : undefined;
+      const bets = Object.fromEntries(
+        Object.entries(s.bets ?? {}).flatMap(([by, on]) => (by === a.id ? [] : on !== a.id ? [[by, on]] : same ? [[by, same]] : [])),
+      );
       const next: RoomState = {
         ...s,
         bets,

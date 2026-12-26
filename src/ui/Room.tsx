@@ -611,7 +611,7 @@ function RoomTiles({ view, send }: { view: RoomView; send?: (a: ClientAction) =>
       unit={unit}
       who={who}
       bets={(t) => (view.myBet != null && t.players.includes(view.myBet) ? [who(view.you!)] : [])}
-      onBet={send && view.myBet == null ? (t) => send({ type: "bet", on: t.players[0] }) : undefined}
+      onBet={send && view.myBet == null ? (t) => send({ type: "bet", on: t.players.includes(view.you!) ? view.you! : t.players[0] }) : undefined}
     />
   );
 }

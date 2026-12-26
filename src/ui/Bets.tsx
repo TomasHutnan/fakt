@@ -1,7 +1,7 @@
 import { useRef, useState } from "preact/hooks";
 import { closestGuesses, type BetTile } from "../engine/bets.ts";
 import type { NumberCard } from "../engine/cards.ts";
-import { formatValue } from "../engine/cards.ts";
+import { formatValue, isYear } from "../engine/cards.ts";
 import { tilesOf, type Action, type GameState, type TurnResult } from "../engine/game.ts";
 import { POINTS } from "../engine/scoring.ts";
 import { PLAYER_COLORS } from "./colors.ts";
@@ -51,7 +51,7 @@ export function BetTiles<P>({
           <>
             <span class="opt__text bets__value">
               {formatValue(t.value, lang, unit)}
-              {unit ? ` ${unit}` : ""}
+              {unit && !isYear(t.value, unit) ? ` ${unit}` : ""}
             </span>
             <span class="opt__why bets__by">
               {ui.names(t.players.map((p) => who(p).name))}
@@ -61,7 +61,7 @@ export function BetTiles<P>({
               <span class="bets__chips">
                 <span class="visually-hidden">{ui.bet.chips}: </span>
                 {chips.map((c) => (
-                  <Chip who={c} key={c.name} />
+                  <Chip who={c} key={c.color} />
                 ))}
               </span>
             )}
@@ -120,7 +120,7 @@ export function BetTable({ state, dispatch }: { state: GameState; dispatch: (a: 
           // A double tap must not place the next player's bet too.
           if (active == null || Date.now() - last.current < 350) return;
           last.current = Date.now();
-          dispatch({ type: "bet", player: active, on: t.players[0] });
+          dispatch({ type: "bet", player: active, on: t.players.includes(active) ? active : t.players[0] });
           setChosen(null);
         }}
       />

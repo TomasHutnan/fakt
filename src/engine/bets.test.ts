@@ -159,6 +159,14 @@ describe("guess and bet in a room", () => {
     expect(sim.s.phase).toBe("reveal"); // one guess left: nothing to bet on
   });
 
+  it("a kick keeps the bets on a guess someone else shares", () => {
+    const sim = room(4, "none");
+    for (const [id, value] of [["h", 50], ["p1", 70], ["p2", 70], ["p3", 90]] as const) sim.act(id, { type: "submitNumber", value });
+    sim.act("h", { type: "bet", on: "p1" });
+    sim.act("h", { type: "kick", id: "p1" });
+    expect(sim.s.bets).toEqual({ h: "p2" });
+  });
+
   it("the host can end the bets", () => {
     const sim = room(3, "none");
     for (const [i, id] of ["h", "p1", "p2"].entries()) sim.act(id, { type: "submitNumber", value: 50 + i });

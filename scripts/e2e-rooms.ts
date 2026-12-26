@@ -288,8 +288,11 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
 
 await playRoom("Mix", "Bez limitu");
 await playRoom("Klasika", "Rýchlo");
+// About one Mix game in four deals no number card, so no bets: play on until some come.
+for (let i = 0; !bets && !errors.length && i < 4; i++) await playRoom("Mix", "Bez limitu");
 await browser.close();
 log(`pack picks: ${packPicks}, social lines: ${socialLines}, bets: ${bets}`);
+if (!bets) errors.push("no bets seen");
 if (!packPicks) errors.push("no pack pick seen");
 if (!socialLines) errors.push("no social line seen");
 if (errors.length) {
