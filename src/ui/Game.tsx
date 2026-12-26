@@ -246,18 +246,19 @@ function PickTurn({
 /** End of a pick or chain turn: stopped, wrong or everything right. */
 export function SteppedEnd({ state, status, points }: { state: GameState; status: TurnStatus; points: number }) {
   return (
-    <TurnEnd state={state}>
+    <TurnEnd state={state} foot={state.settings.revealEach && <CardSource card={state.card} />}>
       <p class={`verdict verdict--${status}`}>
         <strong class="verdict__title">{status === "busted" ? ui.busted : status === "complete" ? ui.complete : ui.banked(points)}</strong>
         {status === "busted" && <span class="verdict__detail">{state.settings.wipe === "always" ? ui.bustedLose : ui.bustedKeep}</span>}
         {status === "complete" && <span class="verdict__detail">{ui.pointsNow(points)}</span>}
       </p>
-      {state.settings.revealEach && <CardFoot card={state.card} />}
+      {state.settings.revealEach && <CardNote card={state.card} />}
     </TurnEnd>
   );
 }
 
-function TurnEnd({ state, children }: { state: GameState; children?: ComponentChildren }) {
+/** The way on, with the verdict above it and small print (`foot`) below. */
+function TurnEnd({ state, children, foot }: { state: GameState; children?: ComponentChildren; foot?: ComponentChildren }) {
   const dispatch = useContext(Dispatch);
   // Alone with per-turn answers the round summary is skipped (see advance() in game.ts).
   const label = !isLastTurn(state)
@@ -273,6 +274,7 @@ function TurnEnd({ state, children }: { state: GameState; children?: ComponentCh
       <button type="button" class="btn btn--primary btn--block" onClick={() => dispatch({ type: "endTurn" })}>
         {label}
       </button>
+      {foot}
     </div>
   );
 }
@@ -530,12 +532,12 @@ function TurnReveal({ state }: { state: GameState }) {
   return (
     <>
       <InPlaceAnswer card={s.card} result={r} />
-      <TurnEnd state={s}>
+      <TurnEnd state={s} foot={<CardSource card={s.card} />}>
         <p class={`verdict verdict--${points ? "complete" : points === 0 ? "busted" : "saved"}`}>
           <strong class="verdict__title">{title}</strong>
           <span class="verdict__detail">{points == null ? ui.pointsAfterRound : `+${ui.pointsNow(points)}`}</span>
         </p>
-        <CardFoot card={s.card} />
+        <CardNote card={s.card} />
       </TurnEnd>
     </>
   );
@@ -701,11 +703,16 @@ export function CardAnswer({
   }
 }
 
-export function CardFoot({ card }: { card: Card }) {
+/** The extra fact on a card: worth reading before moving on, so it goes above the button. */
+export function CardNote({ card }: { card: Card }) {
+  return card.note ? <p class="q__note">{tie(card.note)}</p> : null;
+}
+
+/** Sources and the report link: small print, goes below the button. */
+export function CardSource({ card }: { card: Card }) {
   const [reporting, setReporting] = useState(false);
   return (
     <>
-      {card.note && <p class="q__note">{tie(card.note)}</p>}
       <p class="q__source">
         {ui.source}:{" "}
         {card.source.split(/;\s+(?=https?:\/\/)/).map((s, i) => (
@@ -769,13 +776,15 @@ function Reveal({ state, dispatch, packs }: { state: GameState; dispatch: (a: Ac
 
       {multi && <SocialList lines={socialLines(card, s.results, 2, !!s.tiebreak)} name={(i) => s.players[i]?.name ?? "?"} />}
 
-      {full && <CardFoot card={card} />}
+      {full && <CardNote card={card} />}
 
       <div class="actions">
         <button type="button" class="btn btn--primary btn--block" onClick={() => dispatch({ type: "nextRound" })}>
           {over ? (headsToTiebreak(s, packs) ? ui.toTiebreak : ui.finalResults) : ui.nextRound}
         </button>
       </div>
+
+      {full && <CardSource card={card} />}
     </section>
   );
 }

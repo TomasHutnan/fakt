@@ -6,7 +6,7 @@ import { nextPickWorth, pickPoints } from "../engine/scoring.ts";
 import { MAX_NAME, renameError, type ClientAction, type HiddenCard, type MyAnswer, type PlayerView, type RoomView } from "../engine/room.ts";
 import { timerShare } from "./timer.ts";
 import { CONNECT_TIMEOUT_MS, type ClientState, type RoomClient } from "../net/client.ts";
-import { CardAnswer, CardFoot, CardHead, describe, NumberInput, OrderInput } from "./Game.tsx";
+import { CardAnswer, CardHead, CardNote, CardSource, describe, NumberInput, OrderInput } from "./Game.tsx";
 import { QuickSettings } from "./QuickSettings.tsx";
 import { Segmented } from "./Screens.tsx";
 import type { Mode } from "../engine/game.ts";
@@ -758,7 +758,7 @@ function RoomReveal({ view, send, now, onLeave, banner }: Inner) {
           </section>
         )}
         {view.screens ? me && view.players.length > 1 && <p class="standings-line" role="status">{ui.yourPlace(rankOf(view, me), me.score)}</p> : null}
-        <CardFoot card={card} />
+        <CardNote card={card} />
         <div class="actions">
           <button type="button" class="btn btn--primary btn--block" disabled={ready} onClick={() => send({ type: "ready" })}>
             {ready ? (view.paused ? ui.paused : ui.waitingOthers) : view.lastRound ? (toTiebreak(view) && view.canTiebreak ? ui.toTiebreak : ui.finalResults) : ui.nextRound}
@@ -770,6 +770,7 @@ function RoomReveal({ view, send, now, onLeave, banner }: Inner) {
             </button>
           )}
         </div>
+        <CardSource card={card} />
       </section>
     </div>
   );
