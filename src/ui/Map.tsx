@@ -261,7 +261,10 @@ function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: W
       onPointerDown={onDown}
       onPointerMove={onMove}
       onPointerUp={onUp}
-      onPointerCancel={forget}
+      onPointerCancel={(e) => {
+        forget(e);
+        tap.current.at = 0;
+      }}
       onLostPointerCapture={forget}
       onDblClick={onDouble}
       onKeyDown={onKey}
