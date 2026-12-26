@@ -5,7 +5,7 @@ category: kultura
 lang: sk
 license: CC0-1.0
 adult: false
-version: 3
+version: 4
 questions:
   - id: elan-hity
     type: pick
@@ -414,3 +414,16 @@ questions:
       - { text: Dominika Mirgová, why: Skončila druhá v treťom ročníku. }
     difficulty: 2
     source: "https://tn.nova.cz/red/zajimavosti/superstar-retro-to-nejlepsi-ze-slovenske-superstar.html; https://en.wikipedia.org/wiki/SuperStar_Search_Slovakia"
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-pohoda
+    type: map
+    map: slovakia
+    prompt: "Kde sa koná festival Pohoda?"
+    place: "Letisko Trenčín"
+    lat: 48.865
+    lon: 17.9922
+    difficulty: 1
+    asOf: "2026"
+    why: "Na letisku v Trenčíne. Prvý ročník v roku 1997 sa ešte zmestil na futbalový štadión."
+    source: "https://www.pohodafestival.sk/sk/fotopohoda; https://www.wikidata.org/wiki/Q4176321"

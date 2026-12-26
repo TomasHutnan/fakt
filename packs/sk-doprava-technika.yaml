@@ -621,3 +621,13 @@ questions:
     difficulty: 2
     why: "V Čiernom Balogu pri Brezne. Vlak tu prechádza popri futbalovom ihrisku priamo pred očami divákov."
     source: "https://www.railtarget.eu/passenger/choochoo-on-the-pitch-how-a-vintage-train-became-a-star-attraction-at-cierny-balogs-football-matches-6431.html; https://www.chz.sk/en/schedules/; https://slovakia.travel/en/the-ciernohronska-railway-cierny-balog; https://www.wikidata.org/wiki/Q459204"
+  - id: mapa-gabcikovo
+    type: map
+    map: slovakia
+    prompt: "Kde stojí vodná elektráreň Gabčíkovo?"
+    place: "Gabčíkovo"
+    lat: 47.8802
+    lon: 17.5385
+    difficulty: 1
+    why: "Pri Dunaji juhovýchodne od Bratislavy. Sústava elektrární okolo nej pokryje asi 8 % slovenskej spotreby elektriny."
+    source: "https://www.vvb.sk/vodne-diela/svd-gabcikovo-nagymaros/; https://www.wikidata.org/wiki/Q16855011"

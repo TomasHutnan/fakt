@@ -5,7 +5,7 @@ category: zemepis
 lang: sk
 license: CC0-1.0
 adult: false
-version: 3
+version: 2
 questions:
   - id: susedia-slovenska
     type: pick
@@ -462,45 +462,3 @@ questions:
       - { text: Poľsko a Rakúsko, why: Poľsko je ďaleko na severe. }
     difficulty: 2
     source: "https://static.slov-lex.sk/static/SK/ZZ/2004/696/vyhlasene_znenie.html; https://en.wikipedia.org/wiki/Bratislava"
-
-  # ---------------------------------------------------------------- map
-  - id: mapa-hladovka
-    type: map
-    map: slovakia
-    prompt: "Kde leží obec Hladovka?"
-    place: "Hladovka"
-    lat: 49.3703
-    lon: 19.7589
-    difficulty: 3
-    why: "Na Orave pri hraniciach s Poľskom. Aj bez sťahovania sa ocitla v zahraničí: koncom roka 1938 pripadla Poľsku."
-    source: "https://journals.us.edu.pl/index.php/WSN/article/download/17304/13896; https://www.wikidata.org/wiki/Q1037108"
-  - id: mapa-utekac
-    type: map
-    map: slovakia
-    prompt: "Kde leží obec Utekáč?"
-    place: "Utekáč"
-    lat: 48.6028
-    lon: 19.8047
-    difficulty: 3
-    why: "V okrese Poltár. Z komína bývalej sklárne z roku 1787 tu urobili lezeckú stenu, takže utiecť sa dá aj smerom hore."
-    source: "https://www.teraz.sk/regiony/ludia-mozu-liezt-po-obnovenom-histor/841540-clanok.html; https://www.wikidata.org/wiki/Q1073020"
-  - id: mapa-nezbudska-lucka
-    type: map
-    map: slovakia
-    prompt: "Kde leží obec Nezbudská Lúčka?"
-    place: "Nezbudská Lúčka"
-    lat: 49.175
-    lon: 18.8667
-    difficulty: 2
-    why: "Na Váhu pri Strečne, pod zrúcaninou Starého hradu. Na tejto nezbednej lúčke sa kedysi ťažil asfalt."
-    source: "https://www.nezbudskalucka.sk/historia-a-symboly-obce.html; https://www.wikidata.org/wiki/Q373166"
-  - id: mapa-zubne
-    type: map
-    map: slovakia
-    prompt: "Kde leží obec Zubné?"
-    place: "Zubné"
-    lat: 49.0458
-    lon: 22.0625
-    difficulty: 3
-    why: "V okrese Humenné na severovýchode. V erbe má konskú sánku so siedmimi bielymi zubami."
-    source: "https://www.obeczubne.sk/files/2020-12-22-111120-Individu__lna_v__ro__n___spr__va_2019.pdf; https://www.wikidata.org/wiki/Q966801"
