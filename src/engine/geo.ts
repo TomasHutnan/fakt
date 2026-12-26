@@ -96,6 +96,20 @@ export const MAPS: Record<MapId, MapDef> = {
   world: miller(-56, 78, 400),
 };
 
+export type Line = [x1: number, y1: number, x2: number, y2: number];
+
+/**
+ * The line between two places in drawing units. On the world map the short way may cross the
+ * date line: then it is two lines, each running off one edge (the drawing clips them).
+ */
+export function linesBetween(id: MapId, a: LatLon, b: LatLon): Line[] {
+  const { w, project } = MAPS[id];
+  const [[ax, ay], [bx, by]] = [project(a), project(b)];
+  if (id !== "world" || Math.abs(bx - ax) <= w / 2) return [[ax, ay, bx, by]];
+  const turn = bx > ax ? -w : w;
+  return [[ax, ay, bx + turn, by], [ax - turn, ay, bx, by]];
+}
+
 /** The point is inside the map's drawing. */
 export function onMap(id: MapId, p: LatLon): boolean {
   const [x, y] = MAPS[id].project(p);

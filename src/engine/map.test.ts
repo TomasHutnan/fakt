@@ -3,7 +3,7 @@ import type { Pack, Question } from "../content/types.ts";
 import { validatePack } from "../content/validate.ts";
 import { makeCard, type MapCard } from "./cards.ts";
 import { DEFAULT_SETTINGS, newGame, reduce, scoreCard } from "./game.ts";
-import { distanceKm, isLatLon, MAP_IDS, MAPS, onMap } from "./geo.ts";
+import { distanceKm, isLatLon, linesBetween, MAP_IDS, MAPS, onMap } from "./geo.ts";
 import { createRng } from "./rng.ts";
 import { createRoom, DEFAULT_ROOM_SETTINGS, reduceRoom, viewFor, type ClientAction } from "./room.ts";
 import { socialLines } from "./social.ts";
@@ -28,6 +28,17 @@ describe("maps", () => {
           expect(y).toBeCloseTo(fy * h, 4);
         }
     }
+  });
+  it("draws the line the short way, across the date line on the world map", () => {
+    const vegas = { lat: 36.17, lon: -115.15 };
+    const pacific = { lat: 45, lon: 179 };
+    const lines = linesBetween("world", pacific, vegas);
+    expect(lines).toHaveLength(2);
+    for (const [x1, , x2] of lines) expect(Math.abs(x2 - x1)).toBeCloseTo((65.85 / 360) * 1000, 3);
+    expect(lines[0]![2]).toBeGreaterThan(1000); // leaves on the right …
+    expect(lines[1]![0]).toBeLessThan(0); // … and comes back on the left
+    expect(linesBetween("world", { lat: 40, lon: 10 }, vegas)).toHaveLength(1);
+    expect(linesBetween("slovakia", BA, KE)).toHaveLength(1);
   });
   it("puts places where they belong", () => {
     const [bx, by] = MAPS.slovakia.project(BA);

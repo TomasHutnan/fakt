@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "preact/hooks";
 import type { MapCard } from "../engine/cards.ts";
 import { formatNumber } from "../engine/cards.ts";
-import { distanceKm, MAPS, type LatLon, type MapId } from "../engine/geo.ts";
+import { distanceKm, linesBetween, MAPS, type LatLon, type MapId } from "../engine/geo.ts";
 import { PLAYER_COLORS } from "./colors.ts";
 import { lang, ui } from "./i18n.ts";
 import { tie } from "./typo.ts";
@@ -114,19 +114,19 @@ const ratio = (map: MapId) => ({ aspectRatio: `${MAPS[map].w} / ${MAPS[map].h}`,
 
 /** The map alone or with pins; `target` is the right spot, joined to each pin by a line. */
 export function MapView({ map, pins = [], target }: { map: MapId; pins?: MapPin[]; target?: LatLon & { name: string } }) {
-  const { w, h, project } = MAPS[map];
-  const end = target && project(target);
+  const { w, h } = MAPS[map];
   return (
     <div class="map__frame" style={ratio(map)}>
       <div class="map__window">
         <Drawing map={map} view={`0 0 ${w} ${h}`} />
       </div>
-      {end && (
+      {target && (
         <svg class="map__svg" style={{ position: "absolute", inset: 0 }} viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none" aria-hidden="true">
-          {pins.map((p) => {
-            const [x, y] = project(p.at);
-            return <line class="map__line" x1={x} y1={y} x2={end[0]} y2={end[1]} stroke={PLAYER_COLORS[p.color % PLAYER_COLORS.length]} />;
-          })}
+          {pins.flatMap((p) =>
+            linesBetween(map, p.at, target).map(([x1, y1, x2, y2]) => (
+              <line class="map__line" x1={x1} y1={y1} x2={x2} y2={y2} stroke={PLAYER_COLORS[p.color % PLAYER_COLORS.length]} />
+            )),
+          )}
         </svg>
       )}
       {pins.map((p) => (
