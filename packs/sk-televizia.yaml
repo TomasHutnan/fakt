@@ -1,0 +1,591 @@
+id: sk-televizia
+title: Slovenská televízia
+description: Susedia, Horná Dolná, Profesionáli, Milionár, Repete a ďalšie relácie, pri ktorých sa sedelo doma na gauči.
+category: kultura
+lang: sk
+license: CC0-1.0
+adult: false
+version: 1
+questions:
+  - id: tv-vysielala-joj
+    type: pick
+    prompt: Ktoré z týchto seriálov a relácií vysielala TV JOJ?
+    difficulty: 1
+    asOf: "2026-12"
+    source: "https://www.joj.sk/relacie/28-profesionali; https://www.joj.sk/mafstory/o-seriali; https://www.joj.sk/relacie/332-inkognito; https://www.joj.sk/clanok/392347-csmt-vysledky; https://www.pravda.sk/koktail/z-obrazovky/clanok/41727-pariskova-bude-hladat-lasku-s-farmarmi-ona-sa-nezalubi-je-zadana; https://www.markiza.sk/relacie/horna-dolna; https://www.markiza.sk/relacie/ordinacia-v-ruzovej-zahrade/clanok/490371-ordinacia-v-ruzovej-zahrade-dnes-konci; https://www.markiza.sk/relacie/dunaj-k-vasim-sluzbam; https://burlivevino.markiza.sk/; https://voyo.markiza.sk/relacie/161-particka; https://tvnoviny.sk/soubiz/clanok/51482-najoblubenejsi-susedia-na-slovensku-ako-si-spominaju-na-filmovacku-pred-10-rokmi; https://www.stvr.sk/novinky/osobnosti/242930/zdobit-stromcek-osamote-velmi-zvlastny-pocit-hovori-katka-brychtova"
+    correct:
+      - text: Profesionáli
+        why: Sitkom o policajtoch, ktorým zločin nedá spať len občas.
+      - text: Mafstory
+        why: JOJ ho sama označuje za skutočný mafiánsky sitcom.
+      - text: Inkognito
+        why: Celebrity v ňom hádajú netradičné povolania hostí.
+      - text: Česko Slovensko má talent
+        why: Vznikala v spolupráci s českou televíziou Prima.
+      - text: Farmár hľadá ženu
+        why: Pri štarte ju sprevádzala moderátorka Aneta Parišková.
+    wrong:
+      - text: Susedia
+        why: Sitkom patrí Markíze, ktorá prvý diel odvysielala v septembri.
+      - text: Partička
+        why: Improvizačnú šou dávala Markíza.
+      - text: Horná Dolná
+        why: Dedinská komédia z dielne Markízy.
+      - text: Dunaj, k vašim službám
+        why: Dobový seriál Markízy.
+      - text: Búrlivé víno
+        why: Vinárska sága z Markízy.
+      - text: Ordinácia v ružovej záhrade
+        why: Lekársky seriál Markízy.
+      - text: Pošta pre teba
+        why: Spájala ľudí na obrazovkách verejnoprávnej televízie.
+
+  - id: tv-verejnopravna
+    type: pick
+    prompt: Ktoré z týchto seriálov a relácií vysielala verejnoprávna televízia (STV, neskôr RTVS a STVR)?
+    difficulty: 2
+    source: "https://www.stvr.sk/novinky/osobnosti/242930/zdobit-stromcek-osamote-velmi-zvlastny-pocit-hovori-katka-brychtova; https://www.stvr.sk/novinky/tipy-z-programu/431918/stvr-ohlasuje-navrat-legendarnej-relacie-5-proti-5; https://reginazapad.stvr.sk/clanky/kultura-a-hudba/316565/televizne-repete-vzniklo-pred-30-rokmi; https://www.startitup.sk/?p=722388; https://www.stvr.sk/televizia/archiv/530; https://www.stvr.sk/historia/casova-os; https://www.markiza.sk/relacie/horna-dolna; https://www.joj.sk/relacie/28-profesionali; https://www.joj.sk/mafstory/o-seriali"
+    correct:
+      - text: Pošta pre teba
+        why: Katarína Brychtová bola jej tvárou 11 rokov.
+      - text: 5 proti 5
+        why: Po prvý raz ju uviedli v roku 2007.
+      - text: Repete
+        why: Hitparáda pesničiek, ktoré mali často dvadsať a viac rokov.
+      - text: Vivat Beňovský!
+        why: Dobrodružný seriál o rodákovi z Vrbového.
+      - text: Alžbetin dvor
+        why: Rodinná sága podľa románu Hany Zelinovej.
+    wrong:
+      - text: Horná Dolná
+        why: Dedinskú komédiu nakrútila Markíza.
+      - text: Susedia
+        why: Sitkom z Markízy.
+      - text: Profesionáli
+        why: Policajný sitkom z JOJ.
+      - text: Mafstory
+        why: Mafiánsky sitkom z JOJ.
+      - text: Búrlivé víno
+        why: Vinársky seriál Markízy.
+      - text: Ordinácia v ružovej záhrade
+        why: Lekársky seriál Markízy.
+      - text: Partička
+        why: Improvizácie bežali na Markíze.
+
+  - id: tv-horna-dolna-fakty
+    type: pick
+    prompt: Ktoré tvrdenia o seriáli Horná Dolná sú pravdivé?
+    difficulty: 2
+    source: "https://www.markiza.sk/relacie/horna-dolna/clanok/596250-tajomstva-hornej-dolnej-o-ktorych-ste-netusili; https://www.markiza.sk/relacie/horna-dolna/clanok/496428-exkluzivna-ukazka-titulna-piesen-serialu-horna-dolna; https://www.startitup.sk/?p=924490; https://hornadolna.markiza.sk/postavy; https://sk.wikipedia.org/wiki/Horná_Dolná_(seriál)"
+    correct:
+      - text: Pôvodne to mal byť len krátky letný seriál
+        why: Plánovalo sa desať dielov, a potom prišiel ošiaľ.
+      - text: Mnohí miestni sa stali hercami alebo členmi štábu
+        why: Podľa Markízy z nich a štábu vznikla jedna veľká seriálová rodina.
+      - text: Úvodnú pieseň zložil Kuko zo skupiny Horkýže Slíže
+        why: Úryvok predstavil ešte pred premiérou v Teleráne.
+      - text: Rivalskú dedinu hrá skutočná susedná obec
+        why: Do výberu sa dostala ako kandidátka na hlavnú dedinu a tesne prehrala.
+      - text: Starostu hrá Peter Sklár
+        why: Jeho Karol Frlajz je ambiciózny a trochu chaotický.
+      - text: Po nakrúcaní ponúkali seriálovú krčmu na predaj
+        why: Dom mal podľa inzerátu asi 90 rokov.
+    wrong:
+      - text: Nakrúcalo sa výlučne v ateliéri v Bratislave
+        why: Exteriéry vznikali v skutočnej dedine.
+      - text: Dedina Horná Dolná naozaj existuje na mape Slovenska
+        why: Názov je vymyslený.
+      - text: Tvorcovia hľadali dedinu s kostolom uprostred námestia
+        why: Chceli pravý opak.
+      - text: Seriál vysielala TV JOJ
+        why: Patril Markíze.
+      - text: Ústrednú pieseň naspieval Paľo Habera
+        why: Autorom je muzikant z punkrockovej kapely.
+      - text: Starosta je vášnivý poľovník, no ryby neznáša
+        why: Vo voľnom čase je to vášnivý rybár.
+
+  - id: tv-profesionali-fakty
+    type: pick
+    prompt: Ktoré tvrdenia o sitkome Profesionáli sú pravdivé?
+    difficulty: 2
+    source: "https://www.joj.sk/profesionali/o-seriali; https://www.pravda.sk/zena/ludia/clanok/613678-serialove-premeny-heleny-krajciovej-ako-sa-pred-kamerami-menila-od-cias-balazikovej-z-profesionalov; https://www.joj.sk/clanok/894-mino-demovic-odchadza; https://www.pravda.sk/koktail/z-obrazovky/clanok/44615-oto-2010-prekvapil-absolutny-oto-je-latinak-serial-roka-profesionali; https://www.lupa.cz/texty/petr-ctvrtnicek-hraje-v-serialu-profesionalove/"
+    correct:
+      - text: Boborovského preložili do mestečka za trest z hlavného mesta
+        why: Aktívneho frajera tam podľa JOJ degradovali.
+      - text: Hovorkyňa Skarlet je bývalá vicemiss Topoľčany
+        why: Titul patrí k jej postave rovnako ako ryšavé vlasy.
+      - text: Miňo Demovič je krčmár v Café Bar Riviéra
+        why: Napriek jeho podvodom je to obľúbený krčmár policajtov.
+      - text: V jednej epizóde krčmár odíde s miliónom eur do teplých krajín
+        why: Zarobil ich, samozrejme, nelegálne.
+      - text: Seriál získal cenu OTO ako seriál roka
+        why: V ankete za rok 2010.
+      - text: Česká televízia Barrandov nakrútila vlastnú verziu
+        why: Inšpirovala sa slovenským originálom.
+    wrong:
+      - text: Policajti slúžia v centrále v Bratislave
+        why: Stanica stojí v malom meste.
+      - text: Kapitán Nagy je najlenivejší člen zboru
+        why: Je to náčelník; za lenivca sa považuje niekto iný.
+      - text: Vyšný pochádza z rodiny farmárov
+        why: Je to jedináčik z rodiny univerzitných profesorov.
+      - text: Skarlet je bývalá Miss Slovensko
+        why: Na korunku to nebolo, len na druhé miesto v okresnom meste.
+      - text: Barrandovská verzia je staršia ako slovenská
+        why: Česi sa inšpirovali až potom.
+
+  - id: tv-mafstory-postavy
+    type: pick
+    prompt: Ktoré z týchto postáv patria do sitkomu Mafstory?
+    difficulty: 1
+    source: "https://www.joj.sk/mafstory/o-seriali; https://www.joj.sk/profesionali/o-seriali; https://hornadolna.markiza.sk/postavy; https://www.tvmaze.com/shows/43670/susedia/cast; https://sk.wikipedia.org/wiki/Horná_Dolná_(seriál)"
+    correct:
+      - text: Banán
+        why: Najprv búcha, až potom myslí.
+      - text: Ali
+        why: Po desiatich rokoch za mrežami sa vyhlásil za hlavu rodiny.
+      - text: Milanko
+        why: Účtovník, ktorý prišiel na inzerát a chce v klane poriadok.
+      - text: Béla
+        why: Veterinár, z ktorého sa stal rodinný lekár mafie.
+      - text: Pipina
+        why: Neter bývalého bossa.
+      - text: Prco
+        why: Má na starosti špinavú prácu a za priateľku bejzbalku.
+    wrong:
+      - text: Skarlet Balážiková
+        why: Hovorkyňa na policajnej stanici.
+      - text: František Boborovský
+        why: Policajt z iného sitkomu JOJ.
+      - text: Miňo Demovič
+        why: Krčmár, ktorý sa motá okolo policajtov.
+      - text: Karol Frlajz
+        why: Starosta z dediny na markizáckych obrazovkách.
+      - text: Marta Sladká
+        why: Suseda z bytovky v sitkome Markízy.
+      - text: László Komárom
+        why: Sused z bytovky, nie mafián.
+      - text: Stanislav Sojka
+        why: Dedinský samozvaný policajt.
+
+  - id: tv-susedia-fakty
+    type: pick
+    prompt: Ktoré tvrdenia o sitkome Susedia sú pravdivé?
+    difficulty: 1
+    source: "https://tvnoviny.sk/soubiz/clanok/51482-najoblubenejsi-susedia-na-slovensku-ako-si-spominaju-na-filmovacku-pred-10-rokmi; https://www.markiza.sk/soubiz/clanok/1009111-toto-nem-dopadne-dobre-alebo-ano-mame-pre-vas-kviz-o-seriali-susedia; https://www.markiza.sk/relacie/susedia; https://sk.wikipedia.org/wiki/Susedia_(seriál); https://www.tvmaze.com/shows/43670/susedia/cast"
+    correct:
+      - text: Vyrástol zo scénok v relácii Hurikán
+        why: Tvorcom sa do scénok začali hodiť manželky.
+      - text: Smiech na pozadí patril skutočným divákom
+        why: Na nakrúcaní sedelo publikum.
+      - text: K hláškam seriálu patrí „Zuza, nerob paniku!“
+        why: Spolu s ňou v pamäti ostalo aj „Ťuťumuťu“.
+      - text: Jeden z hlavných tvorcov písal scenáre a zároveň hral
+        why: Andy Kraus bol hlavný scenárista.
+      - text: Po dlhej prestávke sa vrátil s novými časťami
+        why: Pôvodné diely sa vysielali len dva roky.
+    wrong:
+      - text: Seriál pôvodne vznikol ako adaptácia českého sitkomu
+        why: Vyrástol z domácich scénok.
+      - text: Smiech doplnili až v strižni z počítača
+        why: Smiali sa živí ľudia v štúdiu.
+      - text: Františka a Lászlóa spája to, že sú bratia
+        why: Spája ich len bývanie vedľa seba.
+      - text: Prvýkrát ho odvysielala TV JOJ
+        why: Premiéru mal na Markíze.
+      - text: Odohráva sa v chatovej osade pri priehrade
+        why: Susedia bývajú v bytovke.
+
+  - id: tv-dunaj-fakty
+    type: pick
+    prompt: Ktoré tvrdenia o seriáli Dunaj, k vašim službám sú pravdivé?
+    difficulty: 2
+    source: "https://www.mediaguru.cz/clanky/2022/12/markiza-adaptuje-serial-zlata-labut-jako-dunaj-k-vasim-sluzbam/; https://www.markiza.sk/relacie/dunaj-k-vasim-sluzbam"
+    correct:
+      - text: Odohráva sa okolo prvého obchodného domu na Slovensku
+        why: Seriál sľubuje pohľad na svet za jeho výkladom.
+      - text: Predlohou bol český seriál Zlatá labuť
+        why: Obe verzie sa točia okolo luxusného obchodného domu.
+      - text: Bol to prvý dobový seriál v dejinách TV Markíza
+        why: Televízia mala vtedy za sebou vyše 26 rokov.
+      - text: Oddelenia obchodu postavili v ateliéri v Ružinove
+        why: Ateliér má plochu vyše 2 000 štvorcových metrov.
+      - text: Dej sa začína na prelome 30. a 40. rokov
+        why: Do pokojného nakupovania tak rýchlo zasiahnu dejiny.
+    wrong:
+      - text: Predlohou je argentínska telenovela
+        why: Predloha pochádza od západných susedov.
+      - text: Obchodný dom zo seriálu stojí v Košiciach
+        why: Dej sa odohráva v Bratislave.
+      - text: Vysiela ho TV JOJ
+        why: Je to seriál Markízy.
+      - text: Odohráva sa v období normalizácie
+        why: Príbeh sa začína o tri desaťročia skôr.
+      - text: Nakrúca sa v skutočnom nákupnom centre po záverečnej
+        why: Oddelenia vyrástli v ateliéri.
+
+  - id: tv-piesne-serialov
+    type: pick
+    prompt: Ktoré tvrdenia o pesničkách zo seriálov Markízy sú pravdivé?
+    difficulty: 2
+    source: "https://www.markiza.sk/relacie/chart-show/clanok/530217-toto-su-najlepsie-zvucky-markizackych-serialov-spominate-si-na-vsetky; https://www.markiza.sk/relacie/horna-dolna/clanok/496428-exkluzivna-ukazka-titulna-piesen-serialu-horna-dolna"
+    correct:
+      - text: Miro Žbirka spieval k Ordinácii v ružovej záhrade
+        why: Skladba sa volá Tvoj svet je môj.
+      - text: Kapela Hex naspievala úvod k Oteckom
+        why: V klipe si zahrali aj hviezdy seriálu.
+      - text: Paľo Habera spieval k Susedom
+        why: Skladba sa volá Ešte stále som tu ja.
+      - text: Nela Pocisková spievala k Búrlivému vínu
+        why: Pieseň Neviem sa nájsť spievala jedna z hlavných postáv.
+      - text: Paľo Habera spieval k seriálu Horúca krv
+        why: Skladba sa volá Nemám čo stratiť.
+    wrong:
+      - text: Miro Žbirka spieval k Oteckom
+        why: Jeho hlas patrí k lekárskemu seriálu.
+      - text: Kapela Hex naspievala pieseň k Susedom
+        why: Jej pesnička patrí k seriálu o otcoch.
+      - text: Nela Pocisková spievala k Ordinácii v ružovej záhrade
+        why: Jej pieseň patrí k vinárskemu seriálu.
+      - text: Paľo Habera spieval k Hornej Dolnej
+        why: Dedinu ospievali punkrockeri z Nitry.
+      - text: Kapela Elán spievala k Búrlivému vínu
+        why: Spievala ho herečka zo seriálu.
+      - text: Kapela Hex naspievala pieseň k Hornej Dolnej
+        why: Túto dedinu má na svedomí muzikant Horkýže Slíže.
+
+  - id: tv-particka-fakty
+    type: pick
+    prompt: Ktoré tvrdenia o relácii Partička sú pravdivé?
+    difficulty: 1
+    source: "https://www.pravda.sk/spravy/kultura/clanok/32474-dangl-a-polnisova-2-x-7-odpovedi-o-particke; https://voyo.markiza.sk/relacie/161-particka; https://www.pravda.sk/koktail/z-obrazovky/clanok/44615-oto-2010-prekvapil-absolutny-oto-je-latinak-serial-roka-profesionali"
+    correct:
+      - text: Úlohy hercom zadáva Dano Dangl spoza pultu
+        why: Chcel hrať na javisku, ale témy by poznal vopred.
+      - text: Najprv to bolo divadelné predstavenie
+        why: Na javisku sa mali vychytať muchy, až potom prišla televízia.
+      - text: Dangl sa inšpiroval podobnými formátmi zo zahraničia
+        why: Niečo podobné si však skúšal už na vysokej škole.
+      - text: Herci dostávajú absurdné zadania, ktoré vopred nepoznajú
+        why: Preto je to zaberačka na nervy.
+      - text: Vyhrala cenu OTO ako zábavný program roka
+        why: V ankete za rok 2010.
+    wrong:
+      - text: Scenky sa učia naspamäť týždeň vopred
+        why: Celá pointa je improvizácia.
+      - text: Súťažia v nej diváci z publika o peniaze
+        why: Na javisku stoja herci.
+      - text: Vysielala ju TV JOJ
+        why: Bola to Markíza.
+      - text: Víťaza kola vyberajú esemesky divákov
+        why: Nejde o hlasovaciu súťaž.
+      - text: Nápad priniesli Dangl s Polnišovou z dovolenky v Japonsku
+        why: Inšpirácia bola zo zahraničia, no bez dovolenkovej historky.
+
+  - id: tv-milionar-fakty
+    type: pick
+    prompt: Ktoré tvrdenia o slovenskom Milionárovi sú pravdivé?
+    difficulty: 2
+    source: "https://koktail.pravda.sk/z-obrazovky-i-spoza-nej/clanok/681812-milionar-nikodym-zazil-vdaka-slavnej-televiznej-sutazi-v-cannes-nieco-co-z-pamati-nikdy-nevymaze/; https://koktail.pravda.sk/z-obrazovky-i-spoza-nej/clanok/680102-popularna-televizna-sou-chcete-byt-milionarom-oslavuje-pamatate-si-kto-milionara-moderoval-na-slovensku/; https://www.pravda.sk/spravy/kultura/clanok/29025-milionar-sa-konci-nikodym-je-bez-prace; https://koktail.pravda.sk/hviezdne-kauzy/clanok/53436-milionar-na-obrazovkach-markizy-konci/"
+    correct:
+      - text: Prvým moderátorom bol Martin Nikodým
+        why: Do kresla moderátora si sadol v roku 2000.
+      - text: Predlohou bola britská kvízová šou
+        why: Tá mala premiéru v roku 1998.
+      - text: Neskôr ho moderovala Iveta Malachovská
+        why: To už na verejnoprávnej obrazovke.
+      - text: Nikodým si v Cannes zahral s britským moderátorom Chrisom Tarrantom
+        why: Stretli sa tam moderátori z celého sveta.
+      - text: Markíza ho ukončila, keď jej vypršala licencia
+        why: Držiteľ práv vtedy s formátom ďalej nechcel obchodovať.
+    wrong:
+      - text: Na Slovensku ho prvá vysielala TV JOJ
+        why: Začal na Markíze.
+      - text: Predlohou bola americká rozhlasová súťaž
+        why: Formát pochádza z britskej televízie.
+      - text: Prvým moderátorom bol Peter Marcin
+        why: Horúce kreslo patrilo Nikodýmovi.
+      - text: Vysielal sa bez prestávky až do dnešných dní
+        why: Zmizol z obrazoviek a vrátil sa len na čas.
+      - text: Bol to pôvodný slovenský nápad, ktorý kúpili Briti
+        why: Bolo to presne naopak.
+
+  - id: tv-repete-fakty
+    type: pick
+    prompt: Ktoré tvrdenia o hudobnej relácii Repete sú pravdivé?
+    difficulty: 2
+    source: "https://reginazapad.stvr.sk/clanky/kultura-a-hudba/316565/televizne-repete-vzniklo-pred-30-rokmi; https://www.startitup.sk/?p=722388"
+    correct:
+      - text: Ivan Krajíček v nej vyberal pesničky
+        why: Do každého mesačného kola ich vybral päť.
+      - text: Bola to vlastne hitparáda starších evergreenov
+        why: Niektorí starší speváci vďaka nej prerástli slávou mladších.
+      - text: Predtým sa volala Diskotéka pre starších
+        why: Pod tým menom bežala do roku 1993.
+      - text: Nahrávala sa na verejných nahrávkach v domoch kultúry
+        why: Najčastejšie v Trnave, Pezinku a Senici.
+      - text: Po smrti zakladateľa ju krátko viedla Zora Kolínska
+        why: Potom ju z vysielania vytlačili iné hudobné formáty.
+      - text: Spevákov sprevádzal veľký orchester
+        why: Pridala sa k nemu vokálna skupina Trend.
+    wrong:
+      - text: Vysielala ju TV Markíza
+        why: Patrila Slovenskej televízii.
+      - text: Predstavovala hlavne zahraničné novinky v angličtine
+        why: Sila bola v starších pesničkách po slovensky.
+      - text: Bola to súťaž amatérskych spevákov z dedín
+        why: Spievali pôvodní interpreti aj ich mladší kolegovia.
+      - text: Bežala na obrazovkách nepretržite viac ako 20 rokov
+        why: V 90. rokoch mala pomerne krátky život.
+
+  - id: tv-inkognito-fakty
+    type: pick
+    prompt: Ktoré tvrdenia o relácii Inkognito na TV JOJ sú pravdivé?
+    difficulty: 1
+    asOf: "2026-12"
+    source: "https://www.joj.sk/relacie/332-inkognito; https://sk.wikipedia.org/wiki/Inkognito_(televízna_relácia)"
+    correct:
+      - text: Hádači zisťujú netradičné povolania hostí
+        why: Niektoré by vám ani nenapadli.
+      - text: Na konci sa háda známa osobnosť, ktorú hádači nevidia
+        why: Tajného hosťa musia odhaliť poslepiačky.
+      - text: Moderuje ju Vlado Voštinár
+        why: K jeho povinnostiam patrí aj dohliadať na pravidlá.
+      - text: Stálicou medzi hádačmi je Michal Hudák
+        why: Ostatní sa pri ňom striedajú.
+      - text: Po niekoľkoročnej pauze sa vrátila na obrazovky
+        why: Dnes patrí k najdlhšie vysielaným projektom JOJ.
+    wrong:
+      - text: Hádači hľadajú klamára medzi tromi hosťami
+        why: Hádajú povolanie, nie lož.
+      - text: Súťažia v nej bežní ľudia o milión eur
+        why: Pri hádaní sedia známe osobnosti.
+      - text: Moderuje ju Martin Nikodým
+        why: Reláciu vedie iný moderátor.
+      - text: Hádači smú hosťovi klásť len jednu otázku
+        why: Jedna otázka by na povolanie nestačila.
+      - text: Celá sa odohráva v podobe kreslenia na tabuľu
+        why: Je to hádanie cez otázky.
+
+  - id: tv-kostol-horna-dolna
+    type: choice
+    prompt: Keď tvorcovia hľadali dedinu pre Hornú Dolnú, čo v nej podľa predstáv nesmelo byť?
+    difficulty: 2
+    source: "https://www.markiza.sk/relacie/horna-dolna/clanok/596250-tajomstva-hornej-dolnej-o-ktorych-ste-netusili"
+    correct:
+      text: kostol
+      why: Nakoniec vybrali dedinu, ktorá má v strede rovno dva.
+    wrong:
+      - text: krčma
+        why: Bez nej by sa seriál nezaobišiel.
+      - text: futbalové ihrisko
+        why: Pekné ihrisko bolo naopak v zadaní.
+      - text: cintorín
+        why: Aj ten chceli.
+
+  - id: tv-margit
+    type: choice
+    prompt: Kto hrá v sitkome Mafstory Márgit, mamičku mafiána Banána?
+    difficulty: 3
+    source: "https://www.joj.sk/mafstory/o-seriali"
+    correct:
+      text: herec, ktorý hrá Banána
+      why: Peter Batthyany si zahral syna aj jeho mamu, ktorá mu vyvára segedín.
+    wrong:
+      - text: herec, ktorý hrá Aliho
+        why: Peter Sklár si vystačí s rolou bossa.
+      - text: herec, ktorý hrá Prca
+        why: Jeho postava udiera, buchty nevarí.
+      - text: herečka, ktorá hrá Pipinu
+        why: Gabika Dzuríková hrá neter bývalého bossa.
+
+  - id: tv-prve-vysielanie-dunaj
+    type: choice
+    prompt: "Kde v Bratislave sledovali davy v roku 1956 prvé vysielanie slovenskej televízie z jednej obrazovky?"
+    difficulty: 2
+    source: "https://www.stvr.sk/novinky/osobnosti/466169/pamatate-si-co-zaznelo-ako-prve-v-slovenskej-televizii-historicke-fotografie-odhalili-nezvycajny-zaciatok"
+    correct:
+      text: vo výklade obchodného domu Dunaj
+      why: Obrazovku otočili smerom do ulice a ľudia sa tlačili pred sklom.
+    wrong:
+      - text: vo vestibule Hlavnej stanice
+        why: Dav sa zišiel pri výklade v meste.
+      - text: v kaviarni hotela Carlton
+        why: Sledovalo sa priamo z ulice.
+      - text: na Hviezdoslavovom námestí pred Redutou
+        why: Agentúrna fotografia zachytila obchod.
+
+  - id: tv-farba-tatry
+    type: choice
+    prompt: Ktorá udalosť bola v roku 1970 prvým farebným priamym prenosom Československej televízie?
+    difficulty: 2
+    source: "https://www.stvr.sk/historia/casova-os"
+    correct:
+      text: majstrovstvá sveta v klasickom lyžovaní vo Vysokých Tatrách
+      why: Vo farbe ich mohli sledovať diváci v 30 krajinách, hoci doma mala väčšina čiernobiele televízory.
+    wrong:
+      - text: olympijské hry v Mníchove
+        why: Tie boli až o dva roky neskôr.
+      - text: prvomájový sprievod v Prahe
+        why: Farba sa premiérovo ukázala na snehu.
+      - text: finále majstrovstiev sveta vo futbale v Mexiku
+        why: Premiéra farby sa konala doma v horách.
+
+  - id: tv-vivat-benovsky
+    type: choice
+    prompt: Ktorý bol prvý pôvodný televízny seriál z bratislavského štúdia?
+    difficulty: 3
+    source: "https://www.stvr.sk/historia/casova-os; https://www.stvr.sk/televizia/program/530/401370"
+    correct:
+      text: Vivat Beňovský!
+      why: Začal sa vysielať v roku 1975 a sledoval muža, ktorý sa stal kráľom na Madagaskare.
+    wrong:
+      - text: Alžbetin dvor
+        why: Rodinná sága podľa románu je až z roku 1986.
+      - text: Panelák
+        why: Vznikol o desaťročia neskôr.
+      - text: Ordinácia v ružovej záhrade
+        why: Patrí do éry súkromných televízií.
+
+  - id: tv-ali-hobby
+    type: choice
+    prompt: Akú záľubu si Ali z Mafstory priniesol z ústavnej knižnice v Ilave?
+    difficulty: 3
+    source: "https://www.joj.sk/mafstory/o-seriali"
+    correct:
+      text: operu a literatúru
+      why: Nadovšetko si vraj váži svojho otca, slávneho básnika.
+    wrong:
+      - text: pletenie a háčkovanie
+        why: V knižnici sa čítalo, nie háčkovalo.
+      - text: rybárčenie
+        why: Na ryby sa z väzenia chodiť nedá.
+      - text: včelárstvo
+        why: Med by za mrežami ťažko dorobil.
+
+  - id: tv-burlive-vino-rodiny
+    type: choice
+    prompt: Ktoré dve vinárske rodiny stoja v centre seriálu Búrlivé víno?
+    difficulty: 2
+    source: "https://www.markiza.sk/relacie/burlive-vino/clanok/452547-burlive-vino-1-a-2-epizoda; https://burlivevino.markiza.sk/"
+    correct:
+      text: Dolinskí a Roznerovci
+      why: Kedysi ich spájalo priateľstvo, potom ich rozdelili klamstvá.
+    wrong:
+      - text: Frlajzovci a Sojkovci
+        why: Tieto mená patria do dediny Horná Dolná.
+      - text: Stromokocúrovci a Komáromovci
+        why: To sú susedia z bytovky.
+      - text: Molnárovci a Krasňanskí
+        why: Tí podnikajú v inom odbore než vo víne.
+
+  - id: tv-aj-mudry-moderatori
+    type: choice
+    prompt: Ktorá dvojica preslávila reláciu Aj múdry schybí na Markíze?
+    difficulty: 1
+    source: "https://tvnoviny.sk/soubiz/clanok/51942-aj-mudry-schybi-po-20-rokoch-tieto-hlasky-si-moderatori-pamaetaju-dodnes; https://www.teraz.sk/kultura/znama-humoristka-glosatorka-a-modera/302749-clanok.html"
+    correct:
+      text: Elena Vacvalová a Oliver Andrásy
+      why: Spolu predtým nachytávali ľudí skrytou kamerou.
+    wrong:
+      - text: Adela Banášová a Matej „Sajfa“ Cifra
+        why: Tento formát neviedli.
+      - text: Katarína Brychtová a Marcel Hanáček
+        why: Tí spolu moderovali inú reláciu.
+      - text: Martin Nikodým a Iveta Malachovská
+        why: Obaja sú spätí s kvízom o milióny.
+
+  - id: tv-atai-krajina
+    type: country
+    map: world
+    country: KG
+    prompt: Gumový muž Atai Omurzakov vyhral druhú sériu Česko Slovensko má talent. Z ktorej krajiny pochádza?
+    difficulty: 3
+    source: "https://koktail.pravda.sk/z-obrazovky-i-spoza-nej/clanok/47497-vitazom-cesko-slovensko-ma-talent-je-cudzinec-famozny-atai/"
+    why: Z Kirgizska. Do súťaže ho prihlásil kamarát z Česka.
+
+  - id: tv-dae-men
+    type: choice
+    prompt: Čím si duo Dae Men získalo víťazstvo v prvej sérii Česko Slovensko má talent?
+    difficulty: 2
+    source: "https://topstar.noviny.sk/85695-finale-talentu-sledujte-exkluzivny-pohlad-do-zakulisia-v-prehlade-po-minutach; https://koktail.pravda.sk/z-obrazovky-i-spoza-nej/clanok/47497-vitazom-cesko-slovensko-ma-talent-je-cudzinec-famozny-atai/"
+    correct:
+      text: silovou akrobaciou
+      why: Vo finále predviedli číslo s anjelmi, ktorí chránia dobro na zemi.
+    wrong:
+      - text: spevom operných árií
+        why: Tenor bol ich veľkým súperom vo finále.
+      - text: trikmi s kartami
+        why: Kúzelníci vo finále boli, no nevyhrali.
+      - text: hrou na saxofón
+        why: Saxofón vo finále zaznel od niekoho iného.
+
+  - id: tv-oteckovia-predloha
+    type: country
+    map: world
+    country: AR
+    prompt: Seriál Oteckovia vychádza z čilskej verzie. V ktorej krajine vznikol pôvodný formát?
+    difficulty: 3
+    source: "https://oteckovia.markiza.sk/aktualne/2055322_koniec-oteckov-jeden-z-najuspesnejsich-serialov-markizy-sa-blizi-do-finale; https://sk.wikipedia.org/wiki/Oteckovia"
+    why: V Argentíne. Na Slovensku sa z toho stal denný seriál o štyroch mladých otcoch.
+
+  - id: tv-mapa-nova-lehota
+    type: map
+    map: slovakia
+    prompt: Kde leží dedina, v ktorej nakrúcali seriál Horná Dolná?
+    place: Nová Lehota
+    lat: 48.6583
+    lon: 17.9797
+    difficulty: 3
+    source: "https://www.markiza.sk/relacie/horna-dolna/clanok/596250-tajomstva-hornej-dolnej-o-ktorych-ste-netusili; https://www.startitup.sk/?p=924490; https://sk.wikipedia.org/wiki/Nová_Lehota_(okres_Nové_Mesto_nad_Váhom)"
+    why: Nová Lehota v okrese Nové Mesto nad Váhom, neďaleko strediska Bezovec.
+
+  - id: tv-prijimace-1956
+    type: number
+    prompt: Koľko televíznych prijímačov mali asi ľudia na Slovensku, keď sa v roku 1956 začalo vysielať z Bratislavy?
+    answer: 32000
+    unit: prijímačov
+    scale: log
+    tolerance: 0.25
+    difficulty: 3
+    source: "https://www.stvr.sk/novinky/osobnosti/466169/pamatate-si-co-zaznelo-ako-prve-v-slovenskej-televizii-historicke-fotografie-odhalili-nezvycajny-zaciatok"
+    why: Asi 32 tisíc, takže na veľkú premiéru sa chodilo pozerať aj k susedom a pred výklady.
+
+  - id: tv-posta-roky
+    type: number
+    prompt: Koľko rokov bola Katarína Brychtová tvárou relácie Pošta pre teba?
+    answer: 11
+    unit: rokov
+    scale: linear
+    tolerance: 1
+    difficulty: 2
+    source: "https://www.stvr.sk/novinky/osobnosti/242930/zdobit-stromcek-osamote-velmi-zvlastny-pocit-hovori-katka-brychtova; https://sk.wikipedia.org/wiki/Pošta_pre_teba"
+    why: Jedenásť rokov spájala stratených príbuzných a kamarátov.
+
+  - id: tv-poradie-premiery
+    type: order
+    prompt: Zoraď seriály a relácie podľa toho, kedy sa prvýkrát objavili na obrazovke, od najstaršieho.
+    direction: asc
+    difficulty: 2
+    source: "https://koktail.pravda.sk/hviezdne-kauzy/clanok/53436-milionar-na-obrazovkach-markizy-konci/; https://www.joj.sk/relacie/332-inkognito; https://tvnoviny.sk/soubiz/clanok/51482-najoblubenejsi-susedia-na-slovensku-ako-si-spominaju-na-filmovacku-pred-10-rokmi; https://www.pravda.sk/zena/ludia/clanok/613678-serialove-premeny-heleny-krajciovej-ako-sa-pred-kamerami-menila-od-cias-balazikovej-z-profesionalov; https://www.markiza.sk/relacie/horna-dolna/clanok/596250-tajomstva-hornej-dolnej-o-ktorych-ste-netusili; https://sk.wikipedia.org/wiki/Dunaj,_k_vašim_službám"
+    items:
+      - { text: Milionár na Markíze, value: 2000, why: Prvé otázky o milióny zazneli v septembri 2000. }
+      - { text: Inkognito, value: 2003, why: Na JOJ sa objavilo v septembri 2003. }
+      - { text: Susedia, value: 2006, why: Prvý diel prišiel v septembri 2006. }
+      - { text: Profesionáli, value: 2008, why: Policajti nastúpili do služby v roku 2008. }
+      - { text: Horná Dolná, value: 2015, why: Dedina ožila v januári 2015. }
+      - { text: "Dunaj, k vašim službám", value: 2023, why: Obchodný dom otvoril brány divákom v roku 2023. }
+
+  - id: tv-poradie-dejiny
+    type: order
+    prompt: Zoraď udalosti z dejín televízie od najstaršej po najnovšiu.
+    direction: asc
+    difficulty: 2
+    source: "https://www.stvr.sk/historia/casova-os; https://www.stvr.sk/novinky/osobnosti/466169/pamatate-si-co-zaznelo-ako-prve-v-slovenskej-televizii-historicke-fotografie-odhalili-nezvycajny-zaciatok"
+    items:
+      - { text: Československá televízia začne vysielať z Prahy, value: 1953, why: Bratislava si musela ešte niekoľko rokov počkať. }
+      - { text: Prvé vysielanie z Bratislavy, value: 1956, why: Otváral ho súbor SĽUK. }
+      - { text: Vysielať sa začne aj z Košíc, value: 1962, why: Východ dostal vlastné štúdio. }
+      - { text: Prvý farebný priamy prenos, value: 1970, why: Technika na farbu pochádzala z Talianska. }
+      - { text: Televízia sa premenuje na Slovenskú televíziu, value: 1990, why: Zmena prišla krátko po Nežnej revolúcii. }
+      - { text: "Vzniká inštitúcia STVR", value: 2024, why: "Nahradila RTVS 1. júla 2024." }
