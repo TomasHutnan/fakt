@@ -1,0 +1,647 @@
+id: svet-ekonomika
+title: "World economy and money"
+description: "The largest economies, how countries make their living, the world's cocoa and coffee growers, currencies, hyperinflation and who has the most (or fewest) children."
+category: peniaze
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+questions:
+
+  - id: ek-top10-hdp
+    basis: "458e4683"
+    type: pick
+    prompt: "Which of these countries are among the world's 10 largest economies by GDP at current prices (World Bank, 2025)?"
+    difficulty: 1
+    asOf: "2025"
+    tags: ["GDP"]
+    source: "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&date=2025&per_page=400; https://data.worldbank.org/indicator/NY.GDP.MKTP.CD; https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)"
+    correct:
+      - { text: "USA", why: "About $30.8 trillion, over a quarter of world GDP." }
+      - { text: "China", why: "Second, with about $19.5 trillion." }
+      - { text: "Germany", why: "Third, about $5 trillion; Europe's largest economy." }
+      - { text: "Japan", why: "Fourth, about $4.4 trillion." }
+      - { text: "United Kingdom", why: "About $4.0 trillion, in fifth place." }
+      - { text: "India", why: "About $3.96 trillion and growing fast; only just short of the top five." }
+      - { text: "France", why: "Seventh, about $3.4 trillion." }
+      - { text: "Italy", why: "About $2.55 trillion." }
+    wrong:
+      - { text: "South Korea", why: "About $1.9 trillion, outside the top ten." }
+      - { text: "Spain", why: "About $1.9 trillion, outside the top ten." }
+      - { text: "Mexico", why: "About $1.8 trillion; more people than Germany, but a smaller GDP." }
+      - { text: "Australia", why: "About $1.8 trillion." }
+      - { text: "Turkey", why: "About $1.6 trillion." }
+      - { text: "Indonesia", why: "Even with 285 million people, its GDP is only about $1.4 trillion." }
+      - { text: "Saudi Arabia", why: "About $1.3 trillion, despite its oil wealth." }
+      - { text: "Netherlands", why: "About $1.3 trillion." }
+
+  - id: ek-hdp-na-hlavu-nad-nemecko
+    basis: "c591674b"
+    type: pick
+    prompt: "Which countries have a higher GDP per capita than Germany (World Bank, 2025, current prices)?"
+    difficulty: 2
+    asOf: "2025"
+    tags: ["GDP"]
+    source: "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+    correct:
+      - { text: "Luxembourg", why: "Number one if you leave out microstates: about $147,000 per head." }
+      - { text: "Ireland", why: "About $130,000, though inflated by the accounting of multinational companies." }
+      - { text: "Switzerland", why: "About $115,000." }
+      - { text: "Norway", why: "About $95,000, mainly thanks to oil and gas." }
+      - { text: "Singapore", why: "A city-state with about $99,000 per head." }
+      - { text: "USA", why: "About $90,000 per head." }
+      - { text: "Denmark", why: "About $77,000 per head." }
+      - { text: "Netherlands", why: "About $74,000 per head." }
+      - { text: "Australia", why: "About $65,000 per head." }
+    wrong:
+      - { text: "United Kingdom", why: "About $58,000, a little less than Germany." }
+      - { text: "Canada", why: "About $56,000 per head." }
+      - { text: "France", why: "About $49,000 per head." }
+      - { text: "Italy", why: "About $43,000 per head." }
+      - { text: "Japan", why: "About $36,000; the weak yen drags the figure down." }
+      - { text: "Spain", why: "About $39,000 per head." }
+      - { text: "Czechia", why: "About $36,000 per head." }
+      - { text: "Slovakia", why: "About $28,500 per head." }
+
+  - id: ek-populacia-nad-150m
+    basis: "ae78ce2e"
+    type: pick
+    prompt: "Which of these countries have more than 150 million people?"
+    difficulty: 2
+    asOf: "2025"
+    tags: ["demographics"]
+    source: "https://data.worldbank.org/indicator/SP.POP.TOTL https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
+    correct:
+      - { text: "India", why: "About 1.46 billion; the world's most populous country since 2023." }
+      - { text: "China", why: "About 1.41 billion and slowly shrinking." }
+      - { text: "USA", why: "About 342 million people." }
+      - { text: "Indonesia", why: "About 286 million, the fourth most populous country." }
+      - { text: "Pakistan", why: "About 255 million." }
+      - { text: "Nigeria", why: "About 237 million; Africa's most populous country." }
+      - { text: "Brazil", why: "About 213 million." }
+      - { text: "Bangladesh", why: "About 176 million people in a small area; one of the highest population densities in the world." }
+    wrong:
+      - { text: "Russia", why: "The world's largest country by area, but only about 144 million people." }
+      - { text: "Mexico", why: "About 132 million." }
+      - { text: "Japan", why: "About 123 million and falling." }
+      - { text: "Ethiopia", why: "About 135 million." }
+      - { text: "Egypt", why: "About 118 million." }
+      - { text: "Philippines", why: "About 117 million." }
+      - { text: "Germany", why: "The EU's most populous country, but only about 83 million." }
+      - { text: "Turkey", why: "About 86 million." }
+
+  - id: ek-brazilia-jednotka
+    basis: "c0eba0d8"
+    type: pick
+    prompt: "For which of these crops was Brazil the world's largest grower, according to FAO data for 2024?"
+    difficulty: 2
+    asOf: "2024"
+    tags: ["farming"]
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
+    correct:
+      - { text: "Coffee", why: "Provides about a third of the world's green coffee harvest." }
+      - { text: "Sugar cane", why: "Brazil turns it into both sugar and ethanol for cars." }
+      - { text: "Oranges", why: "First place, ahead of China and Mexico." }
+      - { text: "Soya beans", why: "The next two places go to the USA and Argentina." }
+    wrong:
+      - { text: "Cocoa", why: "Number one is Côte d'Ivoire (Ivory Coast)." }
+      - { text: "Bananas", why: "India is first, followed by China." }
+      - { text: "Wheat", why: "China is first, then India and Russia." }
+      - { text: "Tea", why: "China is first, then India and Kenya." }
+      - { text: "Cotton", why: "China grows the most cotton." }
+      - { text: "Maize (corn)", why: "The USA grows the most." }
+      - { text: "Natural rubber", why: "Thailand is first." }
+
+  - id: ek-cina-jednotka
+    basis: "6dfa12a9"
+    type: pick
+    prompt: "Which of these crops does China grow more of than any other country (FAO, 2024)?"
+    difficulty: 2
+    asOf: "2024"
+    tags: ["farming"]
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
+    correct:
+      - { text: "Tea", why: "The birthplace of tea is still its largest producer." }
+      - { text: "Wheat", why: "Ahead of India and Russia." }
+      - { text: "Potatoes", why: "Ahead of India and Ukraine." }
+      - { text: "Tomatoes", why: "Ahead of India and Turkey." }
+      - { text: "Apples", why: "Ahead of the USA and Turkey." }
+      - { text: "Cotton", why: "The world's largest cotton grower." }
+      - { text: "Grapes", why: "The world's largest grape grower." }
+    wrong:
+      - { text: "Rice", why: "Surprise: according to FAO data for 2024, India is first." }
+      - { text: "Bananas", why: "India is first, China second." }
+      - { text: "Olives", why: "Spain is first." }
+      - { text: "Maize (corn)", why: "The USA is first." }
+      - { text: "Soya beans", why: "Brazil is first." }
+      - { text: "Sugar cane", why: "Brazil is first." }
+
+  - id: ek-kakao-top
+    basis: "916548be"
+    type: pick
+    prompt: "Which countries are among the four largest producers of cocoa beans (FAO, 2024)?"
+    difficulty: 2
+    asOf: "2024"
+    tags: ["cocoa", "farming"]
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
+    correct:
+      - { text: "Côte d'Ivoire (Ivory Coast)", why: "The number one cocoa producer." }
+      - { text: "Indonesia", why: "A surprising second place in FAO data, far from Africa." }
+      - { text: "Ghana", why: "West Africa's traditional cocoa giant." }
+      - { text: "Ecuador", why: "The largest cocoa producer in Latin America." }
+    wrong:
+      - { text: "Switzerland", why: "A chocolate superpower, but no cocoa grows there at all." }
+      - { text: "Belgium", why: "Famous for pralines, but cocoa trees cannot be grown there." }
+      - { text: "Peru", why: "Grows cocoa, but is not in the top four." }
+      - { text: "Colombia", why: "Known mainly for coffee, not cocoa." }
+      - { text: "Mexico", why: "Cocoa was grown there long ago, but today it is a small producer." }
+      - { text: "Venezuela", why: "Cocoa grows there, but it is not in the top four." }
+      - { text: "Dominican Republic", why: "Grows it, but is not among the largest." }
+
+  - id: ek-kava-top
+    basis: "ef1aac84"
+    type: pick
+    prompt: "Which countries are among the world's four largest producers of coffee (FAO, 2024)?"
+    difficulty: 1
+    asOf: "2024"
+    tags: ["coffee", "farming"]
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
+    correct:
+      - { text: "Brazil", why: "The world's largest coffee producer, with about a third of the global harvest." }
+      - { text: "Vietnam", why: "Number two, mostly growing cheaper robusta." }
+      - { text: "Indonesia", why: "One of the four largest coffee growers." }
+      - { text: "Colombia", why: "One of the four largest growers, known for quality arabica." }
+    wrong:
+      - { text: "Italy", why: "Espresso is a national symbol, but coffee is not grown there." }
+      - { text: "Jamaica", why: "Blue Mountain coffee is rare and expensive, but the volumes are small." }
+      - { text: "Costa Rica", why: "Quality coffee, but small volumes." }
+      - { text: "Cuba", why: "Grows a small amount." }
+      - { text: "Turkey", why: "Drinks plenty of it, but coffee plants do not grow there." }
+      - { text: "Kenya", why: "Quality coffee, but it does not make the top four." }
+      - { text: "Mexico", why: "Grows it, but is not in the top four." }
+
+  - id: ek-caj-top
+    basis: "0964589d"
+    type: pick
+    prompt: "Which countries are among the five largest producers of tea (FAO, 2024)?"
+    difficulty: 2
+    asOf: "2024"
+    tags: ["tea", "farming"]
+    source: "https://www.fao.org/faostat/en/#data/QCL; https://en.wikipedia.org/wiki/List_of_largest_producing_countries_of_agricultural_commodities"
+    correct:
+      - { text: "China", why: "The birthplace of tea and its largest producer." }
+      - { text: "India", why: "Darjeeling and Assam are world-famous teas." }
+      - { text: "Kenya", why: "A major exporter of black tea." }
+      - { text: "Sri Lanka", why: "Ceylon tea is named after the island's old name." }
+      - { text: "Turkey", why: "It is grown mainly near the Black Sea." }
+    wrong:
+      - { text: "Japan", why: "Famous green tea, but the volumes are small." }
+      - { text: "United Kingdom", why: "Famous for drinking it with milk, but not a tea-growing country." }
+      - { text: "Russia", why: "A big consumer, but a rather small producer." }
+      - { text: "Iran", why: "Grows it near the Caspian Sea, but is not in the top five." }
+      - { text: "Brazil", why: "More coffee than tea." }
+      - { text: "Argentina", why: "Grows tea, but is not in the top five." }
+
+  - id: ek-euro-mimo-eu
+    basis: "0554fe8d"
+    type: pick
+    prompt: "Which countries or territories outside the European Union use the euro as their currency?"
+    difficulty: 2
+    asOf: "2026-11"
+    tags: ["currencies", "euro"]
+    source: "https://www.ecb.europa.eu/euro/intro/html/index.en.html; https://en.wikipedia.org/wiki/Euro"
+    correct:
+      - { text: "Montenegro", why: "Uses the euro unilaterally, without an agreement with the EU." }
+      - { text: "Kosovo", why: "Uses the euro unilaterally, without an agreement with the EU." }
+      - { text: "Andorra", why: "Uses the euro under an agreement with the EU." }
+      - { text: "Monaco", why: "Mints its own euro coins." }
+      - { text: "San Marino", why: "Has an agreement with the EU and mints its own euro coins." }
+      - { text: "Vatican City", why: "Has its own euro coins under an agreement with the EU, although it is not a member." }
+    wrong:
+      - { text: "Switzerland", why: "Pays with its own franc." }
+      - { text: "Liechtenstein", why: "Uses the Swiss franc." }
+      - { text: "Serbia", why: "Has its own dinar." }
+      - { text: "Albania", why: "Has its own lek." }
+      - { text: "Norway", why: "Pays in Norwegian kroner." }
+      - { text: "Bosnia and Herzegovina", why: "Has the convertible mark, which is firmly pegged to the euro (1.95583 KM to the euro)." }
+      - { text: "Ukraine", why: "Pays in hryvnia." }
+
+  - id: ek-eu-bez-eura
+    basis: "f6fea737"
+    type: pick
+    prompt: "Which EU member states were still not using the euro at the end of 2026?"
+    difficulty: 2
+    asOf: "2026-11"
+    tags: ["currencies", "euro"]
+    source: "https://www.ecb.europa.eu/euro/intro/html/index.en.html; https://en.wikipedia.org/wiki/Euro"
+    correct:
+      - { text: "Czechia", why: "Uses the koruna; on joining the EU it committed to adopting the euro, but with no date." }
+      - { text: "Hungary", why: "Pays in forints." }
+      - { text: "Poland", why: "Pays in złoty." }
+      - { text: "Romania", why: "Pays in Romanian lei." }
+      - { text: "Sweden", why: "Pays in Swedish kronor; it rejected the euro in a referendum in September 2003." }
+      - { text: "Denmark", why: "Has a treaty opt-out and pays in Danish kroner." }
+    wrong:
+      - { text: "Slovakia", why: "Adopted the euro on 1 January 2009." }
+      - { text: "Austria", why: "Has used the euro since 1999 (cash since 2002)." }
+      - { text: "Croatia", why: "Adopted the euro on 1 January 2023." }
+      - { text: "Bulgaria", why: "Adopted the euro on 1 January 2026." }
+      - { text: "Finland", why: "Has used the euro from the start." }
+      - { text: "Estonia", why: "Adopted the euro in 2011." }
+      - { text: "Slovenia", why: "Adopted the euro in 2007, the first of the ten states that joined the EU in 2004." }
+      - { text: "Lithuania", why: "Adopted the euro in 2015." }
+
+  - id: ek-usd-oficialna
+    basis: "44a69094"
+    type: pick
+    prompt: "Which countries or territories use the US dollar as an official currency?"
+    difficulty: 2
+    asOf: "2026-11"
+    tags: ["currencies", "dollarisation"]
+    source: "https://www.minneapolisfed.org/article/2007/everything-was-a-dollar; https://bancocentral.tl/en/go/know-your-money; https://som.yale.edu/blog/the-covid-19-crisis-response-in-panama-s-monetary-system; https://imap.cepii.fr/PDF_PUB/lettre/2009/let295ang.pdf; https://en.wikipedia.org/wiki/Currency_substitution"
+    correct:
+      - { text: "Ecuador", why: "Has used the dollar since 2000." }
+      - { text: "Panama", why: "Has used the dollar since the republic was founded; its own balboas exist only as coins." }
+      - { text: "El Salvador", why: "The dollar has been an official currency there since 2001." }
+      - { text: "East Timor (Timor-Leste)", why: "Has used the dollar since 2000 and also issues its own centavo coins, worth the same as US cents." }
+    wrong:
+      - { text: "Honduras", why: "Has its own lempira, although the dollar is widespread." }
+      - { text: "Costa Rica", why: "Pays in colones." }
+      - { text: "Guatemala", why: "Pays in quetzales, a currency named after a bird." }
+      - { text: "Mexico", why: "Pays in pesos." }
+      - { text: "Argentina", why: "People use the dollar unofficially, but the official currency is the peso." }
+      - { text: "Bahamas", why: "Has the Bahamian dollar, pegged 1:1 to the US one, but it is a currency of its own." }
+      - { text: "Peru", why: "Pays in soles, although the dollar is used for large purchases." }
+
+  - id: ek-dolar-vlastny
+    basis: "0f9299df"
+    type: pick
+    prompt: "Which of these countries or territories have their own currency called the dollar, separate from the US dollar?"
+    difficulty: 2
+    asOf: "2026-11"
+    tags: ["currencies"]
+    source: "https://www.mas.gov.sg/currency/brunei-singapore-currency-interchangeability-agreement; https://mint.ca/en/blog/2022-07-a-tale-of-two-designs-loonie; https://en.wikipedia.org/wiki/List_of_circulating_currencies"
+    correct:
+      - { text: "Canada", why: "Its one-dollar coin, with a bird on the back, is affectionately called the “loonie”." }
+      - { text: "Australia", why: "The Australian dollar is a currency of its own." }
+      - { text: "New Zealand", why: "The New Zealand dollar is a currency of its own." }
+      - { text: "Singapore", why: "The Singapore dollar is a currency of its own; according to Singapore's central bank it can be exchanged 1:1 for the Brunei dollar with no fee." }
+      - { text: "Hong Kong", why: "The Hong Kong dollar is a currency of its own." }
+      - { text: "Jamaica", why: "The Jamaican dollar is a currency of its own." }
+      - { text: "Fiji", why: "The Fijian dollar is a currency of its own." }
+    wrong:
+      - { text: "Mexico", why: "Pays in pesos, although both the peso and the dollar use the $ sign." }
+      - { text: "Chile", why: "Pays in Chilean pesos, which also use the $ sign." }
+      - { text: "United Kingdom", why: "Pays in pounds sterling." }
+      - { text: "Japan", why: "Pays in yen." }
+      - { text: "Switzerland", why: "Pays in francs." }
+      - { text: "India", why: "Pays in rupees." }
+      - { text: "Brazil", why: "Pays in reais." }
+
+  - id: ek-hyperinflacia-krajiny
+    basis: "fb55ac75"
+    type: pick
+    prompt: "Which of these countries have been through hyperinflation (prices rising by tens of percent a month)?"
+    difficulty: 2
+    tags: ["hyperinflation", "history"]
+    source: "https://www.guinnessworldrecords.com/world-records/762605-highest-inflation-rate-ever; https://www.mnb.hu/letoltes/mnb-70-years-of-the-forint-road-from-hyperinflation-to-price-stability.pdf; https://museum.nbb.be/en/node/155; https://en.wikipedia.org/wiki/Hyperinflation"
+    correct:
+      - { text: "Hungary", why: "In July 1946 it had the highest inflation ever recorded: prices doubled roughly every 15 hours." }
+      - { text: "Weimar Germany", why: "In November 1923 a loaf of bread cost 140 billion marks." }
+      - { text: "Zimbabwe", why: "In 2009 almost every Zimbabwean was a millionaire or billionaire, yet 95% of people had no formal job." }
+      - { text: "Venezuela", why: "A cup of coffee cost about 450 bolívars in 2016 and a million by June 2018." }
+      - { text: "Yugoslavia", why: "In 1993 it issued a 500 billion dinar banknote." }
+    wrong:
+      - { text: "Switzerland", why: "The franc became a symbol of stability." }
+      - { text: "Japan", why: "In recent decades its problem has been deflation rather than inflation." }
+      - { text: "Norway", why: "No hyperinflation in its history." }
+      - { text: "Canada", why: "No hyperinflation in its history." }
+      - { text: "Australia", why: "No hyperinflation in its history." }
+      - { text: "Sweden", why: "No hyperinflation in its history." }
+
+  - id: ek-zaniknute-meny
+    basis: "363281f9"
+    type: pick
+    prompt: "Which of these currencies no longer exist because the euro replaced them?"
+    difficulty: 1
+    tags: ["currencies", "euro"]
+    source: "https://www.ecb.europa.eu/euro/intro/html/index.en.html; https://en.wikipedia.org/wiki/Euro; https://en.wikipedia.org/wiki/Slovak_koruna"
+    correct:
+      - { text: "German mark", why: "Euro cash replaced it at the start of 2002." }
+      - { text: "Italian lira", why: "Euro cash replaced it in 2002." }
+      - { text: "Spanish peseta", why: "Euro cash replaced it in 2002." }
+      - { text: "Greek drachma", why: "Euro cash replaced it in 2002." }
+      - { text: "Slovak koruna", why: "The euro replaced it on 1 January 2009." }
+      - { text: "Dutch guilder", why: "Euro cash replaced it in 2002." }
+      - { text: "Austrian schilling", why: "Euro cash replaced it in 2002." }
+      - { text: "Irish pound", why: "Euro cash replaced it in 2002." }
+    wrong:
+      - { text: "Czech koruna", why: "Still in use; Czechia has not adopted the euro." }
+      - { text: "Swiss franc", why: "Still in use." }
+      - { text: "Pound sterling", why: "Still in use." }
+      - { text: "Polish złoty", why: "Still in use." }
+      - { text: "Swedish krona", why: "Still in use." }
+      - { text: "Hungarian forint", why: "Still in use." }
+      - { text: "Danish krone", why: "Still in use." }
+
+  - id: ek-fertilita-vysoka
+    basis: "3219f21d"
+    type: pick
+    prompt: "Which of these countries have a fertility rate above 4 children per woman, according to the UN estimate for 2026?"
+    difficulty: 2
+    asOf: "2026"
+    tags: ["demographics"]
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate"
+    correct:
+      - { text: "Chad", why: "About 5.8 children per woman, the highest in the world." }
+      - { text: "Somalia", why: "About 5.8 children per woman." }
+      - { text: "Niger", why: "About 5.6 children per woman; also one of the youngest populations in the world." }
+      - { text: "Mali", why: "About 5.3 children per woman." }
+      - { text: "Angola", why: "About 4.9 children per woman." }
+      - { text: "Afghanistan", why: "About 4.6 children per woman." }
+      - { text: "Nigeria", why: "About 4.2 children per woman." }
+    wrong:
+      - { text: "Israel", why: "About 2.7, the highest fertility rate among rich countries." }
+      - { text: "Egypt", why: "About 2.7 children per woman." }
+      - { text: "Indonesia", why: "About 2.1 children per woman." }
+      - { text: "India", why: "About 1.9, below the 2.1 needed to keep the population steady." }
+      - { text: "Mexico", why: "About 1.85 children per woman." }
+      - { text: "Iran", why: "About 1.7 children per woman." }
+      - { text: "USA", why: "About 1.6 children per woman." }
+
+  - id: ek-fertilita-nizka
+    basis: "24e04921"
+    type: pick
+    prompt: "Which of these countries have a fertility rate below 1.3 children per woman, according to the UN estimate for 2026?"
+    difficulty: 3
+    asOf: "2026"
+    tags: ["demographics"]
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate"
+    correct:
+      - { text: "South Korea", why: "About 0.76, the lowest in the world among larger countries." }
+      - { text: "Singapore", why: "About 0.97 children per woman." }
+      - { text: "Ukraine", why: "About 1.0 children per woman." }
+      - { text: "China", why: "About 1.03, after decades of the one-child policy." }
+      - { text: "Italy", why: "About 1.22 children per woman." }
+      - { text: "Japan", why: "About 1.23 children per woman." }
+      - { text: "Spain", why: "About 1.24 children per woman." }
+    wrong:
+      - { text: "France", why: "About 1.64, well above Italy or Spain." }
+      - { text: "USA", why: "About 1.62 children per woman." }
+      - { text: "United Kingdom", why: "About 1.53 children per woman." }
+      - { text: "Hungary", why: "About 1.5 children per woman." }
+      - { text: "Germany", why: "About 1.46 children per woman." }
+      - { text: "Brazil", why: "About 1.59 children per woman." }
+      - { text: "Turkey", why: "About 1.62 children per woman." }
+
+  - id: ek-median-veku-nad-40
+    basis: "eb68a41f"
+    type: pick
+    prompt: "Which countries have a median age above 40 (UN estimate for 2026)?"
+    difficulty: 2
+    asOf: "2026"
+    tags: ["demographics"]
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_median_age"
+    correct:
+      - { text: "Japan", why: "About 50, one of the oldest populations in the world." }
+      - { text: "Italy", why: "About 49." }
+      - { text: "Germany", why: "About 46." }
+      - { text: "Spain", why: "About 46." }
+      - { text: "Poland", why: "About 43." }
+      - { text: "Slovakia", why: "About 43." }
+      - { text: "France", why: "About 42." }
+    wrong:
+      - { text: "USA", why: "About 39, younger than Europe." }
+      - { text: "Brazil", why: "About 35." }
+      - { text: "Turkey", why: "About 34." }
+      - { text: "India", why: "About 29, some 20 years younger than Japan." }
+      - { text: "Egypt", why: "About 25." }
+      - { text: "Nigeria", why: "About 18." }
+      - { text: "Niger", why: "About 16, one of the youngest populations in the world." }
+
+  - id: ek-dlzka-zivota-nad-80
+    basis: "20d7356f"
+    type: pick
+    prompt: "In which of these countries is life expectancy at birth above 80 years, according to the World Bank?"
+    difficulty: 2
+    asOf: "2024"
+    tags: ["demographics"]
+    source: "https://data.worldbank.org/indicator/SP.DYN.LE00.IN https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+    correct:
+      - { text: "Japan", why: "About 84 years." }
+      - { text: "Switzerland", why: "About 84.4 years." }
+      - { text: "Sweden", why: "About 84 years." }
+      - { text: "Italy", why: "About 84 years." }
+      - { text: "Spain", why: "About 83.9 years." }
+      - { text: "Germany", why: "About 80.8 years." }
+    wrong:
+      - { text: "USA", why: "About 78.9 years, lower than in most rich countries." }
+      - { text: "China", why: "About 78 years." }
+      - { text: "Slovakia", why: "About 78.4 years." }
+      - { text: "Poland", why: "About 78.4 years." }
+      - { text: "Brazil", why: "About 76 years." }
+      - { text: "Russia", why: "About 73.4 years." }
+      - { text: "India", why: "About 72 years." }
+
+  - id: ek-poradie-hdp
+    basis: "56c94bd5"
+    type: order
+    prompt: "Order these countries by GDP at current prices (World Bank, 2025), largest first."
+    direction: desc
+    unit: "billion USD"
+    difficulty: 2
+    asOf: "2025"
+    tags: ["GDP"]
+    source: "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&date=2025&per_page=400; https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)"
+    note: "World Bank data for 2025 (in billions of US dollars)."
+    items:
+      - { text: "Germany", value: 5051, why: "The world's third largest economy." }
+      - { text: "Japan", value: 4435, why: "The world's fourth largest economy." }
+      - { text: "India", value: 3956, why: "The sixth largest economy, and growing fast." }
+      - { text: "France", value: 3366, why: "The world's seventh largest economy." }
+      - { text: "Italy", value: 2552, why: "About half of Germany's GDP." }
+      - { text: "Brazil", value: 2280, why: "South America's largest economy." }
+
+  - id: ek-poradie-hdp-na-hlavu
+    basis: "73fe2e3e"
+    type: order
+    prompt: "Order these countries by GDP per capita, highest first."
+    direction: desc
+    unit: "USD"
+    difficulty: 2
+    asOf: "2025"
+    tags: ["GDP"]
+    source: "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=400; https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita"
+    note: "World Bank data for 2025 at current prices."
+    items:
+      - { text: "Switzerland", value: 114769, why: "One of the richest countries in the world." }
+      - { text: "USA", value: 90027, why: "Far above Europe, even with 342 million people." }
+      - { text: "Germany", value: 60496, why: "Europe's largest economy, but not the richest per head." }
+      - { text: "Italy", value: 43309, why: "The economy has been stagnating for two decades." }
+      - { text: "Slovakia", value: 28544, why: "Below the EU average, but well above Ukraine." }
+      - { text: "China", value: 13862, why: "A huge total GDP, but still middle income per head." }
+
+  - id: ek-poradie-populacia
+    basis: "36797d3a"
+    type: order
+    prompt: "Order these countries by population (World Bank, 2025), most populous first."
+    direction: desc
+    unit: "million"
+    difficulty: 2
+    asOf: "2025"
+    tags: ["demographics"]
+    source: "https://data.worldbank.org/indicator/SP.POP.TOTL"
+    note: "World Bank data for 2025 (in millions)."
+    items:
+      - { text: "Nigeria", value: 237.5, why: "Africa's most populous country." }
+      - { text: "Brazil", value: 212.8, why: "South America's most populous country." }
+      - { text: "Russia", value: 143.5, why: "The largest by area, but with fewer people than Bangladesh." }
+      - { text: "Mexico", value: 131.9, why: "The most populous Spanish-speaking country." }
+      - { text: "Japan", value: 123.4, why: "The population is falling." }
+      - { text: "Egypt", value: 118.4, why: "Most people live along the Nile." }
+
+  - id: ek-poradie-median-veku
+    basis: "9a76ba58"
+    type: order
+    prompt: "Order these countries by the median age of their population, oldest first."
+    direction: desc
+    unit: "years"
+    difficulty: 2
+    asOf: "2026"
+    tags: ["demographics"]
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_median_age"
+    note: "UN estimate (World Population Prospects 2024) for 2026."
+    items:
+      - { text: "Japan", value: 50.2, why: "One of the oldest populations in the world." }
+      - { text: "Germany", value: 45.7, why: "Its median age is higher than in the USA or France." }
+      - { text: "USA", value: 38.7, why: "Younger than Europe thanks to immigration." }
+      - { text: "India", value: 29.2, why: "A young population is a great economic opportunity." }
+      - { text: "Nigeria", value: 18.3, why: "Half of the people are younger than 19." }
+
+  - id: ek-poradie-porodnost
+    basis: "248d963a"
+    type: order
+    prompt: "Order these countries by fertility rate, highest first."
+    direction: desc
+    unit: "children per woman"
+    difficulty: 2
+    asOf: "2026"
+    tags: ["demographics"]
+    source: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format; https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate"
+    note: "UN estimate (World Population Prospects) for 2026."
+    items:
+      - { text: "Nigeria", value: 4.20, why: "A growing population, but the fertility rate is falling." }
+      - { text: "Israel", value: 2.73, why: "The highest fertility rate among rich countries." }
+      - { text: "India", value: 1.93, why: "Below the 2.1 needed to keep the population steady." }
+      - { text: "USA", value: 1.62, why: "Below 2.1 for a long time." }
+      - { text: "Japan", value: 1.23, why: "The population is ageing and shrinking." }
+      - { text: "South Korea", value: 0.76, why: "The lowest fertility rate among the world's larger countries." }
+
+  - id: ek-cislo-india-obyvatelia
+    basis: "8c1c9471"
+    type: number
+    prompt: "How many million people live in India?"
+    answer: 1464
+    unit: "million"
+    scale: log
+    tolerance: 0.05
+    difficulty: 1
+    asOf: "2025"
+    tags: ["demographics"]
+    source: "https://data.worldbank.org/indicator/SP.POP.TOTL https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
+    why: "It overtook China in 2023; about one in six people on Earth is Indian."
+
+  - id: ek-cislo-vzacne-zeminy
+    basis: "383f0827"
+    type: number
+    prompt: "What percentage of the world's mined rare earths (elements such as neodymium or lanthanum) came from China in 2024?"
+    answer: 69
+    unit: "%"
+    scale: linear
+    tolerance: 5
+    difficulty: 3
+    asOf: "2024"
+    tags: ["raw materials"]
+    source: "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-rare-earths.pdf"
+    why: "China mined 270,000 of 390,000 tonnes of rare earth oxides; it dominates processing even more."
+
+  - id: ek-cislo-panamsky-prieplav
+    basis: "dc213c4f"
+    type: number
+    prompt: "In which year did Panama take full control of the Panama Canal?"
+    answer: 1999
+    scale: linear
+    tolerance: 3
+    difficulty: 2
+    tags: ["canal"]
+    source: "https://clintonwhitehouse6.archives.gov/1999/12/1999-12-14-statement-by-the-president-on-the-panama-canal.html; https://en.wikipedia.org/wiki/Panama_Canal"
+    why: "The canal opened in 1914; the USA formally handed it over to Panama on 31 December 1999."
+
+  - id: ek-cislo-eurozona
+    basis: "eda4aae7"
+    type: number
+    prompt: "How many countries were members of the eurozone at the end of 2026?"
+    answer: 21
+    unit: "countries"
+    scale: linear
+    tolerance: 1
+    difficulty: 2
+    asOf: "2026-11"
+    tags: ["euro"]
+    source: "https://www.ecb.europa.eu/euro/intro/html/index.en.html; https://en.wikipedia.org/wiki/Euro"
+    why: "The latest to join was Bulgaria, on 1 January 2026."
+
+  - id: ek-vyber-auta-na-hlavu
+    basis: "77b6a182"
+    type: choice
+    prompt: "Which country made the most cars per head of population in the world in 2024?"
+    adapted: "Asks about 2024 only: the sources cover 2007 and 2024, not every year between them."
+    difficulty: 3
+    asOf: "2024"
+    tags: ["cars", "industry"]
+    source: "https://www.tasr.sk/tasr-clanok/TASR:2025011600000157; https://en.trend.az/business/economy/1171958.html; https://en.wikipedia.org/wiki/Automotive_industry_in_Slovakia"
+    correct: { text: "Slovakia", why: "It made about 993,000 cars in 2024 with a population of about 5.4 million." }
+    wrong:
+      - { text: "Czechia", why: "It builds lots of cars too, but fewer per head." }
+      - { text: "Germany", why: "Makes more cars in total, but fewer per head." }
+      - { text: "South Korea", why: "A huge producer, but with 51 million people that is fewer per head." }
+
+  - id: ek-vyber-forint
+    basis: "8360bbe3"
+    type: choice
+    prompt: "Which currency replaced the Hungarian pengő after the hyperinflation of 1946?"
+    difficulty: 2
+    tags: ["hyperinflation", "currencies"]
+    source: "https://www.mnb.hu/letoltes/mnb-70-years-of-the-forint-road-from-hyperinflation-to-price-stability.pdf; https://en.wikipedia.org/wiki/Hyperinflation"
+    correct: { text: "Forint", why: "Introduced in August 1946 and still in use today." }
+    wrong:
+      - { text: "Koruna", why: "Czechia still uses its koruna; Slovakia had its own until it adopted the euro in 2009." }
+      - { text: "Mark", why: "That was Germany's currency." }
+      - { text: "Złoty", why: "That is Poland's currency." }
+
+  - id: ek-vyber-statny-fond
+    basis: "eb1cdddd"
+    type: choice
+    prompt: "Which country owns the world's largest sovereign wealth fund, built from oil revenue?"
+    difficulty: 2
+    asOf: "2026-06"
+    tags: ["oil", "funds"]
+    source: "https://www.dailysabah.com/business/economy/worlds-largest-wealth-fund-posts-record-184-billion-h1-profit; https://www.nbim.no/en/the-fund/about-the-fund/; https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway"
+    correct: { text: "Norway", why: "The fund owns almost 1.5% of all shares in the world's listed companies." }
+    wrong:
+      - { text: "Saudi Arabia", why: "Has big funds, but smaller than Norway's." }
+      - { text: "United Arab Emirates", why: "Abu Dhabi has a large fund, but not the largest." }
+      - { text: "Russia", why: "Has a smaller fund than Norway's." }
+
+  - id: ek-vyber-ekvador
+    basis: "1ceaebb8"
+    type: choice
+    prompt: "Which currency has Ecuador used since 2000, when it gave up its own sucre?"
+    difficulty: 2
+    tags: ["dollarisation", "currencies"]
+    source: "https://www.minneapolisfed.org/article/2007/everything-was-a-dollar; https://en.wikipedia.org/wiki/Currency_substitution"
+    correct: { text: "US dollar", why: "It adopted the dollar in 2000 in place of its own currency." }
+    wrong:
+      - { text: "Euro", why: "In Latin America, only small overseas territories use the euro." }
+      - { text: "Colombian peso", why: "Neighbouring Colombia has its own peso." }
+      - { text: "Peruvian sol", why: "Neighbouring Peru has its own sol." }

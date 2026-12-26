@@ -1,0 +1,566 @@
+id: guinness-rekordy
+title: "Guinness records"
+description: "The tallest, oldest, fastest and most expensive: people, animals, buildings, the internet and a few Slovak and Czech record breakers."
+category: kultura
+lang: en
+adult: false
+version: 1
+questions:
+  - id: najstarsi-ludia
+    basis: "c32c2835"
+    type: pick
+    prompt: "Which of these people lived to at least 116?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/news/2024/2/oldest-person-ever-122-year-old-jeanne-calments-extraordinary-life-765016; https://www.guinnessworldrecords.com/news/2022/4/worlds-oldest-person-kane-tanaka-dies-aged-119-699226; https://www.guinnessworldrecords.com/news/2013/6/world%E2%80%99s-oldest-man-ever-passes-away-aged-116-49080/; https://www.guinnessworldrecords.com/news/2024/8/worlds-oldest-person-maria-branyas-morera-dies-aged-117; https://www.cbsnews.com/news/worlds-oldest-person-dies-30-12-1999; https://www.cbsnews.com/news/sister-andre-worlds-oldest-known-person-dies-at-118; https://www.cbsnews.com/news/nabi-tajima-dead-worlds-oldest-person-117; https://guinnessworldrecords.com/world-records/84549-oldest-person-living; https://en.wikipedia.org/wiki/List_of_the_verified_oldest_people"
+    correct:
+      - text: "Jeanne Calment"
+        why: "This Frenchwoman from Arles lived 122 years and 164 days, longer than anyone else verified."
+      - text: "Kane Tanaka"
+        why: "This Japanese woman lived 119 years and 107 days, the second-highest verified age."
+      - text: "Sarah Knauss"
+        why: "An American from Pennsylvania who lived 119 years and 97 days, still the oldest American ever."
+      - text: "Lucile Randon"
+        why: "The French nun Sister André, who died in January 2023 aged 118."
+      - text: "Nabi Tajima"
+        why: "A Japanese woman who lived 117 years and 260 days."
+      - text: "Maria Branyas"
+        why: "A US-born Catalan woman who died in August 2024 aged 117."
+      - text: "Jiroemon Kimura"
+        why: "A Japanese man, 116 years and 54 days: the oldest man ever."
+      - text: "Ethel Caterham"
+        why: "A British woman born in 1909, the oldest living person in November 2026 at over 117."
+    wrong:
+      - text: "Queen Elizabeth The Queen Mother"
+        why: "The mother of Elizabeth II lived to 101."
+      - text: "Olivia de Havilland"
+        why: "The star of Gone with the Wind died in 2020 aged 104."
+      - text: "Kirk Douglas"
+        why: "Spartacus died in 2020 aged 103."
+      - text: "Johannes Heesters"
+        why: "A Dutch singer and actor who was still on stage after turning 100; he died at 108."
+      - text: "Leni Riefenstahl"
+        why: "The film director died in 2003 aged 101."
+      - text: "George Burns"
+        why: "The comedian died in 1996, just a few weeks after his 100th birthday."
+      - text: "Bob Hope"
+        why: "The comedian died in 2003, two months after his 100th birthday."
+
+  - id: rekordne-telo
+    basis: "3a348ace"
+    type: pick
+    prompt: "Which of these statements about record-breaking people are true?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/tallest-man-ever; https://www.guinnessworldrecords.com/world-records/tallest-man-living; https://www.guinnessworldrecords.com/world-records/tallest-woman-living; https://www.guinnessworldrecords.com/world-records/shortest-woman-living-(mobile); https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever; https://www.guinnessworldrecords.com/news/2021/5/people-with-the-worlds-longest-nails-and-why-they-grow-them-660111; https://en.wikipedia.org/wiki/Robert_Wadlow"
+    note: "Further sources: en.wikipedia.org/wiki/Sultan_Kösen, /Rumeysa_Gelgi, /Jyoti_Amge, /Chandra_Bahadur_Dangi, /Shridhar_Chillal"
+    correct:
+      - text: "Robert Wadlow, the tallest man ever, was 272 cm tall"
+        why: "An American from Alton, Illinois; he was last measured in June 1940, shortly before he died."
+      - text: "Robert Wadlow died at the age of 22"
+        why: "He was born in February 1918 and died of an infection in July 1940."
+      - text: "The tallest man living, Sultan Kösen, is from Turkey"
+        why: "He measured 251 cm in 2011."
+      - text: "The tallest woman living, Rumeysa Gelgi, is from Turkey"
+        why: "She is 215.16 cm tall and has held the title since 2021."
+      - text: "The shortest woman living, Jyoti Amge, is less than 65 cm tall"
+        why: "The Indian woman is 62.8 cm tall; she was measured in Nagpur on her 18th birthday."
+      - text: "The shortest adult ever verified was 54.6 cm tall"
+        why: "He was Chandra Bahadur Dangi from Nepal; Guinness recognised him in 2012 after three measurements in 24 hours."
+      - text: "Shridhar Chillal's fingernails on one hand were over 9 metres long in total"
+        why: "909.6 cm altogether; he had not cut them since 1952 and finally did in July 2018."
+    wrong:
+      - text: "Robert Wadlow was more than three metres tall"
+        why: "He was 272 cm, almost 30 cm short of that."
+      - text: "The tallest man living is the Chinese basketball player Yao Ming"
+        why: "Yao Ming is 229 cm; Sultan Kösen is over 20 cm taller."
+      - text: "Sultan Kösen is more than 270 cm tall"
+        why: "He is 251 cm, over 20 cm short of Wadlow."
+      - text: "Rumeysa Gelgi is more than 230 cm tall"
+        why: "She is 215.16 cm tall."
+      - text: "Jyoti Amge comes from Nepal"
+        why: "She is from Nagpur in India; the shortest man, Chandra Bahadur Dangi, was from Nepal."
+
+  - id: slovaci-cesi-rekordy
+    basis: "7ed55341"
+    adapted: "The 800 m record is called the oldest outdoor one, to exclude older indoor (short track) records."
+    type: pick
+    prompt: "Which of these records really belong to Slovak or Czech athletes?"
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/highest-score-in-an-ice-hockey-match; https://www.guinnessworldrecords.com/world-records/538926-most-wins-of-the-points-classification-at-the-tour-de-france; https://www.guinnessworldrecords.com/world-records/fastest-run-800-metres-(female); https://www.guinnessworldrecords.com/world-records/516186-first-woman-to-win-individual-gold-medals-in-different-sports-at-a-winter-olympic; https://www.nhl.com/islanders/news/7-facts-zdeno-chara-326201162; https://www.nhl.com/news/nhl-hardest-shot-past-champions-break-down-science-of-all-star-skills-competition; https://www.wtatennis.com/legends/140007/martina-navratilova/record; https://en.wikipedia.org/wiki/Slovakia_women%27s_national_ice_hockey_team"
+    note: "Further sources: en.wikipedia.org/wiki/Zdeno_Chára, /Peter_Sagan, /Martina_Navratilova, /Ester_Ledecká, /Jaromír_Jágr, /Vezina_Trophy, /Marian_Hossa, /Anastasiya_Kuzmina"
+    correct:
+      - text: "Zdeno Chára: tallest player in NHL history"
+        why: "He is 206 cm (6 ft 9 in); no taller player has ever played in the NHL."
+      - text: "Zdeno Chára: hardest shot in the NHL skills competition"
+        why: "In 2012 he fired the puck at 108.8 mph, or 175.1 km/h."
+      - text: "Slovakia's women's ice hockey team: biggest win in IIHF history"
+        why: "In a 2008 Olympic qualifier they beat Bulgaria 82–0, and Guinness recorded it too."
+      - text: "Peter Sagan: most wins of the points classification at the Tour de France"
+        why: "He won the green jersey seven times, more than anyone else."
+      - text: "Martina Navratilova: most Wimbledon singles titles"
+        why: "The Prague-born player won Wimbledon nine times."
+      - text: "Jarmila Kratochvílová: oldest standing individual outdoor world record in athletics"
+        why: "She ran 800 m in 1:53.28 in Munich in 1983, and nobody has beaten it since."
+      - text: "Ester Ledecká: gold in both skiing and snowboarding at one Winter Olympics"
+        why: "At Pyeongchang 2018 she won the super-G and the parallel giant slalom, a first for any woman."
+    wrong:
+      - text: "Jaromír Jágr: most points in NHL history"
+        why: "With 1,921 points he is second; Wayne Gretzky has 2,857."
+      - text: "Dominik Hašek: most Vezina Trophies for the NHL's best goaltender"
+        why: "He has six; Jacques Plante has seven."
+      - text: "Marián Hossa: most Stanley Cups won by a player"
+        why: "He won three with Chicago; the record holder, Henri Richard, has eleven."
+      - text: "Peter Sagan: most overall Tour de France victories"
+        why: "He never won the Tour overall; the green jersey was his thing."
+      - text: "Anastasiya Kuzmina: most Olympic gold medals in biathlon"
+        why: "She has three golds; Norway's Ole Einar Bjørndalen has eight."
+      - text: "Martina Navratilova: most Grand Slam singles titles"
+        why: "She has 18; Margaret Court has 24."
+
+  - id: internet-hudba
+    basis: "ae5c55f3"
+    type: pick
+    prompt: "Which of these internet and music records are true?"
+    difficulty: 1
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/95003-most-viewed-video-online; https://www.guinnessworldrecords.com/world-records/most-subscribers-on-youtube; https://www.guinnessworldrecords.com/world-records/397515-most-followers-on-instagram/; https://www.guinnessworldrecords.com/world-records/70133-best-selling-album; https://www.guinnessworldrecords.com/world-records/69631-highest-grossing-music-tour; https://www.guinnessworldrecords.com/world-records/652119-most-grammy-awards-won-by-a-vocalist; https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos"
+    note: "Further sources: en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels, /List_of_most-followed_Instagram_accounts, /List_of_best-selling_albums, /List_of_highest-grossing_concert_tours, /List_of_Grammy_Award_records"
+    correct:
+      - text: "Most viewed video on YouTube: Baby Shark Dance"
+        why: "It has held the title since November 2020; Guinness counted over 16.6 billion views by February 2026."
+      - text: "Most subscribers on YouTube: MrBeast"
+        why: "Guinness counted 449 million subscribers as of October 2025, the most in the world."
+      - text: "Most followers on Instagram for a person: Cristiano Ronaldo"
+        why: "In February 2024 Guinness counted over 620 million followers; the runner-up had almost 500 million."
+      - text: "Best-selling album: Thriller by Michael Jackson"
+        why: "Guinness estimates that over 67 million copies have been sold."
+      - text: "Highest-grossing music tour: Taylor Swift's The Eras Tour"
+        why: "It took more than $2 billion, and was also the first tour ever to pass $1 billion."
+      - text: "Most Grammy Awards won by a vocalist: Beyoncé"
+        why: "She has 35 (February 2025), more than any other singer."
+    wrong:
+      - text: "Most viewed video on YouTube: Gangnam Style"
+        why: "It was the first to reach a billion views (2012) but lost the record long ago."
+      - text: "Most viewed video on YouTube: Despacito"
+        why: "It ruled until 2020, when Baby Shark overtook it."
+      - text: "Most subscribers on YouTube: PewDiePie"
+        why: "He led for a long time until India's T-Series passed him in 2019; today he is far behind MrBeast."
+      - text: "Most followers on Instagram for a person: Lionel Messi"
+        why: "He is second with almost 500 million (February 2024); Ronaldo had over 120 million more."
+      - text: "Best-selling album: Back in Black by AC/DC"
+        why: "A huge album, but the record belongs to Thriller with an estimated 67 million-plus copies."
+      - text: "Highest-grossing music tour: U2 360° Tour"
+        why: "It held the record from 2011 to 2019, before Ed Sheeran, Elton John and Taylor Swift passed it."
+
+  - id: sportovi-rekordmani
+    basis: "1e1e7847"
+    adapted: "International goals and pole vault are labelled as men's records, as the cited sources do; women's records differ."
+    type: pick
+    prompt: "Which of these sporting records are paired with the right record holder?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.espn.com/nhl/story/_/id/41679163/which-player-most-career-points-nhl-history; https://www.npr.org/2025/04/06/nx-s1-5354189/alex-ovechkin-breaks-wayne-gretzky-nhl-scoring-record; https://www.cbsnews.com/losangeles/news/lebron-james-breaks-nbas-all-time-scoring-record-kareem-abdul-jabbar/; https://www.olympedia.org/athletes/93860; https://www.thescore.com/atp/news/2711406; https://www.guinnessworldrecords.com/records/hall-of-fame/cristiano-ronaldo-most-goals-in-mens-internationals; https://www.guinnessworldrecords.com/world-records/highest-pole-vault-male; https://en.wikipedia.org/wiki/List_of_NHL_players_with_1,000_points"
+    note: "Further sources: en.wikipedia.org/wiki/List_of_National_Basketball_Association_career_scoring_leaders, /Michael_Phelps, /List_of_Grand_Slam_men's_singles_champions, /List_of_men's_footballers_with_50_or_more_international_goals, /Men's_pole_vault_world_record_progression"
+    correct:
+      - text: "Most goals in NHL history: Alexander Ovechkin"
+        why: "He broke the long-standing record in April 2025 with his 895th goal."
+      - text: "Most points in NHL history: Wayne Gretzky"
+        why: "2,857 points; the player in second place has 936 fewer."
+      - text: "Most points in NBA history: LeBron James"
+        why: "He broke a record dating from 1984 in February 2023."
+      - text: "Most Olympic gold medals: Michael Phelps"
+        why: "23 golds and 28 medals in total, including eight golds in Beijing 2008 alone."
+      - text: "Most men's Grand Slam singles titles: Novak Djokovic"
+        why: "He has 24, more than any other man in history."
+      - text: "Most goals in men's internationals: Cristiano Ronaldo"
+        why: "He has scored over 140 for Portugal, more than any other man."
+      - text: "Men's pole vault world record: Armand Duplantis"
+        why: "The Swede keeps raising it a centimetre at a time; it now stands at 6.31 m."
+    wrong:
+      - text: "Most goals in NHL history: Wayne Gretzky"
+        why: "Ovechkin took his record of 894 goals in 2025; the points record is still his."
+      - text: "Most points in NBA history: Kareem Abdul-Jabbar"
+        why: "He held the record from 1984 until 2023, when LeBron passed him."
+      - text: "Most points in NBA history: Michael Jordan"
+        why: "Jordan has 32,292 points; LeBron has over 43,000."
+      - text: "Most men's Grand Slam singles titles: Rafael Nadal"
+        why: "Nadal has a record 14 French Open titles, but fewer overall than Djokovic."
+      - text: "Most goals in men's internationals: Lionel Messi"
+        why: "He has scored over 120 for Argentina, but Ronaldo is ahead of him."
+      - text: "Most Olympic gold medals: Carl Lewis"
+        why: "Lewis has nine golds; Phelps has 23."
+      - text: "Men's pole vault world record: Sergey Bubka"
+        why: "He lost the record in 2014, when Renaud Lavillenie beat it."
+
+  - id: prirodne-rekordy
+    basis: "7d95d372"
+    adapted: "The low temperature is specified as air temperature at a weather station; satellite surface readings are lower."
+    type: pick
+    prompt: "Which of these natural records are true?"
+    difficulty: 2
+    source: "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf; https://wmo.int/ar/asu-map?map=Temp_001; https://www.guinnessworldrecords.com/world-records/deepest-lake; https://www.guinnessworldrecords.com/world-records/66669-largest-lake; https://www.guinnessworldrecords.com/world-records/smallest-country; https://www.guinnessworldrecords.com/world-records/deepest-point-in-the-sea; https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth"
+    note: "Further sources: en.wikipedia.org/wiki/Lowest_temperature_recorded_on_Earth, /Lake_Baikal, /Caspian_Sea, /Vatican_City, /Mariana_Trench"
+    correct:
+      - text: "Highest officially recognised air temperature: Death Valley, USA"
+        why: "56.7 °C in July 1913; the World Meteorological Organization still recognises it."
+      - text: "Lowest air temperature measured at a weather station: Vostok Station, Antarctica"
+        why: "−89.2 °C in July 1983."
+      - text: "Deepest lake: Lake Baikal"
+        why: "More than 1,600 metres deep (1,642 m), it also holds more fresh water than any other lake."
+      - text: "Largest lake: the Caspian Sea"
+        why: "Despite its name it is a lake, and it is bigger than the whole of Germany."
+      - text: "Smallest country: Vatican City"
+        why: "It covers just under half a square kilometre."
+      - text: "Deepest point in the sea: the Mariana Trench"
+        why: "Its Challenger Deep is almost 11 kilometres down."
+    wrong:
+      - text: "Highest officially recognised air temperature: Al Aziziyah, Libya"
+        why: "58 °C from 1922 stood for 90 years until the WMO threw it out in 2012 as a faulty reading."
+      - text: "Lowest air temperature measured at a weather station: Oymyakon, Siberia"
+        why: "It is known as the coldest permanently inhabited place, but −67.7 °C is no match for Antarctica."
+      - text: "Deepest lake: Lake Tanganyika"
+        why: "It is the second deepest; Baikal is deeper."
+      - text: "Tallest waterfall: Niagara Falls"
+        why: "Famous for its width and volume of water, but only about 50 metres high."
+      - text: "Smallest country: Monaco"
+        why: "It is the second smallest; Vatican City is smaller still."
+      - text: "Largest lake: Lake Superior"
+        why: "The largest freshwater lake by area, but the Caspian Sea is over four times bigger."
+
+  - id: stavby-stroje
+    basis: "ab3d4352"
+    type: pick
+    prompt: "Which of these records for structures and machines are true?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.skyscrapercenter.com/buildings; https://www.guinnessworldrecords.com/world-records/70181-tallest-statue; https://www.guinnessworldrecords.com/world-records/longest-bridge; https://www.earthdate.org/episodes/kola-superdeep; https://www.guinnessworldrecords.com/news/2015/8/60/1997-land-speed-record-392880; https://www.guinnessworldrecords.com/world-records/63087-fastest-speed-for-a-manned-aircraft; https://science.nasa.gov/missions/parker-solar-probe/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/; https://en.wikipedia.org/wiki/List_of_tallest_buildings"
+    note: "Further sources: en.wikipedia.org/wiki/Statue_of_Unity, /Danyang–Kunshan_Grand_Bridge, /Kola_Superdeep_Borehole, /Land_speed_record, /Lockheed_SR-71_Blackbird, /Parker_Solar_Probe"
+    correct:
+      - text: "Tallest building: Burj Khalifa in Dubai"
+        why: "828 metres; it has been the tallest since it opened in 2010."
+      - text: "Tallest statue: the Statue of Unity in India"
+        why: "182 metres; it depicts the Indian politician Vallabhbhai Patel."
+      - text: "Longest bridge: the Danyang–Kunshan Grand Bridge in China"
+        why: "A railway viaduct about 164 km long, opened in 2011."
+      - text: "Deepest hole drilled by humans: the Kola Superdeep Borehole"
+        why: "It reached a depth of 12,262 metres in 1989."
+      - text: "Land speed record: ThrustSSC"
+        why: "In 1997 it did 1,228 km/h, becoming the first car to break the sound barrier."
+      - text: "Fastest speed for a crewed jet aircraft: the SR-71 Blackbird"
+        why: "Nobody has beaten its 3,529.56 km/h from 1976."
+      - text: "Fastest human-made object: the Parker Solar Probe"
+        why: "Near the Sun in December 2024 it flew at about 690,000 km/h (430,000 mph)."
+    wrong:
+      - text: "Tallest building: the Shanghai Tower"
+        why: "At 632 metres it is only third; Merdeka 118 in Kuala Lumpur is also ahead of it."
+      - text: "Tallest statue: the Statue of Liberty in New York"
+        why: "The statue itself is about 46 metres; the Statue of Unity is four times taller."
+      - text: "Longest bridge: the Golden Gate Bridge in San Francisco"
+        why: "The famous suspension bridge is less than 3 km long."
+      - text: "Fastest speed for a crewed jet aircraft: Concorde"
+        why: "It flew at about twice the speed of sound; the SR-71 at more than three times."
+      - text: "Land speed record: the Bugatti Chiron"
+        why: "A Bugatti does about 490 km/h; ThrustSSC did over 1,200."
+
+  - id: zvierata-rekordmani
+    basis: "071541b1"
+    type: pick
+    prompt: "Which of these animal records are true?"
+    difficulty: 1
+    source: "https://www.guinnessworldrecords.com/world-records/115537-largest-animal; https://kids.guinnessworldrecords.com/news/2024/11/birds-with-superpowers-these-are-the-worlds-most-amazing-feathered-record-break-773586; https://nationalzoo.si.edu/animals/cheetah; https://nationalzoo.si.edu/animals/ostrich; https://www.guinnessworldrecords.com/news/2023/9/sea-giants-explained-discover-the-largest-creatures-of-the-ocean-758792; https://nationalzoo.si.edu/animals/komodo-dragon; https://australian.museum/learn/animals/reptiles/inland-taipan/; https://www.scientificamerican.com/article/near-blind-shark-is-world-s-longest-lived-vertebrate1/; https://en.wikipedia.org/wiki/Largest_and_heaviest_animals"
+    note: "Further sources: en.wikipedia.org/wiki/Fastest_animals, /Inland_taipan, /Greenland_shark"
+    correct:
+      - text: "Largest animal ever: the blue whale"
+        why: "Not even any dinosaur was bigger."
+      - text: "Fastest animal: the peregrine falcon"
+        why: "It dives on its prey at over 300 km/h."
+      - text: "Fastest land animal: the cheetah"
+        why: "It sprints at about 100 km/h, but only for a few hundred metres."
+      - text: "Largest living bird: the ostrich"
+        why: "It cannot fly, but it is the tallest and heaviest bird in the world."
+      - text: "Largest living fish: the whale shark"
+        why: "Despite its size it feeds on plankton."
+      - text: "Largest lizard: the Komodo dragon"
+        why: "An Indonesian dragon; the largest verified specimen was over three metres long."
+      - text: "Most venomous snake: the inland taipan"
+        why: "An Australian snake with the most potent venom, going by tests on mice."
+      - text: "Longest-lived vertebrate: the Greenland shark"
+        why: "A 2016 study estimated that it lives at least 272 years, possibly over 500."
+    wrong:
+      - text: "Fastest land animal: the lion"
+        why: "A sprinting lion does not even reach 80 km/h; it is no match for a cheetah."
+      - text: "Largest living bird: the emu"
+        why: "The emu is big, but the ostrich is both taller and heavier."
+      - text: "Most venomous snake: the king cobra"
+        why: "It is the longest venomous snake, but taipan venom is far more potent."
+      - text: "Largest living fish: the great white shark"
+        why: "The whale shark is much bigger."
+      - text: "Largest living reptile: the anaconda"
+        why: "The largest reptile is the saltwater crocodile."
+      - text: "Longest-lived vertebrate: the giant tortoise"
+        why: "Tortoises can live over 190 years, but the Greenland shark is estimated to live longer still."
+
+  - id: peniaze-knihy
+    basis: "468ae6f1"
+    type: pick
+    prompt: "Which of these records from art, books and money are true?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.artforum.com/news/leonardo-da-vinci-painting-shatters-auction-records-selling-for-450-3-million-72306; https://www.guinnessworldrecords.com/world-records/highest-insurance-valuation-for-a-painting; https://www.guinnessworldrecords.com/world-records/most-expensive-football-player-(soccer-player)-single-transfer; https://artdaily.com/news/146611/RM-Sotheby-s-sells-the-most-valuable-car-in-the-eorld-for--euro-135-million; https://www.guinnessworldrecords.com/world-records/most-translated-author-same-book; https://www.wycliffe.net/resources/statistics/; https://www.scholastic.com/content/newsroom/online-press-kits/harry-potter/harry-potter-highlights-and-milestones.html; https://en.wikipedia.org/wiki/List_of_most_expensive_paintings"
+    note: "Further sources: en.wikipedia.org/wiki/List_of_most_expensive_association_football_transfers, /List_of_most_expensive_cars_sold_at_auction, /List_of_literary_works_by_number_of_translations, /List_of_best-selling_books, /The_Scream"
+    correct:
+      - text: "Most expensive painting ever sold: Salvator Mundi"
+        why: "The painting attributed to Leonardo sold for $450.3 million in 2017."
+      - text: "Highest insurance valuation for a painting: the Mona Lisa"
+        why: "For its 1962 trip to the USA it was valued at $100 million; no policy was taken out, but Guinness lists the figure as a record."
+      - text: "Most expensive football transfer: Neymar"
+        why: "PSG paid Barcelona €222 million for him in 2017."
+      - text: "Most expensive car sold at auction: the Mercedes-Benz 300 SLR Uhlenhaut Coupé"
+        why: "It sold in 2022 for €135 million, about $143 million."
+      - text: "Most translated book: the Bible"
+        why: "At least part of it has been published in thousands of languages."
+      - text: "Most translated non-religious book: The Little Prince"
+        why: "Guinness records translations into 382 languages and dialects."
+      - text: "Best-selling book series: Harry Potter"
+        why: "Over 600 million copies sold."
+    wrong:
+      - text: "Most expensive painting ever sold: the Mona Lisa"
+        why: "The Mona Lisa has never been sold; it belongs to France and hangs in the Louvre."
+      - text: "Most expensive painting ever sold: The Scream"
+        why: "A pastel version fetched just under $120 million in 2012: a record then, nowhere near one now."
+      - text: "Most expensive football transfer: Kylian Mbappé"
+        why: "His €180 million move from Monaco to PSG is the second most expensive."
+      - text: "Most translated non-religious book: Harry Potter"
+        why: "It has far fewer translations; Guinness lists The Little Prince in 382 languages and dialects."
+      - text: "Most translated non-religious book: Pinocchio"
+        why: "Known all over the world, but the record for languages belongs to The Little Prince."
+      - text: "Best-selling book series: Goosebumps"
+        why: "R. L. Stine's spooky series has sold about 400 million; Harry Potter has sold more."
+
+  - id: stale-platia
+    basis: "1df5a7fa"
+    type: pick
+    prompt: "Which of these records still stand today?"
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/66119-longest-manned-spaceflight; https://www.guinnessworldrecords.com/news/2024/2/oldest-person-ever-122-year-old-jeanne-calments-extraordinary-life-765016; https://www.guinnessworldrecords.com/news/2015/8/60/1997-land-speed-record-392880; https://www.guinnessworldrecords.com/world-records/63087-fastest-speed-for-a-manned-aircraft; https://www.guinnessworldrecords.com/world-records/fastest-run-800-metres-(female); https://www.guinnessworldrecords.com/world-records/tallest-man-ever; https://www.cbsnews.com/news/bobi-loses-worlds-oldest-ever-dog-title-after-guinness-investigation/; https://www.guinnessworldrecords.com/world-records/70181-tallest-statue; https://en.wikipedia.org/wiki/Valeri_Polyakov"
+    note: "Further sources: en.wikipedia.org/wiki/Jeanne_Calment, /Land_speed_record, /Lockheed_SR-71_Blackbird, /Jarmila_Kratochvílová, /Robert_Wadlow, /Statue_of_Unity, /Bobi_(dog), /List_of_highest-grossing_concert_tours"
+    correct:
+      - text: "Longest single spaceflight: Valeri Polyakov"
+        why: "437 days on the Mir station in 1994 and 1995."
+      - text: "Oldest person ever: Jeanne Calment"
+        why: "122 years old; she died in 1997."
+      - text: "Land speed record: ThrustSSC"
+        why: "1,228 km/h, set in 1997."
+      - text: "Fastest speed for a crewed jet aircraft: the SR-71"
+        why: "It has stood since 1976."
+      - text: "Women's 800 m world record: Jarmila Kratochvílová"
+        why: "1:53.28, set in 1983."
+      - text: "Tallest man ever: Robert Wadlow"
+        why: "272 cm; he died in 1940."
+    wrong:
+      - text: "Tallest statue: the Spring Temple Buddha in China"
+        why: "At 128 metres it was the tallest until 2018, when India's Statue of Unity passed it."
+      - text: "Oldest dog ever: Bobi from Portugal"
+        why: "Guinness took the title (30 years) away in 2024 for lack of evidence of his age."
+      - text: "Highest-grossing music tour: Ed Sheeran's ÷ Tour"
+        why: "His 2019 record was beaten by Elton John and then Taylor Swift."
+      - text: "Most expensive car sold at auction: a Ferrari 250 GTO"
+        why: "Its $48.4 million from 2018 was beaten in 2022 by a Mercedes at $143 million."
+      - text: "Most points in NBA history: Kareem Abdul-Jabbar"
+        why: "He held the record for 39 years until LeBron James passed him in 2023."
+      - text: "Most viewed video on YouTube: Gangnam Style"
+        why: "The first to reach a billion views, but Despacito, Baby Shark and others have since passed it."
+
+  - id: vyska-ludi
+    basis: "22142ed4"
+    type: order
+    prompt: "Put these people in order of height, tallest first."
+    direction: desc
+    unit: "cm"
+    difficulty: 1
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/tallest-man-ever; https://www.guinnessworldrecords.com/world-records/tallest-man-living; https://www.guinnessworldrecords.com/world-records/tallest-woman-living; https://www.nhl.com/islanders/news/7-facts-zdeno-chara-326201162; https://www.guinnessworldrecords.com/world-records/shortest-woman-living-(mobile); https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever; https://en.wikipedia.org/wiki/Robert_Wadlow"
+    note: "Further sources: en.wikipedia.org/wiki/Sultan_Kösen, /Rumeysa_Gelgi, /Zdeno_Chára, /Jyoti_Amge, /Chandra_Bahadur_Dangi"
+    items:
+      - { text: "Robert Wadlow", value: 272, why: "The tallest man ever." }
+      - { text: "Sultan Kösen", value: 251, why: "The tallest man living, from Turkey." }
+      - { text: "Rumeysa Gelgi", value: 215.16, why: "The tallest woman living, also from Turkey." }
+      - { text: "Zdeno Chára", value: 206, why: "The tallest player in NHL history." }
+      - { text: "Jyoti Amge", value: 62.8, why: "The shortest woman living, from India." }
+      - { text: "Chandra Bahadur Dangi", value: 54.6, why: "The shortest adult ever verified, from Nepal." }
+
+  - id: najvyssie-budovy
+    basis: "8058c703"
+    type: order
+    prompt: "Put these structures in order, tallest first."
+    direction: desc
+    unit: "m"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.skyscrapercenter.com/buildings; https://en.wikipedia.org/wiki/List_of_tallest_buildings"
+    items:
+      - { text: "Burj Khalifa (Dubai)", value: 828, why: "The world's tallest building since 2010." }
+      - { text: "Merdeka 118 (Kuala Lumpur)", value: 679, why: "Completed in 2023, the second tallest." }
+      - { text: "Shanghai Tower", value: 632, why: "The tallest building in China." }
+      - { text: "Makkah Royal Clock Tower", value: 601, why: "It has huge clock faces on all four sides." }
+      - { text: "Lotte World Tower (Seoul)", value: 555, why: "The tallest building in South Korea." }
+
+  - id: rekordne-turne
+    basis: "4bd8458b"
+    type: order
+    prompt: "Put these concert tours in order of total gross, highest first."
+    direction: desc
+    unit: "million USD"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.billboard.com/pro/coldplay-year-end-billboard-boxscore-charts-top-tour/; https://www.billboard.com/music/chart-beat/coldplay-biggest-rock-tour-of-all-time-music-of-the-spheres-1235754741/; https://www.guitar.com/news/music-news/ed-sheeran-record-for-highest-grossing-tour/; https://www.guinnessworldrecords.com/world-records/69631-highest-grossing-music-tour; https://en.wikipedia.org/wiki/List_of_highest-grossing_concert_tours"
+    items:
+      - { text: "Taylor Swift – The Eras Tour", value: 2078, why: "The first tour to take more than two billion dollars." }
+      - { text: "Coldplay – Music of the Spheres", value: 1500, why: "The second highest-grossing ever, at over $1.5 billion." }
+      - { text: "Elton John – Farewell Yellow Brick Road", value: 939, why: "A farewell tour that held the record in 2023." }
+      - { text: "Ed Sheeran – ÷ Tour", value: 776, why: "The record holder in 2019." }
+      - { text: "U2 – 360° Tour", value: 735, why: "The record holder around 2011." }
+
+  - id: rok-rekordov
+    basis: "3572883d"
+    adapted: "The 800 m record is called the oldest outdoor one, to exclude older indoor (short track) records."
+    type: order
+    prompt: "Put these still-standing records in order of the year they were set, earliest first."
+    direction: asc
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/63087-fastest-speed-for-a-manned-aircraft; https://www.guinnessworldrecords.com/world-records/fastest-run-800-metres-(female); https://www.earthdate.org/episodes/kola-superdeep; https://www.guinnessworldrecords.com/world-records/66119-longest-manned-spaceflight; https://www.guinnessworldrecords.com/news/2015/8/60/1997-land-speed-record-392880; https://www.guinnessworldrecords.com/news/2015/8/60/2009-fastest-100-m-392856; https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+    note: "Further sources: en.wikipedia.org/wiki/Jarmila_Kratochvílová, /Kola_Superdeep_Borehole, /Valeri_Polyakov, /Land_speed_record, /Men's_100_metres_world_record_progression"
+    items:
+      - { text: "SR-71 aircraft speed record", value: 1976, why: "The fastest crewed jet aircraft." }
+      - { text: "Kratochvílová, 800 m in 1:53.28", value: 1983, why: "The oldest standing individual outdoor record in athletics." }
+      - { text: "Kola borehole, 12,262 m deep", value: 1989, why: "The deepest hole drilled by humans." }
+      - { text: "Polyakov, 437 days in space", value: 1995, why: "He returned to Earth in March 1995." }
+      - { text: "ThrustSSC, 1,228 km/h", value: 1997, why: "The first car faster than sound." }
+      - { text: "Bolt, 100 m in 9.58", value: 2009, why: "At the World Championships in Berlin." }
+
+  - id: cislo-calment
+    basis: "ae4a96f3"
+    type: number
+    prompt: "How old was Jeanne Calment, the oldest person ever, when she died?"
+    answer: 122
+    unit: "years"
+    scale: linear
+    tolerance: 2
+    difficulty: 1
+    why: "122 years and 164 days. She was born in 1875 and smoked until she was almost 117."
+    source: "https://www.guinnessworldrecords.com/news/2024/2/oldest-person-ever-122-year-old-jeanne-calments-extraordinary-life-765016; https://en.wikipedia.org/wiki/Jeanne_Calment"
+
+  - id: cislo-hot-dogy
+    basis: "f7dd2dfa"
+    type: number
+    prompt: "How many hot dogs did Joey Chestnut eat in 10 minutes in his record at the Nathan's Hot Dog Eating Contest?"
+    answer: 76
+    unit: "hot dogs"
+    scale: log
+    tolerance: 0.1
+    difficulty: 2
+    asOf: "2026-11"
+    why: "The record dates from 2021. Miki Sudo holds the women's record with 51."
+    source: "https://guinnessworldrecords.com/world-records/546576-most-hot-dogs-eaten-at-a-nathans-hot-dog-eating-contest-male; https://www.guinnessworldrecords.com/news/2026/8/whats-the-record-for-hot-dog-eating-inside-famous-contest-dominated-by-joey-chestnut; https://en.wikipedia.org/wiki/Nathan%27s_Hot_Dog_Eating_Contest"
+
+  - id: cislo-polyakov
+    basis: "c478adfe"
+    type: number
+    prompt: "How many days in a row did Valeri Polyakov spend in space on his record single spaceflight?"
+    answer: 437
+    unit: "days"
+    scale: log
+    tolerance: 0.1
+    difficulty: 2
+    asOf: "2026-11"
+    why: "437 days and almost 18 hours on the Mir station in 1994 and 1995."
+    source: "https://www.guinnessworldrecords.com/world-records/66119-longest-manned-spaceflight; https://en.wikipedia.org/wiki/Valeri_Polyakov"
+
+  - id: cislo-hokejistky
+    basis: "dd393905"
+    type: number
+    prompt: "How many goals did Slovakia's women's ice hockey team score against Bulgaria in their record-breaking Olympic qualifier in 2008?"
+    answer: 82
+    unit: "goals"
+    scale: log
+    tolerance: 0.15
+    difficulty: 3
+    why: "The 82–0 result is the biggest win in IIHF history, and Guinness recorded it too."
+    source: "https://www.guinnessworldrecords.com/world-records/highest-score-in-an-ice-hockey-match; https://en.wikipedia.org/wiki/Slovakia_women%27s_national_ice_hockey_team"
+
+  - id: cislo-kolsky-vrt
+    basis: "d58f10f6"
+    type: number
+    prompt: "What depth did the Kola Superdeep Borehole, the deepest hole drilled by humans, reach?"
+    answer: 12262
+    unit: "m"
+    scale: log
+    tolerance: 0.1
+    difficulty: 2
+    why: "12,262 metres, in 1989."
+    source: "https://www.earthdate.org/episodes/kola-superdeep; https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+
+  - id: cislo-prve-vydanie
+    basis: "ba94fe01"
+    type: number
+    prompt: "In which year was the first edition of The Guinness Book of Records published?"
+    answer: 1955
+    scale: linear
+    tolerance: 3
+    difficulty: 2
+    why: "It came out in October 1955 and was a bestseller in Britain before Christmas."
+    source: "https://guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607; https://en.wikipedia.org/wiki/Guinness_World_Records"
+
+  - id: spor-o-vtaka
+    basis: "87bc3ee4"
+    type: choice
+    prompt: "In 1951, an argument gave Guinness Brewery boss Hugh Beaver the idea for a book of records. What was it about?"
+    difficulty: 2
+    source: "https://guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607; https://en.wikipedia.org/wiki/Guinness_World_Records"
+    correct: { text: "Which is the fastest game bird in Europe", why: "A golden plover had escaped his gun that day, and no book could settle the argument." }
+    wrong:
+      - { text: "Which is the oldest pub in Ireland", why: "It sounds like a brewery topic, but the argument was about birds." }
+      - { text: "Which brewery makes the most beer", why: "The argument started on a shooting trip, not over a pint." }
+      - { text: "Which is the highest mountain in the British Isles", why: "A map would have settled that; the argument was about the fastest game bird." }
+
+  - id: korytnacka-jonathan
+    basis: "b0c10fef"
+    type: choice
+    prompt: "Where does Jonathan the tortoise, the oldest living land animal, live?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal; https://en.wikipedia.org/wiki/Jonathan_(tortoise)"
+    correct: { text: "On the island of Saint Helena", why: "He lives in the grounds of the governor's residence and is thought to have hatched around 1832." }
+    wrong:
+      - { text: "On the Galápagos Islands", why: "The Galápagos have famous tortoises, but Jonathan is not one of them." }
+      - { text: "In the Seychelles", why: "He was brought from there to Saint Helena in 1882." }
+      - { text: "In Madagascar", why: "Jonathan lives on Saint Helena in the South Atlantic." }
+
+  - id: pes-bobi
+    basis: "24e433bd"
+    type: choice
+    prompt: "Which dog did Guinness strip of the title of oldest dog ever in 2024?"
+    difficulty: 2
+    source: "https://www.cbsnews.com/news/bobi-loses-worlds-oldest-ever-dog-title-after-guinness-investigation/; https://www.guinnessworldrecords.com/news/2023/2/oldest-dog-ever-record-broken-by-30-year-old-bobi-from-portugal-736224; https://en.wikipedia.org/wiki/Bobi_(dog)"
+    correct: { text: "Bobi from Portugal", why: "He was given the title in 2023 at 30, but there was no proof of his date of birth." }
+    wrong:
+      - { text: "Bluey from Australia", why: "An Australian cattle dog who lived 29 years and 5 months and died in 1939." }
+      - { text: "Laika from the Soviet Union", why: "The first animal to orbit the Earth; she never held an age record." }
+      - { text: "Hachikō from Japan", why: "The famously loyal dog, who lived to 11." }
+
+  - id: najvyssia-socha
+    basis: "b46a9c81"
+    type: choice
+    prompt: "In which country does the world's tallest statue stand?"
+    difficulty: 1
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/70181-tallest-statue; https://en.wikipedia.org/wiki/Statue_of_Unity"
+    correct: { text: "India", why: "The Statue of Unity is 182 metres tall and was unveiled in 2018." }
+    wrong:
+      - { text: "China", why: "The Spring Temple Buddha was the tallest until 2018." }
+      - { text: "United States", why: "Without its pedestal, the Statue of Liberty is about 46 metres." }
+      - { text: "Brazil", why: "Christ the Redeemer in Rio is about 30 metres tall." }
