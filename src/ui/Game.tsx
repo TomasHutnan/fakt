@@ -1,4 +1,4 @@
-import { createContext, type ComponentChildren } from "preact";
+import { createContext, Fragment, type ComponentChildren } from "preact";
 import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { Pack } from "../content/types.ts";
 import type { Card, ChainWords, ChoiceCard, CountryCard, MapCard, NumberCard, OrderCard, PickCard } from "../engine/cards.ts";
@@ -708,13 +708,18 @@ export function CardFoot({ card }: { card: Card }) {
       {card.note && <p class="q__note">{tie(card.note)}</p>}
       <p class="q__source">
         {ui.source}:{" "}
-        {/^https?:\/\//.test(card.source) ? (
-          <a href={card.source} target="_blank" rel="noopener noreferrer">
-            {prettySource(card.source)}
-          </a>
-        ) : (
-          card.source
-        )}
+        {card.source.split(/;\s+(?=https?:\/\/)/).map((s, i) => (
+          <Fragment key={s}>
+            {i > 0 && ", "}
+            {/^https?:\/\//.test(s) ? (
+              <a href={s} target="_blank" rel="noopener noreferrer">
+                {prettySource(s)}
+              </a>
+            ) : (
+              s
+            )}
+          </Fragment>
+        ))}
         {" · "}
         <button type="button" class="link-btn" aria-expanded={reporting} onClick={() => setReporting(!reporting)}>
           {ui.reportCard}
