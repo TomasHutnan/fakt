@@ -1,6 +1,6 @@
 import { useEffect, useState } from "preact/hooks";
 import type { Pack } from "../content/types.ts";
-import { DEFAULT_SETTINGS, type Mode, type Settings } from "../engine/game.ts";
+import { DEFAULT_SETTINGS, FORMATS, type Format, type Mode, type Settings } from "../engine/game.ts";
 import type { WipeRule } from "../engine/scoring.ts";
 import { DESIGNS } from "../designs/index.ts";
 import { parsePackFile } from "./packs.ts";
@@ -145,6 +145,32 @@ export function Segmented<T extends string | number>(props: {
         ))}
       </div>
     </fieldset>
+  );
+}
+
+/** Which kinds of cards a Mix game deals; folded away, with a count that shows when some are off. */
+function Formats({ off, onChange }: { off: Format[]; onChange: (off: Format[]) => void }) {
+  const on = FORMATS.filter((f) => !off.includes(f));
+  return (
+    <details class="field lobby-settings" id="formats">
+      <summary class="field__label">
+        {ui.formats}: {on.length === FORMATS.length ? ui.formatsAll : ui.formatsSome(on.length, FORMATS.length)}
+      </summary>
+      <div class="segmented" role="group" aria-label={ui.formats}>
+        {FORMATS.map((f) => (
+          <button
+            type="button"
+            class="segmented__opt"
+            aria-pressed={on.includes(f)}
+            // The last one stays on: a game needs some cards.
+            disabled={on.length === 1 && on[0] === f}
+            onClick={() => onChange(on.includes(f) ? [...off, f] : off.filter((x) => x !== f))}
+          >
+            {ui.formatNames[f]}
+          </button>
+        ))}
+      </div>
+    </details>
   );
 }
 
@@ -312,6 +338,8 @@ export function Setup(props: {
             })}
           </div>
         </fieldset>
+
+        {settings.mode === "mix" && <Formats off={settings.offFormats ?? []} onChange={(offFormats) => set({ offFormats })} />}
 
         <fieldset class="field">
           <legend class="field__label">{ui.packs}</legend>

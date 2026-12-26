@@ -1,6 +1,6 @@
 import type { Pack } from "../content/types.ts";
 import { buildDeck, chainFound, chainUp, isStepped, numberDecimals, type Card, type ChainWords } from "./cards.ts";
-import { cardFor, scoreCard, typesFor, type Answer, type Mode, type TurnResult, type TurnStatus } from "./game.ts";
+import { cardFor, FORMATS, scoreCard, typesFor, type Answer, type Format, type Mode, type TurnResult, type TurnStatus } from "./game.ts";
 import { betPoints, betTiles, isBetCard, type BetTile } from "./bets.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
 import { canTap, type CountryMapId } from "./countries.ts";
@@ -54,6 +54,8 @@ export interface RoomSettings {
   packIds: string[];
   pace: Pace;
   lastPicks: boolean;
+  /** Mix: kinds of cards switched off when the room was created; left out when all are on. */
+  offFormats?: Format[];
 }
 
 export const PACES: Pace[] = ["none", "calm", "fast"];
@@ -220,7 +222,7 @@ export function createRoom(input: CreateRoomInput): RoomState | null {
 function dealDeck(packs: Pack[], settings: RoomSettings, seen: string[], seed: number): string[] {
   return buildDeck(
     packs,
-    { packIds: settings.packIds, difficulties: settings.difficulties, types: typesFor(settings.mode), seen: new Set(seen) },
+    { packIds: settings.packIds, difficulties: settings.difficulties, types: typesFor(settings.mode, settings.offFormats), seen: new Set(seen) },
     createRng(seed),
   ).map((e) => `${e.pack.id}/${e.question.id}`);
 }
@@ -241,6 +243,9 @@ export function cleanSettings(raw: unknown): RoomSettings | null {
   if (s.lastPicks !== undefined && typeof s.lastPicks !== "boolean") return null;
   const diffs = s.difficulties;
   if (!Array.isArray(diffs) || diffs.length === 0 || !diffs.every((d) => d === 1 || d === 2 || d === 3)) return null;
+  // Added in 1.5: older clients leave it out. Kinds this server does not know are ignored.
+  if (s.offFormats !== undefined && !Array.isArray(s.offFormats)) return null;
+  const off = FORMATS.filter((f) => ((s.offFormats as unknown[] | undefined) ?? []).includes(f));
   const ids = s.packIds;
   if (!Array.isArray(ids) || ids.length === 0 || ids.length > 200 || !ids.every((id) => typeof id === "string" && id.length <= 100)) return null;
   return {
@@ -253,6 +258,7 @@ export function cleanSettings(raw: unknown): RoomSettings | null {
     lastPicks: s.lastPicks !== false,
     difficulties: Array.from(new Set(diffs as number[])),
     packIds: Array.from(new Set(ids as string[])),
+    ...(off.length ? { offFormats: off } : {}),
   };
 }
 
@@ -274,7 +280,7 @@ function playable(s: RoomState, packs: Pack[]): Record<Mode, number[]> {
   // One pass over the packs (sent with every lobby view): the same filter as
   // buildDeck, which keeps seen questions at the end, so they count too.
   const found = { mix: new Set<number>(), classic: new Set<number>() };
-  const types = { mix: typesFor("mix"), classic: typesFor("classic") };
+  const types = { mix: typesFor("mix", s.settings.offFormats), classic: typesFor("classic") };
   for (const pack of packs) {
     if (!s.settings.packIds.includes(pack.id)) continue;
     for (const q of pack.questions)
@@ -417,7 +423,7 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       if (s.phase !== "lobby" || a.by !== controllerId(s)) return s;
       const seed = a.seed ?? s.seed;
       const deck = dealDeck(packs, s.settings, s.seen, seed);
-      const card = firstCard(deck, packs, seed, 0);
+      const card = firstCard(deck, packs, seed, 0, s.settings.offFormats);
       if (!card) return s;
       return beginQuestion({ ...s, seed, deck, deckPos: card.pos, round: 1, played: [] }, card.card, a.now);
     }
@@ -603,10 +609,10 @@ function afterChange(s: RoomState, now: number, packs: Pack[]): RoomState {
   return s;
 }
 
-function firstCard(deck: string[], packs: Pack[], seed: number, from: number): { card: Card; pos: number } | null {
+function firstCard(deck: string[], packs: Pack[], seed: number, from: number, off?: Format[]): { card: Card; pos: number } | null {
   // Skip keys whose question disappeared (cannot happen with uploaded packs, but keeps it safe).
   for (let pos = from; pos < deck.length; pos++) {
-    const card = cardFor(deck[pos], packs, seed, pos);
+    const card = cardFor(deck[pos], packs, seed, pos, off);
     if (card) return { card, pos };
   }
   return null;
@@ -722,7 +728,7 @@ function nextCard(s: RoomState, now: number, packs: Pack[]): RoomState {
   const end = (): RoomState => startTiebreak({ ...s, played }, now, packs) ?? over();
   if (isLastRound(s)) return end();
   if (s.settings.target != null && s.players.some((p) => p.score >= s.settings.target!)) return end();
-  const next = firstCard(s.deck, packs, s.seed, s.deckPos + 1);
+  const next = firstCard(s.deck, packs, s.seed, s.deckPos + 1, s.settings.offFormats);
   if (!next) return end();
   const round = s.round + 1;
   const base: RoomState = { ...s, played, deckPos: next.pos, round, pickedBy: null, packChoice: null };
@@ -760,7 +766,7 @@ function startTiebreak(s: RoomState, now: number, packs: Pack[]): RoomState | nu
 
 function choosePack(s: RoomState, packId: string, now: number, packs: Pack[]): RoomState {
   let deck = bringForward(s.deck, s.deckPos, packId);
-  let card = cardFor(deck[s.deckPos], packs, s.seed, s.deckPos);
+  let card = cardFor(deck[s.deckPos], packs, s.seed, s.deckPos, s.settings.offFormats);
   if (!card) [deck, card] = [s.deck, s.card!];
   return beginQuestion({ ...s, deck, pickedBy: s.packChoice?.chooser ?? null, packChoice: null }, card, now);
 }

@@ -230,6 +230,7 @@ export function App() {
       packIds: activeIds,
       pace: s.pace,
       lastPicks: s.lastPicks,
+      offFormats: s.offFormats,
     };
     setSetupError(null);
     setSettings(s);

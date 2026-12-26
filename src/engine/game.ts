@@ -26,6 +26,10 @@ import {
 
 export type Mode = "classic" | "mix";
 
+/** Kinds of cards as players see them: question types plus "higher or lower", which is dealt from order questions. */
+export const FORMATS = ["pick", "order", "chain", "number", "choice", "map", "country"] as const;
+export type Format = (typeof FORMATS)[number];
+
 export interface Settings {
   mode: Mode;
   /** Number of rounds; ignored when target is set. */
@@ -48,6 +52,8 @@ export interface Settings {
   pace: "none" | "calm" | "fast";
   /** Every third round the player in last place picks the pack. */
   lastPicks: boolean;
+  /** Mix: kinds of cards switched off (stored this way round, so kinds added later start on). */
+  offFormats?: Format[];
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -144,8 +150,11 @@ export type Action =
   | { type: "nextRound" } // reveal -> next round or over
   | { type: "choosePack"; packId: string }; // choosePack -> handover
 
-export function typesFor(mode: Mode): QuestionType[] {
-  return mode === "classic" ? ["pick"] : ["pick", "order", "number", "choice", "map", "country"];
+export function typesFor(mode: Mode, off: Format[] = []): QuestionType[] {
+  if (mode === "classic") return ["pick"];
+  const types: QuestionType[] = ["pick", "order", "number", "choice", "map", "country"];
+  // Order questions stay in while either of their two forms is on.
+  return types.filter((t) => !off.includes(t) || (t === "order" && !off.includes("chain")));
 }
 
 export interface NewGameInput {
@@ -161,11 +170,11 @@ export function newGame({ players, settings, packs, seen, seed }: NewGameInput):
   const rng = createRng(seed);
   const deck = buildDeck(
     packs,
-    { packIds: settings.packIds, difficulties: settings.difficulties, types: typesFor(settings.mode), seen },
+    { packIds: settings.packIds, difficulties: settings.difficulties, types: typesFor(settings.mode, settings.offFormats), seen },
     rng,
   ).map((e) => `${e.pack.id}/${e.question.id}`);
   if (deck.length === 0 || players.length === 0) return null;
-  const card = cardFor(deck[0], packs, seed, 0);
+  const card = cardFor(deck[0], packs, seed, 0, settings.offFormats);
   if (!card) return null;
   return {
     seed,
@@ -185,7 +194,7 @@ export function newGame({ players, settings, packs, seen, seed }: NewGameInput):
 }
 
 /** The card at deck position `pos`, drawn the same way on every device for a given seed. */
-export function cardFor(key: string, packs: Pack[], seed: number, pos: number): Card | null {
+export function cardFor(key: string, packs: Pack[], seed: number, pos: number, off: Format[] = []): Card | null {
   const [packId, qid] = key.split("/");
   const pack = packs.find((p) => p.id === packId);
   const q = pack?.questions.find((x) => x.id === qid);
@@ -193,7 +202,9 @@ export function cardFor(key: string, packs: Pack[], seed: number, pos: number): 
   // Per-card RNG so a resumed game draws the same options.
   const rng = createRng(seed + pos * 7919);
   // Some order questions are played as "higher or lower" (only in mix mode, the only mode with order cards).
-  if (q.type === "order" && createRng((seed ^ 0x5bd1e995) + pos)() < CHAIN_SHARE) return makeChainCard(pack, q, rng);
+  if (q.type === "order" && !off.includes("chain")) {
+    if (off.includes("order") || createRng((seed ^ 0x5bd1e995) + pos)() < CHAIN_SHARE) return makeChainCard(pack, q, rng);
+  }
   return makeCard(pack, q, rng);
 }
 
@@ -301,7 +312,7 @@ export function reduce(s: GameState, a: Action, packs: Pack[]): GameState {
     case "choosePack": {
       if (s.phase !== "choosePack" || !s.packChoice?.options.includes(a.packId)) return s;
       let deck = bringForward(s.deck, s.deckPos, a.packId);
-      let card = cardFor(deck[s.deckPos], packs, s.seed, s.deckPos);
+      let card = cardFor(deck[s.deckPos], packs, s.seed, s.deckPos, s.settings.offFormats);
       // The pack is gone (an import removed mid-game): keep the card already dealt.
       if (!card) [deck, card] = [s.deck, s.card];
       return {
@@ -346,7 +357,7 @@ function nextRound(s: GameState, packs: Pack[]): GameState {
   // Skip keys whose question disappeared (e.g. an imported pack was removed).
   let pos = s.deckPos + 1;
   let card: Card | null = null;
-  while (pos < s.deck.length && !(card = cardFor(s.deck[pos], packs, s.seed, pos))) pos++;
+  while (pos < s.deck.length && !(card = cardFor(s.deck[pos], packs, s.seed, pos, s.settings.offFormats))) pos++;
   if (!card) return end();
   const round = s.round + 1;
   const next: GameState = {
