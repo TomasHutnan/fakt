@@ -430,7 +430,7 @@ questions:
   - id: mapa-nosferatu
     type: map
     map: slovakia
-    prompt: "Kde stojí hrad, na ktorom nakrúcali nemý horor Upír Nosferatu?"
+    prompt: "Kde stojí hrad, ktorý v nemom horore Upír Nosferatu hral sídlo upíra?"
     place: "Oravský hrad"
     lat: 49.2617
     lon: 19.3581
