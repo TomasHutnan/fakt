@@ -24,8 +24,9 @@ and keep the points, or keep going and risk it all: one wrong pick wipes the car
 answer is drawn on the same grid, with a one-line explanation for every option, so a wrong guess is
 something to laugh about rather than just a red cross.
 
-**Mix** (the default) adds other formats: put items in order, guess a number (with three or more players, everyone then bets on whose guess is closest), one of four, and "which
-is more?". **Klasika** is ten-option cards only.
+**Mix** (the default) adds other formats: put items in order, higher or lower, one of four, find a place or a
+country on a map, and guess a number (with three or more players, everyone then bets on whose guess is closest).
+**Klasika** is ten-option cards only.
 
 - **One phone**: players pass it around, with a hand-over screen so nobody sees the previous answer.
 - **Rooms**: everyone answers the same card at once on their own phone (join by QR code, link or a
