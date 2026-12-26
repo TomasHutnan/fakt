@@ -30,7 +30,7 @@ function useShapes(map: MapId): Shapes | null {
     void LOAD[map]().then((m) => {
       loaded[map] = m.default;
       if (live) done((n) => n + 1);
-    });
+    }, () => {}); // offline without a cached map: pins still work, the next card tries again
     return () => void (live = false);
   }, [map]);
   return loaded[map] ?? null;
@@ -182,13 +182,13 @@ export function MapInput({ map, color, onSubmit, onDraft }: { map: MapId; color:
     if (view.zoom > 1) setView(around(map, next, view.zoom));
   };
 
-  // Magnifier: above the finger, or below it near the top of the map.
+  // Magnifier: above the finger, or below it when that would leave the screen.
   const loupe = (() => {
     if (!down || !pin || !frame.current) return null;
-    const { width, height } = frame.current.getBoundingClientRect();
+    const { width, height, top } = frame.current.getBoundingClientRect();
     const [x, y] = [((pin[0] - view.x) * view.zoom * width) / w, ((pin[1] - view.y) * view.zoom * height) / h];
     const size = (128 / LOUPE / width) * (w / view.zoom);
-    return { left: `${clamp(x, 50, width - 50)}px`, top: `${y - 104}px`, view: `${pin[0] - size / 2} ${pin[1] - size / 2} ${size} ${size}` };
+    return { left: `${clamp(x, 50, width - 50)}px`, top: `${top + y < 172 ? y + 104 : y - 104}px`, view: `${pin[0] - size / 2} ${pin[1] - size / 2} ${size} ${size}` };
   })();
   return (
     <div class="map">
@@ -203,8 +203,8 @@ export function MapInput({ map, color, onSubmit, onDraft }: { map: MapId; color:
         aria-describedby="map-hint"
         onPointerDown={onDown}
         onPointerMove={(e) => down && e.isPrimary && follow(e)}
-        onPointerUp={() => setDown(false)}
-        onPointerCancel={() => setDown(false)}
+        onPointerUp={(e) => e.isPrimary && setDown(false)}
+        onPointerCancel={(e) => e.isPrimary && setDown(false)}
         onKeyDown={onKey}
       >
         <div class="map__window">

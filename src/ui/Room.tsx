@@ -536,10 +536,15 @@ function useDraft(send: (a: ClientAction) => void): (a: ClientAction) => void {
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const latest = useRef(send);
   latest.current = send;
+  const next = useRef<ClientAction | null>(null);
   useEffect(() => () => void (timer.current && clearTimeout(timer.current)), []);
   return (a) => {
-    if (timer.current) clearTimeout(timer.current);
-    timer.current = setTimeout(() => latest.current(a), 300);
+    // At most one message per 300 ms, also during a long drag: waiting for a pause would lose it at the deadline.
+    next.current = a;
+    timer.current ??= setTimeout(() => {
+      timer.current = null;
+      latest.current(next.current!);
+    }, 300);
   };
 }
 
