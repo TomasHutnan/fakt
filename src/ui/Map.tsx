@@ -252,7 +252,7 @@ function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: W
   };
   return (
     <div
-      class={`map__frame map__frame--answer${moves ? " map__frame--moves" : ""}`}
+      class={`map__frame map__frame--answer map__frame--${map}${moves ? " map__frame--moves" : ""}`}
       style={ratio(map)}
       ref={frame}
       tabIndex={0}
@@ -361,7 +361,7 @@ function Surface(props: {
     <div class="map">
       <p class="q__hint" id="map-hint">{props.hint}</p>
       <div
-        class="map__frame map__frame--input"
+        class={`map__frame map__frame--input map__frame--${props.map}`}
         style={ratio(map)}
         ref={frame}
         tabIndex={0}
