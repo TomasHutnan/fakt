@@ -84,6 +84,10 @@ async function playGame(page: Page, mode: "classic" | "mix", players: string[], 
         await page.locator(".report--sent .btn").click();
         reportLinks++;
       }
+      if (await report.count()) {
+        const below = await page.evaluate(() => document.querySelector(".q__source")!.getBoundingClientRect().top >= document.querySelector(".turnend .btn--primary")!.getBoundingClientRect().bottom);
+        if (!below) errors.push("the sources are not below the continue button");
+      }
       await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
       expectTop = await page.evaluate(() => window.scrollY > 0);
       await page.locator(".turnend .btn--primary").click();
@@ -270,6 +274,21 @@ await Promise.all(
     }
   }),
 );
+// Cards are drawn at random and about one run in five meets no higher-or-lower card: play short games until one comes.
+for (let batch = 0; !only && !chainCards && !errors.length && batch < 4; batch++) {
+  await Promise.all(
+    Array.from({ length: 4 }, async () => {
+      const page = await newPage();
+      page.on("pageerror", (e) => errors.push(`extra mix: ${e.message}`));
+      try {
+        await playGame(page, "mix", ["Sólo"], true);
+      } catch (e) {
+        errors.push(`extra mix: ${(e as Error).message.split("\n").slice(0, 3).join(" ")}`);
+      }
+      await page.close();
+    }),
+  );
+}
 await browser.close();
 console.log(`chain cards seen: ${chainCards}, map pins: ${mapPins}, countries: ${countries}, reports sent: ${reportLinks}, pack picks: ${packPicks}, social lines: ${socialLines}`);
 if (!only && !chainCards) errors.push("no higher-or-lower card seen");
