@@ -31,7 +31,7 @@ questions:
       - { text: "Mexico", why: "About $1.8 trillion; more people than Germany, but a smaller GDP." }
       - { text: "Australia", why: "About $1.8 trillion." }
       - { text: "Turkey", why: "About $1.6 trillion." }
-      - { text: "Indonesia", why: "Even with 285 million people, its GDP is only about $1.4 trillion." }
+      - { text: "Indonesia", why: "Even with 286 million people, its GDP is only about $1.4 trillion." }
       - { text: "Saudi Arabia", why: "About $1.3 trillion, despite its oil wealth." }
       - { text: "Netherlands", why: "About $1.3 trillion." }
 

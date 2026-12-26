@@ -204,7 +204,7 @@ questions:
       - { text: "Windsor Castle", why: "A royal residence outside London and the largest inhabited castle in the world." }
       - { text: "Edinburgh Castle", why: "It stands on a rock in Edinburgh, Scotland." }
       - { text: "Stonehenge", why: "A prehistoric monument in the county of Wiltshire." }
-      - { text: "Roman Baths in Bath", why: "They are in the city of Bath, not in London." }
+      - { text: "The Roman Baths", why: "They are in the city of Bath, not in London." }
       - { text: "Hadrian's Wall", why: "A Roman frontier fortification in the north of England." }
 
   - id: pam-usa
