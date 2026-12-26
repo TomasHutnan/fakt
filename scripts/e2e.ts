@@ -9,7 +9,7 @@ const base = process.argv[2] ?? "http://localhost:4173/";
 const browser = await chromium.launch();
 const only = process.argv[3];
 const errors: string[] = [];
-let compareCards = 0;
+let chainCards = 0;
 let reportLinks = 0;
 let packPicks = 0;
 let socialLines = 0;
@@ -101,6 +101,13 @@ async function playGame(page: Page, mode: "classic" | "mix", players: string[], 
       else await pick.nth(Math.floor(Math.random() * (await pick.count()))).click();
       continue;
     }
+    if (await page.locator(".q--chain").count()) {
+      chainCards++;
+      const bank = page.locator(".q--chain .btn--primary:not([disabled])");
+      if ((await bank.count()) && Math.random() < 0.2) await bank.click();
+      else await page.locator(".options--pair .opt:not([disabled])").nth(Math.random() < 0.5 ? 0 : 1).click();
+      continue;
+    }
     if (await page.locator(".q--order:not(.q--reveal) .order-item--draggable").count()) {
       if (Math.random() < 0.5) await page.locator(".order-item .btn--icon:not([disabled])").first().click();
       else await dragFirstToLast(page);
@@ -114,7 +121,6 @@ async function playGame(page: Page, mode: "classic" | "mix", players: string[], 
     }
     if (await page.locator(".q--choice").count()) {
       const opts = page.locator(".q--choice .options button.opt");
-      if (await page.locator(".options--compare").count()) compareCards++;
       await opts.nth(Math.floor(Math.random() * (await opts.count()))).click();
       continue;
     }
@@ -237,7 +243,8 @@ await Promise.all(
   }),
 );
 await browser.close();
-console.log(`compare cards seen: ${compareCards}, reports sent: ${reportLinks}, pack picks: ${packPicks}, social lines: ${socialLines}`);
+console.log(`chain cards seen: ${chainCards}, reports sent: ${reportLinks}, pack picks: ${packPicks}, social lines: ${socialLines}`);
+if (!only && !chainCards) errors.push("no higher-or-lower card seen");
 if (!only && !packPicks) errors.push("no pack pick seen");
 if (!only && !socialLines) errors.push("no social line seen");
 if (!only && !reportLinks) errors.push("no report sent");

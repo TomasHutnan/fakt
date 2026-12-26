@@ -1,4 +1,4 @@
-import type { NumberCard, OrderCard, PickCard } from "./cards.ts";
+import { chainFound, type ChainCard, type NumberCard, type OrderCard, type PickCard } from "./cards.ts";
 
 // All point values live here so they can be tuned after playtests.
 
@@ -7,8 +7,6 @@ export const POINTS = {
   /** No bonus for a perfect order: with 4 items 3/4 is impossible, so 4/4 was already a big jump. */
   orderPerfectBonus: 0,
   choice: 4,
-  /** "Which is more": a coin flip if you know nothing, so worth less. */
-  compare: 2,
   numberSoloMax: 6,
   /** Ranked points for number guesses with 2+ players: 1st, 2nd, 3rd. */
   numberRanked: [5, 3, 1],
@@ -36,6 +34,12 @@ export function pickTurnPoints(card: PickCard, picks: number[], wipe: WipeRule):
   const wrong = picks.length - correct;
   if (wrong > 0 && wipe === "always") return 0;
   return pickPoints(correct);
+}
+
+/** Chains score like picks: the k-th right guess is worth min(k, 3), a wrong one wipes the card. */
+export function chainTurnPoints(card: ChainCard, guesses: boolean[], wipe: WipeRule): number {
+  const right = chainFound(card, guesses);
+  return right < guesses.length && wipe === "always" ? 0 : pickPoints(right);
 }
 
 export function orderPoints(card: OrderCard, arrangement: number[]): { points: number; correctPositions: number } {

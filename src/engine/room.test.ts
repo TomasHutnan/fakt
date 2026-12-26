@@ -117,6 +117,13 @@ function answerOne(sim: Sim, id: string, card: Card, strategy: "best" | "worst")
       }
       return;
     }
+    case "chain":
+      for (let step = 0; step < card.items.length - 1 && sim.s.phase === "question"; step++) {
+        const up = card.items[step + 1].value > card.items[step].value;
+        sim.act(id, { type: "guess", step, up: strategy === "best" ? up : !up });
+        if (strategy === "worst") return;
+      }
+      return;
     case "order":
       sim.act(id, { type: "submitOrder", arrangement: strategy === "best" ? card.solution : card.solution.slice().reverse() });
       return;
@@ -598,7 +605,7 @@ describe("room card formats", () => {
     expect(sim.s.results.map((r) => r.points)).toEqual([POINTS.numberRanked[0] + POINTS.numberWithinToleranceBonus, POINTS.numberRanked[1], 0]);
   });
 
-  it("choice and which-is-more: right answers score, out of range refused", () => {
+  it("choice: right answers score, out of range refused", () => {
     const sim = mix();
     const card = until(sim, (c) => c.type === "choice");
     if (card.type !== "choice") throw new Error();
@@ -606,8 +613,30 @@ describe("room card formats", () => {
     sim.act("h", { type: "submitChoice", option: card.options.length });
     expect(sim.s).toBe(before);
     sim.answerAll("best");
-    const worth = card.compare ? POINTS.compare : POINTS.choice;
+    const worth = POINTS.choice;
     expect(sim.s.results.map((r) => r.points)).toEqual([worth, worth, worth]);
+  });
+
+  it("chain: values arrive with the player's own steps, and time running out banks the points", () => {
+    const sim = mix();
+    const card = until(sim, (c) => c.type === "chain");
+    if (card.type !== "chain") throw new Error();
+    const view = () => viewFor(sim.s, "h");
+    expect(view().card).toEqual(expect.objectContaining({ type: "chain", first: card.items[0].label }));
+    expect(JSON.stringify(view().card)).not.toContain(card.items[1].label);
+    const up = card.items[1].value > card.items[0].value;
+    sim.act("h", { type: "bank" }); // nothing to bank yet
+    expect(view().mine).toBeNull();
+    sim.act("h", { type: "guess", step: 1, up }); // not the current step
+    expect(view().mine).toBeNull();
+    sim.act("h", { type: "guess", step: 0, up });
+    expect(view().mine).toEqual({ type: "chain", labels: [card.items[1].label], right: [true], status: "playing", points: 1 });
+    expect(viewFor(sim.s, "p1").players.find((p) => p.id === "h")!.pick).toEqual({ status: "playing", found: 1 });
+    sim.act("p1", { type: "guess", step: 0, up: !up });
+    expect(viewFor(sim.s, "p1").mine).toMatchObject({ status: "busted", points: 0 });
+    sim.act("h", { type: "close" });
+    expect(sim.s.results.find((r) => r.playerId === "h")).toMatchObject({ points: 1, answer: { status: "banked" } });
+    expect(sim.s.results.find((r) => r.playerId === "p1")).toMatchObject({ points: 0 });
   });
 
   it("drafts: unsent order, number and choice answers are scored when time runs out", () => {
@@ -708,8 +737,7 @@ describe("room card formats", () => {
     sim.act("h", { type: "start" });
     for (let i = 0; i < 9 && sim.s.phase === "question"; i++) {
       const c = sim.s.card!;
-      const kind = c.type === "choice" && c.compare ? "compare" : c.type;
-      expect(sim.s.deadline! - sim.now).toBe(ANSWER_SECONDS.calm[kind] * 1000);
+      expect(sim.s.deadline! - sim.now).toBe(ANSWER_SECONDS.calm[c.type] * 1000);
       sim.act("h", { type: "close" });
       sim.act("h", { type: "next" });
     }

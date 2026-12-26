@@ -1,7 +1,7 @@
 import qrcode from "qrcode-generator";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { Card } from "../engine/cards.ts";
-import type { TurnResult } from "../engine/game.ts";
+import type { TurnResult, TurnStatus } from "../engine/game.ts";
 import { nextPickWorth, pickPoints } from "../engine/scoring.ts";
 import { MAX_NAME, renameError, type ClientAction, type HiddenCard, type MyAnswer, type PlayerView, type RoomView } from "../engine/room.ts";
 import { timerShare } from "./timer.ts";
@@ -12,6 +12,7 @@ import { Segmented } from "./Screens.tsx";
 import type { Mode } from "../engine/game.ts";
 import type { WipeRule } from "../engine/scoring.ts";
 import { useScrollTop } from "./scroll.ts";
+import { ChainBoard, ChainStart } from "./Chain.tsx";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { lang, ui } from "./i18n.ts";
 import { tie } from "./typo.ts";
@@ -555,7 +556,7 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
         <Leave onLeave={onLeave} />
       </header>
       {banner}
-      <section class={`q q--${card.type}${mine?.type === "pick" && mine.status !== "playing" ? ` q--${mine.status}` : ""}`}>
+      <section class={`q q--${card.type}${(mine?.type === "pick" || mine?.type === "chain") && mine.status !== "playing" ? ` q--${mine.status}` : ""}`}>
         <CardHead card={card} />
         <CardNotes view={view} />
         <h1 class="q__prompt">{tie(card.prompt)}</h1>
@@ -564,6 +565,7 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
         ) : (
           <>
             {card.type === "pick" && <PickInput card={card} mine={mine?.type === "pick" ? mine : null} send={send} />}
+            {card.type === "chain" && <ChainInput card={card} mine={mine?.type === "chain" ? mine : null} send={send} />}
             {card.type === "order" &&
               (mine ? <Sent /> : <OrderInput items={card.items} direction={card.direction} onSubmit={(arrangement) => send({ type: "submitOrder", arrangement })} onDraft={(arrangement) => draft({ type: "draft", arrangement })} />)}
             {card.type === "number" &&
@@ -629,14 +631,7 @@ function PickInput({
         })}
       </ul>
       {over ? (
-        <div class="turnend">
-          <p class={`verdict verdict--${mine!.status}`}>
-            <strong class="verdict__title">
-              {mine!.status === "busted" ? ui.busted : mine!.status === "complete" ? ui.complete : ui.banked(points)}
-            </strong>
-            <span class="verdict__detail">{ui.waitingOthers}</span>
-          </p>
-        </div>
+        <SteppedDone status={mine!.status} points={points} />
       ) : (
         <div class="actions">
           <button type="button" class="btn btn--primary btn--block" disabled={found === 0} onClick={() => send({ type: "bank" })}>
@@ -648,12 +643,42 @@ function PickInput({
   );
 }
 
+/** This player's pick or chain turn is over; the others still play. */
+function SteppedDone({ status, points }: { status: TurnStatus; points: number }) {
+  return (
+    <div class="turnend">
+      <p class={`verdict verdict--${status}`}>
+        <strong class="verdict__title">{status === "busted" ? ui.busted : status === "complete" ? ui.complete : ui.banked(points)}</strong>
+        <span class="verdict__detail">{ui.waitingOthers}</span>
+      </p>
+    </div>
+  );
+}
+
+function ChainInput({ card, mine, send }: { card: Extract<HiddenCard, { type: "chain" }>; mine: Extract<MyAnswer, { type: "chain" }> | null; send: (a: ClientAction) => void }) {
+  const over = mine != null && mine.status !== "playing";
+  return (
+    <>
+      <ChainBoard
+        words={card.words}
+        items={card.items}
+        labels={[card.first, ...(mine?.labels ?? [])]}
+        right={mine?.right ?? []}
+        points={mine?.points ?? 0}
+        over={over}
+        onGuess={(step, up) => send({ type: "guess", step, up })}
+        onBank={() => send({ type: "bank" })}
+      />
+      {over && <SteppedDone status={mine.status} points={mine.points} />}
+    </>
+  );
+}
+
 function ChoiceInput({ card, mine, send }: { card: Extract<HiddenCard, { type: "choice" }>; mine: MyAnswer | null; send: (a: ClientAction) => void }) {
   const chosen = mine?.type === "choice" ? mine.option : -1;
   return (
     <>
-      {card.compare && <p class="q__hint">{ui.compareHint(card.compare)}</p>}
-      <ul class={`options options--choice${card.compare ? " options--compare" : ""}`}>
+      <ul class="options options--choice">
         {card.options.map((o, i) => (
           <li>
             <button type="button" class="opt" disabled={chosen >= 0} aria-pressed={i === chosen} onClick={() => send({ type: "submitChoice", option: i })}>
@@ -1007,7 +1032,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
                 ))}
               </ul>
             )}
-            {card.type === "choice" && card.compare && <p class="q__hint">{ui.compareHint(card.compare)}</p>}
+            {card.type === "chain" && <ChainStart card={card} />}
             {card.type === "order" && <p class="q__hint">{ui.orderHint(card.direction)}</p>}
             {card.type === "order" && (
               <ul class="order-list">

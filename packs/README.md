@@ -51,7 +51,7 @@ Players see 10 options and pick the true ones. The game draws 10 from the lists 
 
 ### order — arrange by value
 
-At least 4 items with distinct values; the game uses 4–5 of them. `direction: desc` (default) means highest first.
+At least 4 items with distinct values; the game uses 4–5 of them. About half of these questions are played as a "higher or lower" chain instead (up to 6 items, one after another), so more items are better. `direction: desc` (default) means highest first.
 
 ```yaml
 - id: najvyssie-stity
@@ -105,7 +105,7 @@ At least 4 items with distinct values; the game uses 4–5 of them. `direction: 
 - **Not too obscure.** Most people at the table should recognise at least a few options. If nobody could get anything, the card is not fun. Aim for difficulty mix ~40 % 1, ~40 % 2, ~20 % 3.
 - **Every option has a one-line `why`**, true or false. It is shown after the card and is half the fun: a surprising fact, a reason, a joke. Longer only when really needed.
 - **A correct option's `why` must not name the card's other options** (true or false): it is shown after the turn and would give the rest away, or the same card in another round. Say "jedna z dvoch najvyšších" instead of naming the other one. `packs:check` warns on exact names; `node scripts/sweep-report.ts` also finds inflected forms.
-- **Order items must not give the order away**: no "PlayStation" next to "PlayStation 2" or "Bengoro" next to "Bengoro II" (the check warns). They also pair up in "which is more" cards.
+- **Order items must not give the order away**: no "PlayStation" next to "PlayStation 2" or "Bengoro" next to "Bengoro II" (the check warns). They also meet in "higher or lower" chains.
 - **Wrong options must be plausible.** A wrong option that is obviously wrong is wasted. The best wrong options are the ones people argue about.
 - **Each option must be unambiguously true or false.** If it depends on interpretation, drop it.
 - **Verify every fact against the source.** Every card needs at least one non-Wikipedia source that you opened: official statistics (ŠÚ SR, Eurostat), official sites, encyclopaedias (Britannica), reputable media. Wikipedia may be a second source. Several sources go in one string, separated by `; `. If two sources disagree, use neither or explain in `why`.

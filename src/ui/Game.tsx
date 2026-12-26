@@ -1,8 +1,8 @@
 import { createContext, type ComponentChildren } from "preact";
 import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { Pack } from "../content/types.ts";
-import type { Card, ChoiceCard, NumberCard, OrderCard, PickCard } from "../engine/cards.ts";
-import { formatNumber, numberDecimals } from "../engine/cards.ts";
+import type { Card, ChainWords, ChoiceCard, NumberCard, OrderCard, PickCard } from "../engine/cards.ts";
+import { chainFound, formatNumber, numberDecimals } from "../engine/cards.ts";
 import { parseNumber } from "./number.ts";
 import {
   currentPlayer,
@@ -14,11 +14,13 @@ import {
   type Answer,
   type GameState,
   type TurnResult,
+  type TurnStatus,
 } from "../engine/game.ts";
 import { nextPickWorth, orderPoints, pickPoints } from "../engine/scoring.ts";
 import { socialLines, titles } from "../engine/social.ts";
 import { QuickSettings } from "./QuickSettings.tsx";
 import { useScrollTop } from "./scroll.ts";
+import { ChainAnswer, ChainTurn } from "./Chain.tsx";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { cardRef, ratingFields, type CardRef } from "./links.ts";
 import { DEMO, ReportPanel, send } from "./Report.tsx";
@@ -135,12 +137,12 @@ function ScoreStrip({ state }: { state: GameState }) {
 export function CardHead({
   card,
 }: {
-  card: { type: string; packTitle: string; difficulty: number; asOf?: string; compare?: "asc" | "desc" };
+  card: { type: string; packTitle: string; difficulty: number; asOf?: string; words?: ChainWords };
 }) {
   return (
     <div class="q__meta">
       <span class="q__pack">{card.packTitle}</span>
-      {card.type === "choice" && card.compare && <span class="q__kind">{ui.compareLabel(card.compare)}</span>}
+      {card.type === "chain" && card.words && <span class="q__kind">{ui.chain[card.words].label}</span>}
       <span class={`q__difficulty q__difficulty--${card.difficulty}`}>{ui.difficultyNames[card.difficulty]}</span>
       {card.asOf && <span class="q__asof">{ui.asOf(card.asOf)}</span>}
     </div>
@@ -153,7 +155,7 @@ function Turn({ state, dispatch }: { state: GameState; dispatch: (a: Action) => 
   const solo = s.players.length === 1;
   return (
     <section
-      class={`q q--${s.card.type}${s.answer?.type === "pick" && s.answer.status !== "playing" ? ` q--${s.answer.status}` : ""}`}
+      class={`q q--${s.card.type}${(s.answer?.type === "pick" || s.answer?.type === "chain") && s.answer.status !== "playing" ? ` q--${s.answer.status}` : ""}`}
     >
       <CardHead card={s.card} />
       {s.pickedBy != null && s.players[s.pickedBy] && <p class="q__picked">{ui.pickedBy(s.players[s.pickedBy].name)}</p>}
@@ -163,6 +165,7 @@ function Turn({ state, dispatch }: { state: GameState; dispatch: (a: Action) => 
       {s.card.type === "pick" && s.answer?.type === "pick" && (
         <PickTurn card={s.card} answer={s.answer} state={s} dispatch={dispatch} />
       )}
+      {s.card.type === "chain" && s.answer?.type === "chain" && <ChainTurn card={s.card} answer={s.answer} state={s} dispatch={dispatch} />}
       {s.card.type === "order" && <OrderTurn card={s.card} state={s} dispatch={dispatch} />}
       {s.card.type === "number" && <NumberTurn card={s.card} state={s} dispatch={dispatch} />}
       {s.card.type === "choice" && <ChoiceTurn card={s.card} state={s} dispatch={dispatch} />}
@@ -220,22 +223,7 @@ function PickTurn({
         })}
       </ul>
       {over ? (
-        <TurnEnd state={state}>
-          <p class={`verdict verdict--${answer.status}`}>
-            <strong class="verdict__title">
-              {answer.status === "busted"
-                ? ui.busted
-                : answer.status === "complete"
-                  ? ui.complete
-                  : ui.banked(points)}
-            </strong>
-            {answer.status === "busted" && (
-              <span class="verdict__detail">{state.settings.wipe === "always" ? ui.bustedLose : ui.bustedKeep}</span>
-            )}
-            {answer.status === "complete" && <span class="verdict__detail">{ui.pointsNow(points)}</span>}
-          </p>
-          {state.settings.revealEach && <CardFoot card={card} />}
-        </TurnEnd>
+        <SteppedEnd state={state} status={answer.status} points={points} />
       ) : (
         <div class="actions">
           <button
@@ -249,6 +237,20 @@ function PickTurn({
         </div>
       )}
     </>
+  );
+}
+
+/** End of a pick or chain turn: stopped, wrong or everything right. */
+export function SteppedEnd({ state, status, points }: { state: GameState; status: TurnStatus; points: number }) {
+  return (
+    <TurnEnd state={state}>
+      <p class={`verdict verdict--${status}`}>
+        <strong class="verdict__title">{status === "busted" ? ui.busted : status === "complete" ? ui.complete : ui.banked(points)}</strong>
+        {status === "busted" && <span class="verdict__detail">{state.settings.wipe === "always" ? ui.bustedLose : ui.bustedKeep}</span>}
+        {status === "complete" && <span class="verdict__detail">{ui.pointsNow(points)}</span>}
+      </p>
+      {state.settings.revealEach && <CardFoot card={state.card} />}
+    </TurnEnd>
   );
 }
 
@@ -461,9 +463,7 @@ export function NumberInput({
 function ChoiceTurn({ card, state, dispatch }: { card: ChoiceCard; state: GameState; dispatch: (a: Action) => void }) {
   if (state.phase === "turnEnd") return <TurnReveal state={state} />;
   return (
-    <>
-    {card.compare && <p class="q__hint">{ui.compareHint(card.compare)}</p>}
-    <ul class={`options options--choice${card.compare ? " options--compare" : ""}`}>
+    <ul class="options options--choice">
       {card.options.map((o, i) => (
         <li>
           <button type="button" class="opt" onClick={() => dispatch({ type: "submitChoice", option: i })}>
@@ -472,7 +472,6 @@ function ChoiceTurn({ card, state, dispatch }: { card: ChoiceCard; state: GameSt
         </li>
       ))}
     </ul>
-    </>
   );
 }
 
@@ -521,11 +520,12 @@ function InPlaceAnswer({ card, result }: { card: Card; result: TurnResult }) {
   const a = result.answer;
   switch (card.type) {
     case "pick":
-      return null; // PickTurn draws its own grid
+    case "chain":
+      return null; // drawn by PickTurn and ChainTurn
     case "choice": {
       const chosen = a.type === "choice" ? a.option : -1;
       return (
-        <ul class={`options options--choice options--answered${card.compare ? " options--compare" : ""}`}>
+        <ul class={`options options--choice options--answered`}>
           {card.options.map((o, i) => {
             const m = optionMark(o.correct, i === chosen, true);
             return (
@@ -612,6 +612,8 @@ export function CardAnswer({ card, results, names }: { card: Card; results: Turn
           })}
         </ul>
       );
+    case "chain":
+      return <ChainAnswer card={card} results={results} names={names} />;
     case "order":
       return (
         <ol class="order-list order-list--reveal">
@@ -729,6 +731,10 @@ export function describe(card: Card, r: TurnResult): string {
     const good = a.picks.filter((i) => card.options[i].correct).length;
     if (a.status === "busted") return `${ui.busted} (${good} ✓)`;
     return `${good} ✓`;
+  }
+  if (card.type === "chain" && a.type === "chain") {
+    const good = chainFound(card, a.guesses);
+    return a.status === "busted" ? `${ui.busted} (${good} ✓)` : `${good} ✓`;
   }
   if (card.type === "order" && a.type === "order") {
     return ui.positions(orderPoints(card, a.arrangement).correctPositions, card.solution.length);

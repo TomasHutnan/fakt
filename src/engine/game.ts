@@ -1,10 +1,11 @@
 import type { Pack, QuestionType } from "../content/types.ts";
-import { buildDeck, makeCard, makeCompareCard, type Card } from "./cards.ts";
+import { buildDeck, chainUp, isStepped, makeCard, makeChainCard, type Card } from "./cards.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
 import { createRng, type Rng } from "./rng.ts";
 import { roundRecord, type RoundRecord } from "./social.ts";
 import { tiebreakKey, tiebreakPoints, tiedLeaders } from "./tiebreak.ts";
 import {
+  chainTurnPoints,
   numberRankedPoints,
   numberSoloPoints,
   orderPoints,
@@ -63,8 +64,12 @@ export interface Player {
   score: number;
 }
 
+export type TurnStatus = "playing" | "banked" | "busted" | "complete";
+
 export type Answer =
-  | { type: "pick"; picks: number[]; status: "playing" | "banked" | "busted" | "complete" }
+  | { type: "pick"; picks: number[]; status: TurnStatus }
+  /** Chain: true = higher or later, one per step. */
+  | { type: "chain"; guesses: boolean[]; status: TurnStatus }
   | { type: "order"; arrangement: number[] }
   | { type: "number"; value: number | null }
   | { type: "choice"; option: number };
@@ -109,6 +114,8 @@ export interface GameState {
 export type Action =
   | { type: "continue" } // handover -> play
   | { type: "pick"; option: number }
+  /** Chain: `step` is the guess's position, so a double tap cannot answer the next one too. */
+  | { type: "guess"; step: number; up: boolean }
   | { type: "bank" }
   | { type: "submitOrder"; arrangement: number[] }
   | { type: "submitNumber"; value: number }
@@ -165,16 +172,13 @@ export function cardFor(key: string, packs: Pack[], seed: number, pos: number): 
   if (!pack || !q) return null;
   // Per-card RNG so a resumed game draws the same options.
   const rng = createRng(seed + pos * 7919);
-  // Some order questions are played as "which is more" (only in mix mode, the only mode with order cards).
-  if (q.type === "order" && createRng((seed ^ 0x5bd1e995) + pos)() < COMPARE_SHARE) {
-    const c = makeCompareCard(pack, q, rng);
-    if (c) return c;
-  }
+  // Some order questions are played as "higher or lower" (only in mix mode, the only mode with order cards).
+  if (q.type === "order" && createRng((seed ^ 0x5bd1e995) + pos)() < CHAIN_SHARE) return makeChainCard(pack, q, rng);
   return makeCard(pack, q, rng);
 }
 
-/** Share of order questions dealt as "which is more" cards. */
-export const COMPARE_SHARE = 0.4;
+/** Share of order questions dealt as "higher or lower" chains. */
+export const CHAIN_SHARE = 0.5;
 
 function roundOrder(n: number, round: number): number[] {
   return Array.from({ length: n }, (_, i) => (i + round - 1) % n);
@@ -184,6 +188,8 @@ function initialAnswer(card: Card): Answer {
   switch (card.type) {
     case "pick":
       return { type: "pick", picks: [], status: "playing" };
+    case "chain":
+      return { type: "chain", guesses: [], status: "playing" };
     case "order":
       return { type: "order", arrangement: card.items.map((_, i) => i) };
     case "number":
@@ -219,8 +225,18 @@ export function reduce(s: GameState, a: Action, packs: Pack[]): GameState {
       return status === "playing" ? { ...s, answer } : finishTurn({ ...s, answer }, packs);
     }
 
+    case "guess": {
+      if (s.phase !== "play" || s.card.type !== "chain" || s.answer?.type !== "chain") return s;
+      const { guesses: before, status: was } = s.answer;
+      if (was !== "playing" || a.step !== before.length) return s;
+      const guesses = [...before, a.up];
+      const status = a.up !== chainUp(s.card, a.step) ? "busted" : guesses.length === s.card.items.length - 1 ? "complete" : "playing";
+      const answer: Answer = { type: "chain", guesses, status };
+      return status === "playing" ? { ...s, answer } : finishTurn({ ...s, answer }, packs);
+    }
+
     case "bank":
-      if (s.phase !== "play" || s.answer?.type !== "pick" || s.answer.status !== "playing") return s;
+      if (s.phase !== "play" || (s.answer?.type !== "pick" && s.answer?.type !== "chain") || s.answer.status !== "playing") return s;
       return finishTurn({ ...s, answer: { ...s.answer, status: "banked" } }, packs);
 
     case "submitOrder":
@@ -341,9 +357,9 @@ export function headsToTiebreak(s: Pick<GameState, "players" | "tiebreak"> & Par
 function finishTurn(s: GameState, packs: Pack[]): GameState {
   const result: TurnResult = { player: currentPlayer(s), answer: s.answer!, points: 0 };
   const next: GameState = { ...s, phase: "turnEnd", results: [...s.results, result] };
-  // Pick turns always end on their own screen (the picks were already shown).
+  // Pick and chain turns always end on their own screen (the steps were already shown).
   // Other formats skip it unless the answer is shown to each player.
-  return s.card.type === "pick" || s.settings.revealEach ? next : advance(next, packs);
+  return isStepped(s.card.type) || s.settings.revealEach ? next : advance(next, packs);
 }
 
 function reveal(s: GameState): GameState {
@@ -364,16 +380,12 @@ export function scoreCard(card: Card, results: TurnResult[], wipe: WipeRule, pla
   switch (card.type) {
     case "pick":
       return results.map((r) => (r.answer.type === "pick" ? pickTurnPoints(card, r.answer.picks, wipe) : 0));
+    case "chain":
+      return results.map((r) => (r.answer.type === "chain" ? chainTurnPoints(card, r.answer.guesses, wipe) : 0));
     case "order":
       return results.map((r) => (r.answer.type === "order" ? orderPoints(card, r.answer.arrangement).points : 0));
     case "choice":
-      return results.map((r) =>
-        r.answer.type === "choice" && card.options[r.answer.option]?.correct
-          ? card.compare
-            ? POINTS.compare
-            : POINTS.choice
-          : 0,
-      );
+      return results.map((r) => (r.answer.type === "choice" && card.options[r.answer.option]?.correct ? POINTS.choice : 0));
     case "number": {
       const guesses = results.map((r) => (r.answer.type === "number" ? (r.answer.value ?? NaN) : NaN));
       return playerCount > 1 ? numberRankedPoints(card, guesses) : guesses.map((g) => numberSoloPoints(card, g));

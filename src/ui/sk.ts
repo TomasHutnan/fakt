@@ -30,6 +30,7 @@ export const sk = {
       title: "Mix",
       body: [
         "Predvolený režim. Okrem výberu prídu aj iné karty: zoradiť položky podľa hodnoty, tipnúť číslo alebo vybrať jednu zo štyroch. Kto chce len výbery, zvolí pri novej hre Klasiku.",
+        "Pri karte Viac či menej prichádzajú položky po jednej a hádaš, či je ďalšia viac alebo menej ako predošlá. Body rastú ako pri výbere: kedykoľvek môžeš prestať, jedna chyba ich zmaže.",
         "Pri čísle vyhráva najbližší tip. Kto je presne, dostane bonus.",
       ],
     },
@@ -110,9 +111,11 @@ export const sk = {
   correctTitle: "Správne!",
   yourGuess: (g: string) => `Tvoj ${g}`,
   pointsAfterRound: "Body sa rozdelia po kole podľa toho, kto bol najbližšie.",
-  compareHint: (dir: "asc" | "desc"): string =>
-    dir === "desc" ? "Ktorá z dvoch je v tomto poradí vyššie?" : "Ktorá z dvoch je v tomto poradí skôr?",
-  compareLabel: (dir: "asc" | "desc"): string => (dir === "desc" ? "Čo je viac?" : "Čo je menej?"),
+  chain: {
+    amount: { label: "Viac či menej?", hint: "Je to viac alebo menej?", up: "Viac", down: "Menej" },
+    time: { label: "Skôr či neskôr?", hint: "Bolo to skôr alebo neskôr?", up: "Neskôr", down: "Skôr" },
+  },
+  stepOf: (n: number, total: number) => `${n} z ${total}`,
   dragHint: "Potiahni riadok na správne miesto.",
   orderHint: (dir: "asc" | "desc"): string => (dir === "desc" ? "Najvyššie hore." : "Najnižšie hore."),
   moveUp: "Posunúť vyššie",
@@ -385,7 +388,7 @@ export const sk = {
     order: "Poradie",
     number: "Číslo",
     choice: "Jedna zo štyroch",
-    compare: "Čo je viac?",
+    chain: "Viac či menej?",
     answer: "Odpoveď po ťahu",
     reveal: "Výsledky kola",
     over: "Koniec",

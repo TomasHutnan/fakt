@@ -1,4 +1,4 @@
-import type { Card } from "./cards.ts";
+import { chainFound, isStepped, type Card } from "./cards.ts";
 import type { Answer } from "./game.ts";
 import { numberError, pickPoints } from "./scoring.ts";
 
@@ -71,6 +71,18 @@ export function socialLines(card: Card, results: Scored[], max = 2, tiebreak = f
       }
       break;
     }
+    case "chain": {
+      const turn = (r: Scored) => (r.answer.type === "chain" ? r.answer : null);
+      const complete = results.filter((r) => turn(r)?.status === "complete");
+      if (complete.length) add({ kind: "complete", players: complete.map((r) => r.player) }, 7);
+      for (const r of results) {
+        const a = turn(r);
+        if (a?.status !== "busted" || r.points > 0) continue;
+        const found = chainFound(card, a.guesses);
+        if (found >= 3) add({ kind: "bigBust", player: r.player, lost: pickPoints(found) }, 6 + found);
+      }
+      break;
+    }
     case "number": {
       const errs = results
         .map((r) => ({ r, e: r.answer.type === "number" && r.answer.value != null ? numberError(card, r.answer.value) : Infinity }))
@@ -121,7 +133,7 @@ export interface RoundRecord {
   results: {
     player: number;
     points: number;
-    /** Pick cards. */
+    /** Pick and chain cards. */
     status?: "banked" | "busted" | "complete" | "playing";
     found?: number;
     /** Number cards: within tolerance. Choice: right. Order: perfect. */
@@ -142,6 +154,7 @@ export function roundRecord(card: Card, results: Scored[], tiebreak = false): Ro
       const base = { player: r.player, points: r.points };
       if (card.type === "pick" && a.type === "pick")
         return { ...base, status: a.status, found: a.picks.filter((i) => card.options[i].correct).length };
+      if (card.type === "chain" && a.type === "chain") return { ...base, status: a.status, found: chainFound(card, a.guesses) };
       if (card.type === "number" && a.type === "number") return { ...base, hit: a.value != null && numberError(card, a.value) <= 1 && (!tiebreak || r.points > 0) };
       if (card.type === "choice" && a.type === "choice") return { ...base, hit: !!card.options[a.option]?.correct };
       if (card.type === "order" && a.type === "order") return { ...base, hit: a.arrangement.every((item, pos) => card.solution[pos] === item) };
@@ -174,7 +187,7 @@ export function titles(history: RoundRecord[], scores: number[]): Title[] {
       p.answered++;
       if (r.late) p.late++;
       if (r.first) p.firsts++;
-      if (round.type === "pick") {
+      if (isStepped(round.type)) {
         if (r.status === "busted") {
           p.busts++;
           p.wrong++;

@@ -213,9 +213,15 @@
 }
 .pack .badge.badge--new { border-color: var(--accent, currentColor); color: var(--accent, currentColor); }
 
-/* "Which is more": two options side by side */
-:where(.options--compare) { grid-template-columns: 1fr 1fr; }
-:where(.options--compare .opt) { min-height: 96px; }
+/* Two big answer buttons side by side */
+:where(.options--pair) { grid-template-columns: 1fr 1fr; }
+.screen .options--pair .opt { min-height: 76px; align-items: center; text-align: center; font-size: 1.15rem; }
+/* "Higher or lower": no rank column, the value on the right */
+.screen .order-item.chain__row { grid-template-columns: minmax(0, 1fr) auto; }
+.screen .chain__row > :is(.order-item__why, .opt__who) { grid-column: 1 / -1; }
+:where(.chain__next) { display: flex; flex-direction: column; gap: 2px; text-align: center; }
+:where(.chain__item) { font-size: 1.4rem; line-height: 1.25; font-weight: 700; }
+:where(.chain--past) { opacity: 0.75; }
 :where(.q__kind) { font-weight: 700; }
 
 /* Game over: rate the cards just played */

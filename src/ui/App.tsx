@@ -521,7 +521,7 @@ function loadKnownQuestions(): Record<string, string[]> | null {
 
 /** Sound/vibration for what the player just saw: picks always, other answers only when shown right away. */
 function cueFor(prev: GameState, next: GameState, a: Action): Cue | null {
-  if (a.type === "pick" && next !== prev && next.answer?.type === "pick") {
+  if ((a.type === "pick" || a.type === "guess") && next !== prev && (next.answer?.type === "pick" || next.answer?.type === "chain")) {
     const st = next.answer.status;
     return st === "busted" ? "wrong" : st === "complete" ? "done" : "right";
   }
