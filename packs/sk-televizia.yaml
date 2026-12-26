@@ -183,7 +183,7 @@ questions:
       - text: Jeden z hlavných tvorcov písal scenáre a zároveň hral
         why: Andy Kraus bol hlavný scenárista.
       - text: Po dlhej prestávke sa vrátil s novými časťami
-        why: Pôvodné diely sa vysielali len dva roky.
+        why: Pôvodné diely sa vysielali len v rokoch 2006 a 2007.
     wrong:
       - text: Seriál pôvodne vznikol ako adaptácia českého sitkomu
         why: Vyrástol z domácich scénok.
@@ -204,7 +204,7 @@ questions:
     correct:
       - text: Odohráva sa okolo prvého obchodného domu na Slovensku
         why: Seriál sľubuje pohľad na svet za jeho výkladom.
-      - text: Predlohou bol český seriál Zlatá labuť
+      - text: Má českú sestru, seriál Zlatá labuť
         why: Obe verzie sa točia okolo luxusného obchodného domu.
       - text: Bol to prvý dobový seriál v dejinách TV Markíza
         why: Televízia mala vtedy za sebou vyše 26 rokov.
@@ -250,9 +250,9 @@ questions:
       - text: Paľo Habera spieval k Hornej Dolnej
         why: Dedinu ospievali punkrockeri z Nitry.
       - text: Kapela Elán spievala k Búrlivému vínu
-        why: Spievala ho herečka zo seriálu.
+        why: Spievala ju herečka zo seriálu.
       - text: Kapela Hex naspievala pieseň k Hornej Dolnej
-        why: Túto dedinu má na svedomí muzikant Horkýže Slíže.
+        why: Túto dedinu má na svedomí muzikant zo skupiny Horkýže Slíže.
 
   - id: tv-particka-fakty
     type: pick
@@ -297,7 +297,7 @@ questions:
       - text: Nikodým si v Cannes zahral s britským moderátorom Chrisom Tarrantom
         why: Stretli sa tam moderátori z celého sveta.
       - text: Markíza ho ukončila, keď jej vypršala licencia
-        why: Držiteľ práv vtedy s formátom ďalej nechcel obchodovať.
+        why: Vtedy nebolo jasné, či sa horúce kreslo na obrazovky ešte vráti.
     wrong:
       - text: Na Slovensku ho prvá vysielala TV JOJ
         why: Začal na Markíze.
@@ -502,7 +502,7 @@ questions:
     prompt: Gumový muž Atai Omurzakov vyhral druhú sériu Česko Slovensko má talent. Z ktorej krajiny pochádza?
     difficulty: 3
     source: "https://koktail.pravda.sk/z-obrazovky-i-spoza-nej/clanok/47497-vitazom-cesko-slovensko-ma-talent-je-cudzinec-famozny-atai/"
-    why: Z Kirgizska. Do súťaže ho prihlásil kamarát z Česka.
+    why: Z Kirgizska v Strednej Ázii.
 
   - id: tv-dae-men
     type: choice
