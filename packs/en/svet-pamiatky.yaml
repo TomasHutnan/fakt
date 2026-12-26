@@ -1,0 +1,553 @@
+id: svet-pamiatky
+title: "World landmarks and UNESCO"
+description: "Famous buildings and where they stand, the wonders of the ancient and modern world, the most visited places, record heights and the UNESCO World Heritage List."
+category: zemepis
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+omitted:
+  pam-pocet-unesco-slovensko: "asks only about the number of sites in Slovakia, which is home-country knowledge"
+questions:
+  - id: pam-novych-7-zazrakov
+    basis: "c540aaeb"
+    type: pick
+    prompt: "Which of these landmarks were winners in the 2007 online poll for the New Seven Wonders of the World?"
+    difficulty: 2
+    source: "https://world.new7wonders.com/lisbon-on-07-07-2007/; https://world.new7wonders.com/wonders/; https://www.confinity.com/landmarks/the-colosseum; https://en.wikipedia.org/wiki/New7Wonders_of_the_World"
+    correct:
+      - { text: "Petra", why: "The rock city of the Nabataeans in Jordan; it made it into the poll's seven winners." }
+      - { text: "Colosseum", why: "The Roman amphitheatre opened by Emperor Titus in AD 80 is the only winner from Europe." }
+      - { text: "Chichén Itzá", why: "A Maya city in Mexico's Yucatán with the pyramid of El Castillo." }
+      - { text: "Great Wall of China", why: "A series of fortifications along China's old borders, with building going back more than two thousand years." }
+      - { text: "Machu Picchu", why: "A 15th-century Inca city on a mountain ridge in Peru." }
+      - { text: "Taj Mahal", why: "The mausoleum in Agra that Shah Jahan had built for his wife." }
+      - { text: "Christ the Redeemer", why: "The 1931 statue above Rio de Janeiro is the youngest of the winners." }
+    wrong:
+      - { text: "Angkor Wat", why: "It was among the finalists but did not make the seven winners." }
+      - { text: "Alhambra", why: "The palace in Granada was a finalist, but did not win." }
+      - { text: "Eiffel Tower", why: "It was among the finalists, but did not get into the top seven." }
+      - { text: "Statue of Liberty", why: "A finalist that was not among the winners." }
+      - { text: "Hagia Sophia", why: "A finalist from Istanbul; it did not win." }
+      - { text: "Stonehenge", why: "A prehistoric finalist, but not a winner." }
+      - { text: "Acropolis of Athens", why: "It was among the finalists, but did not get through." }
+      - { text: "Sydney Opera House", why: "A finalist that did not open until 1973; it did not win." }
+      - { text: "Kremlin and Red Square", why: "A Russian finalist that did not succeed." }
+
+  - id: pam-starovek-7-zazrakov
+    basis: "fac7308e"
+    type: pick
+    prompt: "Which of these were among the traditional Seven Wonders of the Ancient World?"
+    difficulty: 2
+    source: "https://7wonders.org/ancient-world-wonders/; https://7wonders.org/europe/turkey/bodrum/mausoleum-of-maussollos/; https://7wonders.org/africa/egypt/alexandria/lighthouse-of-alexandria/; https://7wonders.org/europe/greece/rhodes/colossus-of-rhodes/; https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World"
+    correct:
+      - { text: "Great Pyramid of Giza", why: "The oldest of the wonders and the only one still standing." }
+      - { text: "Hanging Gardens of Babylon", why: "They have never been found, so their existence is still unconfirmed." }
+      - { text: "Statue of Zeus at Olympia", why: "A seated statue covered in gold and ivory that stood at Olympia in Greece." }
+      - { text: "Temple of Artemis at Ephesus", why: "A marble temple near Ephesus in today's Turkey." }
+      - { text: "Mausoleum at Halicarnassus", why: "The tomb of the ruler Mausolus gave its name to all “mausoleums”." }
+      - { text: "Colossus of Rhodes", why: "A huge bronze statue of the sun god Helios on the Greek island of Rhodes." }
+      - { text: "Lighthouse of Alexandria", why: "A lighthouse in Alexandria, Egypt, destroyed by earthquakes in the 14th century." }
+    wrong:
+      - { text: "Parthenon", why: "The famous temple of Athena on the Acropolis, but it did not make the canonical list." }
+      - { text: "Stonehenge", why: "A prehistoric monument in England, not part of the traditional seven." }
+      - { text: "Petra", why: "A Nabataean city in Jordan; it did not become a “wonder” until the 2007 poll." }
+      - { text: "Great Wall of China", why: "Not one of the ancient wonders; the traditional list is Mediterranean." }
+      - { text: "Hagia Sophia", why: "It was not built until AD 537, long after the ancient lists." }
+      - { text: "Persepolis", why: "The ceremonial capital of the Achaemenid Empire; it is not on the canonical list." }
+      - { text: "Alhambra", why: "A medieval Moorish palace, far too young for a list from antiquity." }
+      - { text: "Terracotta Army", why: "It comes from the tomb of the Chinese emperor Qin Shi Huang, not from the Mediterranean list." }
+
+  - id: pam-lat-amerika
+    basis: "9b5e4d2b"
+    type: pick
+    prompt: "Which of these famous places and monuments are in Latin America?"
+    difficulty: 1
+    source: "https://whc.unesco.org/en/statesparties/mx; https://whc.unesco.org/en/statesparties/gt; https://whc.unesco.org/en/statesparties/cl; https://whc.unesco.org/en/statesparties/ar; https://whc.unesco.org/en/statesparties/br; https://whc.unesco.org/en/statesparties/pe; https://world.new7wonders.com/wonders/; https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)"
+    correct:
+      - { text: "Machu Picchu", why: "An Inca city high in the Andes in Peru." }
+      - { text: "Chichén Itzá", why: "A Maya city in Mexico." }
+      - { text: "Christ the Redeemer", why: "A landmark of Rio de Janeiro in Brazil." }
+      - { text: "Moai of Easter Island", why: "Stone statues on the island of Rapa Nui, which belongs to Chile." }
+      - { text: "Teotihuacán", why: "A pre-Hispanic city in Mexico, on the UNESCO list." }
+      - { text: "Tikal", why: "A Maya city in a Guatemalan national park that is on the UNESCO list." }
+      - { text: "Iguazu Falls", why: "They lie on the border of Argentina and Brazil." }
+    wrong:
+      - { text: "Borobudur", why: "A Buddhist temple on the Indonesian island of Java." }
+      - { text: "Karnak", why: "A huge temple complex near Luxor in Egypt." }
+      - { text: "Persepolis", why: "An ancient Persian ceremonial city in Iran." }
+      - { text: "Great Zimbabwe", why: "A stone city in south-eastern Africa, after which the country of Zimbabwe is named." }
+
+  - id: pam-afrika
+    basis: "894e3df4"
+    type: pick
+    prompt: "Which of these landmarks are in Africa?"
+    difficulty: 2
+    source: "https://whc.unesco.org/en/statesparties/eg; https://whc.unesco.org/en/statesparties/et; https://whc.unesco.org/en/statesparties/zw; https://whc.unesco.org/en/statesparties/za; https://whc.unesco.org/en/statesparties/ml; https://en.wikipedia.org/wiki/Karnak"
+    correct:
+      - { text: "Abu Simbel", why: "Rock temples in southern Egypt." }
+      - { text: "Karnak", why: "A huge temple complex near Luxor in Egypt." }
+      - { text: "Lalibela", why: "Churches in Ethiopia carved straight out of the rock." }
+      - { text: "Great Zimbabwe", why: "The ruins of a stone city that gave a whole country its name." }
+      - { text: "Timbuktu", why: "A historic city in Mali, on the UNESCO list." }
+      - { text: "Robben Island", why: "Off Cape Town; the prison where Nelson Mandela was held." }
+    wrong:
+      - { text: "Persepolis", why: "A Persian ceremonial city in Iran." }
+      - { text: "Ephesus", why: "An ancient city on the coast of today's Turkey." }
+      - { text: "Baalbek", why: "Roman temples in Lebanon, sometimes mistaken for Egyptian ones." }
+      - { text: "Borobudur", why: "A Buddhist temple in Indonesia." }
+      - { text: "Teotihuacán", why: "An old metropolis in Mexico." }
+      - { text: "Alhambra", why: "A Moorish palace in Granada, Spain." }
+
+  - id: pam-nemecko
+    basis: "249b3091"
+    type: pick
+    prompt: "Which of these landmarks are in Germany?"
+    difficulty: 1
+    source: "https://whc.unesco.org/en/statesparties/de; https://www.neuschwanstein.de/englisch/ludwig/data.htm; https://www.visitberlin.de/en/brandenburg-gate; https://www.deutschland.de/en/topic/culture/cologne-cathedral-history-significance-architecture; https://www.spsg.de/en/palaces-gardens/object/sanssouci-palace; https://www.schloss-heidelberg.de/en/; https://www.wartburg.de/en/; https://en.wikipedia.org/wiki/Neuschwanstein_Castle"
+    correct:
+      - { text: "Neuschwanstein Castle", why: "The fairy-tale castle of the Bavarian king Ludwig II; its foundation stone was laid in 1869." }
+      - { text: "Brandenburg Gate", why: "A neoclassical symbol of Berlin, built in 1788–1791." }
+      - { text: "Cologne Cathedral", why: "Over 157 metres tall; when finished in 1880 it was the tallest building in the world." }
+      - { text: "Heidelberg Castle", why: "World-famous romantic ruins above the town of Heidelberg." }
+      - { text: "Sanssouci Palace", why: "The summer residence of Frederick the Great in Potsdam near Berlin." }
+      - { text: "Wartburg Castle", why: "A castle near Eisenach in Thuringia, linked with Martin Luther and his famous Luther Room." }
+    wrong:
+      - { text: "Schönbrunn Palace", why: "The summer residence of the Habsburgs in Vienna." }
+      - { text: "Hohensalzburg Fortress", why: "It stands in Salzburg, Austria." }
+      - { text: "Prague Castle", why: "The seat of the Czech president in Prague." }
+      - { text: "Chillon Castle", why: "An island castle on Lake Geneva in Switzerland." }
+      - { text: "Mont-Saint-Michel", why: "A tidal island with an abbey in Normandy, France." }
+      - { text: "Château de Chambord", why: "A Renaissance château in the Loire Valley in France." }
+
+  - id: pam-taliansko
+    basis: "c908adcf"
+    adapted: "“Pantheon in Rome” is called “Agrippa's Pantheon”, because “Rome” gives away that it is in Italy."
+    type: pick
+    prompt: "Which of these buildings and places are in Italy?"
+    difficulty: 1
+    source: "https://whc.unesco.org/en/statesparties/it; https://www.confinity.com/landmarks/the-colosseum; https://historyfacts.com/world-history/fact/leaning-tower-of-pisa-was-never-straight/; https://www.turismoroma.it/en/places/pantheon; https://www.turismoroma.it/en/places/trevi-fountain; https://www.turismoroma.it/en/places/mausoleum-hadrian-saint-angel-castle; https://pompeiisites.org/en/; https://en.wikipedia.org/wiki/Florence_Cathedral"
+    correct:
+      - { text: "Colosseum", why: "In Rome; it could hold 50,000 to 80,000 spectators." }
+      - { text: "Leaning Tower of Pisa", why: "Its construction lasted from 1173 to 1372." }
+      - { text: "Agrippa's Pantheon", why: "Agrippa had the temple built in the 1st century BC; its present form dates from the 2nd century AD." }
+      - { text: "Trevi Fountain", why: "The pope announced a competition for it in 1732; throwing coins into it is a famous ritual." }
+      - { text: "Cathedral of Santa Maria del Fiore", why: "Florence's cathedral with Filippo Brunelleschi's dome." }
+      - { text: "Pompeii", why: "A city buried in ash when Vesuvius erupted in AD 79." }
+      - { text: "Castel Sant'Angelo", why: "Emperor Hadrian's mausoleum in Rome, later turned into a fortress." }
+    wrong:
+      - { text: "Park Güell", why: "Gaudí's park in Barcelona, Spain." }
+      - { text: "Mont-Saint-Michel", why: "A tidal island in Normandy, France." }
+      - { text: "Notre-Dame", why: "A Gothic cathedral in Paris." }
+      - { text: "Brandenburg Gate", why: "A Berlin landmark in Germany." }
+      - { text: "Pont du Gard", why: "A Roman aqueduct in southern France." }
+      - { text: "Alcázar of Seville", why: "A royal palace in Spain." }
+
+  - id: pam-spanielsko
+    basis: "9375f0ce"
+    type: pick
+    prompt: "Which of these famous places are in Spain?"
+    difficulty: 2
+    source: "https://whc.unesco.org/en/statesparties/es; https://www.alhambra-patronato.es/en; https://sagradafamilia.org/en/history-of-the-temple; https://www.guggenheim-bilbao.eus/en/the-building; https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+    correct:
+      - { text: "Alhambra", why: "A palace and fortress in Granada, on the UNESCO list." }
+      - { text: "Sagrada Família", why: "A Barcelona church that has been under construction since 1882." }
+      - { text: "Park Güell", why: "Gaudí's park in Barcelona, part of his UNESCO-listed works." }
+      - { text: "Alcázar of Seville", why: "A royal palace that is on the UNESCO list together with Seville Cathedral." }
+      - { text: "Guggenheim Museum Bilbao", why: "A museum of modern art in a very distinctive building." }
+      - { text: "Aqueduct of Segovia", why: "A Roman aqueduct, part of the listed old town of Segovia." }
+    wrong:
+      - { text: "Pont du Gard", why: "A Roman aqueduct, but in southern France." }
+      - { text: "Trevi Fountain", why: "A Baroque gem of Rome in Italy." }
+      - { text: "Chillon Castle", why: "A Swiss castle on Lake Geneva." }
+      - { text: "Schönbrunn Palace", why: "A Habsburg residence in Vienna." }
+      - { text: "Brandenburg Gate", why: "A Berlin landmark in Germany." }
+      - { text: "Prague Castle", why: "A castle complex in Prague, Czechia." }
+      - { text: "Leaning Tower of Pisa", why: "The Italian bell tower next to Pisa Cathedral." }
+
+  - id: pam-paris
+    basis: "bed39857"
+    type: pick
+    prompt: "Which of these landmarks are in Paris itself (not elsewhere in France)?"
+    difficulty: 2
+    source: "https://whc.unesco.org/en/statesparties/fr; https://www.paris-arc-de-triomphe.fr/en/; https://www.sacre-coeur-montmartre.com/en/; https://www.operadeparis.fr/en/visits/palais-garnier; https://www.centrepompidou.fr/en/; https://www.sainte-chapelle.fr/en/; https://friendsofnotredamedeparis.org/notre-dame-cathedral/history/the-builders; https://en.wikipedia.org/wiki/Louvre"
+    correct:
+      - { text: "Arc de Triomphe", why: "It stands at the end of the Champs-Élysées, on the Place de l'Étoile." }
+      - { text: "Louvre", why: "Europe's most visited museum." }
+      - { text: "Sacré-Cœur Basilica", why: "The white basilica on the hill of Montmartre." }
+      - { text: "Palais Garnier", why: "A masterpiece of 19th-century theatre architecture." }
+      - { text: "Centre Pompidou", why: "A museum of modern art, famous for the pipes on its outside." }
+      - { text: "Sainte-Chapelle", why: "A Gothic chapel within the Palais de la Cité." }
+      - { text: "Notre-Dame", why: "Bishop Maurice de Sully laid the cathedral's first stone in 1163." }
+    wrong:
+      - { text: "Palace of Versailles", why: "It stands in the town of Versailles, south-west of Paris." }
+      - { text: "Mont-Saint-Michel", why: "A tidal island in Normandy, hundreds of kilometres from Paris." }
+      - { text: "Carcassonne", why: "A fortified city in southern France." }
+      - { text: "Pont du Gard", why: "A Roman aqueduct near Nîmes." }
+      - { text: "Château de Chambord", why: "A Renaissance château in the Loire Valley." }
+      - { text: "Maison Carrée", why: "A Roman temple in the city of Nîmes." }
+
+  - id: pam-londyn
+    basis: "4a947a43"
+    adapted: "“Tower of London” is described by the Crown Jewels, because its name gives away that it is in London."
+    type: pick
+    prompt: "Which of these landmarks are in London itself?"
+    difficulty: 1
+    source: "https://www.towerbridge.org.uk/; https://www.royal.uk/royal-residences-buckingham-palace; https://www.royal.uk/royal-residences-windsor-castle; https://www.stpauls.co.uk/; https://whc.unesco.org/en/statesparties/gb; https://www.wral.com/big-ben-fast-facts/20949627/; https://www.english-heritage.org.uk/visit/places/stonehenge/; https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/; https://en.wikipedia.org/wiki/Tower_Bridge; https://www.yahoo.com/news/articles/tower-london-closed-protesters-throw-113643838.html"
+    correct:
+      - { text: "Tower Bridge", why: "A bridge over the Thames, completed in 1894." }
+      - { text: "Buckingham Palace", why: "The official London residence of British monarchs since 1837." }
+      - { text: "St Paul's Cathedral", why: "The famous cathedral in the centre of London." }
+      - { text: "The fortress that holds the Crown Jewels", why: "The medieval fortress known as the Tower of London, on the UNESCO list." }
+      - { text: "Big Ben", why: "The name originally belonged only to the bell; the tower is officially the Elizabeth Tower." }
+    wrong:
+      - { text: "Windsor Castle", why: "A royal residence outside London and the largest inhabited castle in the world." }
+      - { text: "Edinburgh Castle", why: "It stands on a rock in Edinburgh, Scotland." }
+      - { text: "Stonehenge", why: "A prehistoric monument in the county of Wiltshire." }
+      - { text: "The Roman Baths", why: "They are in the city of Bath, not in London." }
+      - { text: "Hadrian's Wall", why: "A Roman frontier fortification in the north of England." }
+
+  - id: pam-usa
+    basis: "c0ef1161"
+    type: pick
+    prompt: "Which of these structures and landmarks are in the USA?"
+    difficulty: 1
+    source: "https://www.nps.gov/moru/index.htm; https://www.goldengate.org/; https://powerauthority.org/about-us/history-of-hoover; https://www.spaceneedle.com/; https://www.cntower.ca/; https://whc.unesco.org/en/statesparties/au; https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+    correct:
+      - { text: "Mount Rushmore", why: "In the Black Hills of South Dakota; four presidents' heads are carved into the rock." }
+      - { text: "Golden Gate Bridge", why: "The famous bridge in San Francisco." }
+      - { text: "Hoover Dam", why: "It stands between the states of Nevada and Arizona; work began in 1931 and it was finished in 1936." }
+      - { text: "Space Needle", why: "An observation tower that is the symbol of Seattle." }
+    wrong:
+      - { text: "CN Tower", why: "A tower in Toronto, Canada." }
+      - { text: "Sydney Opera House", why: "An Australian symbol; on the UNESCO list since 2007." }
+      - { text: "Christ the Redeemer", why: "It stands in Rio de Janeiro." }
+      - { text: "Chichén Itzá", why: "A Maya city in Mexico." }
+      - { text: "Teotihuacán", why: "A city of pyramids near Mexico City." }
+      - { text: "Moai of Easter Island", why: "They belong to Chile." }
+
+  - id: pam-hrobky
+    basis: "239023d1"
+    adapted: "Three option names are reworded so that they do not contain the words “tomb” or “mausoleum”, which would give the answer away."
+    type: pick
+    prompt: "Which of these famous structures were originally built as tombs?"
+    difficulty: 2
+    source: "https://world.new7wonders.com/wonders/; https://7wonders.org/ancient-world-wonders/; https://7wonders.org/europe/turkey/bodrum/mausoleum-of-maussollos/; https://www.turismoroma.it/en/places/mausoleum-hadrian-saint-angel-castle; https://whc.unesco.org/en/statesparties/in; https://whc.unesco.org/en/statesparties/cn; https://en.wikipedia.org/wiki/Humayun%27s_Tomb"
+    correct:
+      - { text: "Taj Mahal", why: "The mausoleum in Agra that Shah Jahan had built for his wife Mumtaz Mahal." }
+      - { text: "Great Pyramid of Giza", why: "It served as the tomb of the pharaoh Khufu." }
+      - { text: "The ancient wonder at Halicarnassus", why: "The 4th-century BC tomb of the ruler Mausolus; it is where the word mausoleum comes from." }
+      - { text: "Emperor Humayun's monument in Delhi", why: "The mausoleum of the Mughal emperor Humayun, on the UNESCO list." }
+      - { text: "Castel Sant'Angelo in Rome", why: "Completed in AD 139 as the mausoleum of Emperor Hadrian and his family." }
+      - { text: "The complex guarded by the Terracotta Army in China", why: "The mausoleum of Qin Shi Huang, the first Chinese emperor." }
+    wrong:
+      - { text: "Brandenburg Gate", why: "A Berlin gate built in the 18th century, not a tomb." }
+      - { text: "Parthenon", why: "A temple of the goddess Athena." }
+      - { text: "Hagia Sophia", why: "It was a church, later a mosque and a museum." }
+      - { text: "Sydney Opera House", why: "A concert hall and theatre, opened in 1973." }
+      - { text: "Neuschwanstein Castle", why: "Ludwig II's fairy-tale castle, not a tomb." }
+      - { text: "Big Ben", why: "The clock tower of the British Parliament." }
+
+  - id: pam-rimania-postavili
+    basis: "8cda1dc9"
+    type: pick
+    prompt: "Which of these structures were built by the ancient Romans?"
+    difficulty: 2
+    source: "https://whc.unesco.org/en/statesparties/fr; https://whc.unesco.org/en/statesparties/es; https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/; https://www.turismoroma.it/en/places/pantheon; https://www.turismoroma.it/en/places/baths-caracalla; https://www.turismoroma.it/en/places/trevi-fountain; https://en.wikipedia.org/wiki/Maison_Carr%C3%A9e"
+    correct:
+      - { text: "Pont du Gard", why: "A Roman aqueduct in southern France, on the UNESCO list." }
+      - { text: "Aqueduct of Segovia", why: "A Roman aqueduct in Spain, part of the UNESCO-listed old town." }
+      - { text: "Hadrian's Wall", why: "A Roman frontier fortification about 117 km (73 miles) long, built by the Roman army after AD 122." }
+      - { text: "Pantheon in Rome", why: "Agrippa had the temple built in the 1st century BC; its present form dates from the 2nd century AD." }
+      - { text: "Baths of Caracalla", why: "One of the largest and best-preserved Roman bath complexes, from AD 212–216." }
+      - { text: "Maison Carrée in Nîmes", why: "A Roman temple in Nîmes, on the UNESCO list." }
+    wrong:
+      - { text: "Parthenon", why: "A Greek temple from the 5th century BC." }
+      - { text: "Trevi Fountain", why: "A Baroque work from the 18th century, although it stands in Rome." }
+      - { text: "Chichén Itzá", why: "A Maya city on the other side of the Atlantic." }
+      - { text: "Notre-Dame", why: "A Gothic cathedral whose first stone was laid in 1163." }
+      - { text: "Angkor Wat", why: "A 12th-century Khmer temple in Cambodia." }
+
+  - id: pam-najvyssi-svet
+    basis: "646a94d3"
+    type: pick
+    prompt: "Which of these were at some time the tallest structure or building in the world?"
+    difficulty: 3
+    source: "https://www.historyextra.com/period/medieval/what-overtook-the-great-pyramid-of-giza-as-the-tallest-manmade-structure/; https://www.deutschland.de/en/topic/culture/cologne-cathedral-history-significance-architecture; https://www.nps.gov/wamo/learn/historyculture/index.htm; https://www.guinnessworldrecords.com/world-records/513002-tallest-iron-structure; https://www.dezeen.com/2021/09/08/worlds-tallest-skyscrapers-911-anniversary/; https://www.designingbuildings.co.uk/wiki/Petronas_towers; https://www.skyscrapercenter.com/building/shanghai-tower/56; https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+    correct:
+      - { text: "Great Pyramid of Giza", why: "For almost 4,000 years it was the tallest structure people had built." }
+      - { text: "Cologne Cathedral", why: "When it was finished in 1880, it was the tallest building in the world." }
+      - { text: "Washington Monument", why: "When completed in 1884 it was the tallest building in the world, at 169 m." }
+      - { text: "Eiffel Tower", why: "From its opening in 1889 it was the world's tallest structure for more than four decades." }
+      - { text: "Chrysler Building", why: "It held the title only briefly, for about a year." }
+      - { text: "Empire State Building", why: "It was the world's tallest building for almost 40 years." }
+      - { text: "Petronas Towers", why: "The world's tallest buildings from 1998 to 2004." }
+    wrong:
+      - { text: "Leaning Tower of Pisa", why: "Famous for its lean, not its height." }
+      - { text: "Big Ben", why: "A famous clock tower, but it never held the height record." }
+      - { text: "Shanghai Tower", why: "One of the tallest buildings in the world, but it has never held the record." }
+      - { text: "Statue of Liberty", why: "93 m from the ground to the torch, far from a record." }
+      - { text: "Neuschwanstein Castle", why: "A castle, nowhere near a record height." }
+
+  - id: pam-unesco-prekvapenia
+    basis: "1667995e"
+    type: pick
+    prompt: "Which of these places are, perhaps surprisingly, on UNESCO's World Heritage List?"
+    difficulty: 3
+    source: "https://whc.unesco.org/en/statesparties/us; https://whc.unesco.org/en/statesparties/au; https://whc.unesco.org/en/statesparties/br; https://whc.unesco.org/en/statesparties/uy; https://whc.unesco.org/en/statesparties/no; https://en.wikipedia.org/wiki/Rjukan%E2%80%93Notodden_Industrial_Heritage_Site"
+    correct:
+      - { text: "Statue of Liberty", why: "It joined the list in 1984." }
+      - { text: "Sydney Opera House", why: "Listed in 2007, when it was one of the youngest sites on the list." }
+      - { text: "Brasília", why: "Brazil's planned capital from the 20th century, listed in 1987." }
+      - { text: "Fray Bentos Industrial Landscape", why: "An industrial landscape by the Uruguayan town of Fray Bentos, listed in 2015." }
+      - { text: "Rjukan–Notodden industrial sites", why: "Norway's industrial heritage, listed in 2015." }
+    wrong:
+      - { text: "Golden Gate Bridge", why: "Famous, but not on the UNESCO list." }
+      - { text: "Mount Rushmore", why: "A US national memorial, but not a UNESCO site." }
+      - { text: "Empire State Building", why: "The New York skyscraper is not on the list." }
+      - { text: "Hoover Dam", why: "A great work of American engineering, but not a UNESCO site." }
+      - { text: "Burj Khalifa", why: "The world's tallest building is not on the UNESCO list." }
+      - { text: "Space Needle", why: "The symbol of Seattle is not on the list." }
+      - { text: "CN Tower", why: "The Toronto tower is not on the UNESCO list." }
+      - { text: "Petronas Towers", why: "Kuala Lumpur's twin towers have not made the list." }
+
+  - id: pam-unesco-hranice
+    basis: "38849845"
+    adapted: "The name of the beech forests site is shortened, because the official name (“…and Other Regions of Europe”) gives the answer away."
+    type: pick
+    prompt: "Which of these UNESCO sites lie in more than one country?"
+    difficulty: 3
+    source: "https://en.wikipedia.org/wiki/Struve_Geodetic_Arc https://en.wikipedia.org/wiki/Wadden_Sea https://en.wikipedia.org/wiki/Frontiers_of_the_Roman_Empire https://en.wikipedia.org/wiki/Iguazu_Falls https://whc.unesco.org/en/statesparties/sk https://en.wikipedia.org/wiki/World_Heritage_Site"
+    correct:
+      - { text: "Struve Geodetic Arc", why: "A chain of survey points from Norway to the Black Sea, running through ten countries." }
+      - { text: "Wadden Sea", why: "A site shared by Denmark, Germany and the Netherlands." }
+      - { text: "Frontiers of the Roman Empire", why: "The Danube Limes, which reaches into Slovakia, was listed by UNESCO in 2021 as a separate site." }
+      - { text: "Ancient beech forests of the Carpathians", why: "Listed jointly by several countries, Slovakia among them." }
+      - { text: "The Architectural Work of Le Corbusier", why: "Spread over seven countries from Argentina to Japan." }
+    wrong:
+      - { text: "Machu Picchu", why: "It lies entirely in Peru." }
+      - { text: "Teotihuacán", why: "Entirely in Mexico." }
+      - { text: "Great Wall of China", why: "As a UNESCO site it lies in China." }
+      - { text: "Borobudur", why: "All of it is on the island of Java in Indonesia." }
+      - { text: "Iguazu Falls", why: "UNESCO listed them as two separate sites, an Argentine one (1984) and a Brazilian one (1986)." }
+      - { text: "Acropolis of Athens", why: "It lies entirely in Greece." }
+
+  - id: pam-najnavstevovanejsie-muzea
+    basis: "e8d27d04"
+    type: pick
+    prompt: "Which of these museums had more than 6 million visitors in 2025?"
+    asOf: "2025"
+    difficulty: 2
+    source: "https://en.politis.com.cy/culture/1061442/which-museum-drew-more-visitors-than-any-other-in-the-world-last-year; https://www.maxwellmuseums.com/post/natural-history-museum-is-uk-s-most-popular-museum-with-7-1m-visits-in-2025; https://en.wikipedia.org/wiki/List_of_most-visited_museums"
+    correct:
+      - { text: "Louvre in Paris", why: "About 9 million visitors." }
+      - { text: "Palace Museum in Beijing", why: "The Forbidden City had about 19 million visitors." }
+      - { text: "Natural History Museum in London", why: "About 7.1 million visitors." }
+      - { text: "Vatican Museums", why: "About 6.9 million visitors." }
+      - { text: "British Museum", why: "About 6.4 million visitors." }
+    wrong:
+      - { text: "Metropolitan Museum of Art in New York", why: "It had about 5.98 million, just under the 6 million mark." }
+      - { text: "Prado Museum in Madrid", why: "It is not in the ranking of the 20 most visited museums of 2025, so it had fewer than 5.6 million." }
+      - { text: "Hermitage Museum in Saint Petersburg", why: "It did not make the top twenty, so it had fewer than 5.6 million visitors." }
+      - { text: "Musée d'Orsay", why: "It is not among the twenty most visited museums, so it was under 5.6 million." }
+      - { text: "Tate Modern", why: "Not among the twenty most visited museums, so it had fewer than 5.6 million." }
+      - { text: "Victoria and Albert Museum", why: "It did not get into the top twenty, so it had fewer than 5.6 million visitors." }
+      - { text: "American Museum of Natural History", why: "It did not appear among the twenty most visited, so it had fewer than 5.6 million." }
+
+  - id: pam-turizmus-top10
+    basis: "6072e14d"
+    type: pick
+    prompt: "Going by 2024 figures for international tourist arrivals, which of these countries were among the world's ten most visited?"
+    asOf: "2024"
+    difficulty: 2
+    source: "https://www.ttrweekly.com/site/2025/11/the-worlds-10-most-visited-countries; https://timeout.com/news/france-was-once-again-the-worlds-most-visited-country-last-year-heres-the-full-list-012225; https://www.untourism.int/news/international-tourism-recovers-pre-pandemic-levels-in-2024; https://en.wikipedia.org/wiki/World_Tourism_rankings"
+    correct:
+      - { text: "France", why: "The most visited country in the world, with about 100 million arrivals in 2024." }
+      - { text: "Spain", why: "A record 93.8 million arrivals." }
+      - { text: "USA", why: "About 72 million arrivals." }
+      - { text: "Italy", why: "About 58 million arrivals." }
+      - { text: "Turkey", why: "About 61 million arrivals." }
+      - { text: "Mexico", why: "About 45 million arrivals." }
+      - { text: "United Kingdom", why: "About 42 million arrivals." }
+    wrong:
+      - { text: "Egypt", why: "Famous monuments, but not in the top ten." }
+      - { text: "Brazil", why: "Despite its size and Rio, it is not in the top ten." }
+      - { text: "Australia", why: "It is a long way from most places and does not make the top ten." }
+      - { text: "India", why: "A huge population, but far fewer foreign tourists than the top ten." }
+      - { text: "Switzerland", why: "An expensive Alpine country that did not make the top ten." }
+      - { text: "South Africa", why: "Not in the top ten." }
+      - { text: "Argentina", why: "Not in the top ten." }
+      - { text: "Netherlands", why: "Not in the top ten." }
+
+  - id: pam-poradie-vysky
+    basis: "226225bf"
+    type: order
+    prompt: "Put these structures in order, tallest first."
+    direction: desc
+    unit: "m"
+    difficulty: 2
+    source: "https://www.skyscrapercenter.com/paris/eiffel-tower/9410; https://www.nps.gov/wamo/learn/historyculture/index.htm; https://www.deutschland.de/en/topic/culture/cologne-cathedral-history-significance-architecture; https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm; https://en.wikipedia.org/wiki/Eiffel_Tower"
+    items:
+      - { text: "Eiffel Tower", value: 330, why: "330 m including antennas, 300 m without; from 1889 it was long the world's tallest structure." }
+      - { text: "Washington Monument", value: 169, why: "169 m (555 feet); the world's tallest building when completed in 1884." }
+      - { text: "Cologne Cathedral", value: 157, why: "Over 157 m; the world's tallest building in 1880." }
+      - { text: "Statue of Liberty (ground to torch)", value: 93, why: "93 m with the pedestal; the statue itself is only 46 m." }
+
+  - id: pam-poradie-zaciatok-stavby
+    basis: "0f46f3fb"
+    type: order
+    prompt: "Put these structures in order of the year construction began, oldest first."
+    direction: asc
+    difficulty: 2
+    source: "https://www.confinity.com/landmarks/the-colosseum; https://world.new7wonders.com/wonders/; https://friendsofnotredamedeparis.org/notre-dame-cathedral/history/the-builders; https://www.neuschwanstein.de/englisch/ludwig/data.htm; https://en.wikipedia.org/wiki/Hagia_Sophia"
+    items:
+      - { text: "Colosseum", value: 72, why: "Vespasian started it around AD 72 and Titus opened it in 80." }
+      - { text: "Hagia Sophia (present building)", value: 532, why: "The present building was finished in 537." }
+      - { text: "Notre-Dame in Paris", value: 1163, why: "Bishop Maurice de Sully laid the first stone in 1163." }
+      - { text: "Taj Mahal", value: 1632, why: "Shah Jahan began building it for his wife in 1632." }
+      - { text: "Neuschwanstein Castle", value: 1869, why: "The castle's foundation stone was laid on 5 September 1869." }
+      - { text: "Eiffel Tower", value: 1887, why: "It was completed in 1889 for the World's Fair." }
+
+  - id: pam-poradie-muzea
+    basis: "75dbe0d7"
+    type: order
+    prompt: "Put these museums in order of visitor numbers in 2025, most visited first."
+    direction: desc
+    unit: "million visitors"
+    asOf: "2025"
+    difficulty: 3
+    source: "https://en.politis.com.cy/culture/1061442/which-museum-drew-more-visitors-than-any-other-in-the-world-last-year; https://www.maxwellmuseums.com/post/natural-history-museum-is-uk-s-most-popular-museum-with-7-1m-visits-in-2025; https://en.wikipedia.org/wiki/List_of_most-visited_museums"
+    items:
+      - { text: "Louvre", value: 9, why: "Europe's most visited museum." }
+      - { text: "Natural History Museum in London", value: 7.1, why: "Britain's most visited museum; in 2025 it had 13% more visitors than the year before." }
+      - { text: "Vatican Museums", value: 6.9, why: "Museums in the city-state of the Vatican." }
+      - { text: "British Museum", value: 6.4, why: "Its visitor numbers fell by 1% year on year in 2025." }
+      - { text: "Metropolitan Museum of Art", value: 5.98, why: "Almost 6 million visitors." }
+
+  - id: pam-poradie-unesco-pocet
+    basis: "7818aa5b"
+    type: order
+    prompt: "Put these countries in order of their number of UNESCO World Heritage Sites, most first."
+    direction: desc
+    unit: "sites"
+    asOf: "2026-07"
+    difficulty: 2
+    source: "https://en.wikipedia.org/wiki/World_Heritage_Site https://whc.unesco.org/en/statesparties/sk"
+    items:
+      - { text: "Italy", value: 62, why: "The most in the world." }
+      - { text: "Germany", value: 55, why: "The fourth-highest number in the world." }
+      - { text: "Japan", value: 27, why: "Despite its rich history, it has less than half as many as Germany." }
+      - { text: "Czechia", value: 17, why: "17 sites in total." }
+      - { text: "Slovakia", value: 8, why: "Eight sites: six cultural and two natural." }
+
+  - id: pam-poradie-sochy
+    basis: "00254c98"
+    type: order
+    prompt: "Put these statues in order of the height of the statue itself (without the base), tallest first."
+    direction: desc
+    unit: "m"
+    difficulty: 2
+    source: "https://www.worldatlas.com/articles/the-tallest-statues-in-the-world.html; https://www.sciencefocus.com/planet-earth/biggest-statues-in-the-world; https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm; https://www.historyhit.com/locations/christ-the-redeemer/; https://en.wikipedia.org/wiki/Statue_of_Unity"
+    items:
+      - { text: "Statue of Unity in India", value: 182, why: "The world's tallest statue, unveiled in 2018." }
+      - { text: "Spring Temple Buddha in China", value: 128, why: "Finished in 2008, it was the world's tallest statue for ten years." }
+      - { text: "Statue of Liberty", value: 46, why: "93 m from the ground to the torch, but the statue itself, from the top of the pedestal to the torch, is only 46 m." }
+      - { text: "Christ the Redeemer in Rio", value: 30, why: "It is 30 m tall and stands on an 8 m pedestal." }
+
+  - id: pam-pocet-unesco-svet
+    basis: "e5b27e89"
+    type: number
+    prompt: "About how many sites are on UNESCO's World Heritage List?"
+    answer: 1273
+    unit: "sites"
+    scale: log
+    tolerance: 0.05
+    asOf: "2026-07"
+    why: "Spread over 173 countries; 991 of them are cultural, 240 natural and 42 mixed."
+    difficulty: 3
+    source: "https://www.outlooktraveller.com/News/25-new-unesco-world-heritage-sites-you-need-to-know-about-in-2026; https://www.thepeninsulaqatar.com/article/30/07/2026/with-qatari-participation-unesco-world-heritage-committee-inscribes-25-new-sites; https://www.nationalgeographic.com/travel/world-heritage/about/; https://en.wikipedia.org/wiki/World_Heritage_Site"
+
+  - id: pam-sagrada-zaciatok
+    basis: "f9eb27dd"
+    type: number
+    prompt: "In which year did construction begin on Barcelona's Sagrada Família, which is still being built?"
+    answer: 1882
+    scale: linear
+    tolerance: 5
+    why: "Gaudí took over the project in 1883, a year after building began, and devoted the rest of his life to it; the Tower of Jesus Christ was not finished until February 2026."
+    difficulty: 2
+    source: "https://sagradafamilia.org/en/history-of-the-temple; https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+
+  - id: pam-pisa-trvanie
+    basis: "16f979e7"
+    type: number
+    prompt: "About how many years did it take to build the Leaning Tower of Pisa, from the first stone to completion?"
+    answer: 199
+    unit: "years"
+    scale: log
+    tolerance: 0.1
+    why: "From 1173 to 1372; war halted the work for almost a century."
+    difficulty: 2
+    source: "https://historyfacts.com/world-history/fact/leaning-tower-of-pisa-was-never-straight/; https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+
+  - id: pam-louvre-navstevnost
+    basis: "117109c3"
+    type: number
+    prompt: "About how many million visitors came to the Louvre in Paris in 2025?"
+    answer: 9
+    unit: "million visitors"
+    scale: log
+    tolerance: 0.15
+    asOf: "2025"
+    why: "It is Europe's most visited museum."
+    difficulty: 2
+    source: "https://en.politis.com.cy/culture/1061442/which-museum-drew-more-visitors-than-any-other-in-the-world-last-year; https://en.wikipedia.org/wiki/Louvre"
+
+  - id: pam-alhambra-mesto
+    basis: "9bc96d5b"
+    type: choice
+    prompt: "In which Spanish city is the Alhambra palace and fortress?"
+    difficulty: 2
+    source: "https://whc.unesco.org/en/statesparties/es; https://www.alhambra-patronato.es/en; https://en.wikipedia.org/wiki/Alhambra"
+    correct: { text: "Granada", why: "It is on the UNESCO list as the Alhambra, Generalife and Albayzín, Granada." }
+    wrong:
+      - { text: "Seville", why: "It has the Alcázar, but the Alhambra is not there." }
+      - { text: "Córdoba", why: "It is famous for its Mosque-Cathedral, not the Alhambra." }
+      - { text: "Madrid", why: "The capital of Spain, but the Alhambra is elsewhere." }
+
+  - id: pam-chichen-itza-ludia
+    basis: "e3d25482"
+    type: choice
+    prompt: "Which ancient civilisation built Chichén Itzá with its pyramid, El Castillo?"
+    difficulty: 1
+    source: "https://world.new7wonders.com/wonders/; https://en.wikipedia.org/wiki/Chichen_Itza"
+    correct: { text: "The Maya", why: "The Maya built the pyramid of El Castillo some time between the 9th and 12th centuries AD as a temple to the god Kukulkan." }
+    wrong:
+      - { text: "The Inca", why: "Their empire was in the Andes; their famous city is Machu Picchu." }
+      - { text: "The Aztecs", why: "Their capital Tenochtitlan stood where Mexico City is today." }
+      - { text: "The Olmecs", why: "An older Mesoamerican culture, known for colossal stone heads." }
+
+  - id: pam-neuschwanstein-kral
+    basis: "72bdee12"
+    type: choice
+    prompt: "Which Bavarian king had the fairy-tale Neuschwanstein Castle built?"
+    difficulty: 2
+    source: "https://www.neuschwanstein.de/englisch/ludwig/data.htm; https://world.new7wonders.com/wonders/; https://en.wikipedia.org/wiki/Neuschwanstein_Castle"
+    correct: { text: "Ludwig II", why: "He built it as a retreat and a tribute to Richard Wagner; the foundation stone was laid in 1869." }
+    wrong:
+      - { text: "Maximilian II", why: "Ludwig II's father, who had the neighbouring Hohenschwangau Castle built." }
+      - { text: "Frederick the Great", why: "The Prussian king who had Sanssouci built in Potsdam." }
+      - { text: "Wilhelm II", why: "The last German emperor, not a Bavarian king." }
+
+  - id: pam-liverpool-2021
+    basis: "b3739a3d"
+    type: choice
+    prompt: "Which city lost its UNESCO World Heritage status in 2021?"
+    difficulty: 3
+    source: "https://news.un.org/en/node/1096172; https://www.cnbc.com/2021/04/27/unesco-world-heritage-list-what-it-takes-to-make-and-lose-site-status.html; https://en.wikipedia.org/wiki/List_of_World_Heritage_in_Danger"
+    correct: { text: "Liverpool", why: "The UNESCO committee removed it from the list because of an irreversible loss of the site's value; the dispute began with plans to develop the disused docks." }
+    wrong:
+      - { text: "Dresden", why: "It had already lost its status earlier, over the building of the Waldschlösschen Bridge across the Elbe valley." }
+      - { text: "Vienna", why: "It was in danger because of high-rise projects, but did not lose its status." }
+      - { text: "Dubrovnik", why: "It was only temporarily on the list of sites in danger after the war in the 1990s, and was taken off that list in 1998." }
+

@@ -1,6 +1,6 @@
 id: atletika-discipliny
 title: "Atletika: disciplíny a pravidlá"
-description: Desaťboj, prekážky, chybné štarty, náčinie, kvalifikačné limity, Diamantová liga a prémie – kráľovná športov od preťahovania lanom po Budapešť.
+description: Desaťboj, prekážky, chybné štarty, náčinie, kvalifikačné limity, Diamantová liga a prémie – kráľovná športov od preťahovania lanom po dnešok.
 category: sport
 lang: sk
 version: 2
@@ -182,7 +182,7 @@ questions:
       - text: beh na 400 m
         why: V hale sú to dve kolá po 200 m.
       - text: beh na 3000 m
-        why: Najdlhší halový beh; na olympiáde ho bežali len ženy v rokoch 1984–1992.
+        why: Najdlhší halový beh; ako individuálnu disciplínu ho na olympiáde bežali len ženy v rokoch 1984–1992.
       - text: štafeta 4 × 400 m
         why: Mužská aj ženská štafeta patrí do programu halových MS.
       - text: trojskok

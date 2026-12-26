@@ -1,0 +1,547 @@
+id: svet-stereotypy
+title: "Stereotypes and bad habits"
+description: "True or myth? Familiar ideas about countries and their habits – tea, potatoes, pasta, working hours, smoking – checked against figures from the OECD, FAO and WHO."
+category: tradicie
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+questions:
+  - id: stereo-potvrdene-ciselami
+    basis: "5b53dc18"
+    type: pick
+    prompt: "Which of these ideas about countries do the figures back up?"
+    difficulty: 1
+    asOf: "2022"
+    source: "https://www.fao.org/faostat/en/#data/FBS; https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2023&endPeriod=2023; https://ghoapi.azureedge.net/api/M_Est_tob_curr; https://internationalpasta.org/news/world-pasta-day-2024-a-billion-plates-of-pasta-in-10-years-to-feed-the-planet/; https://www.worldatlas.com/articles/top-10-tea-loving-countries-in-the-world.html; https://ourworldindata.org/grapher/fish-and-seafood-consumption-per-capita; https://en.wikipedia.org/wiki/Fallout_shelter; https://en.wikipedia.org/wiki/Sauna"
+    correct:
+      - text: "Italians eat the most pasta per person"
+        why: "According to the International Pasta Organisation, about 23.3 kg per person a year; second, surprisingly, is Tunisia with 17 kg."
+      - text: "Argentinians eat the most beef per person"
+        why: "According to the FAO, about 46 kg of beef per person was available in Argentina in 2022, more than anywhere else."
+      - text: "Turks drink the most tea per person"
+        why: "They top the world ranking by a wide margin, at about 3.2 kg of dry tea per person a year (2016 data)."
+      - text: "Switzerland has fallout shelter places for its whole population"
+        why: "Around 2006, Switzerland had 8.6 million places in fallout shelters, or 114% of its population."
+      - text: "Finland has at least one sauna for every three people"
+        why: "Official registers list at least 2 million saunas for 5.5 million people; the Finnish Sauna Society estimates up to 3.2 million."
+    wrong:
+      - text: "Germans work the most hours in the OECD"
+        why: "The opposite: in 2023, at 1,338 hours per worker, they had the fewest on the OECD list."
+      - text: "Japanese people work more hours a year than Americans"
+        why: "According to the OECD, about 1,610 hours against 1,804 in the US in 2023."
+      - text: "The British drink the most tea per person"
+        why: "On the 2016 list, the United Kingdom is well behind Turkey, and behind Ireland too."
+      - text: "The Irish eat the most potatoes per person"
+        why: "According to the FAO, Ireland has about 85 kg per person, but Belarus leads with 167 kg."
+      - text: "The Chinese drink more tea per person than the British"
+        why: "On the 2016 list it is the other way round: the British drink about three times as much per head as the Chinese."
+      - text: "France has Europe's highest share of adult tobacco users"
+        why: "According to the WHO, the French share (28.6%) is high, but Serbia (36.5%) and Bulgaria (35.5%) are higher."
+      - text: "The Japanese eat the most fish per person"
+        why: "Japan has about 41 kg a year, but Iceland has 89 kg and Portugal 54 kg."
+
+  - id: stereo-hodiny-pod-priemerom
+    basis: "b4615bba"
+    type: pick
+    prompt: "In which of these countries does the average worker put in fewer hours a year than the OECD average?"
+    difficulty: 2
+    asOf: "2023"
+    source: "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2023&endPeriod=2023"
+    correct:
+      - text: "Germany"
+        why: "1,338 hours: the fewest of all countries on the OECD list, more than 400 hours below the average."
+      - text: "Denmark"
+        why: "1,374 hours a year, about 370 fewer than the OECD average (1,745)."
+      - text: "Netherlands"
+        why: "The Dutch work 1,447 hours, because many people work part-time."
+      - text: "France"
+        why: "1,503 hours; the legal working week there is 35 hours."
+      - text: "Japan"
+        why: "Despite the workaholic reputation, only about 1,610 hours, below the OECD average."
+      - text: "Slovakia"
+        why: "About 1,624 hours a year, more than 100 hours below the average."
+      - text: "Spain"
+        why: "About 1,645 hours per worker."
+      - text: "Switzerland"
+        why: "1,528 hours: a rich country with shorter working hours."
+    wrong:
+      - text: "Mexico"
+        why: "About 2,228 hours a year: one of the highest figures in the OECD."
+      - text: "Greece"
+        why: "About 1,893 hours a year, far more than in Germany."
+      - text: "South Korea"
+        why: "About 1,872 hours, 130 hours more than the OECD average."
+      - text: "Poland"
+        why: "Roughly 1,806 hours; that is 470 hours more than in Germany."
+      - text: "United States"
+        why: "About 1,804 hours a year, 60 hours more than the average."
+      - text: "Czechia"
+        why: "About 1,782 hours, just above the OECD average."
+      - text: "Chile"
+        why: "About 1,953 hours a year."
+      - text: "Israel"
+        why: "About 1,881 hours a year."
+
+  - id: stereo-tabak-nad-stvrtinu
+    basis: "ce02299a"
+    type: pick
+    prompt: "In which of these countries do more than a quarter of adults use tobacco, according to WHO estimates?"
+    difficulty: 2
+    asOf: "2022"
+    source: "https://ghoapi.azureedge.net/api/M_Est_tob_curr"
+    correct:
+      - text: "France"
+        why: "The WHO estimate for 2022 is about 28.6% of adults."
+      - text: "Greece"
+        why: "About 28.9%: one of the highest figures in the EU."
+      - text: "Hungary"
+        why: "About 28.7% of adults."
+      - text: "Slovakia"
+        why: "The WHO estimate for 2022 is about 27.7% of adults."
+      - text: "Czechia"
+        why: "About 26.7% of adults."
+      - text: "Turkey"
+        why: "About 31.1%."
+      - text: "Bulgaria"
+        why: "About 35.5%: among the highest in the EU."
+    wrong:
+      - text: "Germany"
+        why: "About 20.2%."
+      - text: "Italy"
+        why: "About 20.7%."
+      - text: "Japan"
+        why: "About 16.3%: Japan is no longer one of the heavy-smoking countries."
+      - text: "United Kingdom"
+        why: "About 13.0%."
+      - text: "Sweden"
+        why: "About 21.2%, even though smokeless tobacco called snus is used there too."
+      - text: "Netherlands"
+        why: "About 20.2%."
+
+  - id: stereo-zemiaky-viac-nez-nemci
+    basis: "534b5dfd"
+    type: pick
+    prompt: "According to the FAO, which of these countries have more potatoes available per person than Germany (about 61 kg a year)?"
+    difficulty: 2
+    asOf: "2022"
+    source: "https://www.fao.org/faostat/en/#data/FBS"
+    correct:
+      - text: "Belarus"
+        why: "About 167 kg per person: more than twice the German figure."
+      - text: "Ukraine"
+        why: "About 135 kg per person a year."
+      - text: "Poland"
+        why: "About 96 kg per person."
+      - text: "Belgium"
+        why: "About 86 kg: those famous fries are no joke."
+      - text: "Ireland"
+        why: "About 85 kg per person."
+      - text: "Russia"
+        why: "About 86 kg per person."
+    wrong:
+      - text: "France"
+        why: "About 50 kg."
+      - text: "Italy"
+        why: "About 48 kg."
+      - text: "Slovakia"
+        why: "About 47 kg per person."
+      - text: "Switzerland"
+        why: "About 45 kg."
+      - text: "Austria"
+        why: "About 45 kg."
+      - text: "Hungary"
+        why: "About 36 kg: very little for the land of goulash and lángos."
+      - text: "Norway"
+        why: "About 37 kg."
+
+  - id: stereo-caj-viac-nez-cina
+    basis: "c8a1f733"
+    type: pick
+    prompt: "According to a 2016 WorldAtlas list, which of these countries drink more tea per person than China (about 0.57 kg of dry tea a year)?"
+    difficulty: 2
+    asOf: "2016"
+    source: "https://www.worldatlas.com/articles/top-10-tea-loving-countries-in-the-world.html; https://vividmaps.com/?p=6156"
+    correct:
+      - text: "Turkey"
+        why: "About 3.2 kg per person: first place by a wide margin."
+      - text: "Ireland"
+        why: "About 2.2 kg per person: almost four times the Chinese figure."
+      - text: "United Kingdom"
+        why: "About 1.9 kg per person: third place on the list."
+      - text: "Russia"
+        why: "About 1.4 kg; the samovar is not just for decoration."
+      - text: "Poland"
+        why: "About 1.0 kg per person."
+      - text: "Japan"
+        why: "About 1.0 kg per person."
+      - text: "Netherlands"
+        why: "About 0.8 kg."
+      - text: "Germany"
+        why: "About 0.7 kg, which is more than in China."
+    wrong:
+      - text: "India"
+        why: "About 0.33 kg per person: India grows a lot of tea, but has a huge population."
+      - text: "United States"
+        why: "About 0.23 kg."
+      - text: "France"
+        why: "About 0.20 kg."
+      - text: "Italy"
+        why: "About 0.14 kg."
+      - text: "Spain"
+        why: "About 0.15 kg."
+      - text: "Slovakia"
+        why: "About 0.36 kg."
+      - text: "Czechia"
+        why: "About 0.42 kg."
+      - text: "Sweden"
+        why: "About 0.29 kg."
+
+  - id: stereo-ryby-viac-nez-japonsko
+    basis: "3dfdacd4"
+    type: pick
+    prompt: "According to the FAO, which of these countries have more fish and seafood available per person than Japan (about 41 kg a year)?"
+    difficulty: 1
+    asOf: "2022"
+    source: "https://ourworldindata.org/grapher/fish-and-seafood-consumption-per-capita"
+    correct:
+      - text: "Iceland"
+        why: "About 89 kg per person: more than twice the Japanese figure."
+      - text: "Portugal"
+        why: "About 54 kg; the Portuguese love bacalhau (dried salted cod)."
+      - text: "South Korea"
+        why: "About 53 kg per person."
+      - text: "Norway"
+        why: "About 50 kg."
+      - text: "Malaysia"
+        why: "About 52 kg per person."
+    wrong:
+      - text: "Spain"
+        why: "About 37 kg."
+      - text: "France"
+        why: "About 33 kg."
+      - text: "Italy"
+        why: "About 29 kg."
+      - text: "United States"
+        why: "About 22 kg."
+      - text: "United Kingdom"
+        why: "About 18 kg, even though fish and chips is a national dish."
+      - text: "Germany"
+        why: "About 13 kg."
+      - text: "Poland"
+        why: "About 11 kg."
+      - text: "Slovakia"
+        why: "About 11 kg per person."
+
+  - id: stereo-maso-nad-sto-kg
+    basis: "263f3cd2"
+    type: pick
+    prompt: "Which of these countries had more than 100 kg of meat per person (available for consumption) in 2022, according to the FAO?"
+    difficulty: 1
+    asOf: "2022"
+    source: "https://ourworldindata.org/grapher/meat-supply-per-person"
+    correct:
+      - text: "United States"
+        why: "About 122 kg per person a year."
+      - text: "Argentina"
+        why: "About 114 kg per person."
+      - text: "Australia"
+        why: "About 113 kg per person."
+      - text: "Israel"
+        why: "About 113 kg per person."
+      - text: "Mongolia"
+        why: "About 157 kg per person: more than anywhere else."
+    wrong:
+      - text: "Germany"
+        why: "About 71 kg per person."
+      - text: "France"
+        why: "About 83 kg."
+      - text: "United Kingdom"
+        why: "About 84 kg."
+      - text: "Italy"
+        why: "About 72 kg."
+      - text: "Japan"
+        why: "Far less than 100 kg."
+      - text: "China"
+        why: "About 70 kg per person."
+      - text: "Poland"
+        why: "About 87 kg."
+      - text: "Slovakia"
+        why: "Far less than 100 kg."
+      - text: "India"
+        why: "Only about 8 kg per person; a large part of the population is vegetarian."
+
+  - id: stereo-olivovy-olej
+    basis: "cbcd82b7"
+    type: pick
+    prompt: "According to the FAO, which of these countries have more olive oil available per person than France (about 2 kg a year)?"
+    difficulty: 1
+    asOf: "2022"
+    source: "https://www.fao.org/faostat/en/#data/FBS"
+    correct:
+      - text: "Italy"
+        why: "About 8.9 kg per person."
+      - text: "Spain"
+        why: "About 8.7 kg per person."
+      - text: "Greece"
+        why: "About 6.7 kg."
+      - text: "Portugal"
+        why: "About 4.8 kg per person."
+      - text: "Morocco"
+        why: "About 3.9 kg."
+      - text: "Albania"
+        why: "About 4.9 kg."
+    wrong:
+      - text: "Germany"
+        why: "About 0.9 kg."
+      - text: "Czechia"
+        why: "About 0.4 kg."
+      - text: "Slovakia"
+        why: "About 0.4 kg."
+      - text: "Poland"
+        why: "About 0.5 kg."
+      - text: "Argentina"
+        why: "About 0.2 kg."
+      - text: "China"
+        why: "About 0.04 kg."
+      - text: "India"
+        why: "About 0.04 kg."
+      - text: "Ireland"
+        why: "About 1.1 kg."
+
+  - id: stereo-poradie-hodiny
+    basis: "6394d101"
+    type: order
+    prompt: "Order these countries by the average hours worked per worker per year (most first)."
+    direction: desc
+    unit: "hours a year"
+    difficulty: 1
+    asOf: "2023"
+    source: "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2023&endPeriod=2023"
+    items:
+      - text: "Mexico"
+        value: 2228
+        why: "One of the highest yearly totals of hours in the OECD."
+      - text: "Greece"
+        value: 1893
+        why: "More than 550 hours a year more than in Germany."
+      - text: "United States"
+        value: 1804
+        why: "Above the OECD average (1,745)."
+      - text: "Japan"
+        value: 1610
+        why: "Below the OECD average despite the workaholic reputation."
+      - text: "France"
+        value: 1503
+        why: "The legal working week is 35 hours."
+      - text: "Denmark"
+        value: 1374
+        why: "The Scandinavian countries and Germany work the fewest hours."
+
+  - id: stereo-poradie-tabak
+    basis: "b76821cd"
+    type: order
+    prompt: "Order these countries by the share of adults who use tobacco (WHO estimate, highest first)."
+    direction: desc
+    unit: "%"
+    difficulty: 2
+    asOf: "2022"
+    source: "https://ghoapi.azureedge.net/api/M_Est_tob_curr"
+    items:
+      - text: "Turkey"
+        value: 31.1
+        why: "Almost a third of adults."
+      - text: "France"
+        value: 28.6
+        why: "The French reputation for smoking is partly borne out."
+      - text: "Germany"
+        value: 20.2
+        why: "Lower than in France or Turkey."
+      - text: "Japan"
+        value: 16.3
+        why: "The share here has fallen in recent decades."
+      - text: "United Kingdom"
+        value: 13.0
+        why: "Among the lowest in Europe."
+
+  - id: stereo-poradie-caj
+    basis: "980c7f48"
+    type: order
+    prompt: "Order these countries by tea consumption per person, according to a 2016 WorldAtlas list (highest first)."
+    direction: desc
+    unit: "kg per person a year"
+    difficulty: 2
+    asOf: "2016"
+    source: "https://www.worldatlas.com/articles/top-10-tea-loving-countries-in-the-world.html; https://vividmaps.com/?p=6156"
+    items:
+      - text: "Turkey"
+        value: 3.16
+        why: "First place by a wide margin."
+      - text: "Ireland"
+        value: 2.19
+        why: "Second place on the 2016 list."
+      - text: "United Kingdom"
+        value: 1.94
+        why: "Only third, despite its reputation as a nation of tea drinkers."
+      - text: "Russia"
+        value: 1.38
+        why: "Tea there is traditionally served from a samovar."
+      - text: "Japan"
+        value: 0.97
+        why: "Mostly green tea."
+      - text: "China"
+        value: 0.57
+        why: "The biggest tea grower, but little is drunk per person."
+
+  - id: stereo-poradie-ryby
+    basis: "7d38303d"
+    type: order
+    prompt: "Order these countries by the amount of fish and seafood per person (most first)."
+    direction: desc
+    unit: "kg per person a year"
+    difficulty: 2
+    asOf: "2022"
+    source: "https://ourworldindata.org/grapher/fish-and-seafood-consumption-per-capita"
+    items:
+      - text: "Iceland"
+        value: 89.4
+        why: "The most fish of any European country."
+      - text: "Portugal"
+        value: 53.6
+        why: "More than Japan."
+      - text: "Japan"
+        value: 41.5
+        why: "Famous for sushi, but not in first place."
+      - text: "France"
+        value: 33.5
+        why: "Considerably less than in Portugal."
+      - text: "Germany"
+        value: 13.1
+        why: "Considerably less than the others."
+
+  - id: stereo-poradie-bravcove
+    basis: "dd3d334a"
+    type: order
+    prompt: "Order these countries by the amount of pork per person (most first)."
+    direction: desc
+    unit: "kg per person a year"
+    difficulty: 2
+    asOf: "2022"
+    source: "https://www.fao.org/faostat/en/#data/FBS"
+    items:
+      - text: "Spain"
+        value: 52.55
+        why: "Ham, chorizo and more."
+      - text: "Czechia"
+        value: 46.49
+        why: "Plenty of roast pork with dumplings and cabbage."
+      - text: "Slovakia"
+        value: 42.38
+        why: "A few kilos less than in Czechia."
+      - text: "Germany"
+        value: 38.72
+        why: "Less than in Czechia."
+      - text: "France"
+        value: 32.89
+        why: "About 33 kg a year."
+      - text: "Greece"
+        value: 27.32
+        why: "About 27 kg a year."
+
+  - id: stereo-nemecke-hodiny
+    basis: "c9e8524f"
+    type: number
+    prompt: "How many hours did the average worker in Germany work in 2023, according to the OECD?"
+    answer: 1338
+    unit: "hours"
+    scale: log
+    tolerance: 0.05
+    difficulty: 2
+    asOf: "2023"
+    why: "The fewest on the OECD list. The OECD average is 1,745 hours, and a worker in Mexico puts in almost 900 hours more."
+    source: "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2023&endPeriod=2023"
+
+  - id: stereo-boas-slova
+    basis: "19ab708c"
+    type: number
+    prompt: "In 1911, Franz Boas gave a few Inuit words for snow as an example, and the myth grew that there are dozens. How many words did he give?"
+    answer: 4
+    unit: "words"
+    scale: linear
+    tolerance: 1
+    difficulty: 3
+    why: "Boas gave aput (snow on the ground), qana (falling snow), piqsirpoq (drifting snow) and qimuqsuq (a snowdrift); popular writing later turned this into anything from nine to a hundred."
+    source: "https://www.uaf.edu/anlc/research-and-resources/resources/archives/inuit_snow_terms.php; https://en.wikipedia.org/wiki/Eskimo_words_for_snow"
+
+  - id: stereo-cestoviny-taliansko
+    basis: "1b520541"
+    type: number
+    prompt: "According to the International Pasta Organisation (IPO, 2024), how many kilograms of pasta does the average Italian eat a year?"
+    answer: 23.3
+    unit: "kg"
+    scale: log
+    tolerance: 0.15
+    difficulty: 2
+    asOf: "2024"
+    why: "Italians are first for pasta, ahead of Tunisia (17 kg), Venezuela (13.6 kg) and Greece (12.2 kg)."
+    source: "https://internationalpasta.org/news/world-pasta-day-2024-a-billion-plates-of-pasta-in-10-years-to-feed-the-planet/; https://en.wikipedia.org/wiki/Pasta"
+
+  - id: stereo-argentina-hovadzie
+    basis: "b0b93536"
+    type: number
+    prompt: "According to the FAO, how many kilograms of beef per person a year are available for consumption in Argentina?"
+    answer: 46
+    unit: "kg"
+    scale: log
+    tolerance: 0.15
+    difficulty: 2
+    asOf: "2022"
+    why: "That is the highest figure in the world; Germany has about 14 kg."
+    source: "https://www.fao.org/faostat/en/#data/FBS"
+
+  - id: stereo-napoleon-vyska
+    basis: "1205af39"
+    type: number
+    prompt: "How tall was Napoleon Bonaparte, in centimetres?"
+    answer: 168
+    unit: "cm"
+    scale: linear
+    tolerance: 3
+    difficulty: 1
+    why: "British cartoonists drew him as a tiny “Little Boney”, although observers and the autopsy put him at about five feet six inches (about 168 cm)."
+    source: "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history; https://en.wikipedia.org/wiki/Napoleon"
+
+  - id: stereo-vikingske-prilby
+    basis: "5f848a4e"
+    type: choice
+    prompt: "Where does the image of Vikings in horned helmets come from?"
+    difficulty: 1
+    source: "https://lex.dk/MYTE_Havde_vikingernes_hjelme_horn%3F; https://en.wikipedia.org/wiki/Horned_helmet"
+    correct:
+      text: "The 19th century, especially Wagner's operas"
+      why: "No helmet found from the Viking Age has horns; the only Scandinavian horned helmets date from the Bronze Age (Veksø)."
+    wrong:
+      - text: "Archaeological finds of Viking Age helmets"
+        why: "No helmet found from that period has horns."
+      - text: "The epic poem Beowulf"
+        why: "Beowulf describes helmets without horns."
+      - text: "20th-century advertising"
+        why: "Operas of the 19th century had already spread the image."
+
+  - id: stereo-zemiaky-najviac
+    basis: "b4f40630"
+    type: choice
+    prompt: "According to the FAO, which of these countries had the most potatoes per person (available for consumption) in 2022?"
+    difficulty: 2
+    asOf: "2022"
+    source: "https://www.fao.org/faostat/en/#data/FBS"
+    correct:
+      text: "Belarus"
+      why: "About 167 kg per person a year, the most in the world."
+    wrong:
+      - text: "Ireland"
+        why: "About 85 kg: far less than in Belarus."
+      - text: "Germany"
+        why: "About 61 kg."
+      - text: "Poland"
+        why: "About 96 kg, but far behind Belarus."

@@ -1,0 +1,701 @@
+id: atletika-discipliny
+title: "Athletics: events and rules"
+description: "Decathlon, hurdles, false starts, throwing implements, entry standards and prize money: the queen of sports, from tug of war to today."
+category: sport
+lang: en
+version: 1
+questions:
+  - id: olympijske-discipliny-historicke
+    basis: "164d8137"
+    type: pick
+    prompt: "Which of these were once Olympic athletics events?"
+    difficulty: 1
+    source: "https://www.olympedia.org/sports/TOW; https://www.olympedia.org/editions/3/sports/ATH; https://www.olympedia.org/editions/6/sports/ATH; https://en.wikipedia.org/wiki/Athletics_at_the_Summer_Olympics"
+    tags: ["Olympics", "history"]
+    correct:
+      - text: "Tug of war"
+        why: "Part of the athletics programme at the Games from 1900 to 1920; today nobody counts it as athletics."
+      - text: "Standing high jump"
+        why: "No run-up, take-off from both feet; on the Olympic programme from 1900 to 1912."
+      - text: "Standing long jump"
+        why: "Another jump without a run-up, dropped after the 1912 Games."
+      - text: "Standing triple jump"
+        why: "Held only twice, in Paris 1900 and St. Louis 1904."
+      - text: "200 metres hurdles"
+        why: "Run over low hurdles, at the Olympics only in 1900 and 1904."
+      - text: "56-pound weight throw"
+        why: "About 25.4 kg of iron, thrown in 1904 and 1920."
+      - text: "60 metres"
+        why: "Today only an indoor event, but at the 1900 and 1904 Games it was run outdoors."
+      - text: "Two-handed shot put"
+        why: "Held once, in Stockholm 1912: athletes threw with the right hand and with the left."
+      - text: "Freestyle javelin throw"
+        why: "At the official Games only in London 1908; the javelin could be held anywhere."
+      - text: "Cross-country running"
+        why: "Held at the 1912, 1920 and 1924 Games, then dropped and never brought back."
+    wrong:
+      - text: "Two-handed hammer throw"
+        why: "In 1912 the shot, discus and javelin were thrown with both hands, but not the hammer."
+      - text: "100km race walk"
+        why: "The longest Olympic walk was 50 km."
+      - text: "4 × 200 metres relay"
+        why: "The Games have had 4 × 100 and 4 × 400 relays and once a medley relay (1908), but no 4 × 200."
+      - text: "Standing pole vault"
+        why: "High, long and triple jumps were held as standing jumps, but the pole vault always had a run-up."
+      - text: "Cricket ball throw"
+        why: "Never held at the Olympics; the exotic throws tried there included Greek-style discus and two-handed throws."
+
+  - id: pariz-2024-program
+    basis: "a2487500"
+    type: pick
+    prompt: "Which of these events were on the athletics programme at the Paris 2024 Olympics?"
+    difficulty: 1
+    source: "https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://www.olympedia.org/editions/63/sports/ATH; https://worldathletics.org/competitions/olympic-games/la28/news/article/los-angeles-28-olympics-athletics-schedule; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics"
+    tags: ["Olympics", "Paris 2024"]
+    correct:
+      - text: "20km race walk"
+        why: "The walkers competed at the Trocadéro, across from the Eiffel Tower."
+      - text: "Marathon race walk mixed relay"
+        why: "A man and a woman took turns over four legs; only Paris has held it in this form."
+      - text: "4 × 400 metres mixed relay"
+        why: "At the Games since Tokyo 2020."
+      - text: "Women's 3000 metres steeplechase"
+        why: "Women have run it at the Games since Beijing 2008; it is the newest women's event."
+      - text: "Heptathlon"
+        why: "The women's combined event, at the Games since 1984."
+      - text: "Decathlon"
+        why: "The men's combined event, Olympic since 1912."
+      - text: "10,000 metres"
+        why: "The men went straight to a final on 2 August, with no heats."
+      - text: "Marathon"
+        why: "It started at the Hôtel de Ville city hall and finished at Les Invalides."
+      - text: "Women's hammer throw"
+        why: "Women have thrown the hammer at the Games since 2000."
+    wrong:
+      - text: "50km race walk"
+        why: "Last held in Tokyo 2020; in Paris the mixed walking relay replaced it."
+      - text: "60 metres"
+        why: "An indoor event; last held at the Olympics in 1904."
+      - text: "Men's heptathlon"
+        why: "It is contested only indoors; at the Games men do the decathlon."
+      - text: "4 × 100 metres mixed relay"
+        why: "It does not make its debut until Los Angeles 2028."
+      - text: "Cross-country running"
+        why: "Last held at the Games in 1924."
+      - text: "Half marathon race walk"
+        why: "The half marathon walk is not introduced until the Los Angeles 2028 Games."
+      - text: "Women's decathlon"
+        why: "Women at the Games do the heptathlon; the decathlon is for men only."
+      - text: "200 metres hurdles"
+        why: "At the Games only in 1900 and 1904."
+
+  - id: desatboj-discipliny
+    basis: "388b82b4"
+    type: pick
+    prompt: "Which events are part of the decathlon?"
+    difficulty: 1
+    source: "https://athletics.lv/file/download/59046; https://worldathletics.org/disciplines/combined-events/decathlon; https://en.wikipedia.org/wiki/Decathlon"
+    tags: ["combined events"]
+    correct:
+      - text: "100 metres"
+        why: "It opens the first day of the decathlon."
+      - text: "Long jump"
+        why: "The second event of day one."
+      - text: "Shot put"
+        why: "The third event of day one."
+      - text: "High jump"
+        why: "The fourth event of day one."
+      - text: "400 metres"
+        why: "It closes the first day."
+      - text: "110 metres hurdles"
+        why: "The very first event on the morning of day two."
+      - text: "Discus throw"
+        why: "The second event of day two."
+      - text: "Pole vault"
+        why: "The third event of day two."
+      - text: "Javelin throw"
+        why: "The second-to-last event."
+      - text: "1500 metres"
+        why: "The final event of the decathlon."
+    wrong:
+      - text: "Triple jump"
+        why: "Not in the decathlon; its jumps are the long jump, high jump and pole vault."
+      - text: "200 metres"
+        why: "It is in the women's heptathlon, not the decathlon."
+      - text: "800 metres"
+        why: "Also from the heptathlon; decathletes run the 400 and 1500 metres."
+      - text: "Hammer throw"
+        why: "The only throws in the decathlon are shot, discus and javelin."
+      - text: "400 metres hurdles"
+        why: "The only hurdles in the decathlon are the short ones, over 110 metres."
+      - text: "3000 metres steeplechase"
+        why: "After the pole vault and javelin, decathletes really would not fancy it."
+      - text: "60 metres"
+        why: "It belongs to the men's indoor heptathlon, not the decathlon."
+
+  - id: sedemboj-discipliny
+    basis: "5886aaa0"
+    type: pick
+    prompt: "Which events are part of the women's heptathlon?"
+    difficulty: 1
+    source: "https://athletics.lv/file/download/59046; https://worldathletics.org/disciplines/combined-events/heptathlon; https://en.wikipedia.org/wiki/Heptathlon"
+    tags: ["combined events"]
+    correct:
+      - text: "100 metres hurdles"
+        why: "It opens the heptathlon."
+      - text: "High jump"
+        why: "The second event of day one."
+      - text: "Shot put"
+        why: "The third event of day one."
+      - text: "200 metres"
+        why: "It closes the first day of the heptathlon."
+      - text: "Long jump"
+        why: "It opens the second day."
+      - text: "Javelin throw"
+        why: "The second event of day two."
+      - text: "800 metres"
+        why: "The closing race of the heptathlon."
+    wrong:
+      - text: "Discus throw"
+        why: "The discus is in the decathlon, not the heptathlon."
+      - text: "Pole vault"
+        why: "The pole vault is only in the decathlon and the men's indoor heptathlon."
+      - text: "400 metres"
+        why: "It belongs to the decathlon; women run the 200 and 800 metres."
+      - text: "Triple jump"
+        why: "It is not in any Olympic combined event."
+      - text: "1500 metres"
+        why: "That is how the decathlon ends."
+      - text: "100 metres"
+        why: "Women start with hurdles, not the flat 100 metres."
+      - text: "Hammer throw"
+        why: "The hammer is not in any of the usual combined events."
+
+  - id: halove-ms-discipliny
+    basis: "f0785a66"
+    type: pick
+    prompt: "Which events are contested at the World Athletics Indoor Championships?"
+    difficulty: 2
+    source: "https://worldathletics.org/competitions/world-athletics-indoor-championships/nanjing25/timetable; https://athletics.lv/file/download/59046; https://www.olympedia.org/editions/21/sports/ATH; https://en.wikipedia.org/wiki/2025_World_Athletics_Indoor_Championships"
+    tags: ["indoor"]
+    correct:
+      - text: "60 metres"
+        why: "The indoor sprint."
+      - text: "60 metres hurdles"
+        why: "A hurdles sprint that fits indoors."
+      - text: "400 metres"
+        why: "Indoors this is two laps of 200 m."
+      - text: "3000 metres"
+        why: "The longest indoor race; as an individual Olympic race only women ran it, from 1984 to 1992."
+      - text: "4 × 400 metres relay"
+        why: "Both the men's and women's relays are on the World Indoor programme."
+      - text: "Triple jump"
+        why: "The runway and the sand pit both fit indoors."
+      - text: "Shot put"
+        why: "The only throw that fits safely indoors."
+      - text: "Women's pentathlon"
+        why: "The women's indoor combined event, which fits under a roof."
+      - text: "Men's heptathlon"
+        why: "The men's indoor combined event; it ends with a 1000 m race."
+    wrong:
+      - text: "200 metres"
+        why: "It was not on the programme of the 2025 World Indoor Championships."
+      - text: "100 metres"
+        why: "Indoors they run 60 metres."
+      - text: "110 metres hurdles"
+        why: "Indoor hurdles are run over 60 metres."
+      - text: "Javelin throw"
+        why: "Indoor halls are too small for it, so indoors there is a pentathlon instead of a heptathlon for women."
+      - text: "Discus throw"
+        why: "The only throw contested under a roof is the shot put."
+      - text: "Hammer throw"
+        why: "A seven-kilo ball on a wire really does not belong in a sports hall."
+      - text: "3000 metres steeplechase"
+        why: "There is no water jump indoors."
+      - text: "Decathlon"
+        why: "Indoors, men do the heptathlon."
+      - text: "Race walk"
+        why: "No race walk was on the programme of the 2025 World Indoor Championships."
+
+  - id: pravidla-behy
+    basis: "7fafa8bb"
+    type: pick
+    prompt: "Which statements about the rules of running events are true?"
+    difficulty: 1
+    source: "https://athletics.lv/file/download/59046; https://athletics.lv/file/download/129377; https://worldathletics.org/disciplines/sprints/100-metres; https://worldathletics.org/disciplines/steeplechase/3000-metres-steeplechase; https://worldathletics.org/news/iaaf-news/competition-rule-amendments-june-2018; https://en.wikipedia.org/wiki/False_start"
+    tags: ["rules", "running"]
+    correct:
+      - text: "At the Olympics, a sprinter is disqualified for the very first false start"
+        why: "Usain Bolt paid the price in the 100 m final at the 2011 World Championships in Daegu."
+      - text: "Moving less than 0.1 seconds after the gun counts as a false start"
+        why: "Under the rules, no human can react to the gun any faster."
+      - text: "In a hurdles race, knocking over a hurdle is not by itself a reason for disqualification"
+        why: "A toppled hurdle costs time; you are disqualified for knocking it down with your hand, body or upper side of the lead leg, or for obstructing a rival."
+      - text: "In the 3000 metres steeplechase, runners may step on a barrier"
+        why: "The barriers are solid, so you can step on one and push off."
+      - text: "The takeover zone in the 4 × 100 metres relay is 30 m long"
+        why: "Since the zones were merged in 2017–18; before that there was a separate acceleration section."
+      - text: "Dropping the baton does not in itself disqualify a relay team"
+        why: "It costs a lot of time, but it does not by itself put the team out."
+      - text: "In the 800 metres, runners leave their lanes after the first bend"
+        why: "They stay in lanes only up to a line, after which they may move to the inside."
+      - text: "A 100 metres record does not count if the tailwind is over 2.0 m/s"
+        why: "That is why Tyson Gay's 9.68 seconds with a 4.1 m/s wind is not a record."
+    wrong:
+      - text: "At the Olympics, a sprinter only gets a warning for the first false start"
+        why: "The leniency is over: the very first false start means disqualification."
+      - text: "A runner who knocks over three hurdles is disqualified"
+        why: "Knocking over hurdles does not by itself disqualify you, however many fall."
+      - text: "Steeplechase barriers must be cleared without touching them"
+        why: "Many runners simply step on a barrier, especially at the water jump."
+      - text: "The takeover zone in the 4 × 100 metres relay is 20 m long"
+        why: "It used to be, before the zones were merged (2017–18); today it is 30 m."
+      - text: "If a runner drops the baton, the team is automatically disqualified"
+        why: "Dropping it is not punished; it just costs a lot of time."
+      - text: "A 400 metres record does not count if the tailwind is over 2.0 m/s"
+        why: "The wind limit applies only to races up to and including 200 m, and to the long and triple jumps."
+      - text: "The whole 800 metres is run in lanes"
+        why: "Lanes are used only until the end of the first bend."
+      - text: "The water in the steeplechase water jump is more than a metre deep"
+        why: "By the barrier it is only about 50 cm deep, and the bottom slopes upwards from there."
+
+  - id: pravidla-technicke
+    basis: "7d23a60e"
+    type: pick
+    prompt: "Which statements about the rules of jumping and throwing events are true?"
+    difficulty: 2
+    source: "https://athletics.lv/file/download/59046; https://worldathletics.org/disciplines/jumps/high-jump; https://worldathletics.org/disciplines/throws/shot-put; https://athleticsweekly.com/news/world-athletics-drop-long-jump-take-off-zone-idea-1040009037/; https://en.wikipedia.org/wiki/High_jump"
+    tags: ["rules", "jumps", "throws"]
+    correct:
+      - text: "A high jumper is out after three failures in a row"
+        why: "Failures count consecutively, even if they are at different heights."
+      - text: "A high jumper may skip a height"
+        why: "Skipping saves energy, but risks failing at a higher bar."
+      - text: "High jumpers who tie for first place may share the gold"
+        why: "A jump-off is not compulsory; that is how Barshim and Tamberi shared gold at Tokyo 2020."
+      - text: "In a throwing final, the best eight after three rounds get three more attempts"
+        why: "The other finalists are finished after the third round."
+      - text: "The shot must be put with one hand"
+        why: "It is held at the neck or chin and pushed from the shoulder."
+      - text: "The men's shot and the men's hammer weigh the same"
+        why: "Both are 7.26 kg, or 16 pounds."
+      - text: "A long jump is measured to the nearest mark in the sand"
+        why: "Sit back on landing and you lose centimetres."
+      - text: "The shot put landing sector is just under 35 degrees wide"
+        why: "It is exactly 34.92°; the discus and hammer use the same sector."
+    wrong:
+      - text: "A high jumper is out only after failing three times at the same height"
+        why: "Three failures in a row at any heights are enough."
+      - text: "A high jump tie for first place must always be settled by a jump-off"
+        why: "The jump-off can be skipped if the jumpers share the gold."
+      - text: "Since 2026, long jumpers have taken off from a 40 cm take-off zone"
+        why: "The zone was trialled, but in December 2025 the reform was dropped."
+      - text: "The shot may be put with both hands if the athlete announces it in advance"
+        why: "A two-handed shot put was Olympic only in 1912."
+      - text: "The women's hammer weighs the same as the men's"
+        why: "The women's weighs 4 kg, the men's 7.26 kg."
+      - text: "Every shot put finalist gets six attempts"
+        why: "Only the best eight get the fourth to sixth attempts."
+      - text: "A javelin record does not count if the tailwind is over 2.0 m/s"
+        why: "The wind limit applies only to races up to and including 200 m, and to the long and triple jumps."
+      - text: "A long jump is measured from where the jumper actually took off"
+        why: "It is measured from the line on the board, so every centimetre short of it is lost."
+
+  - id: vietor-rekordy
+    basis: "93830534"
+    type: pick
+    prompt: "In which events does a record not count if the tailwind is stronger than 2.0 m/s?"
+    difficulty: 2
+    source: "https://athletics.lv/file/download/129377; https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/gay-runs-windy-968-fastest-100m-ever-in-any; https://worldathletics.org/athletes/_/2029; https://en.wikipedia.org/wiki/Wind_assistance"
+    tags: ["rules", "records"]
+    correct:
+      - text: "100 metres"
+        why: "Tyson Gay ran 9.68 seconds in 2008, but with a 4.1 m/s wind, so it is not a record."
+      - text: "200 metres"
+        why: "Wind is measured in races up to 200 m, and a mark is not ratified if the average is over 2 m/s."
+      - text: "100 metres hurdles"
+        why: "Short hurdle races are run down the straight, so the wind helps with its full force."
+      - text: "110 metres hurdles"
+        why: "Renaldo Nehemiah ran 12.91 in 1979 with a 3.5 m/s wind, so it was not ratified."
+      - text: "Long jump"
+        why: "The run-up is a sprint, and a tailwind helps."
+      - text: "Triple jump"
+        why: "The run-up is a straight line, so a tailwind helps here too."
+    wrong:
+      - text: "400 metres"
+        why: "It is a full lap, where the wind sometimes helps and sometimes slows you; no limit applies."
+      - text: "400 metres hurdles"
+        why: "Also a full lap, so the wind limit does not apply."
+      - text: "800 metres"
+        why: "Wind is not measured for records here."
+      - text: "High jump"
+        why: "There is no wind limit for the high jump."
+      - text: "Pole vault"
+        why: "There is a run-up, but no wind limit for the pole vault."
+      - text: "Javelin throw"
+        why: "Throwing events have no wind limit."
+      - text: "Discus throw"
+        why: "A headwind actually carries the discus further, yet there is no limit."
+      - text: "Shot put"
+        why: "The wind will not do much to push 7.26 kg."
+
+  - id: premie-v-atletike
+    basis: "0fe9a1e6"
+    type: pick
+    prompt: "Which statements about prize money in athletics are true?"
+    asOf: "2026-11"
+    difficulty: 3
+    source: "https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/press-releases/tdk-world-record-programme-wch-tokyo-25; https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/world-athletics-introduces-prize-money-for-olympic-gold-medallists; https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/feature/five-things-to-know-ultimate-championship"
+    tags: ["money"]
+    correct:
+      - text: "World Athletics paid $50,000 for each event's Olympic gold at Paris 2024"
+        why: "It was the first international federation to pay prize money for Olympic gold; relay teams split the sum."
+      - text: "An individual world champion got $70,000 at Tokyo 2025"
+        why: "That was the sum for an individual event."
+      - text: "A world record at the 2025 World Championships in Tokyo earned a $100,000 bonus"
+        why: "TDK and World Athletics offered the bonus on top of the prize money for placing."
+      - text: "The winning relay team at the 2025 World Championships got $80,000"
+        why: "The sum is for the whole team, not for each runner."
+      - text: "The winner of an individual event at the 2026 Ultimate Championship got $150,000"
+        why: "That was the sum for an individual title."
+      - text: "The total prize money at the 2026 Ultimate Championship was $10 million"
+        why: "There were 28 events on the programme."
+    wrong:
+      - text: "The International Olympic Committee pays prize money to Olympic champions"
+        why: "The IOC pays no prize money; in athletics, World Athletics paid it in Paris."
+      - text: "At Paris 2024, silver and bronze medallists also got prize money from World Athletics"
+        why: "Only the champions did; money for silver and bronze is planned for Los Angeles 2028."
+      - text: "At Tokyo 2025, equalling a world record earned the same bonus as breaking it"
+        why: "The mark had to improve on the record; equalling it did not count."
+      - text: "A bronze at the 2025 World Championships was worth $35,000"
+        why: "Silver medallists got $35,000, bronze medallists $22,000."
+      - text: "Winners at the 2026 Ultimate Championship received gold medals"
+        why: "Winners were to get a trophy; no medals were awarded."
+      - text: "The winner of an individual event at the 2026 Ultimate Championship got $1 million"
+        why: "The winner got $150,000, not a million."
+
+  - id: anticky-patboj
+    basis: "7ee6b040"
+    type: pick
+    prompt: "Which events were part of the pentathlon at the ancient Olympic Games?"
+    difficulty: 1
+    source: "https://worldathletics.org/disciplines/combined-events/decathlon; https://worldathletics.org/disciplines/combined-events/heptathlon; https://en.wikipedia.org/wiki/Decathlon"
+    tags: ["history"]
+    correct:
+      - text: "Long jump"
+        why: "The only jump in the ancient pentathlon."
+      - text: "Discus throw"
+        why: "The discus is also in today's decathlon."
+      - text: "Javelin throw"
+        why: "This one also survived into today's decathlon."
+      - text: "Sprint"
+        why: "A short race over one length of the stadium."
+      - text: "Wrestling"
+        why: "The pentathlon ended with a bout, which would probably surprise today's decathletes."
+    wrong:
+      - text: "Shot put"
+        why: "It was not part of the ancient pentathlon."
+      - text: "High jump"
+        why: "The ancient pentathlon had only one jump, the long jump."
+      - text: "Pole vault"
+        why: "It was not part of the ancient pentathlon."
+      - text: "Hammer throw"
+        why: "It was not part of the ancient pentathlon."
+      - text: "Fencing"
+        why: "It belongs to the modern pentathlon, not the ancient one."
+      - text: "Swimming"
+        why: "Also from the modern pentathlon."
+      - text: "Hurdles"
+        why: "They were not part of the ancient pentathlon."
+
+  - id: halovy-sedemboj-muzi
+    basis: "913abd30"
+    type: pick
+    prompt: "Which events are part of the men's indoor heptathlon?"
+    difficulty: 2
+    source: "https://worldathletics.org/competitions/world-athletics-indoor-championships/nanjing25/timetable; https://athletics.lv/file/download/59046; https://en.wikipedia.org/wiki/Heptathlon"
+    tags: ["combined events", "indoor"]
+    correct:
+      - text: "60 metres"
+        why: "It opens the indoor heptathlon."
+      - text: "Long jump"
+        why: "As in the decathlon, it comes right after the sprint."
+      - text: "Shot put"
+        why: "The only throw in the indoor heptathlon."
+      - text: "High jump"
+        why: "It closes the first day."
+      - text: "60 metres hurdles"
+        why: "It opens the second day."
+      - text: "Pole vault"
+        why: "The pole vault, run-up and all, fits indoors."
+      - text: "1000 metres"
+        why: "The final race of the indoor heptathlon."
+    wrong:
+      - text: "400 metres"
+        why: "It belongs to the decathlon."
+      - text: "1500 metres"
+        why: "It ends the decathlon; indoors they run 1000 metres."
+      - text: "Javelin throw"
+        why: "It is not thrown indoors, so indoor combined events have no javelin."
+      - text: "Discus throw"
+        why: "The only throw contested indoors is the shot put."
+      - text: "200 metres"
+        why: "It belongs to the women's outdoor heptathlon."
+      - text: "Triple jump"
+        why: "It is not in any combined event."
+      - text: "800 metres"
+        why: "It ends the women's pentathlon and heptathlon, not the men's indoor heptathlon."
+
+  - id: maraton-fakty
+    basis: "8a8c1698"
+    type: pick
+    prompt: "Which statements about the marathon are true?"
+    difficulty: 1
+    source: "https://worldathletics.org/disciplines/road-running/marathon; https://www.baa.org/races/boston-marathon/history; https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://athletics.lv/file/download/59046; https://en.wikipedia.org/wiki/Marathon"
+    tags: ["marathon", "history"]
+    correct:
+      - text: "The exact length of the marathon was not fixed until 1921"
+        why: "Until then the distance changed from one Games to the next."
+      - text: "The 1908 Olympic marathon in London started at Windsor Castle"
+        why: "Today's distance comes from this course."
+      - text: "Women have run the Olympic marathon since 1984"
+        why: "The first champion was Joan Benoit of the USA."
+      - text: "At Paris 2024, the women's marathon was the last athletics event of the Games"
+        why: "It wrapped up both the athletics programme and the last day of the Games."
+      - text: "A marathon course may be slightly longer than the official distance, but never shorter"
+        why: "The course must not be short, and the measuring error may be at most 42 m."
+      - text: "The marathon was the only road running race in Paris 2024 Olympic athletics"
+        why: "The other road events were race walks."
+      - text: "The first Boston Marathon was held after the first Olympic marathon"
+        why: "Boston 1897 was inspired by the Olympic marathon in Athens in 1896."
+    wrong:
+      - text: "At the first modern Olympics in 1896, the marathon was exactly 42.195 km long"
+        why: "The first marathon was about 40 km; the distance was standardised only in 1921."
+      - text: "Women have run the Olympic marathon since 1960"
+        why: "The women's marathon was added only in Los Angeles 1984."
+      - text: "The Boston Marathon is older than the Olympic marathon"
+        why: "The first Boston race was run on 19 April 1897, a year after Athens."
+      - text: "At Paris 2024, the men ran the marathon on the last day of the Games"
+        why: "The men ran the day before the women, on 10 August."
+      - text: "The Paris 2024 marathon finished at the Stade de France"
+        why: "The finish was at Les Invalides."
+      - text: "A half marathon run is also held at the Olympics"
+        why: "There is no half marathon run at the Games; Los Angeles 2028 will only have a half marathon walk."
+
+  - id: pariz-2024-repasaz
+    basis: "5c18eb93"
+    type: pick
+    prompt: "In which events did runners at Paris 2024 get a second chance through a repechage round?"
+    difficulty: 3
+    source: "https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://www.olympedia.org/editions/63/sports/ATH; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics"
+    tags: ["Olympics", "Paris 2024"]
+    correct:
+      - text: "200 metres"
+        why: "The repechage round in Paris was a historic first."
+      - text: "400 metres"
+        why: "Those who did not qualify from the first round got another chance."
+      - text: "800 metres"
+        why: "Middle distances got a second chance too."
+      - text: "1500 metres"
+        why: "Runners here had a repechage round as well."
+      - text: "110 metres hurdles"
+        why: "The hurdlers had a repechage round too."
+      - text: "100 metres hurdles"
+        why: "The women had a repechage round as well."
+      - text: "400 metres hurdles"
+        why: "Both men and women."
+    wrong:
+      - text: "100 metres"
+        why: "No repechage; there was only a preliminary round for athletes with universality places."
+      - text: "5000 metres"
+        why: "There was no repechage for the long distances."
+      - text: "10,000 metres"
+        why: "It went straight to a final."
+      - text: "3000 metres steeplechase"
+        why: "The steeplechase had no repechage round."
+      - text: "4 × 100 metres relay"
+        why: "Repechage was only for individual races."
+      - text: "Marathon"
+        why: "The marathon is run straight as a final."
+
+  - id: naradie-hmotnost
+    basis: "608ff7fc"
+    type: order
+    prompt: "Put these athletics implements in order of weight, heaviest first."
+    direction: desc
+    unit: "kg"
+    difficulty: 1
+    source: "https://athletics.lv/file/download/59046; https://www.olympedia.org/editions/3/sports/ATH; https://worldathletics.org/disciplines/throws/discus-throw; https://worldathletics.org/disciplines/throws/javelin-throw; https://en.wikipedia.org/wiki/Shot_put"
+    tags: ["throws", "equipment"]
+    items:
+      - { text: "56-pound Olympic weight (1904 and 1920)", value: 25.4, label: "25.4 kg", why: "A historic event; 56 pounds is about 25.4 kg." }
+      - { text: "Men's shot", value: 7.26, label: "7.26 kg", why: "16 pounds, the same as the men's hammer." }
+      - { text: "Women's shot", value: 4, label: "4 kg", why: "As heavy as the women's hammer." }
+      - { text: "Men's discus", value: 2, label: "2 kg", why: "For senior men; younger age groups throw a lighter discus." }
+      - { text: "Women's discus", value: 1, label: "1 kg", why: "Half the weight of the men's discus." }
+      - { text: "Men's javelin", value: 0.8, label: "800 g", why: "Men throw this weight from the under-20 category up." }
+      - { text: "Women's javelin", value: 0.6, label: "600 g", why: "Women throw a lighter javelin than men." }
+
+  - id: prekazky-vyska
+    basis: "cfaf2114"
+    type: order
+    prompt: "Put these hurdle races in order of hurdle height, highest first."
+    direction: desc
+    unit: "cm"
+    difficulty: 2
+    source: "https://athletics.lv/file/download/59046; https://worldathletics.org/disciplines/hurdles/110-metres-hurdles; https://worldathletics.org/disciplines/hurdles/100-metres-hurdles; https://worldathletics.org/disciplines/hurdles/400-metres-hurdles; https://en.wikipedia.org/wiki/Hurdling"
+    tags: ["hurdles"]
+    items:
+      - { text: "Men's 110 metres hurdles", value: 106.7, label: "106.7 cm", why: "42 inches, the highest hurdle setting." }
+      - { text: "Men's 400 metres hurdles", value: 91.4, label: "91.4 cm", why: "36 inches, the same as the men's barriers in the 3000 metres steeplechase." }
+      - { text: "Women's 100 metres hurdles", value: 83.8, label: "83.8 cm", why: "33 inches." }
+      - { text: "Women's 400 metres hurdles", value: 76.2, label: "76.2 cm", why: "30 inches, the lowest of the main heights." }
+
+  - id: zeny-olympijsky-debut
+    basis: "c41f496a"
+    type: order
+    prompt: "Put these women's events in order of their first appearance at the Olympics, earliest first."
+    direction: asc
+    difficulty: 3
+    source: "https://www.olympedia.org/editions/9/sports/ATH; https://www.olympedia.org/editions/12/sports/ATH; https://www.olympedia.org/editions/18/sports/ATH; https://www.olympedia.org/editions/21/sports/ATH; https://www.olympedia.org/editions/24/sports/ATH; https://www.olympedia.org/editions/25/sports/ATH; https://www.olympedia.org/editions/53/sports/ATH; https://en.wikipedia.org/wiki/Athletics_at_the_Summer_Olympics"
+    tags: ["Olympics", "history"]
+    items:
+      - { text: "100 metres", value: 1928, why: "Women entered Olympic athletics in Amsterdam 1928." }
+      - { text: "Long jump", value: 1948, why: "First held in London 1948." }
+      - { text: "1500 metres", value: 1972, why: "First held in Munich 1972." }
+      - { text: "Marathon", value: 1984, why: "Los Angeles 1984, won by Joan Benoit." }
+      - { text: "Triple jump", value: 1996, why: "Atlanta 1996." }
+      - { text: "Pole vault", value: 2000, why: "Sydney 2000, together with the hammer throw." }
+      - { text: "3000 metres steeplechase", value: 2008, why: "Beijing 2008, the last women's event to be added." }
+
+  - id: premie-poradie
+    basis: "e3f0579c"
+    type: order
+    prompt: "Put these athletics prizes in order, biggest first."
+    direction: desc
+    unit: "USD"
+    asOf: "2026-11"
+    difficulty: 2
+    source: "https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/feature/five-things-to-know-ultimate-championship; https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/press-releases/tdk-world-record-programme-wch-tokyo-25; https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/world-athletics-introduces-prize-money-for-olympic-gold-medallists; https://en.wikipedia.org/wiki/World_Athletics_Ultimate_Championship"
+    tags: ["money"]
+    items:
+      - { text: "Winner of an individual event at the 2026 Ultimate Championship", value: 150000, label: "$150,000", why: "The biggest prize on this list; it is for an individual title." }
+      - { text: "World record at the 2025 World Championships in Tokyo", value: 100000, label: "$100,000", why: "A bonus on top of the prize money for placing." }
+      - { text: "Winning relay team at the 2025 World Championships in Tokyo", value: 80000, label: "$80,000", why: "For the whole team." }
+      - { text: "Individual world champion at Tokyo 2025", value: 70000, label: "$70,000", why: "For an individual event." }
+      - { text: "Individual Olympic champion at Paris 2024", value: 50000, label: "$50,000", why: "Paid by World Athletics, not the IOC; relay teams split it." }
+      - { text: "Individual bronze at the 2025 World Championships in Tokyo", value: 22000, label: "$22,000", why: "The smallest sum on this list." }
+
+  - id: maraton-dlzka
+    basis: "cdc5879b"
+    type: number
+    prompt: "How many kilometres long is a marathon?"
+    answer: 42.195
+    unit: "km"
+    scale: linear
+    tolerance: 0.5
+    why: "Exactly 42.195 km; the distance has been standard since 1921 and comes from the 1908 London Olympic course."
+    difficulty: 1
+    source: "https://worldathletics.org/disciplines/road-running/marathon; https://en.wikipedia.org/wiki/Marathon"
+    tags: ["marathon"]
+
+  - id: steeplechase-prekazky
+    basis: "914ec903"
+    type: number
+    prompt: "How many barriers, water jumps included, does a runner clear in the 3000 metres steeplechase?"
+    answer: 35
+    unit: "barriers"
+    scale: linear
+    tolerance: 3
+    why: "28 ordinary barriers and 7 water jumps: each of the seven laps has four barriers and one water jump."
+    difficulty: 2
+    source: "https://worldathletics.org/disciplines/steeplechase/3000-metres-steeplechase; https://athletics.lv/file/download/59046; https://en.wikipedia.org/wiki/3000_metres_steeplechase"
+    tags: ["hurdles"]
+
+  - id: pariz-2024-pocet-disciplin
+    basis: "21ebc1c1"
+    type: number
+    prompt: "In how many athletics events were medals awarded at the Paris 2024 Olympics?"
+    answer: 48
+    unit: "events"
+    scale: linear
+    tolerance: 3
+    why: "23 men's, 23 women's and 2 mixed events."
+    difficulty: 2
+    source: "https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://assets.aws.worldathletics.org/document/63a1742ced7e871d1a269206.pdf; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics"
+    tags: ["Olympics", "Paris 2024"]
+
+  - id: olympijska-premia-pariz
+    basis: "e2dbb5f7"
+    type: number
+    prompt: "How many US dollars did World Athletics pay for Olympic gold in one event at Paris 2024?"
+    answer: 50000
+    unit: "USD"
+    scale: log
+    tolerance: 0.15
+    asOf: "2024"
+    why: "$50,000, which made World Athletics the first federation to pay prize money for Olympic gold. Relay teams split the sum."
+    difficulty: 2
+    source: "https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/world-athletics-introduces-prize-money-for-olympic-gold-medallists"
+    tags: ["money", "Paris 2024"]
+
+  - id: limit-100m-pariz
+    basis: "3fa0edfc"
+    type: number
+    prompt: "What was the men's 100 metres entry standard for the Paris 2024 Olympics?"
+    answer: 10.00
+    unit: "s"
+    scale: linear
+    tolerance: 0.05
+    asOf: "2024"
+    why: "Exactly 10.00 seconds. Women needed 11.07 seconds."
+    difficulty: 3
+    source: "https://assets.aws.worldathletics.org/document/63a1742ced7e871d1a269206.pdf; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Qualification"
+    tags: ["qualification", "Paris 2024"]
+
+  - id: max-sportovcov-krajina
+    basis: "28a2d86e"
+    type: choice
+    prompt: "What was the maximum number of athletes from one country allowed to compete in a single individual athletics event at Paris 2024?"
+    asOf: "2024"
+    difficulty: 2
+    source: "https://assets.aws.worldathletics.org/document/63a1742ced7e871d1a269206.pdf; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Qualification"
+    tags: ["qualification", "Paris 2024"]
+    correct:
+      text: "3"
+      why: "If more athletes had met the standard, the country chose which three would go."
+    wrong:
+      - { text: "2", why: "Two would be too few; the limit is three." }
+      - { text: "4", why: "The fourth had to stay at home, even with the entry standard." }
+      - { text: "No limit", why: "The Olympics let in at most three per country." }
+
+  - id: nahrada-50km-chodze
+    basis: "7824bf40"
+    type: choice
+    prompt: "Which event replaced the 50km race walk at Paris 2024?"
+    difficulty: 2
+    source: "https://olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20-%20Olympic%20Sports%20Guide_Athletics_April%202024.pdf; https://assets.aws.worldathletics.org/document/63a1742ced7e871d1a269206.pdf; https://www.olympedia.org/editions/63/sports/ATH; https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics"
+    tags: ["Olympics", "race walking"]
+    correct:
+      text: "Marathon race walk mixed relay"
+      why: "A man and a woman took turns over four legs; the event has been held in this form only in Paris."
+    wrong:
+      - { text: "35km race walk", why: "It is held at the World Championships, not at the Olympics." }
+      - { text: "4 × 100 metres mixed relay", why: "It arrives only in Los Angeles 2028." }
+      - { text: "Women's 50km race walk", why: "It has never been held at the Olympics." }
+
+  - id: ultimate-2026-mesto
+    basis: "e2ed7b0d"
+    type: choice
+    prompt: "Where was the first World Athletics Ultimate Championship held in 2026?"
+    asOf: "2026-11"
+    difficulty: 1
+    source: "https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/feature/world-athletics-ultimate-championship-in-numbers; https://worldathletics.org/competitions/world-athletics-ultimate-championship/2026/news/news/ultimate-championship-redefine-athletics-record-prize-fund; https://en.wikipedia.org/wiki/2026_World_Athletics_Ultimate_Championship"
+    tags: ["Ultimate Championship"]
+    correct:
+      text: "Budapest"
+      why: "11–13 September 2026, in the stadium that also hosted the 2023 World Championships."
+    wrong:
+      - { text: "Tokyo", why: "It hosted the 2025 World Championships." }
+      - { text: "Brussels", why: "Athletes compete there in the Diamond League, not the Ultimate Championship." }
+      - { text: "Zurich", why: "Zurich is also part of the Diamond League, not the Ultimate Championship." }

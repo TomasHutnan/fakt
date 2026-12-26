@@ -5,20 +5,20 @@ import type { WipeRule } from "../engine/scoring.ts";
 import { DESIGNS } from "../designs/index.ts";
 import { parsePackFile } from "./packs.ts";
 import { REPO_URL, REPORT_FORM_URL } from "./links.ts";
-import { sk } from "./sk.ts";
+import { designText, LANGS, lang, switchLang, ui, type Lang } from "./i18n.ts";
 import { groupPacks, searchPacks } from "./packGroups.ts";
 import { KEYS, load, save } from "./storage.ts";
 
 const QUICK = [
-  { rounds: 5, label: sk.quickGame },
-  { rounds: 20, label: sk.longGame },
+  { rounds: 5, label: ui.quickGame },
+  { rounds: 20, label: ui.longGame },
 ];
 
 export function TopBar({ title, onBack }: { title: string; onBack: () => void }) {
   return (
     <header class="topbar topbar--sticky">
       <button type="button" class="btn btn--ghost btn--small topbar__back" onClick={onBack}>
-        ← {sk.back}
+        ← {ui.back}
       </button>
       <h1 class="topbar__title">{title}</h1>
     </header>
@@ -50,18 +50,25 @@ export function Home(props: {
         <span class="brand__mark" aria-hidden="true">
           ?
         </span>
-        <h1 class="brand__name">{sk.appName}</h1>
-        <p class="brand__tagline">{sk.tagline}</p>
+        <h1 class="brand__name">{ui.appName}</h1>
+        <p class="brand__tagline">{ui.tagline}</p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Jazyk / Language">
+        {LANGS.map((l) => (
+          <button type="button" class="link lang-switch__opt" lang={l.id} aria-pressed={l.id === lang} onClick={() => switchLang(l.id)}>
+            {l.label}
+          </button>
+        ))}
       </div>
       <nav class="menu">
         {props.roomCode && (
           <button type="button" class="btn btn--primary btn--block" onClick={props.onRoom}>
-            {sk.backToRoom(props.roomCode)}
+            {ui.backToRoom(props.roomCode)}
           </button>
         )}
         {props.canResume && (
           <button type="button" class="btn btn--primary btn--block" onClick={props.onResume}>
-            {sk.resume}
+            {ui.resume}
           </button>
         )}
         {props.lastPlayers.length > 0 && (
@@ -72,7 +79,7 @@ export function Home(props: {
                 class={`btn quick__btn${!props.canResume && !props.roomCode && i === 0 ? " btn--primary" : ""}`}
                 onClick={() => props.onQuick(q.rounds)}>
                 <span class="quick__label">{q.label}</span>
-                <span class="quick__meta">{sk.quickWith(props.lastPlayers, q.rounds)}</span>
+                <span class="quick__meta">{ui.quickWith(props.lastPlayers, q.rounds)}</span>
               </button>
             ))}
           </div>
@@ -82,29 +89,29 @@ export function Home(props: {
           class={`btn btn--block${props.canResume || props.roomCode || props.lastPlayers.length > 0 ? "" : " btn--primary"}`}
           onClick={props.onNew}
         >
-          {sk.newGame}
+          {ui.newGame}
         </button>
         <button type="button" class="btn btn--block quick__btn" onClick={props.onJoin}>
-          <span class="quick__label">{sk.joinGame}</span>
-          <span class="quick__meta">{sk.joinGameHint}</span>
+          <span class="quick__label">{ui.joinGame}</span>
+          <span class="quick__meta">{ui.joinGameHint}</span>
         </button>
         <button type="button" class="btn btn--block" onClick={props.onPacks}>
-          {sk.packs}
+          {ui.packs}
         </button>
         <button type="button" class="btn btn--block" onClick={props.onRules}>
-          {sk.rules}
+          {ui.rules}
         </button>
         <button type="button" class="btn btn--block" onClick={props.onSettings}>
-          {sk.settings}
+          {ui.settings}
         </button>
       </nav>
       <p class="home__stats">
-        {sk.questionsInPacks(props.questionCount, props.packCount)}
+        {ui.questionsInPacks(props.questionCount, props.packCount)}
         {props.freshCount > 0 && (
           <>
             {" · "}
             <button type="button" class="link home__fresh" onClick={props.onPacks}>
-              {sk.newQuestions(props.freshCount)}
+              {ui.newQuestions(props.freshCount)}
             </button>
           </>
         )}
@@ -160,12 +167,12 @@ export function Setup(props: {
   const online = settings.online;
   // Keep unsaved edits in App, so visiting the pack list does not lose them.
   useEffect(() => props.onDraft(players, settings), [players, settings]);
-  const names = players.map((p, i) => p.trim() || sk.playerPlaceholder(i + 1));
+  const names = players.map((p, i) => p.trim() || ui.playerPlaceholder(i + 1));
   const lengthValue = settings.target != null ? `t${settings.target}` : `r${settings.rounds}`;
 
   return (
     <div class="screen screen--setup">
-      <TopBar title={sk.newGame} onBack={props.onBack} />
+      <TopBar title={ui.newGame} onBack={props.onBack} />
       <form
         class="stack"
         onSubmit={(e) => {
@@ -175,19 +182,19 @@ export function Setup(props: {
       >
         <Segmented<string>
           id="where"
-          label={sk.where}
+          label={ui.where}
           value={online ? "own" : "one"}
           options={[
-            { value: "one", label: sk.whereOne },
-            { value: "own", label: sk.whereOwn },
+            { value: "one", label: ui.whereOne },
+            { value: "own", label: ui.whereOwn },
           ]}
           onChange={(v) => set({ online: v === "own" })}
         />
-        {online && <p class="field__hint">{sk.whereOwnHint}</p>}
+        {online && <p class="field__hint">{ui.whereOwnHint}</p>}
 
         {online ? (
           <label class="field">
-            <span class="field__label">{sk.yourName}</span>
+            <span class="field__label">{ui.yourName}</span>
             <input
               id="room-name"
               class="input"
@@ -195,30 +202,30 @@ export function Setup(props: {
               maxLength={24}
               required
               autoComplete="nickname"
-              placeholder={sk.yourNamePlaceholder}
+              placeholder={ui.yourNamePlaceholder}
               onInput={(e) => setName((e.target as HTMLInputElement).value)}
             />
           </label>
         ) : (
         <fieldset class="field">
-          <legend class="field__label">{sk.players}</legend>
+          <legend class="field__label">{ui.players}</legend>
           <ul class="player-list">
             {players.map((p, i) => (
               <li class="player-row" key={i}>
                 <input
                   id={`player-${i}`}
                   class="input"
-                  aria-label={sk.playerPlaceholder(i + 1)}
+                  aria-label={ui.playerPlaceholder(i + 1)}
                   value={p}
                   maxLength={24}
-                  placeholder={sk.playerPlaceholder(i + 1)}
+                  placeholder={ui.playerPlaceholder(i + 1)}
                   onInput={(e) => setPlayers(players.map((x, j) => (j === i ? (e.target as HTMLInputElement).value : x)))}
                 />
                 {players.length > 1 && (
                   <button
                     type="button"
                     class="btn btn--icon"
-                    aria-label={sk.removePlayer(names[i])}
+                    aria-label={ui.removePlayer(names[i])}
                     onClick={() => setPlayers(players.filter((_, j) => j !== i))}
                   >
                     ×
@@ -229,34 +236,34 @@ export function Setup(props: {
           </ul>
           {players.length < 10 && (
             <button type="button" class="btn btn--ghost btn--small" onClick={() => setPlayers([...players, ""])}>
-              + {sk.addPlayer}
+              + {ui.addPlayer}
             </button>
           )}
-          {players.length === 1 && <p class="field__hint">{sk.soloHint}</p>}
+          {players.length === 1 && <p class="field__hint">{ui.soloHint}</p>}
         </fieldset>
         )}
 
         <Segmented<Mode>
           id="mode"
-          label={sk.mode}
+          label={ui.mode}
           value={settings.mode}
           options={[
-            { value: "mix", label: sk.modeMix },
-            { value: "classic", label: sk.modeClassic },
+            { value: "mix", label: ui.modeMix },
+            { value: "classic", label: ui.modeClassic },
           ]}
           onChange={(mode) => set({ mode })}
         />
-        <p class="field__hint">{settings.mode === "classic" ? sk.modeClassicHint : sk.modeMixHint}</p>
+        <p class="field__hint">{settings.mode === "classic" ? ui.modeClassicHint : ui.modeMixHint}</p>
 
         <Segmented<string>
           id="length"
-          label={sk.length}
+          label={ui.length}
           value={lengthValue}
           options={[
-            { value: "r5", label: sk.rounds(5) },
-            { value: "r10", label: sk.rounds(10) },
-            { value: "r20", label: sk.rounds(20) },
-            { value: "t50", label: sk.target(50) },
+            { value: "r5", label: ui.rounds(5) },
+            { value: "r10", label: ui.rounds(10) },
+            { value: "r20", label: ui.rounds(20) },
+            { value: "t50", label: ui.target(50) },
           ]}
           onChange={(v) =>
             v.startsWith("t") ? set({ target: Number(v.slice(1)) }) : set({ target: null, rounds: Number(v.slice(1)) })
@@ -267,21 +274,21 @@ export function Setup(props: {
           <>
             <Segmented<Settings["pace"]>
               id="pace"
-              label={sk.pace}
+              label={ui.pace}
               value={settings.pace}
               options={[
-                { value: "none", label: sk.paceNone },
-                { value: "calm", label: sk.paceCalm },
-                { value: "fast", label: sk.paceFast },
+                { value: "none", label: ui.paceNone },
+                { value: "calm", label: ui.paceCalm },
+                { value: "fast", label: ui.paceFast },
               ]}
               onChange={(pace) => set({ pace })}
             />
-            <p class="field__hint">{sk.paceHint}</p>
+            <p class="field__hint">{ui.paceHint}</p>
           </>
         )}
 
         <fieldset class="field">
-          <legend class="field__label">{sk.difficulty}</legend>
+          <legend class="field__label">{ui.difficulty}</legend>
           <div class="segmented" role="group">
             {[1, 2, 3].map((d) => {
               const on = settings.difficulties.includes(d);
@@ -298,7 +305,7 @@ export function Setup(props: {
                     })
                   }
                 >
-                  {sk.difficultyNames[d]}
+                  {ui.difficultyNames[d]}
                 </button>
               );
             })}
@@ -306,11 +313,11 @@ export function Setup(props: {
         </fieldset>
 
         <fieldset class="field">
-          <legend class="field__label">{sk.packs}</legend>
+          <legend class="field__label">{ui.packs}</legend>
           <div class="row row--between">
-            <span>{sk.packsSelected(props.enabled.length, props.packs.length)}</span>
+            <span>{ui.packsSelected(props.enabled.length, props.packs.length)}</span>
             <button type="button" class="btn btn--ghost btn--small" onClick={props.onPacks}>
-              {sk.choosePacks}
+              {ui.choosePacks}
             </button>
           </div>
         </fieldset>
@@ -318,7 +325,7 @@ export function Setup(props: {
         {props.error && <p class="error">{props.error}</p>}
         <div class="actions">
           <button type="submit" class="btn btn--primary btn--block">
-            {online ? sk.createRoom : sk.start}
+            {online ? ui.createRoom : ui.start}
           </button>
         </div>
       </form>
@@ -349,13 +356,13 @@ export function Packs(props: {
     const res = await parsePackFile(file.name, await file.text());
     if (res.pack) {
       const err = props.onImport(res.pack);
-      if (err && !err.startsWith("!")) setMsg({ ok: false, lines: [sk.importFailed, err] });
+      if (err && !err.startsWith("!")) setMsg({ ok: false, lines: [ui.importFailed, err] });
       else
         setMsg({
           ok: !err,
-          lines: [sk.importOk(res.pack.title, res.pack.questions.length), ...(err ? [err.slice(1)] : []), ...res.warnings],
+          lines: [ui.importOk(res.pack.title, res.pack.questions.length), ...(err ? [err.slice(1)] : []), ...res.warnings],
         });
-    } else setMsg({ ok: false, lines: [sk.importFailed, ...res.errors.slice(0, 12)] });
+    } else setMsg({ ok: false, lines: [ui.importFailed, ...res.errors.slice(0, 12)] });
   };
 
   const row = (p: Pack) => {
@@ -366,23 +373,23 @@ export function Packs(props: {
         <label class="pack__main" for={`pack-${p.id}`}>
           <span class="pack__title">
             {p.title}
-            {p.adult && <span class="badge badge--adult">{sk.adult}</span>}
-            {imported && <span class="badge">{sk.imported}</span>}
-            {props.fresh[p.id] > 0 && <span class="badge badge--new">{sk.newBadge(props.fresh[p.id])}</span>}
+            {p.adult && <span class="badge badge--adult">{ui.adult}</span>}
+            {imported && <span class="badge">{ui.imported}</span>}
+            {props.fresh[p.id] > 0 && <span class="badge badge--new">{ui.newBadge(props.fresh[p.id])}</span>}
           </span>
           {p.description && <span class="pack__desc">{p.description}</span>}
           {p.warnings && p.warnings.length > 0 && (
             <span class="pack__warnings">
-              <span class="visually-hidden">{sk.contentWarnings}: </span>
+              <span class="visually-hidden">{ui.contentWarnings}: </span>
               {p.warnings.map((w) => (
                 <span class="badge badge--warning" key={w}>
-                  {sk.warningNames[w]}
+                  {ui.warningNames[w]}
                 </span>
               ))}
             </span>
           )}
           <span class="pack__meta">
-            {sk.questionsCount(p.questions.length)} · {p.lang.toUpperCase()}
+            {ui.questionsCount(p.questions.length)} · {p.lang.toUpperCase()}
             {p.license !== "CC0-1.0" ? ` · ${p.license}` : ""}
           </span>
         </label>
@@ -395,7 +402,7 @@ export function Packs(props: {
         />
         {imported && (
           <button type="button" class="btn btn--ghost btn--small pack__remove" onClick={() => props.onRemoveImported(p.id)}>
-            {sk.remove}
+            {ui.remove}
           </button>
         )}
       </li>
@@ -403,7 +410,7 @@ export function Packs(props: {
   };
 
   const [query, setQuery] = useState("");
-  const groups = groupPacks(props.packs, props.importedIds);
+  const groups = groupPacks(props.packs, props.importedIds, lang);
   const found = searchPacks(groups, query);
   const [open, setOpen] = useState<string[]>(() => {
     const saved = load<unknown>(KEYS.openGroups, []);
@@ -418,24 +425,24 @@ export function Packs(props: {
 
   return (
     <div class="screen screen--packs">
-      <TopBar title={sk.packs} onBack={props.onBack} />
+      <TopBar title={ui.packs} onBack={props.onBack} />
       <div class="row">
         <button type="button" class="btn btn--small" onClick={() => props.onSetAll(true)}>
-          {sk.allOn}
+          {ui.allOn}
         </button>
         <button type="button" class="btn btn--small" onClick={() => props.onSetAll(false)}>
-          {sk.allOff}
+          {ui.allOff}
         </button>
       </div>
       <div class="field pack-search">
         <label class="visually-hidden" for="pack-search">
-          {sk.searchPacks}
+          {ui.searchPacks}
         </label>
         <input
           id="pack-search"
           type="search"
           class="input"
-          placeholder={sk.searchPacksPlaceholder}
+          placeholder={ui.searchPacksPlaceholder}
           value={query}
           onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
         />
@@ -444,7 +451,7 @@ export function Packs(props: {
         found.length ? (
           <ul class="pack-list">{found.map(row)}</ul>
         ) : (
-          <p class="field__hint">{sk.noPacksFound}</p>
+          <p class="field__hint">{ui.noPacksFound}</p>
         )
       ) : (
         <div class="pack-groups">
@@ -470,18 +477,18 @@ export function Packs(props: {
                     <span class="pack-group__text">
                       <span class="field__label pack-group__title">
                         {g.label}
-                        {fresh > 0 && <span class="badge badge--new">{sk.newBadge(fresh)}</span>}
+                        {fresh > 0 && <span class="badge badge--new">{ui.newBadge(fresh)}</span>}
                       </span>
-                      <span class="pack__meta pack-group__meta">{sk.groupMeta(on, g.packs.length, questions)}</span>
+                      <span class="pack__meta pack-group__meta">{ui.groupMeta(on, g.packs.length, questions)}</span>
                     </span>
                   </button>
                   <button
                     type="button"
                     class="btn btn--ghost btn--small pack-group__toggle"
-                    aria-label={allOn ? sk.groupOffLabel(g.label) : sk.groupOnLabel(g.label)}
+                    aria-label={allOn ? ui.groupOffLabel(g.label) : ui.groupOnLabel(g.label)}
                     onClick={() => props.onSetMany(g.packs.map((p) => p.id), !allOn)}
                   >
-                    {allOn ? sk.groupOff : sk.groupOn}
+                    {allOn ? ui.groupOff : ui.groupOn}
                   </button>
                 </div>
                 {isOpen && (
@@ -496,10 +503,10 @@ export function Packs(props: {
       )}
       <section class="field">
         <label class="btn btn--block file-btn" for="import-file">
-          {sk.importPack}
+          {ui.importPack}
         </label>
         <input id="import-file" type="file" accept=".yaml,.yml,.json,application/json,text/yaml" class="visually-hidden" onChange={handleFile} />
-        <p class="field__hint">{sk.importHint}</p>
+        <p class="field__hint">{ui.importHint}</p>
         {msg && (
           <div class={msg.ok ? "notice" : "error"} role="status">
             {msg.lines.map((l) => (
@@ -528,10 +535,18 @@ export function SettingsScreen(props: {
   const s = props.settings ?? DEFAULT_SETTINGS;
   return (
     <div class="screen screen--settings">
-      <TopBar title={sk.settings} onBack={props.onBack} />
+      <TopBar title={ui.settings} onBack={props.onBack} />
       <div class="stack">
+        <Segmented<Lang>
+          id="lang"
+          label={ui.language}
+          value={lang}
+          options={LANGS.map((l) => ({ value: l.id, label: l.label }))}
+          onChange={switchLang}
+        />
+
         <fieldset class="field">
-          <legend class="field__label">{sk.design}</legend>
+          <legend class="field__label">{ui.design}</legend>
           <ul class="design-list">
             {DESIGNS.map((d) => (
               <li>
@@ -542,89 +557,89 @@ export function SettingsScreen(props: {
                   onClick={() => props.onDesign(d.id)}
                 >
                   <span class="design-choice__swatch" style={{ background: d.themeColor }} aria-hidden="true" />
-                  <span class="design-choice__name">{d.name}</span>
-                  <span class="design-choice__desc">{d.description}</span>
+                  <span class="design-choice__name">{designText(d).name}</span>
+                  <span class="design-choice__desc">{designText(d).description}</span>
                 </button>
               </li>
             ))}
           </ul>
           <button type="button" class="btn btn--ghost btn--small" onClick={props.onGallery}>
-            {sk.designs} →
+            {ui.designs} →
           </button>
         </fieldset>
 
         <Segmented<WipeRule>
           id="wipe"
-          label={sk.wipeRule}
+          label={ui.wipeRule}
           value={s.wipe}
           options={[
-            { value: "always", label: sk.wipeAlways },
-            { value: "firstFree", label: sk.wipeFirstFree },
+            { value: "always", label: ui.wipeAlways },
+            { value: "firstFree", label: ui.wipeFirstFree },
           ]}
           onChange={(wipe) => props.onSettings({ ...s, wipe })}
         />
 
         <Segmented<string>
           id="show-count"
-          label={sk.showCorrectCount}
+          label={ui.showCorrectCount}
           value={s.showCorrectCount ? "on" : "off"}
           options={[
-            { value: "off", label: sk.off },
-            { value: "on", label: sk.on },
+            { value: "off", label: ui.off },
+            { value: "on", label: ui.on },
           ]}
           onChange={(v) => props.onSettings({ ...s, showCorrectCount: v === "on" })}
         />
-        <p class="field__hint">{sk.showCorrectCountHint}</p>
+        <p class="field__hint">{ui.showCorrectCountHint}</p>
 
         <Segmented<string>
           id="last-picks"
-          label={sk.lastPicks}
+          label={ui.lastPicks}
           value={s.lastPicks ? "on" : "off"}
           options={[
-            { value: "on", label: sk.on },
-            { value: "off", label: sk.off },
+            { value: "on", label: ui.on },
+            { value: "off", label: ui.off },
           ]}
           onChange={(v) => props.onSettings({ ...s, lastPicks: v === "on" })}
         />
-        <p class="field__hint">{sk.lastPicksHint}</p>
+        <p class="field__hint">{ui.lastPicksHint}</p>
 
         <Segmented<string>
           id="reveal-each"
-          label={sk.revealEach}
+          label={ui.revealEach}
           value={s.revealEach ? "on" : "off"}
           options={[
-            { value: "on", label: sk.revealEachOn },
-            { value: "off", label: sk.revealEachOff },
+            { value: "on", label: ui.revealEachOn },
+            { value: "off", label: ui.revealEachOff },
           ]}
           onChange={(v) => props.onSettings({ ...s, revealEach: v === "on" })}
         />
-        <p class="field__hint">{sk.revealEachHint}</p>
+        <p class="field__hint">{ui.revealEachHint}</p>
 
         <Segmented<string>
           id="haptics"
-          label={sk.haptics}
+          label={ui.haptics}
           value={s.haptics ? "on" : "off"}
           options={[
-            { value: "on", label: sk.on },
-            { value: "off", label: sk.off },
+            { value: "on", label: ui.on },
+            { value: "off", label: ui.off },
           ]}
           onChange={(v) => props.onSettings({ ...s, haptics: v === "on" })}
         />
-        <p class="field__hint">{sk.hapticsHint}</p>
+        <p class="field__hint">{ui.hapticsHint}</p>
 
         <Segmented<string>
           id="sound"
-          label={sk.sound}
+          label={ui.sound}
           value={s.sound ? "on" : "off"}
           options={[
-            { value: "off", label: sk.off },
-            { value: "on", label: sk.on },
+            { value: "off", label: ui.off },
+            { value: "on", label: ui.on },
           ]}
           onChange={(v) => props.onSettings({ ...s, sound: v === "on" })}
         />
 
         <fieldset class="field">
-          <legend class="field__label">{sk.seenCount(props.seenCount)}</legend>
+          <legend class="field__label">{ui.seenCount(props.seenCount)}</legend>
           <button
             type="button"
             class="btn btn--small"
@@ -633,38 +648,38 @@ export function SettingsScreen(props: {
               setDone(true);
             }}
           >
-            {sk.resetSeen}
+            {ui.resetSeen}
           </button>
-          {done && <p class="notice">{sk.resetSeenDone}</p>}
+          {done && <p class="notice">{ui.resetSeenDone}</p>}
         </fieldset>
 
         <fieldset class="field">
-          <legend class="field__label">{sk.about}</legend>
-          <p>{sk.aboutText}</p>
+          <legend class="field__label">{ui.about}</legend>
+          <p>{ui.aboutText}</p>
           <p>
             <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
-              {sk.sourceCode}
+              {ui.sourceCode}
             </a>
             {" · "}
             <a href={REPORT_FORM_URL} target="_blank" rel="noopener noreferrer">
-              {sk.reportQuestion}
+              {ui.reportQuestion}
             </a>
           </p>
           {confirmClear ? (
             <div class="confirm">
-              <p>{sk.clearDataConfirm}</p>
+              <p>{ui.clearDataConfirm}</p>
               <div class="row">
                 <button type="button" class="btn btn--danger btn--small" onClick={props.onClearAll}>
-                  {sk.yes}
+                  {ui.yesClear}
                 </button>
                 <button type="button" class="btn btn--small" onClick={() => setConfirmClear(false)}>
-                  {sk.no}
+                  {ui.no}
                 </button>
               </div>
             </div>
           ) : (
             <button type="button" class="btn btn--ghost btn--small" onClick={() => setConfirmClear(true)}>
-              {sk.clearData}
+              {ui.clearData}
             </button>
           )}
         </fieldset>
@@ -676,9 +691,9 @@ export function SettingsScreen(props: {
 export function Rules({ onBack }: { onBack: () => void }) {
   return (
     <div class="screen screen--rules">
-      <TopBar title={sk.rules} onBack={onBack} />
+      <TopBar title={ui.rules} onBack={onBack} />
       <div class="stack rules">
-        {sk.rulesSections.map((sec) => (
+        {ui.rulesSections.map((sec) => (
           <section class="field">
             <h2 class="field__label">{sec.title}</h2>
             {sec.body.map((t) => (

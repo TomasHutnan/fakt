@@ -2,9 +2,10 @@
  * Parse a typed number guess. Accepts a decimal comma or point, spaces as thousands
  * separators, and "1.234.567" / "1,234,567" / "1.234,5" style grouping. On a
  * whole-number question (decimals = 0), "1.400" or "1,400" means 1400, not 1.4.
+ * With `commaGroups` (English), "1,400" is 1400 even on a question that asks for decimals.
  * Returns NaN for anything else (letters, units, stray symbols).
  */
-export function parseNumber(raw: string, decimals = 2): number {
+export function parseNumber(raw: string, decimals = 2, commaGroups = false): number {
   let s = raw.replace(/[\s  ]/g, "").replace(/^[−–]/, "-");
   if (!/^-?[\d.,]+$/.test(s)) return NaN;
   const neg = s.startsWith("-");
@@ -30,7 +31,7 @@ export function parseNumber(raw: string, decimals = 2): number {
     } else {
       const head = s.slice(0, last);
       const tail = s.slice(last + 1);
-      const thousands = decimals === 0 && /^\d{3}$/.test(tail) && /^[1-9]\d{0,2}$/.test(head);
+      const thousands = (decimals === 0 || (commaGroups && s[last] === ",")) && /^\d{3}$/.test(tail) && /^[1-9]\d{0,2}$/.test(head);
       intPart = thousands ? head + tail : head;
       frac = thousands ? "" : tail;
     }

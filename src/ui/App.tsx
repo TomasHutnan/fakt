@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
-import { onByDefault, type Pack } from "../content/types.ts";
+import { type Pack } from "../content/types.ts";
 import { applyDesign, DEFAULT_DESIGN } from "../designs/index.ts";
 import { DEFAULT_SETTINGS, newGame, reduce, type Action, type GameState, type Settings } from "../engine/game.ts";
 import { randomSeed } from "../engine/rng.ts";
@@ -15,7 +15,8 @@ import { RoomClient, seatIsDead, type StoredSeat } from "../net/client.ts";
 import { isCode, normalizeCode, PROTOCOL, type ClientMessage } from "../net/protocol.ts";
 import type { RoomSettings } from "../engine/room.ts";
 import { demoRoom } from "./demo.ts";
-import { sk } from "./sk.ts";
+import { lang, langKey, ui } from "./i18n.ts";
+import { addedPacks, carryOver, isForeign, startsOn } from "./packLang.ts";
 import { validatePack } from "../content/validate.ts";
 import { clearAll, KEYS, load, save } from "./storage.ts";
 
@@ -45,7 +46,7 @@ export function App() {
   const [builtIn, setBuiltIn] = useState<Pack[] | null>(demo ? [DEMO_PACK] : null);
   const [loadError, setLoadError] = useState(false);
   const [imported, setImported] = useState<Pack[]>(() => (demo ? [] : loadImported()));
-  const [enabled, setEnabled] = useState<string[] | null>(() => (demo ? ["demo"] : load(KEYS.enabledPacks, null)));
+  const [enabled, setEnabled] = useState<string[] | null>(() => (demo ? ["demo"] : load(langKey(KEYS.enabledPacks), null)));
   const [settings, setSettings] = useState<Settings>(loadSettings);
   const [players, setPlayers] = useState<string[]>(() => (demo ? ["Zuzka", "Maroš", "Ivka"] : load(KEYS.players, [])));
   const [seen, setSeen] = useState<string[]>(() => (demo ? [] : load(KEYS.seen, [])));
@@ -74,29 +75,42 @@ export function App() {
 
   useEffect(() => {
     if (demo) return;
-    loadBuiltInPacks()
+    loadBuiltInPacks(lang)
       .then((list) => {
         setBuiltIn(list);
+        const own = list.filter((p) => !isForeign(p, lang));
         // Packs added since the last visit get their default (on unless adult or defaultOn: false),
         // even when the player has already changed the selection.
-        const known = load<unknown>(KEYS.knownPacks, null);
-        const saved = load<unknown>(KEYS.enabledPacks, null);
+        const known = load<unknown>(langKey(KEYS.knownPacks), null);
+        const saved = load<unknown>(langKey(KEYS.enabledPacks), null);
         if (Array.isArray(saved) && Array.isArray(known)) {
-          const added = list.filter((p) => !known.includes(p.id) && onByDefault(p) && !saved.includes(p.id));
+          const added = addedPacks(list, lang, known, saved);
           if (added.length) {
             const ids = [...saved, ...added.map((p) => p.id)];
             setEnabled(ids);
-            save(KEYS.enabledPacks, ids);
+            save(langKey(KEYS.enabledPacks), ids);
+          }
+        } else if (saved === null) {
+          // No choice made in this language yet: follow the one made in the other language.
+          const other = lang === "sk" ? "en" : "sk";
+          const ids = carryOver(list, lang, load(langKey(KEYS.enabledPacks, other), null), load(langKey(KEYS.knownPacks, other), null));
+          if (ids) {
+            // Imported packs belong to no language: the ones that are on stay on.
+            const fromOther = load<string[]>(langKey(KEYS.enabledPacks, other), []);
+            const all = [...ids, ...imported.map((p) => p.id).filter((id) => fromOther.includes(id) && !ids.includes(id))];
+            setEnabled(all);
+            save(langKey(KEYS.enabledPacks), all);
           }
         }
         // No question list yet: packs from the last visit count as known (all of them on a first visit),
         // so packs added since then still show up as new.
         if (!loadKnownQuestions()) {
-          const all = questionIds(Array.isArray(known) ? list.filter((p) => known.includes(p.id)) : list);
+          const all = questionIds(Array.isArray(known) ? own.filter((p) => known.includes(p.id)) : own);
           setKnownQuestions(all);
-          save(KEYS.knownQuestions, all);
+          save(langKey(KEYS.knownQuestions), all);
         }
-        save(KEYS.knownPacks, list.map((p) => p.id));
+        // Only packs in this language: one that gets a version later then counts as new.
+        save(langKey(KEYS.knownPacks), own.map((p) => p.id));
       })
       .catch(() => setLoadError(true));
   }, []);
@@ -111,6 +125,7 @@ export function App() {
     const out: Record<string, number> = {};
     if (!knownQuestions || !builtIn) return out;
     for (const p of builtIn) {
+      if (isForeign(p, lang)) continue;
       const known = new Set(knownQuestions[p.id] ?? []);
       const n = p.questions.filter((q) => !known.has(q.id)).length;
       if (n) out[p.id] = n;
@@ -119,13 +134,13 @@ export function App() {
   }, [knownQuestions, builtIn]);
   const markKnown = () => {
     if (!builtIn || Object.keys(fresh).length === 0) return;
-    const all = questionIds(builtIn);
+    const all = questionIds(builtIn.filter((p) => !isForeign(p, lang)));
     setKnownQuestions(all);
-    persist(KEYS.knownQuestions, all);
+    persist(langKey(KEYS.knownQuestions), all);
   };
 
-  // Default selection: everything except adult and opt-in packs.
-  const enabledIds = enabled ?? packs.filter(onByDefault).map((p) => p.id);
+  // Default selection: everything in the UI language except adult and opt-in packs.
+  const enabledIds = enabled ?? packs.filter((p) => startsOn(p, lang)).map((p) => p.id);
   const activeIds = enabledIds.filter((id) => packs.some((p) => p.id === id));
 
   // Persist (never in demo mode, so the gallery cannot overwrite a real game).
@@ -204,7 +219,7 @@ export function App() {
 
   /** Creates a room on the server with this device's enabled packs. */
   const createRoom = (name: string, s: Settings) => {
-    if (!name) return setSetupError(sk.roomErrors.badName);
+    if (!name) return setSetupError(ui.roomErrors.badName);
     const rs: RoomSettings = {
       mode: s.mode,
       rounds: s.rounds,
@@ -231,7 +246,7 @@ export function App() {
     const settingsWithPacks = { ...s, packIds: activeIds };
     const g = newGame({ players: names, settings: settingsWithPacks, packs, seen: new Set(seen), seed: randomSeed() });
     if (!g) {
-      setSetupError(sk.noQuestions);
+      setSetupError(ui.noQuestions);
       if (!remember) setScreen("setup");
       return;
     }
@@ -248,7 +263,7 @@ export function App() {
 
   const updateEnabled = (ids: string[]) => {
     setEnabled(ids);
-    persist(KEYS.enabledPacks, ids);
+    persist(langKey(KEYS.enabledPacks), ids);
   };
 
   const lastPlayers = players.map((n) => n.trim()).filter(Boolean);
@@ -307,8 +322,8 @@ export function App() {
         />
       );
 
-    if (!builtIn && !loadError) return <div class="screen screen--loading"><p class="loading">{sk.loading}</p></div>;
-    if (loadError && !builtIn) return <div class="screen screen--loading"><p class="error">{sk.loadError}</p></div>;
+    if (!builtIn && !loadError) return <div class="screen screen--loading"><p class="loading">{ui.loading}</p></div>;
+    if (loadError && !builtIn) return <div class="screen screen--loading"><p class="error">{ui.loadError}</p></div>;
 
     switch (screen) {
       case "rules":
@@ -361,16 +376,19 @@ export function App() {
             enabled={activeIds}
             fresh={fresh}
             onToggle={(id, on) => updateEnabled(on ? [...activeIds, id] : activeIds.filter((x) => x !== id))}
-            onSetAll={(on) => updateEnabled(on ? packs.map((p) => p.id) : [])}
+            onSetAll={(on) => updateEnabled(
+                // "All" leaves out packs in a language the player may not read; their section has its own switch.
+                on ? packs.filter((p) => !isForeign(p, lang) || imported.includes(p) || activeIds.includes(p.id)).map((p) => p.id) : [],
+              )}
             onSetMany={(ids, on) =>
               updateEnabled(on ? [...activeIds, ...ids.filter((id) => !activeIds.includes(id))] : activeIds.filter((id) => !ids.includes(id)))
             }
             onImport={(p) => {
-              if (builtIn?.some((b) => b.id === p.id)) return sk.importClash(p.id);
+              if (builtIn?.some((b) => b.id === p.id)) return ui.importClash(p.id);
               const next = [...imported.filter((x) => x.id !== p.id), p];
               setImported(next);
               if (!activeIds.includes(p.id)) updateEnabled([...activeIds, p.id]);
-              return persist(KEYS.imported, next) ? null : sk.importNotSaved;
+              return persist(KEYS.imported, next) ? null : ui.importNotSaved;
             }}
             onRemoveImported={(id) => {
               const next = imported.filter((x) => x.id !== id);
@@ -458,7 +476,7 @@ function loadSettings(): Settings {
 function loadImported(): Pack[] {
   const raw = load<unknown>(KEYS.imported, []);
   if (!Array.isArray(raw)) return [];
-  return raw.map((p) => validatePack(p).pack).filter((p): p is Pack => p !== null);
+  return raw.map((p) => validatePack(p, { lang }).pack).filter((p): p is Pack => p !== null);
 }
 
 /** A saved game is only resumed if it has the current shape; otherwise it is dropped. */
@@ -496,7 +514,7 @@ function questionIds(packs: Pack[]): Record<string, string[]> {
 }
 
 function loadKnownQuestions(): Record<string, string[]> | null {
-  const raw = load<unknown>(KEYS.knownQuestions, null);
+  const raw = load<unknown>(langKey(KEYS.knownQuestions), null);
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
   return Object.values(raw).every(Array.isArray) ? (raw as Record<string, string[]>) : null;
 }

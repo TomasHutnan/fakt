@@ -101,7 +101,7 @@ questions:
         why: "Bodovaciu súťaž vyhral sedemkrát, viac ako ktokoľvek pred ním."
       - text: "Martina Navrátilová: najviac titulov z Wimbledonu v dvojhre"
         why: "Rodáčka z Prahy vyhrala Wimbledon deväťkrát."
-      - text: "Jarmila Kratochvílová: najstarší platný individuálny svetový rekord v atletike"
+      - text: "Jarmila Kratochvílová: najstarší platný individuálny svetový rekord v atletike pod holým nebom"
         why: "800 m za 1:53,28 zabehla v Mníchove v roku 1983 a dodnes ho nikto neprekonal."
       - text: "Ester Ledecká: zlato v lyžovaní aj na snouborde na jednej olympiáde"
         why: "V Pjongčangu 2018 vyhrala super-G aj paralelný obrovský slalom, žiadna žena to predtým nedokázala."
@@ -173,9 +173,9 @@ questions:
         why: "23 zlatých a 28 medailí celkovo, z toho osem zlatých len v Pekingu 2008."
       - text: "Najviac grandslamov v dvojhre mužov: Novak Djokovič"
         why: "Má ich 24, viac ako ktorýkoľvek iný muž v histórii."
-      - text: "Najviac gólov za reprezentáciu: Cristiano Ronaldo"
-        why: "Za Portugalsko ich nastrieľal vyše 140, viac ako ktorýkoľvek iný hráč."
-      - text: "Svetový rekord v skoku o žrdi: Armand Duplantis"
+      - text: "Najviac gólov za mužskú reprezentáciu: Cristiano Ronaldo"
+        why: "Za Portugalsko ich nastrieľal vyše 140, viac ako ktorýkoľvek iný muž."
+      - text: "Svetový rekord mužov v skoku o žrdi: Armand Duplantis"
         why: "Švéd ho zlepšuje po centimetri, dnes je na 6,31 m."
     wrong:
       - text: "Najviac gólov v histórii NHL: Wayne Gretzky"
@@ -186,11 +186,11 @@ questions:
         why: "Jordan má 32 292 bodov, LeBron vyše 43 000."
       - text: "Najviac grandslamov v dvojhre mužov: Rafael Nadal"
         why: "Nadal má rekordných 14 titulov z Roland Garros, ale celkovo menej ako Djokovič."
-      - text: "Najviac gólov za reprezentáciu: Lionel Messi"
+      - text: "Najviac gólov za mužskú reprezentáciu: Lionel Messi"
         why: "Za Argentínu dal vyše 120 gólov, Ronaldo je však pred ním."
       - text: "Najviac olympijských zlatých medailí: Carl Lewis"
         why: "Lewis má deväť zlatých, Phelps 23."
-      - text: "Svetový rekord v skoku o žrdi: Sergej Bubka"
+      - text: "Svetový rekord mužov v skoku o žrdi: Sergej Bubka"
         why: "Rekord stratil v roku 2014, keď ho prekonal Renaud Lavillenie."
 
   - id: prirodne-rekordy
@@ -435,7 +435,7 @@ questions:
     tags: [historia]
     items:
       - { text: Rýchlostný rekord lietadla SR-71, value: 1976, why: "Najrýchlejšie prúdové lietadlo s posádkou." }
-      - { text: "Kratochvílová, 800 m za 1:53,28", value: 1983, why: "Najstarší platný individuálny rekord v atletike." }
+      - { text: "Kratochvílová, 800 m za 1:53,28", value: 1983, why: "Najstarší platný individuálny rekord v atletike pod holým nebom." }
       - { text: "Kolský vrt, 12 262 m hĺbky", value: 1989, why: "Najhlbšia diera vyvŕtaná človekom." }
       - { text: "Poľakov, 437 dní vo vesmíre", value: 1995, why: "Na Zem sa vrátil v marci 1995." }
       - { text: "ThrustSSC, 1 228 km/h", value: 1997, why: "Prvé auto rýchlejšie ako zvuk." }

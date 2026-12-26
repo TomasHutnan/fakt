@@ -1,0 +1,612 @@
+id: svet-firmy-znacky
+title: "Companies and brands"
+description: "Who owns whom, where the names came from, what tech firms were bought for and which countries brands come from."
+category: peniaze
+lang: en
+adult: false
+version: 1
+omitted:
+  domace-znacky-cudzi-majitelia: "about which Czech and Slovak brands have foreign owners; most of the brands are unknown abroad"
+  nod-skratka: "the answer is a Slovak pun on the title of a Czechoslovak TV series, which means nothing in English"
+questions:
+  - id: unilever-znacky
+    basis: "3381df03"
+    type: pick
+    prompt: "Which of these brands belong to Unilever?"
+    adapted: "Axe and Rexona also show the names they are sold under in Britain (Lynx, Sure), as given in their reasons."
+    difficulty: 2
+    asOf: "2026-11"
+    tags: [vlastníci, drogéria]
+    source: "https://www.unilever.com/brands/"
+    note: "Further sources: en.wikipedia.org/wiki/Unilever, /The_Magnum_Ice_Cream_Company, /Nivea, /Fa_(brand), /Head_%26_Shoulders, /Maggi, /Old_Spice"
+    correct:
+      - { text: "Dove", why: "Dove soaps and cosmetics are one of Unilever's biggest brands." }
+      - { text: "Axe (Lynx)", why: "One deodorant with two names: it is sold as Lynx in Britain and Ireland." }
+      - { text: "Rexona (Sure)", why: "In Britain the same deodorant is called Sure." }
+      - { text: "Knorr", why: "Unilever bought Knorr soups and stock cubes in 2000." }
+      - { text: "Hellmann's", why: "Hellmann's mayonnaise also came to Unilever in 2000." }
+      - { text: "Domestos", why: "The toilet cleaner is in Unilever's portfolio." }
+      - { text: "Cif", why: "The cream cleaner for the kitchen is a Unilever brand too." }
+      - { text: "Vaseline", why: "Vaseline petroleum jelly and lotions are also from Unilever's portfolio." }
+    wrong:
+      - { text: "Nivea", why: "It belongs to Germany's Beiersdorf; the name comes from the Latin niveus, snow-white." }
+      - { text: "Fa", why: "Fa shower gels belong to Germany's Henkel." }
+      - { text: "Gillette", why: "The razors belong to Procter & Gamble, which bought Gillette in 2005." }
+      - { text: "Head & Shoulders", why: "The anti-dandruff shampoo is made by Procter & Gamble." }
+      - { text: "Maggi", why: "It belongs to Nestlé; Maggi started in Switzerland in 1886." }
+      - { text: "Magnum", why: "It did until 2025, when Unilever split off its ice cream into a separate business, The Magnum Ice Cream Company." }
+
+  - id: nestle-znacky
+    basis: "1a2f844e"
+    type: pick
+    prompt: "Which of these brands belong to the Swiss company Nestlé?"
+    difficulty: 1
+    asOf: "2026-11"
+    tags: [vlastníci, sladkosti]
+    source: "https://www.nestle.com/brands; https://en.wikipedia.org/wiki/Nestl%C3%A9"
+    note: "Further sources: cs.wikipedia.org/wiki/Orion_(čokoládovna), en.wikipedia.org/wiki/Mars_Inc., /Mondelez_International, /Ferrero_SpA, /Haribo, /Lindt_%26_Sprüngli"
+    correct:
+      - { text: "Nescafé", why: "Instant coffee, one of Nestlé's best-known brands." }
+      - { text: "Nespresso", why: "The capsule coffee business is a separate Nestlé subsidiary." }
+      - { text: "KitKat", why: "Crispy wafers in chocolate, a Nestlé brand." }
+      - { text: "Maggi", why: "Soups, stock cubes and seasonings, a Nestlé brand." }
+      - { text: "Purina", why: "Dog and cat food, a Nestlé brand." }
+      - { text: "Perrier", why: "The French sparkling mineral water is a Nestlé brand too." }
+    wrong:
+      - { text: "Milka", why: "The purple cow belongs to the US group Mondelez." }
+      - { text: "Twix", why: "The two bars in one pack are made by the family company Mars." }
+      - { text: "Nutella", why: "A spread from Italy's Ferrero, on sale since 1964." }
+      - { text: "Haribo", why: "German gummy bears from Bonn." }
+      - { text: "Oreo", why: "The biscuits belong to Mondelez." }
+      - { text: "Lindt", why: "Swiss, yes, but it is an independent company, Lindt & Sprüngli." }
+
+  - id: pg-znacky
+    basis: "7a15ef0e"
+    type: pick
+    prompt: "Which of these brands belong to the US company Procter & Gamble today?"
+    difficulty: 2
+    asOf: "2026-11"
+    tags: [vlastníci, drogéria]
+    source: "https://us.pg.com/brands/; https://de.pg.com/marken-und-produkte/; https://en.wikipedia.org/wiki/Procter_%26_Gamble"
+    note: "Further sources: en.wikipedia.org/wiki/Fairy_(brand), /Downy, /Duracell, /Pringles, /Nivea, /Fa_(brand)"
+    correct:
+      - { text: "Gillette", why: "Razors and shaving products, one of P&G's biggest brands." }
+      - { text: "Pampers", why: "The nappies are one of P&G's biggest brands." }
+      - { text: "Ariel", why: "A P&G laundry detergent." }
+      - { text: "Oral-B", why: "Toothbrushes, including electric ones, from P&G." }
+      - { text: "Old Spice", why: "Men's grooming products from P&G." }
+      - { text: "Pantene", why: "Shampoos and conditioners from P&G." }
+      - { text: "Fairy", why: "A washing-up liquid that P&G sells in Europe." }
+      - { text: "Lenor", why: "A fabric conditioner P&G sells in Europe; in the US it has a similar one under another name." }
+      - { text: "Braun", why: "German shavers and electric personal care appliances." }
+    wrong:
+      - { text: "Duracell", why: "In 2016 P&G handed the batteries to Warren Buffett's Berkshire Hathaway in a swap." }
+      - { text: "Pringles", why: "P&G sold them to Kellogg in 2012; today they belong to Mars." }
+      - { text: "Nivea", why: "The cream in the blue tin is made by Germany's Beiersdorf." }
+      - { text: "Fa", why: "It belongs to Germany's Henkel." }
+      - { text: "Dove", why: "Dove is a brand of the rival Unilever." }
+
+  - id: vw-koncern
+    basis: "a9d65ccb"
+    type: pick
+    prompt: "Which of these brands are part of the Volkswagen Group?"
+    difficulty: 1
+    asOf: "2026-11"
+    tags: [vlastníci, autá]
+    source: "https://www.volkswagen-group.com/en/brands-and-models-15811; https://annualreport2022.volkswagenag.com/group-management-report/structure-and-business-activities.html; https://en.wikipedia.org/wiki/Volkswagen_Group"
+    note: "Further sources: en.wikipedia.org/wiki/Rolls-Royce_Motor_Cars, /Mini_(marque), /Volvo_Cars, /Jaguar_Land_Rover, /Ferrari, /Stellantis"
+    correct:
+      - { text: "Škoda", why: "The Czech carmaker is one of the group's main brands." }
+      - { text: "Audi", why: "The brand with four rings is part of the group." }
+      - { text: "SEAT", why: "A Spanish carmaker." }
+      - { text: "Cupra", why: "It began as the sporty version of another Spanish brand's models and is now a brand of its own." }
+      - { text: "Porsche", why: "The sports cars from Stuttgart are part of the group." }
+      - { text: "Lamborghini", why: "The Italian supercars are part of the group." }
+      - { text: "Bentley", why: "The British luxury cars are part of the group." }
+      - { text: "Ducati", why: "The Italian motorbikes are part of the group." }
+      - { text: "Scania", why: "The Swedish trucks come under the Traton group, which VW owns." }
+    wrong:
+      - { text: "Rolls-Royce", why: "Rolls-Royce Motor Cars is owned by BMW." }
+      - { text: "Mini", why: "The British brand belongs to BMW, which has sold the new Mini since 2001." }
+      - { text: "Volvo", why: "The Swedish car brand is majority-owned by China's Geely." }
+      - { text: "Jaguar", why: "Together with Land Rover, it belongs to India's Tata group." }
+      - { text: "Ferrari", why: "An independent company, separated from Fiat in 2016." }
+      - { text: "Alfa Romeo", why: "It belongs to Stellantis." }
+
+  - id: stellantis-znacky
+    basis: "a0e564c2"
+    type: pick
+    prompt: "Which of these car brands belong to Stellantis?"
+    difficulty: 2
+    asOf: "2026-11"
+    tags: [vlastníci, autá]
+    source: "https://whatcar.com/news/what-is-stellantis/n26975; https://en.wikipedia.org/wiki/Stellantis"
+    note: "Further sources: en.wikipedia.org/wiki/Automobile_Dacia, /Lada, /Kia, /Volkswagen_Group, /Smart_(marque)"
+    correct:
+      - { text: "Peugeot", why: "The French brand with a lion logo is part of Stellantis." }
+      - { text: "Citroën", why: "A French brand focused on comfort; within Stellantis it comes from the former PSA group." }
+      - { text: "Fiat", why: "The Italian brand is one of the foundations of Stellantis." }
+      - { text: "Opel", why: "A German brand whose British twin is Vauxhall." }
+      - { text: "Jeep", why: "American off-roaders, including the Wrangler." }
+      - { text: "Maserati", why: "An Italian luxury brand with an SUV called Grecale." }
+      - { text: "Lancia", why: "An Italian brand that was sold in Britain until 1994." }
+      - { text: "Dodge", why: "An American brand, in Stellantis alongside Chrysler and Ram." }
+      - { text: "Abarth", why: "It has a scorpion in its logo and specialises in small, fast cars." }
+    wrong:
+      - { text: "Renault", why: "French, but an independent rival of Peugeot." }
+      - { text: "Dacia", why: "The Romanian brand belongs to Renault." }
+      - { text: "Kia", why: "A South Korean brand from the Hyundai group." }
+      - { text: "Lada", why: "It belongs to Russia's AvtoVAZ." }
+      - { text: "SEAT", why: "The Spanish SEAT belongs to the Volkswagen Group." }
+
+  - id: lvmh-znacky
+    basis: "eb459bb7"
+    type: pick
+    prompt: "Which of these luxury brands belong to the French group LVMH?"
+    difficulty: 3
+    asOf: "2026-11"
+    tags: [vlastníci, móda]
+    source: "https://www.lvmh.com/en/our-maisons; https://en.wikipedia.org/wiki/LVMH"
+    note: "Further sources: en.wikipedia.org/wiki/Kering, /Chanel, /Hermès, /Rolex, /Cartier_(jeweler)"
+    correct:
+      - { text: "Louis Vuitton", why: "The monogram brand is right there in the group's name." }
+      - { text: "Moët & Chandon", why: "The champagne is the M in LVMH." }
+      - { text: "Hennessy", why: "The cognac is the H in LVMH." }
+      - { text: "Dior", why: "A Paris fashion house." }
+      - { text: "Sephora", why: "The beauty store chain is part of LVMH too." }
+      - { text: "Bulgari", why: "A Roman jeweller, listed by LVMH as Bvlgari." }
+      - { text: "Tiffany & Co.", why: "The New York jeweller is one of the group's houses." }
+      - { text: "Fendi", why: "An Italian fashion house from Rome." }
+      - { text: "Rimowa", why: "Even the German aluminium suitcases belong to the luxury group." }
+    wrong:
+      - { text: "Gucci", why: "It belongs to the rival French group Kering." }
+      - { text: "Balenciaga", why: "Another Kering brand." }
+      - { text: "Yves Saint Laurent", why: "The fashion house belongs to Kering." }
+      - { text: "Chanel", why: "A private company, owned by the Wertheimer brothers." }
+      - { text: "Hermès", why: "After 2010 the family firm fought off LVMH's move to buy up its shares." }
+      - { text: "Rolex", why: "The watchmaker is owned by the Hans Wilsdorf Foundation." }
+      - { text: "Cartier", why: "It belongs to the Swiss group Richemont." }
+
+  - id: meta-sluzby
+    basis: "d6e2750b"
+    type: pick
+    prompt: "Which of these apps and services belong to Meta (formerly Facebook)?"
+    difficulty: 1
+    asOf: "2026-11"
+    tags: [vlastníci, internet]
+    source: "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/; https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/; https://about.fb.com/news/2014/03/facebook-to-acquire-oculus/; https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Meta_Platforms"
+    note: "Further sources: en.wikipedia.org/wiki/Meta_Platforms, /Telegram_(software), /Viber, /Snap_Inc., /Signal_(software), /List_of_mergers_and_acquisitions_by_Amazon"
+    correct:
+      - { text: "Instagram", why: "In April 2012 Facebook announced it was buying it for about $1 billion in cash and shares." }
+      - { text: "WhatsApp", why: "In 2014 Facebook announced about $16 billion, plus another $3 billion in shares for founders and employees." }
+      - { text: "Messenger", why: "Facebook's chat was split off into a separate app." }
+      - { text: "Threads", why: "Meta's text-based social network, a rival to X." }
+      - { text: "Oculus", why: "In March 2014 Facebook announced it was buying the virtual reality headset maker for about $2 billion." }
+    wrong:
+      - { text: "Telegram", why: "It was founded by the brothers Pavel and Nikolai Durov." }
+      - { text: "Viber", why: "It belongs to Japan's Rakuten." }
+      - { text: "Snapchat", why: "It is owned by Snap Inc., controlled by its founders Evan Spiegel and Bobby Murphy." }
+      - { text: "Signal", why: "It is developed by the non-profit Signal Foundation." }
+      - { text: "Twitch", why: "Amazon bought the streaming platform in 2014." }
+
+  - id: alphabet-sluzby
+    basis: "f40cd0d0"
+    type: pick
+    prompt: "Which of these services and companies belong to Google or its parent company, Alphabet?"
+    difficulty: 2
+    asOf: "2026-11"
+    tags: [vlastníci, internet]
+    source: "https://googlepress.blogspot.com/2006/10/google-to-acquire-youtube-for-165_09.html; https://about.google/products/; https://blog.google/products/devices-services/fitbit-acquisition/; https://waymo.com/about/; https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Alphabet"
+    note: "Further sources: en.wikipedia.org/wiki/Waymo, /List_of_mergers_and_acquisitions_by_Amazon, /List_of_mergers_and_acquisitions_by_Microsoft"
+    correct:
+      - { text: "YouTube", why: "In 2006 Google announced it was buying it for $1.65 billion in shares." }
+      - { text: "Android", why: "The mobile operating system is one of Google's products." }
+      - { text: "Waze", why: "A navigation app where other drivers report accidents and police speed checks." }
+      - { text: "Fitbit", why: "Fitness trackers; Google completed the deal in January 2021." }
+      - { text: "DeepMind", why: "The London artificial intelligence lab is part of Google." }
+      - { text: "Nest", why: "Smart thermostats and other home devices." }
+      - { text: "Waymo", why: "The robotaxis started as a Google project; today it is a separate company under Alphabet." }
+    wrong:
+      - { text: "IMDb", why: "Amazon bought the film database back in 1998." }
+      - { text: "Audible", why: "The audiobook company has belonged to Amazon since 2008." }
+      - { text: "Minecraft", why: "Microsoft bought the studio Mojang for $2.5 billion in 2014." }
+      - { text: "Spotify", why: "An independent Swedish company." }
+      - { text: "Ring", why: "Amazon bought the Ring video doorbell company in 2018." }
+
+  - id: inditex-znacky
+    basis: "8dd671c5"
+    type: pick
+    prompt: "Which of these fashion chains belong to the Spanish group Inditex?"
+    difficulty: 1
+    asOf: "2026-11"
+    tags: [vlastníci, móda]
+    source: "https://www.inditex.com/itxcomweb/en/brands; https://en.wikipedia.org/wiki/Inditex"
+    note: "Further sources: en.wikipedia.org/wiki/Mango_(retailer), /H%26M, /Primark, /LPP_(company), /Uniqlo"
+    correct:
+      - { text: "Zara", why: "The group's flagship brand; people often use its name for the whole group." }
+      - { text: "Bershka", why: "A cheaper Inditex brand for young people." }
+      - { text: "Pull&Bear", why: "Another Inditex brand, although it sounds rather American." }
+      - { text: "Massimo Dutti", why: "It sounds Italian, but it is a Spanish brand owned by Inditex." }
+      - { text: "Stradivarius", why: "Another women's fashion brand from Inditex." }
+      - { text: "Oysho", why: "Lingerie and sportswear from Inditex." }
+      - { text: "Zara Home", why: "Home accessories and textiles from Inditex." }
+    wrong:
+      - { text: "Mango", why: "Spanish, but an independent company from Catalonia, founded by the Andic brothers." }
+      - { text: "H&M", why: "A Swedish rival from Västerås." }
+      - { text: "COS", why: "It belongs to Sweden's H&M group." }
+      - { text: "Primark", why: "An Irish chain founded in Dublin." }
+      - { text: "Reserved", why: "A Polish brand of the LPP group from Gdańsk." }
+      - { text: "Uniqlo", why: "A Japanese chain owned by Fast Retailing." }
+
+  - id: ferrero-sladkosti
+    basis: "e50837c6"
+    type: pick
+    prompt: "Which of these sweet treats are made by the Italian company Ferrero?"
+    difficulty: 1
+    asOf: "2026-11"
+    tags: [vlastníci, sladkosti]
+    source: "https://www.ferrero.com/int/en/our-brands/all-ferrero-brands; https://en.wikipedia.org/wiki/Ferrero_SpA"
+    note: "Further sources: en.wikipedia.org/wiki/Mars_Inc., /Mondelez_International, /Nestl%C3%A9"
+    correct:
+      - { text: "Nutella", why: "A hazelnut and chocolate spread." }
+      - { text: "Kinder Surprise", why: "Kinder is a whole family of Ferrero sweets." }
+      - { text: "Ferrero Rocher", why: "The balls in gold foil carry the company's name." }
+      - { text: "Raffaello", why: "Coconut balls in white wrapping." }
+      - { text: "Tic Tac", why: "The mints in the see-through box are from Ferrero." }
+      - { text: "Mon Chéri", why: "Chocolates with a cherry in liqueur." }
+      - { text: "Hanuta", why: "Hazelnut wafers, also from Ferrero." }
+      - { text: "Royal Dansk", why: "Even the Danish butter cookies belong to Ferrero today." }
+    wrong:
+      - { text: "Toblerone", why: "The triangular chocolate belongs to Mondelez." }
+      - { text: "Snickers", why: "It is made by the family company Mars." }
+      - { text: "KitKat", why: "It belongs to Nestlé." }
+      - { text: "M&M's", why: "The colourful chocolate drops are also made by Mars." }
+      - { text: "Bounty", why: "A coconut bar from Mars." }
+      - { text: "Milka", why: "It belongs to Mondelez." }
+
+  - id: abinbev-piva
+    basis: "4b7c78b6"
+    type: pick
+    prompt: "Which of these beers are made by AB InBev, the world's largest brewing group?"
+    difficulty: 3
+    asOf: "2026-11"
+    tags: [vlastníci, pivo]
+    source: "https://www.ab-inbev.com/our-brands; https://en.wikipedia.org/wiki/AB_InBev"
+    note: "Further sources: en.wikipedia.org/wiki/Stella_Artois, /Corona_(beer), /Beck%27s_Brewery, /Hoegaarden_Brewery, /Leffe, /Budweiser, /Staropramen_Brewery, /Guinness_(beer), /Tuborg, /Budweiser_Budvar_Brewery"
+    correct:
+      - { text: "Budweiser (American)", why: "Anheuser-Busch's American Budweiser has been fighting a European brewery over the name for years." }
+      - { text: "Stella Artois", why: "A Belgian lager from Leuven." }
+      - { text: "Corona", why: "A Mexican beer; in the US, Constellation Brands sells it under licence." }
+      - { text: "Beck's", why: "A German beer from Bremen." }
+      - { text: "Hoegaarden", why: "A Belgian wheat beer." }
+      - { text: "Leffe", why: "A Belgian beer from AB InBev's portfolio." }
+    wrong:
+      - { text: "Budweiser Budvar", why: "The Czech brewery is a state-owned company, not part of AB InBev." }
+      - { text: "Staropramen", why: "The Prague brewery is part of the Molson Coors Beverage Company." }
+      - { text: "Guinness", why: "The Irish stout belongs to Britain's Diageo." }
+      - { text: "Tuborg", why: "It belongs to Denmark's Carlsberg." }
+      - { text: "Heineken", why: "An independent Dutch company." }
+
+  - id: svedske-znacky
+    basis: "a6d89343"
+    type: pick
+    prompt: "Which of these brands come from Sweden?"
+    difficulty: 1
+    tags: [krajiny]
+    source: "https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://hmgroup.com/about-us/history/; https://www.tetrapak.com/en-us/about/history; https://www.husqvarnagroup.com/en/press/husqvarna-group-celebrating-325-years-1314447; https://en.wikipedia.org/wiki/Spotify"
+    note: "Further sources: en.wikipedia.org/wiki/IKEA, /H%26M, /Ericsson, /Electrolux, /Absolut_Vodka, /Tetra_Pak, /Husqvarna_Group, /Nokia, /Carlsberg_Group, /Pandora_(jewelry), /Rovio_Entertainment, /Bang_%26_Olufsen, /Fazer, /Marimekko"
+    correct:
+      - { text: "Spotify", why: "A music service from Stockholm, founded in 2006." }
+      - { text: "IKEA", why: "Ingvar Kamprad registered it in 1943, aged 17; the name comes from his initials and the names of a farm and a village." }
+      - { text: "H&M", why: "The first shop opened in 1947 in the town of Västerås, then under the name Hennes." }
+      - { text: "Ericsson", why: "A telecoms company from Stockholm, founded in 1876." }
+      - { text: "Electrolux", why: "An appliance maker from Stockholm, founded in 1919." }
+      - { text: "Absolut", why: "Vodka from the small town of Åhus." }
+      - { text: "Tetra Pak", why: "The drinks carton maker was set up in 1951 in Lund, Sweden." }
+      - { text: "Husqvarna", why: "The company began in 1689 as a weapons factory making muskets." }
+    wrong:
+      - { text: "Nokia", why: "A Finnish company, founded in 1865 in Tampere." }
+      - { text: "Carlsberg", why: "A Danish brewery from Copenhagen." }
+      - { text: "Pandora", why: "The charm jewellery comes from Denmark." }
+      - { text: "Rovio", why: "The makers of Angry Birds are from Helsinki; Japan's Sega has owned them since 2023." }
+      - { text: "Bang & Olufsen", why: "Danish electronics from the town of Struer." }
+      - { text: "Fazer", why: "A Finnish chocolate maker, founded in 1891." }
+      - { text: "Marimekko", why: "A Finnish design brand, founded in 1951 in Helsinki." }
+
+  - id: korejske-znacky
+    basis: "ea60c9ff"
+    type: pick
+    prompt: "Which of these brands are from South Korea?"
+    difficulty: 1
+    tags: [krajiny, elektronika]
+    source: "https://www.koreatimes.co.kr/lifestyle/people-events/20111012/10-lee-byung-chull-founder-of-samsung-group; https://lgcorp.com/about/ci/story; https://www.kia.com/sk/about-kia/; https://www.hyundai-motor.cz/en/?p=6871; https://www.koreatimes.co.kr/business/companies/20161125/hyundai-motor-cuts-dealings-with-hankook-tire; https://www.kumhotire.com/fileViewer/pdf/1693282849612_2002058538052071765/attr/company/2023_Kumho_Tire_Sustainability_Report.pdf; https://en.wikipedia.org/wiki/Samsung"
+    note: "Further sources: en.wikipedia.org/wiki/LG_Corporation, /Hyundai_Motor_Company, /Kia, /Hankook_Tire, /Kumho_Tire, /Sony, /Panasonic, /Toshiba, /Huawei, /Xiaomi, /Suzuki, /Canon_Inc., /Asus, /Hisense"
+    correct:
+      - { text: "Samsung", why: "Founded in 1938 as a small trading company; it only started making electronics at the end of the 1960s." }
+      - { text: "LG", why: "Originally Lucky and Goldstar, hence the letters LG." }
+      - { text: "Hyundai", why: "A Korean carmaker that also builds cars in Europe, at Nošovice in Czechia." }
+      - { text: "Kia", why: "A Korean carmaker; its European plant is near Žilina in Slovakia." }
+      - { text: "Hankook", why: "Tyres from Korea; in Europe it makes them in Hungary." }
+      - { text: "Kumho", why: "A tyre maker from the city of Gwangju." }
+    wrong:
+      - { text: "Sony", why: "A Japanese company based in Tokyo." }
+      - { text: "Panasonic", why: "A Japanese company from Kadoma, near Osaka." }
+      - { text: "Toshiba", why: "A Japanese company from Kawasaki." }
+      - { text: "Huawei", why: "A Chinese company from Shenzhen." }
+      - { text: "Xiaomi", why: "A Chinese company from Beijing." }
+      - { text: "Suzuki", why: "A Japanese carmaker from Shizuoka Prefecture." }
+      - { text: "Asus", why: "A Taiwanese company from Taipei." }
+      - { text: "Hisense", why: "A Chinese TV maker from Qingdao." }
+
+  - id: nazvy-znaciek
+    basis: "ef60baf7"
+    type: pick
+    prompt: "Which of these claims about the origins of brand names are true?"
+    difficulty: 1
+    tags: [názvy]
+    source: "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history/; https://about.google/our-story/; https://www.haribo.com/en-us/about-us/history; https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://en.wikipedia.org/wiki/The_Lego_Group"
+    note: "Further sources: en.wikipedia.org/wiki/H%C3%A4agen-Dazs, /Nike,_Inc., /Audi, /Volvo, /Haribo, /IKEA, /Samsung, /Google, /Backronym, /Nokia"
+    correct:
+      - { text: "Lego comes from the Danish “leg godt”, meaning play well", why: "Ole Kirk Kristiansen founded the company in 1932." }
+      - { text: "Häagen-Dazs is a made-up word meant to sound Danish", why: "Danish has no letter ä and no zs pairing at all." }
+      - { text: "Nike is named after the Greek goddess of victory", why: "In Greek mythology, Nike is the winged goddess of victory." }
+      - { text: "Audi is a Latin translation of the founder's surname", why: "The founder was August Horch; German “horch” and Latin “audi” both mean listen." }
+      - { text: "Volvo is Latin for “I roll”", why: "The name was first registered by the ball-bearing maker SKF." }
+      - { text: "Haribo is short for Hans Riegel, Bonn", why: "HA-RI-BO: the founder's name and the city where the company started." }
+      - { text: "Samsung means “three stars” in Korean", why: "Three stands for big and strong, stars for eternal." }
+      - { text: "Google is a misspelling of the word googol", why: "A googol is a one followed by a hundred zeros." }
+    wrong:
+      - { text: "Adidas is short for “All Day I Dream About Sport”", why: "People made up the acronym later; the name comes from Adi Dassler." }
+      - { text: "IKEA is Swedish for “for the home”", why: "It is made of Ingvar Kamprad's initials and the names of the Elmtaryd farm and the village of Agunnaryd." }
+      - { text: "Häagen-Dazs was founded by two Danes", why: "It was founded by Reuben and Rose Mattus, immigrants from Poland." }
+      - { text: "Nike has been called Nike from the start", why: "For its first seven years it was called Blue Ribbon Sports." }
+
+  - id: meno-zakladatela
+    basis: "335c6db9"
+    type: pick
+    prompt: "Which of these brands carry their founder's surname?"
+    difficulty: 2
+    tags: [názvy]
+    source: "https://www.biography.com/business-leaders/enzo-ferrari; https://newsroom.porsche.com/christophorus/en/2021/398/ferdinand-porsche-engineering.html; https://www.history.com/this-day-in-history/june-16/ford-motor-company-incorporated; https://investors.delltechnologies.com/news-events/press-releases/detail/425/dell-technologies-reimagines-the-modern-data-center-for-the-ai-era; https://www.historylink.org/file/8023; https://www.history.com/this-day-in-history/september-24/honda-motor-company-is-incorporated; https://www.bosch.com/company/our-history/; https://www.lamborghini.com/en-en/history; https://middle-east.michelin.com/en/unveiling-the-michelin-man-origins-the-iconic-mascot-story; https://www.historyofinformation.com/detail.php?id=5048; https://group.mercedes-benz.com/company/tradition/mercedes-benz/120-years-mercedes-brand-name.html; https://en.wikipedia.org/wiki/Ferrari"
+    note: "Further sources: en.wikipedia.org/wiki/Porsche, /Ford_Motor_Company, /Dell, /Boeing, /Honda, /Robert_Bosch_GmbH, /Lamborghini, /Michelin, /Siemens, /Tesla,_Inc., /Mercedes-Benz, /Puma_(brand), /Adidas"
+    correct:
+      - { text: "Ferrari", why: "Enzo Ferrari founded it." }
+      - { text: "Porsche", why: "Ferdinand Porsche founded it in Stuttgart in 1931 as an engineering design office." }
+      - { text: "Ford", why: "Henry Ford founded it." }
+      - { text: "Dell", why: "Michael Dell founded it; it is based in Round Rock, Texas." }
+      - { text: "Boeing", why: "William E. Boeing founded it." }
+      - { text: "Honda", why: "Soichiro Honda founded it." }
+      - { text: "Bosch", why: "Robert Bosch founded it." }
+      - { text: "Lamborghini", why: "Ferruccio Lamborghini made tractors first." }
+      - { text: "Michelin", why: "The brothers André and Édouard Michelin founded the company." }
+    wrong:
+      - { text: "Tesla", why: "Named after the inventor Nikola Tesla, who died decades before the company was founded." }
+      - { text: "Mercedes", why: "It was named after the daughter of the businessman Emil Jellinek." }
+      - { text: "Puma", why: "Rudolf Dassler first called his company Ruda, then renamed it Puma." }
+      - { text: "Nike", why: "A Greek goddess of victory; the founders were called Knight and Bowerman." }
+
+  - id: cim-zacinali
+    basis: "0957ff98"
+    type: pick
+    prompt: "Which of these claims about how companies started out are true?"
+    difficulty: 2
+    tags: [história]
+    source: "https://www.nokia.com/fi_fi/about-us/company/historiamme/; https://www.nintendo.co.jp/corporate/en/history/index.html; https://www.lamborghini-tractors.com/en-eu/history; https://www.husqvarnagroup.com/en/press/husqvarna-group-celebrating-325-years-1314447; https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://en.wikipedia.org/wiki/Nokia"
+    note: "Further sources: en.wikipedia.org/wiki/Nintendo, /Peugeot, /Lamborghini, /Toyota, /Husqvarna_Group, /Amazon_(company), /The_Lego_Group, /IKEA, /Samsung"
+    correct:
+      - { text: "Nokia began as a wood pulp mill for making paper", why: "The mining engineer Fredrik Idestam founded the first wood pulp mill in southern Finland in 1865." }
+      - { text: "Nintendo made playing cards", why: "It has been making hanafuda cards in Kyoto since 1889." }
+      - { text: "Peugeot made coffee and pepper mills", why: "Coffee mills from around 1840, pepper mills from 1874." }
+      - { text: "Lamborghini made tractors", why: "Lamborghini Trattori tractors have been made since 1948." }
+      - { text: "Toyota's story began with weaving looms", why: "Sakichi Toyoda invented an automatic loom." }
+      - { text: "Husqvarna made muskets", why: "The arms factory by the waterfalls in Huskvarna was set up in 1689." }
+    wrong:
+      - { text: "IKEA sold furniture from day one", why: "It started with pens, watches and nylon stockings; furniture only arrived in 1948." }
+      - { text: "Lego made plastic bricks from the beginning", why: "For the first years it made wooden toys; plastic bricks only came in 1949." }
+      - { text: "Peugeot started out making bicycles", why: "Bicycles only came around 1880, after saws, mills and corsets." }
+      - { text: "Samsung started out as a radio maker", why: "It started in 1938 as a trading company; it has made electronics only since the late 1960s." }
+
+  - id: akvizicie-nad-10-mld
+    basis: "3ab4fe9f"
+    type: pick
+    prompt: "Which of these acquisitions cost more than $10 billion?"
+    difficulty: 2
+    tags: [akvizície]
+    source: "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/; https://news.microsoft.com/2016/06/13/microsoft-to-acquire-linkedin/; https://news.microsoft.com/2022/01/18/microsoft-to-acquire-activision-blizzard-to-bring-the-joy-and-community-of-gaming-to-everyone-across-every-device/; https://www.nasdaq.com/press-release/elon-musk-to-acquire-twitter-2022-04-25; https://press.aboutamazon.com/2017/6/amazon-to-acquire-whole-foods-market; https://www.thewaltdisneycompany.com/disney-and-21st-century-fox-announce-per-share-value-in-connection-with-71-billion-acquisition/; https://news.microsoft.com/2011/05/10/microsoft-to-acquire-skype/; https://thewaltdisneycompany.com/disney-to-acquire-pixar/; https://thewaltdisneycompany.com/press-releases/disney-to-acquire-marvel-entertainment/; https://www.apple.com/newsroom/2014/05/28Apple-to-Acquire-Beats-Music-Beats-Electronics/; https://press.aboutamazon.com/news-releases/news-release-details/amazon-and-mgm-have-signed-agreement-amazon-acquire-mgm; https://googlepress.blogspot.com/2006/10/google-to-acquire-youtube-for-165_09.html; https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Microsoft"
+    note: "Further sources: en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Meta_Platforms, /List_of_mergers_and_acquisitions_by_Alphabet, /List_of_mergers_and_acquisitions_by_Amazon, /Acquisition_of_Twitter_by_Elon_Musk, /Acquisition_of_21st_Century_Fox_by_Disney, /Pixar, /Marvel_Entertainment, /Lucasfilm, /Beats_Electronics"
+    correct:
+      - { text: "Facebook buys WhatsApp (2014)", why: "About $16 billion, plus another $3 billion in shares for founders and employees, so $19 billion in total." }
+      - { text: "Microsoft buys LinkedIn (2016)", why: "$26.2 billion for the careers social network." }
+      - { text: "Microsoft buys Activision Blizzard (2022)", why: "It paid more than $68 billion for the makers of Call of Duty and World of Warcraft." }
+      - { text: "Elon Musk buys Twitter (2022)", why: "$44 billion; the company was later renamed X." }
+      - { text: "Amazon buys Whole Foods (2017)", why: "$13.7 billion for the US organic grocery chain." }
+      - { text: "Disney buys 21st Century Fox (2019)", why: "About $71 billion for the film and television assets." }
+    wrong:
+      - { text: "Google buys YouTube (2006)", why: "$1.65 billion in shares." }
+      - { text: "Microsoft buys Skype (2011)", why: "$8.5 billion." }
+      - { text: "Disney buys Pixar (2006)", why: "$7.4 billion." }
+      - { text: "Disney buys Marvel (2009)", why: "About $4 billion." }
+      - { text: "Apple buys Beats (2014)", why: "$3 billion for headphones and a music service." }
+      - { text: "Amazon buys MGM (2021)", why: "$8.45 billion for the film studio." }
+
+  - id: rok-zalozenia-stare
+    basis: "62fbdbf7"
+    type: order
+    prompt: "Order these companies and brands by the year they were founded, oldest first."
+    direction: asc
+    difficulty: 2
+    tags: [história]
+    source: "https://www.nokia.com/fi_fi/about-us/company/historiamme/; https://www.coca-colacompany.com/about-us/history; https://www.nintendo.co.jp/corporate/en/history/index.html; https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history/; https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://www.adidas-group.com/en/about/history; https://en.wikipedia.org/wiki/Nokia"
+    note: "Further sources: en.wikipedia.org/wiki/Coca-Cola, /Nintendo, /The_Lego_Group, /Samsung, /IKEA, /Adidas"
+    items:
+      - { text: "Nokia", value: 1865, why: "A wood pulp mill in southern Finland." }
+      - { text: "Coca-Cola", value: 1886, why: "The drink was first sold in May 1886 in Atlanta." }
+      - { text: "Nintendo", value: 1889, why: "Hanafuda playing cards from Kyoto." }
+      - { text: "Lego", value: 1932, why: "A Danish company still owned by the founder's family." }
+      - { text: "Samsung", value: 1938, why: "A trading company in the Korean city of Daegu." }
+      - { text: "IKEA", value: 1943, why: "The trading business of 17-year-old Ingvar Kamprad." }
+      - { text: "Adidas", value: 1949, why: "Adi Dassler founded the company in Herzogenaurach." }
+
+  - id: rok-zalozenia-tech
+    basis: "374c92f6"
+    type: order
+    prompt: "Order these tech companies and services by the year they started, oldest first."
+    direction: asc
+    difficulty: 1
+    tags: [internet, história]
+    source: "https://www.history.com/this-day-in-history/april-4/microsoft-founded; https://fortune.com/2016/04/01/a-look-back-at-40-years-of-apple/; https://www.history.com/this-day-in-history/july-5/amazon-is-founded-by-jeff-bezos; https://about.meta.com/company-info/; https://www.ebsco.com/research-starters/business-and-management/spotify-company; https://en.wikipedia.org/wiki/Microsoft"
+    note: "Further sources: en.wikipedia.org/wiki/Apple_Inc., /Amazon_(company), /Facebook, /Spotify, /WhatsApp, /Instagram"
+    items:
+      - { text: "Microsoft", value: 1975, why: "Bill Gates and Paul Allen founded it in Albuquerque." }
+      - { text: "Apple", value: 1976, why: "Founded on 1 April 1976." }
+      - { text: "Amazon", value: 1994, why: "At first it was called Cadabra." }
+      - { text: "Facebook", value: 2004, why: "Mark Zuckerberg launched it on 4 February 2004." }
+      - { text: "Spotify", value: 2006, why: "Daniel Ek and Martin Lorentzon founded the company in Stockholm." }
+
+  - id: ceny-akvizicii
+    basis: "d6aaae1b"
+    type: order
+    prompt: "Order these company takeovers by price, most expensive first."
+    direction: desc
+    unit: "billion USD"
+    difficulty: 2
+    tags: [akvizície]
+    source: "https://news.microsoft.com/2016/06/13/microsoft-to-acquire-linkedin/; https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/; https://news.microsoft.com/2011/05/10/microsoft-to-acquire-skype/; https://news.microsoft.com/2018/06/04/microsoft-to-acquire-github-for-7-5-billion/; https://news.microsoft.com/source/2014/09/15/minecraft-to-join-microsoft/; https://about.fb.com/news/2014/03/facebook-to-acquire-oculus/; https://googlepress.blogspot.com/2006/10/google-to-acquire-youtube-for-165_09.html; https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Microsoft"
+    note: "Further sources: en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Meta_Platforms, /List_of_mergers_and_acquisitions_by_Alphabet"
+    items:
+      - { text: "LinkedIn (Microsoft, 2016)", value: 26.2, why: "$26.2 billion." }
+      - { text: "WhatsApp (Facebook, 2014)", value: 19, why: "About $16 billion, plus another $3 billion in shares for founders and employees, so $19 billion in total." }
+      - { text: "Skype (Microsoft, 2011)", value: 8.5, why: "$8.5 billion." }
+      - { text: "GitHub (Microsoft, 2018)", value: 7.5, why: "$7.5 billion." }
+      - { text: "Minecraft – Mojang (Microsoft, 2014)", value: 2.5, why: "$2.5 billion for the Swedish studio." }
+      - { text: "Oculus (Facebook, 2014)", value: 2, why: "$2 billion." }
+      - { text: "YouTube (Google, 2006)", value: 1.65, why: "$1.65 billion in shares." }
+
+  - id: trzby-fortune
+    basis: "55c07752"
+    type: order
+    prompt: "Order these companies by revenue in the 2026 Fortune Global 500, highest first."
+    direction: desc
+    unit: "billion USD"
+    difficulty: 3
+    asOf: "2026"
+    tags: [tržby]
+    source: "https://fortune.com/ranking/global500/2026/"
+    note: "Overview also at en.wikipedia.org/wiki/List_of_largest_companies_by_revenue"
+    items:
+      - { text: "Amazon", value: 717, why: "1st place, overtaking Walmart for the first time." }
+      - { text: "Apple", value: 416, why: "6th place, but with a profit of $112 billion." }
+      - { text: "Volkswagen", value: 363, why: "13th place, the biggest European company on the list." }
+      - { text: "Toyota", value: 336, why: "14th place." }
+      - { text: "Microsoft", value: 282, why: "18th place." }
+      - { text: "Samsung Electronics", value: 235, why: "26th place." }
+      - { text: "Meta", value: 201, why: "30th place." }
+      - { text: "BMW", value: 151, why: "50th place, the last in the top fifty." }
+
+  - id: trzby-automobilky
+    basis: "1c2084b0"
+    type: order
+    prompt: "Order these carmakers by revenue in the 2026 Fortune Global 500, highest first."
+    direction: desc
+    unit: "billion USD"
+    difficulty: 2
+    asOf: "2026"
+    tags: [tržby, autá]
+    source: "https://fortune.com/ranking/global500/2026/"
+    items:
+      - { text: "Volkswagen", value: 363, why: "The world's largest carmaker by revenue, 13th overall." }
+      - { text: "Toyota", value: 336, why: "14th place, with a profit of more than $25 billion." }
+      - { text: "Ford", value: 187, why: "38th place, slightly ahead of General Motors." }
+      - { text: "Stellantis", value: 173, why: "43rd place, with a loss of more than $25 billion." }
+      - { text: "Honda", value: 145, why: "55th place." }
+
+  - id: instagram-cena
+    basis: "12242e7b"
+    type: number
+    prompt: "In 2012 Facebook announced it was buying Instagram. For how many million dollars?"
+    answer: 1000
+    unit: "million USD"
+    scale: log
+    tolerance: 0.1
+    why: "The announced price was about $1 billion in cash and shares."
+    difficulty: 1
+    tags: [akvizície]
+    source: "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/"
+
+  - id: instagram-zamestnanci
+    basis: "ec501b59"
+    type: number
+    prompt: "How many employees did Instagram have when Facebook bought it for $1 billion?"
+    answer: 13
+    unit: "employees"
+    scale: log
+    tolerance: 0.1
+    why: "Just 13 people, which works out at more than $75 million per employee."
+    difficulty: 3
+    tags: [akvizície]
+    source: "https://www.businessinsider.com/instagram-employees-and-investors-2012-4"
+
+  - id: kamprad-vek
+    basis: "3612008a"
+    type: number
+    prompt: "How old was Ingvar Kamprad when he founded IKEA in 1943?"
+    answer: 17
+    unit: "years"
+    scale: linear
+    tolerance: 1
+    why: "At 17 he started with pens, watches and nylon stockings; he only added furniture in 1948."
+    difficulty: 2
+    tags: [história]
+    source: "https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/; https://en.wikipedia.org/wiki/IKEA"
+
+  - id: adidas-pruhy
+    basis: "bef5bb93"
+    type: number
+    prompt: "Around 1952 Adidas bought its three stripes from the Finnish company Karhu. What was the price, converted into euros?"
+    answer: 1600
+    unit: "euros"
+    scale: log
+    tolerance: 0.1
+    why: "About €1,600, plus two bottles of whisky."
+    difficulty: 3
+    tags: [história]
+    source: "https://telex.hu/eszkombajn/2021/06/17/adidas-harom-csik-vedjegy-megvasarlas-karhu-ket-uveg-whiskey-1600-euro; https://en.wikipedia.org/wiki/Adidas"
+
+  - id: google-povodny-nazov
+    basis: "1ee42c57"
+    type: choice
+    prompt: "What was the research project that grew into Google called?"
+    difficulty: 2
+    tags: [názvy, internet]
+    source: "https://about.google/our-story/; https://en.wikipedia.org/wiki/History_of_Google"
+    correct: { text: "BackRub", why: "A search engine that Larry Page and Sergey Brin built as students at Stanford." }
+    wrong:
+      - { text: "Cadabra", why: "That is what Amazon was called at first." }
+      - { text: "Googol", why: "The name Google comes from this word, but the project was called something else." }
+      - { text: "PageSearch", why: "The project had a different name." }
+
+  - id: amazon-povodny-nazov
+    basis: "3e70d333"
+    type: choice
+    prompt: "What was Amazon called when Jeff Bezos founded it in 1994?"
+    difficulty: 2
+    tags: [názvy, internet]
+    source: "https://www.achievement.org/achiever/jeffrey-p-bezos/; https://en.wikipedia.org/wiki/Amazon_(company)"
+    correct: { text: "Cadabra", why: "Bezos founded the company under the name Cadabra, as in abracadabra." }
+    wrong:
+      - { text: "BackRub", why: "That was the name of the research project that grew into Google." }
+      - { text: "Blue Ribbon", why: "Blue Ribbon Sports was Nike's original name." }
+      - { text: "Bookworm", why: "Amazon was first called something else." }
+
+  - id: puma-povodny-nazov
+    basis: "2567986b"
+    type: choice
+    prompt: "After splitting from his brother Adi, what did Rudolf Dassler call his company before renaming it Puma?"
+    difficulty: 3
+    tags: [názvy]
+    source: "https://annual-report.puma.com/2023/en/magazine/helmut-fischer-and-the-history-of-puma; https://en.wikipedia.org/wiki/Puma_(brand)"
+    correct: { text: "Ruda", why: "From RUdolf DAssler, just as Adidas comes from Adi Dassler." }
+    wrong:
+      - { text: "Rudas", why: "It was just Ruda, without the s." }
+      - { text: "Dassler Sport", why: "The first name was Ruda." }
+      - { text: "Cheetah", why: "The wild cat in the name only arrived with Puma." }

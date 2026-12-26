@@ -24,6 +24,8 @@ describe("cacheControl", () => {
   it("caches hashed files forever and revalidates the rest", () => {
     expect(cacheControl("/assets/index-Bx1.js")).toContain("immutable");
     expect(cacheControl("/packs/sk-dano-drevo.a4364a719ba9.json")).toContain("immutable");
+    expect(cacheControl("/packs/en/svet-geografia.a4364a719ba9.json")).toContain("immutable");
+    expect(cacheControl("/packs/en/index.json")).toBe("no-cache");
     expect(cacheControl("/packs/index.json")).toBe("no-cache");
     expect(cacheControl("/sw.js")).toBe("no-cache");
     expect(cacheControl("/index.html")).toBe("no-cache");

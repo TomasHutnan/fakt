@@ -674,7 +674,7 @@ questions:
     source: https://www.epa.gov/ghgemissions/overview-greenhouse-gases
     correct:
       - text: oxid uhličitý
-        why: Hlavný skleníkový plyn, ktorý vzniká napríklad pri spaľovaní fosílnych palív.
+        why: Hlavný skleníkový plyn, ktorý vypúšťajú ľudia, napríklad pri spaľovaní fosílnych palív.
       - text: metán
         why: Vzniká napríklad pri chove hovädzieho dobytka a pri ťažbe zemného plynu.
       - text: oxid dusný

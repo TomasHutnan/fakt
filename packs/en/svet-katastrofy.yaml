@@ -1,0 +1,507 @@
+id: svet-katastrofy
+title: "Disasters"
+description: "From Pompeii to Fukushima: causes, dates and background of major disasters, both natural and man-made."
+category: historia
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+omitted:
+  katastrofy-slovensko: "asks which disasters struck the territory of today's Slovakia; a local viewpoint, and the place names give the answers away"
+  katastrofy-a1: "detailed questions about a 1977 accident at a Slovak nuclear plant; too local to be fair to players elsewhere"
+  katastrofy-svinka: "detailed questions about a 1998 flood in eastern Slovakia; too local to be fair to players elsewhere"
+  katastrofy-tatry-kalamita: "area of forest damaged by a 2004 windstorm in Slovakia's Tatra mountains; too local for a fair guess"
+questions:
+  # ---------------------------------------------------------------- PICK
+  - id: katastrofy-ludia
+    basis: "6a642fa3"
+    type: pick
+    prompt: "Which of these disasters were caused by people rather than nature?"
+    difficulty: 1
+    source: "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident; https://www.hrw.org/report/2021/08/03/they-killed-us-inside/investigation-august-4-beirut-blast; https://response.restoration.noaa.gov/oil-and-chemical-spills/significant-incidents/deepwater-horizon-oil-spill; https://earthobservatory.nasa.gov/world-of-change/AralSea; https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm; https://parks.canada.ca/culture/designation/evenement-event/halifax-explosion; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7925681/; https://www.nature.com/articles/s41598-023-30729-2; https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf; https://www.ncei.noaa.gov/sites/default/files/2024-11/IO_Poster_20241030_final_lowres.pdf; https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883; https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption; https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_eyjafjallajokull.html; https://hakaimagazine.com/features/the-earthquake-that-brought-enlightenment/; https://en.wikipedia.org/wiki/Chernobyl_disaster"
+    correct:
+      - { text: "Chernobyl reactor explosion (1986)", why: "Reactor no. 4 exploded during a test in which the operators had also disabled the automatic shutdown." }
+      - { text: "Bhopal gas leak in India (1984)", why: "Water got into a tank of methyl isocyanate and set off a violent reaction." }
+      - { text: "Beirut port explosion (2020)", why: "Ammonium nitrate had lain in a warehouse for almost six years, poorly secured according to Human Rights Watch." }
+      - { text: "Halifax harbour explosion (1917)", why: "It was caused by a collision between two ships, one of them carrying explosives." }
+      - { text: "Deepwater Horizon oil spill (2010)", why: "The blast killed 11 workers and oil flowed from the well for 87 days." }
+      - { text: "Drying up of the Aral Sea", why: "The rivers that fed it were diverted to irrigate cotton fields." }
+    wrong:
+      - { text: "Eruption of Vesuvius (79)", why: "A natural event: the volcano buried Pompeii and other towns under pumice and ash." }
+      - { text: "Eruption of Mount Tambora (1815)", why: "A natural event, followed in 1816 by the Year Without a Summer." }
+      - { text: "Lisbon earthquake (1755)", why: "A natural event: the earthquake, tsunami and fires destroyed much of the city." }
+      - { text: "Indian Ocean tsunami (2004)", why: "It was set off by an undersea earthquake near Sumatra." }
+      - { text: "Eruption of Krakatoa (1883)", why: "A natural event, accompanied by devastating tsunamis." }
+      - { text: "Eruption of Mount St. Helens (1980)", why: "A natural event: the northern flank slid away and the volcano exploded." }
+      - { text: "Eruption of Eyjafjallajökull (2010)", why: "A natural event in Iceland whose ash stopped flights across Europe." }
+
+  - id: katastrofy-cernobyl
+    basis: "cb4eaf49"
+    type: pick
+    prompt: "Which statements about the Chernobyl accident are true?"
+    difficulty: 1
+    source: "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident; https://ensi.admin.ch/en/topic/chernobyl/; https://en.wikipedia.org/wiki/Chernobyl_disaster"
+    correct:
+      - { text: "The explosion happened in reactor no. 4 during a safety test", why: "The test was meant to show how long a turbine spinning down could power the pumps after the main supply was lost." }
+      - { text: "The town of Pripyat was not evacuated until the day after the explosion", why: "The explosion happened on the night of 26 April and the evacuation took place on 27 April." }
+      - { text: "By 14 May 1986, more than 100,000 people had been evacuated from the surrounding area", why: "The World Nuclear Association gives about 116,000 people from a zone with a radius of 30 km." }
+      - { text: "A new protective shelter has been built over the destroyed reactor", why: "A 110-metre-high arch was built next to it and slid on rails over the old sarcophagus." }
+      - { text: "The power station is in what is now Ukraine", why: "At the time it was part of the Soviet Union." }
+      - { text: "The power station had RBMK reactors", why: "This was a Soviet graphite reactor with pressure tubes." }
+      - { text: "It was rated at the highest level, 7, on the INES scale", why: "That is the level of a major accident; for a long time it was the only accident rated that high." }
+    wrong:
+      - { text: "It was caused by an earthquake", why: "The reactor exploded during a test, not after a natural event." }
+      - { text: "The power station was in Belarus", why: "It was in Ukraine, about 10 km from the border with Belarus." }
+      - { text: "The accident happened in 1989", why: "It happened on 26 April 1986." }
+      - { text: "Only about a thousand people were evacuated from Pripyat", why: "About 45,000 residents were evacuated from the town." }
+      - { text: "The power station had only two reactors", why: "It had four reactors, with two more under construction." }
+
+  - id: katastrofy-bhopal
+    basis: "b3694bbd"
+    type: pick
+    prompt: "Which statements about the 1984 disaster in Bhopal, India, are true?"
+    difficulty: 2
+    source: "https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm; https://www.ebsco.com/research-starters/history/toxic-gas-leaks-union-carbide-plant-bhopal-india; https://en.wikipedia.org/wiki/Bhopal_disaster"
+    correct:
+      - { text: "It happened on the night of 2–3 December 1984", why: "The gas leaked at night and hit people living around the plant." }
+      - { text: "Methyl isocyanate leaked", why: "It is a poisonous intermediate that was used in making carbaryl." }
+      - { text: "The plant was in Bhopal, the capital of the state of Madhya Pradesh", why: "Bhopal lies in central India." }
+      - { text: "The plant made pesticides", why: "It was built to make a range of pesticides and herbicides based on carbaryl." }
+      - { text: "Water got into a tank and set off a violent reaction", why: "Britain's Health and Safety Executive says it is uncertain exactly where the water got in." }
+      - { text: "The American parent company held 50.9% of the shares in the Indian subsidiary", why: "The rest belonged to Indian investors." }
+    wrong:
+      - { text: "Chlorine leaked", why: "Methyl isocyanate leaked." }
+      - { text: "It happened in Pakistan", why: "Bhopal is a city in the Indian state of Madhya Pradesh." }
+      - { text: "The plant made fertilisers", why: "It was a pesticide plant." }
+      - { text: "It was caused by an ammonium nitrate explosion", why: "That was the cause of the 2020 explosion in Beirut." }
+      - { text: "It happened in 1994", why: "It happened in 1984." }
+
+  - id: katastrofy-fukusima
+    basis: "f2150325"
+    type: pick
+    prompt: "Which statements about the 2011 Fukushima Daiichi nuclear accident are true?"
+    difficulty: 2
+    source: "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident; https://en.wikipedia.org/wiki/Fukushima_nuclear_accident"
+    correct:
+      - { text: "It began on 11 March 2011", why: "It was a Friday, at 2.46 pm local time." }
+      - { text: "The direct cause was an earthquake and tsunami", why: "The earthquake cut the external power supply and the tsunami also knocked out the emergency power sources." }
+      - { text: "The tsunami was about 15 metres high at the power station", why: "The original design had allowed for a wave only 3.1 metres high." }
+      - { text: "Most of the diesel generators were in the basements of the turbine buildings", why: "The tsunami flooded them, so reactor cooling failed." }
+      - { text: "It was rated level 7 on the INES scale", why: "That is the highest level on the scale." }
+      - { text: "According to a UN scientific committee (UNSCEAR), no radiation-related deaths or acute illnesses were observed among workers or the public", why: "The 2013 conclusion was confirmed by an updated report from 2020." }
+    wrong:
+      - { text: "It was set off by a terrorist attack", why: "The cause was a natural event, an earthquake and tsunami." }
+      - { text: "The power station had only one reactor", why: "It had six reactors, three of them running at the time of the earthquake." }
+      - { text: "The tsunami was no higher than three metres at the power station", why: "The wave on the coast was about 15 metres high." }
+      - { text: "It was the first level 7 accident in history", why: "The first was the Chernobyl accident in 1986." }
+      - { text: "It happened during a reactor test", why: "A test led to the accident at Chernobyl, not at Fukushima." }
+
+  - id: katastrofy-titanic
+    basis: "d6e4aba1"
+    type: pick
+    prompt: "Which statements about the sinking of the Titanic are true?"
+    difficulty: 1
+    source: "https://www.bbc.co.uk/history/titanic; https://www.nationalgeographic.com/history/article/titanic; https://titanicsurvivors.com/sinking/lifeboats/; https://en.wikipedia.org/wiki/Titanic"
+    correct:
+      - { text: "She was sailing from Southampton to New York", why: "It was her maiden voyage." }
+      - { text: "She hit the iceberg on the night of 14–15 April 1912", why: "The ship scraped along the iceberg at 11.40 pm ship's time on 14 April." }
+      - { text: "She carried 20 lifeboats", why: "They were meant for 1,178 people." }
+      - { text: "There were about 2,200 people on board", why: "A more precise figure given is about 2,208." }
+      - { text: "She was built in Belfast", why: "She was built by the Harland and Wolff shipyard." }
+      - { text: "Survivors were picked up by the Carpathia", why: "The ship rescued about 705 people from the lifeboats." }
+      - { text: "The wreck was found in 1985", why: "Robert Ballard and a team discovered it." }
+    wrong:
+      - { text: "The voyage was due to start in Liverpool", why: "She was registered in Liverpool, but the voyage began in Southampton." }
+      - { text: "She was heading for Boston", why: "She was heading for New York." }
+      - { text: "There were enough lifeboats for everyone on board", why: "They had room for only 1,178 of about 2,200 people." }
+      - { text: "The wreck was discovered in the 1950s", why: "The wreck was not discovered until 1985." }
+      - { text: "Survivors were rescued by the Californian", why: "Survivors were picked up by the Carpathia." }
+
+  - id: katastrofy-vezuv
+    basis: "28cfbffa"
+    type: pick
+    prompt: "Which statements about the eruption of Vesuvius and the destruction of Pompeii are true?"
+    difficulty: 2
+    source: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7925681/; https://www2.iath.virginia.edu/struct/pompeii/patterns/sec-02.html; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6157861/; https://www.gutenberg.org/files/2811/2811-h/2811-h.htm; https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+    correct:
+      - { text: "The eruption happened in 79 AD", why: "The exact day is still debated: traditionally 24 August, though newer studies give 24 October." }
+      - { text: "It buried not only Pompeii but also Herculaneum", why: "It also buried Stabiae and other settlements nearby." }
+      - { text: "Pompeii was first covered by a rain of pumice and only later hit by a pyroclastic flow", why: "The pumice built up to 3 metres deep and brought down the roofs of houses." }
+      - { text: "Pompeii was about 10 km from the crater", why: "That is roughly the distance in a straight line." }
+      - { text: "Pliny the Younger left an eyewitness account of the eruption", why: "He described it in two letters to the historian Tacitus." }
+      - { text: "The total number of victims is unknown", why: "Hundreds of victims have been found, but nobody knows the exact total." }
+      - { text: "Pompeii had already been damaged by an earthquake in 62 AD", why: "According to Tacitus it brought down much of the town, seventeen years before the eruption." }
+    wrong:
+      - { text: "Pompeii was destroyed by a stream of lava", why: "The towns were buried by pumice, ash and pyroclastic flows, not lava." }
+      - { text: "The eruption happened in 79 BC", why: "It happened in 79 AD." }
+      - { text: "Pompeii was destroyed by Mount Etna in Sicily", why: "Vesuvius stands in Campania on the Bay of Naples." }
+      - { text: "All the people of Pompeii managed to escape", why: "A pyroclastic flow killed those who were still in the town." }
+      - { text: "Pliny the Elder described the eruption in his letters", why: "The letters were written by his nephew; Pliny the Elder died on a rescue mission." }
+
+  - id: katastrofy-sopky
+    basis: "999c170c"
+    type: pick
+    prompt: "Which statements about these volcanic eruptions are true?"
+    difficulty: 2
+    source: "https://www.nature.com/articles/s41598-023-30729-2; https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer; https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883; https://www.nature.com/articles/d41586-024-00601-y; https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption; https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_eyjafjallajokull.html; https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
+    correct:
+      - { text: "Mount Tambora is in Indonesia", why: "Its great eruption is the largest in recorded history." }
+      - { text: "Global temperatures fell after Tambora erupted", why: "1816 became known as the Year Without a Summer." }
+      - { text: "Krakatoa lies between Java and Sumatra", why: "The eruption of August 1883 claimed about 36,000 lives." }
+      - { text: "After Krakatoa erupted, unusually coloured sunsets were seen around the world for months", why: "In Britain people even saw a greenish glow above the horizon." }
+      - { text: "At Mount St. Helens, the northern side of the volcano slid away", why: "According to the US Geological Survey it was the largest landslide in recorded history." }
+      - { text: "Eyjafjallajökull is in Iceland", why: "Its 2010 eruption disrupted air travel in Europe." }
+    wrong:
+      - { text: "Krakatoa lies near the Philippines", why: "It is in Indonesia." }
+      - { text: "Mount Tambora is in Japan", why: "It is in Indonesia." }
+      - { text: "Mount St. Helens is in Alaska", why: "It is in the state of Washington." }
+      - { text: "Eyjafjallajökull is in Norway", why: "It is in Iceland." }
+      - { text: "Tambora erupted in April 1915", why: "It erupted in April 1815." }
+
+  - id: katastrofy-eyjafjallajokull
+    basis: "0491c8f6"
+    type: pick
+    prompt: "Which statements about the 2010 eruption of Eyjafjallajökull are true?"
+    difficulty: 1
+    source: "https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_eyjafjallajokull.html; https://en.wikipedia.org/wiki/2010_eruptions_of_Eyjafjallaj%C3%B6kull"
+    correct:
+      - { text: "The volcano is in Iceland", why: "The eruption began in March 2010." }
+      - { text: "More than 300 airports in about two dozen countries closed", why: "Large parts of Europe were left without flights." }
+      - { text: "More than 100,000 flights were cancelled", why: "About 7 million passengers were affected." }
+      - { text: "Volcanic ash is very dangerous for aircraft", why: "Winds carried it into the busy airspace over Europe." }
+      - { text: "Airspace was closed from roughly 15 to 21 April", why: "Airlines' lost revenue is estimated at $1.7 billion." }
+    wrong:
+      - { text: "The eruption began in 2002", why: "The eruptions took place in 2010." }
+      - { text: "Only airports in Iceland were closed", why: "Airports and airspace closed across much of Europe." }
+      - { text: "Flights were grounded for more than a month", why: "The closure lasted from about 15 to 21 April." }
+      - { text: "The eruption was caused by the volcano Katla", why: "It was Eyjafjallajökull that erupted; Katla is its neighbour." }
+      - { text: "The ash was a threat only to small aircraft", why: "Ash is dangerous to all jet aircraft." }
+
+  - id: katastrofy-hirosima
+    basis: "19fdb51b"
+    type: pick
+    prompt: "Which statements about the atomic bombings of Hiroshima and Nagasaki are true?"
+    difficulty: 2
+    source: "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/nagasaki.htm; https://www.nbcnews.com/id/wbna29865222; https://www.nps.gov/articles/000/the-atomic-bombings-of-hiroshima-and-nagasaki.htm; https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    correct:
+      - { text: "Hiroshima was bombed on 6 August 1945", why: "The bomb was called Little Boy." }
+      - { text: "Nagasaki was bombed on 9 August 1945", why: "The bomb was called Fat Man." }
+      - { text: "The Hiroshima bomb was a uranium bomb", why: "Little Boy was a gun-type uranium bomb." }
+      - { text: "The Nagasaki bomb was a plutonium bomb", why: "Fat Man was an implosion-type plutonium bomb." }
+      - { text: "The original target on 9 August was Kokura", why: "Smoke and haze hid the city, so the crew flew on to the secondary target." }
+      - { text: "The bomber Bockscar dropped the bomb on Nagasaki", why: "The B-29 took off from the island of Tinian in the Pacific Ocean." }
+      - { text: "In 2009, Tsutomu Yamaguchi was officially recognised as a survivor of both attacks", why: "He was the first to receive official confirmation that he had been through the blast in both cities; he died in 2010." }
+    wrong:
+      - { text: "Nagasaki was bombed first", why: "Hiroshima was first." }
+      - { text: "Both bombs were of the same type", why: "One used uranium, the other plutonium." }
+      - { text: "The original target for 9 August was Kyoto", why: "The original target was Kokura." }
+      - { text: "Both bombs were dropped on the same day", why: "The attacks were three days apart." }
+      - { text: "The bomber that dropped Little Boy was called Bockscar", why: "Bockscar dropped Fat Man; Little Boy was dropped by the Enola Gay." }
+
+  - id: katastrofy-aral
+    basis: "05ad60e5"
+    type: pick
+    prompt: "Which statements about the Aral Sea are true?"
+    difficulty: 2
+    source: "https://earthobservatory.nasa.gov/world-of-change/AralSea; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684718/; http://www.cawater-info.net/bk/water_land_resources_use/english/docs/aral_sea.html; https://en.wikipedia.org/wiki/Aral_Sea"
+    asOf: "2026-11"
+    correct:
+      - { text: "In 1960 it was the world's fourth-largest lake", why: "It covered about 68,000 km²." }
+      - { text: "By 2007 it had shrunk to about a tenth of its original size", why: "It had split into three separate lakes." }
+      - { text: "It lies between Kazakhstan and Uzbekistan", why: "Today it consists of a northern and a southern part." }
+      - { text: "The eastern basin of the South Aral Sea dried up completely in 2014", why: "NASA satellite images show that the eastern lobe had disappeared." }
+      - { text: "The Kokaral Dam, completed in 2005, helped to restore the northern part", why: "Fishing has returned there, although less water flows on to the southern part." }
+      - { text: "The port town of Muynak is now far from the shore", why: "The town that once lived off fishing now lies kilometres from the water." }
+    wrong:
+      - { text: "The water disappeared after an earthquake", why: "It disappeared because rivers were diverted for irrigation." }
+      - { text: "It is in Mongolia", why: "It is in Central Asia, between Kazakhstan and Uzbekistan." }
+      - { text: "The Kokaral Dam saved the whole sea, including the southern part", why: "It helped only the northern part." }
+      - { text: "Fishing in the Aral Sea is thriving today just as it did in 1960", why: "Fishing communities collapsed as the sea dried up." }
+      - { text: "It is fed mainly by the Volga", why: "It was fed by the Amu Darya and the Syr Darya." }
+
+  - id: katastrofy-ropa
+    basis: "992fce96"
+    type: pick
+    prompt: "Which statements about major oil spills at sea are true?"
+    difficulty: 2
+    source: "https://www.epa.gov/enforcement/deepwater-horizon-bp-gulf-mexico-oil-spill; https://response.restoration.noaa.gov/oil-and-chemical-spills/significant-incidents/deepwater-horizon-oil-spill; https://response.restoration.noaa.gov/oil-and-chemical-spills/significant-incidents/exxon-valdez-oil-spill; https://en.wikipedia.org/wiki/Deepwater_Horizon_oil_spill"
+    correct:
+      - { text: "The Deepwater Horizon rig exploded on 20 April 2010", why: "The rig was working on the Macondo well in the Gulf of Mexico." }
+      - { text: "11 workers were killed in the Deepwater Horizon explosion", why: "The rig sank after the blast." }
+      - { text: "Oil leaked from the Macondo well for 87 days", why: "A capping stack was fitted on 15 July 2010." }
+      - { text: "Deepwater Horizon was the largest spill in the history of offshore oil drilling", why: "According to the US Environmental Protection Agency, about 4 million barrels of oil escaped." }
+      - { text: "The Exxon Valdez ran aground on a reef in Prince William Sound, Alaska", why: "It happened on 24 March 1989 on Bligh Reef." }
+      - { text: "In 2015, BP agreed a $14.9 billion civil settlement with the US government", why: "It included a $5.5 billion penalty under the Clean Water Act." }
+    wrong:
+      - { text: "The Exxon Valdez spill happened in the North Sea", why: "It happened in Alaska." }
+      - { text: "The Deepwater Horizon disaster happened off Alaska", why: "It happened in the Gulf of Mexico." }
+      - { text: "Nobody died in the Deepwater Horizon accident", why: "11 workers died." }
+      - { text: "The Exxon Valdez spill was bigger than the Deepwater Horizon spill", why: "The Exxon Valdez spilled about 40 million litres, Deepwater Horizon about 500 million." }
+      - { text: "Deepwater Horizon was a Shell rig", why: "It was working on a BP well." }
+
+  - id: katastrofy-cina-1931
+    basis: "38a1335c"
+    type: pick
+    prompt: "Which statements about the 1931 floods in China are true?"
+    difficulty: 3
+    source: "https://floodlist.com/asia/central-china-floods-1931; https://en.wikipedia.org/wiki/1931_China_floods"
+    correct:
+      - { text: "They mainly hit the basins of the Yangtze and Huai rivers", why: "The Yellow River basin was affected too." }
+      - { text: "They came after several years of drought", why: "China had suffered a severe drought in the years before the floods." }
+      - { text: "The winter of 1930–31 was unusually snowy", why: "In spring the snow melted and very heavy rains hit the country." }
+      - { text: "Estimates of the death toll differ by millions", why: "Local sources give 145,000 deaths, Western ones as many as 4 million." }
+      - { text: "Nine cyclones hit the region in the summer of 1931", why: "Usually there are only two a year." }
+      - { text: "The floods affected more than 20 million people", why: "Some estimates go as high as 28 million." }
+    wrong:
+      - { text: "They were caused by an earthquake", why: "The cause was snow and rain following a drought." }
+      - { text: "They were caused by a single typhoon", why: "Several causes combined: drought, a snowy winter, spring rains and nine cyclones." }
+      - { text: "They mainly hit Tibet and Xinjiang", why: "They hit central and eastern China along the great rivers." }
+      - { text: "The death toll is estimated at fewer than 10,000", why: "Even the lowest estimates are far higher, starting at 145,000." }
+      - { text: "They happened in 1949", why: "They happened in the summer of 1931." }
+
+  - id: katastrofy-lisabon
+    basis: "a440a637"
+    type: pick
+    prompt: "Which statements about the 1755 Lisbon earthquake are true?"
+    difficulty: 2
+    source: "https://hakaimagazine.com/features/the-earthquake-that-brought-enlightenment/; https://www.earthmagazine.org/article/quakes-impact-western-thinking; https://www.europeana.eu/en/stories/what-was-the-impact-of-the-great-lisbon-earthquake-in-1755; https://www.portugal.com/history-and-culture/the-great-lisbon-earthquake-of-1755/; https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
+    correct:
+      - { text: "It happened on 1 November, All Saints' Day", why: "The earthquake struck in the morning, at about 9.40 local time." }
+      - { text: "The earthquake was followed by a tsunami and fires", why: "The fires were also spread by overturned candles, lit in homes and churches for the feast day." }
+      - { text: "The epicentre was in the Atlantic Ocean", why: "So the shaking spread far across Europe and North Africa." }
+      - { text: "The tsunami reached the Caribbean and Brazil", why: "Effects were also felt in Spain, Morocco and Ireland." }
+      - { text: "The rebuilding of the city was led by the Marquis of Pombal", why: "The new building rules introduced firewalls and the 'Pombaline' wooden frame." }
+      - { text: "It contributed to the development of seismology", why: "The rebuilt Lisbon reflected modern thinking about earthquakes, buildings and protection against disasters." }
+      - { text: "Voltaire wrote a poem about it", why: "His poem on the Lisbon disaster questioned the idea that everything in the world is arranged for the best." }
+    wrong:
+      - { text: "It happened in summer", why: "It happened on 1 November." }
+      - { text: "The epicentre was directly beneath Lisbon", why: "The epicentre was out at sea off the coast." }
+      - { text: "It mainly destroyed the city of Porto", why: "It mainly destroyed Lisbon and its surroundings." }
+      - { text: "The tsunami hit only the Portuguese coast", why: "The waves also reached Morocco, Spain and the Caribbean." }
+      - { text: "Fewer than 1,000 people died in it", why: "Estimates of the death toll are 30,000 to 60,000, some even higher." }
+
+  - id: katastrofy-tsunami-2004
+    basis: "4dda2eb1"
+    type: pick
+    prompt: "Which statements about the 2004 Indian Ocean tsunami are true?"
+    difficulty: 1
+    source: "https://www.ncei.noaa.gov/sites/default/files/2024-11/IO_Poster_20241030_final_lowres.pdf; https://news.un.org/en/story/2005/01/127222; https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+    correct:
+      - { text: "It happened on 26 December 2004", why: "The day after Christmas, known in some countries as Boxing Day." }
+      - { text: "The earthquake struck near Sumatra", why: "The highest run-up of the water was measured in the Indonesian province of Aceh." }
+      - { text: "It hit the coasts of 15 countries", why: "From Indonesia all the way to Somalia and South Africa." }
+      - { text: "It is considered the deadliest tsunami in history", why: "227,899 people died or went missing." }
+      - { text: "There was no tsunami warning system in the Indian Ocean at the time", why: "According to the UN, with such a system people would have had up to several hours to get away." }
+      - { text: "A tsunami warning system for the Indian Ocean was set up after the disaster", why: "An interim system was launched in March 2005." }
+    wrong:
+      - { text: "It happened in the Pacific Ocean near Japan", why: "It happened in the Indian Ocean." }
+      - { text: "It hit only Indonesia", why: "It hit the coasts of 15 countries, including distant Somalia." }
+      - { text: "It was triggered by a volcanic eruption", why: "It was triggered by an undersea earthquake." }
+      - { text: "It reached South Africa within a few minutes", why: "The wave travelled across the ocean for hours." }
+      - { text: "A warning system existed, but nobody used it", why: "There was none in the Indian Ocean." }
+
+  - id: katastrofy-bejrut
+    basis: "5debaa97"
+    type: pick
+    prompt: "Which statements about the explosion at the port of Beirut on 4 August 2020 are true?"
+    difficulty: 2
+    source: "https://www.hrw.org/report/2021/08/03/they-killed-us-inside/investigation-august-4-beirut-blast; https://pmc.ncbi.nlm.nih.gov/articles/PMC8212863/; https://en.wikipedia.org/wiki/2020_Beirut_explosion"
+    correct:
+      - { text: "About 2,750 tonnes of ammonium nitrate had been stored at the port", why: "Some experts question this figure, but it is the amount most often quoted." }
+      - { text: "The cargo came from the Rhosus, a ship sailing under the Moldovan flag", why: "According to Human Rights Watch, documents show the ship was supposed to be heading to Mozambique." }
+      - { text: "The cargo had been stored at the port for almost six years", why: "It was unloaded into a port warehouse in October 2014." }
+      - { text: "The explosion followed a fire in warehouse no. 12", why: "Firefighters could not control the blaze, and a few minutes later came the explosion." }
+      - { text: "The explosion was heard as far away as Cyprus", why: "Cyprus is about 200 km away." }
+      - { text: "The blast caused a tremor equivalent to an earthquake of about magnitude 3.3", why: "It left a crater about 140 metres wide." }
+    wrong:
+      - { text: "Stored fuel oil exploded", why: "It was ammonium nitrate that exploded." }
+      - { text: "The cargo had been at the port for only six months", why: "It had been there for almost six years." }
+      - { text: "The explosion was noticed only in Beirut itself", why: "It was heard even in Cyprus." }
+      - { text: "The Rhosus sailed under the Lebanese flag", why: "It sailed under the flag of Moldova." }
+      - { text: "The explosion happened in 2010", why: "It happened on 4 August 2020." }
+
+  - id: katastrofy-katrina
+    basis: "15bce0bf"
+    type: pick
+    prompt: "Which statements about Hurricane Katrina (2005) are true?"
+    difficulty: 2
+    source: "https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf; https://www.weather.gov/mob/katrina; https://en.wikipedia.org/wiki/Hurricane_Katrina"
+    correct:
+      - { text: "It reached the Louisiana coast on 29 August 2005 as a Category 3 hurricane", why: "It made landfall near Buras, just below the threshold for Category 4." }
+      - { text: "It hit Florida first", why: "It made landfall in Florida on 25 August as a Category 1 hurricane." }
+      - { text: "Levees and flood walls around New Orleans broke or were overtopped", why: "Most breaches were caused by erosion behind the walls after water poured over them." }
+      - { text: "About 80% of the city of New Orleans was flooded", why: "In places the water stood about 6 metres deep." }
+      - { text: "It is among the five deadliest hurricanes ever to hit the USA", why: "The US National Hurricane Center ranks it third since 1900." }
+      - { text: "Adjusted for inflation, it is the costliest hurricane in US history", why: "The damage is estimated at $125 billion in 2005 prices." }
+    wrong:
+      - { text: "It reached the Louisiana coast as a Category 5 hurricane", why: "It was Category 5 over open water; at landfall it had weakened to Category 3." }
+      - { text: "It hit Houston hardest", why: "It hit New Orleans and the coasts of Louisiana and Mississippi hardest." }
+      - { text: "The levees in New Orleans held and only rain flooded the city", why: "Walls and levees broke or were overtopped." }
+      - { text: "It did not reach Florida but headed straight for Louisiana", why: "It made landfall in Florida as a hurricane on 25 August." }
+      - { text: "The damage came to less than a billion dollars", why: "The damage is estimated at $125 billion." }
+
+  # ---------------------------------------------------------------- ORDER
+  - id: katastrofy-poradie-prirodne
+    basis: "019dc8f9"
+    type: order
+    prompt: "Put these natural disasters in order, oldest first."
+    direction: asc
+    difficulty: 2
+    source: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7925681/; https://hakaimagazine.com/features/the-earthquake-that-brought-enlightenment/; https://www.nature.com/articles/s41598-023-30729-2; https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883; https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption; https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+    items:
+      - { text: "Eruption of Vesuvius that destroyed Pompeii", value: 79, why: "It buried Pompeii, Herculaneum and other settlements." }
+      - { text: "Lisbon earthquake", value: 1755, why: "It happened on 1 November 1755." }
+      - { text: "Eruption of Mount Tambora", value: 1815, why: "The Year Without a Summer, 1816, followed." }
+      - { text: "Eruption of Krakatoa", value: 1883, why: "The main explosions were on 26 and 27 August 1883." }
+      - { text: "Eruption of Mount St. Helens", value: 1980, why: "It happened on 18 May 1980 in the state of Washington." }
+
+  - id: katastrofy-poradie-20-storocie
+    basis: "687559f2"
+    adapted: "The 1977 accident at a Slovak nuclear plant is replaced by the Tenerife airport collision of the same year (FAA source): the original is little known outside Slovakia."
+    type: order
+    prompt: "Put these 20th-century disasters in order, oldest first."
+    direction: asc
+    difficulty: 2
+    source: "https://www.nationalgeographic.com/history/article/titanic; https://parks.canada.ca/culture/designation/evenement-event/halifax-explosion; https://www.faa.gov/lessons_learned/transport_airplane/accidents/PH-BUF; https://www.ebsco.com/research-starters/history/toxic-gas-leaks-union-carbide-plant-bhopal-india; https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident; https://en.wikipedia.org/wiki/Titanic"
+    items:
+      - { text: "Sinking of the Titanic", value: 1912, why: "The ship sank in the early hours of 15 April 1912." }
+      - { text: "Halifax harbour explosion", value: 1917, why: "It happened on 6 December 1917." }
+      - { text: "Tenerife airport disaster", value: 1977, why: "Two Boeing 747s collided on the runway on 27 March 1977." }
+      - { text: "Bhopal gas leak", value: 1984, why: "It happened on the night of 2–3 December 1984." }
+      - { text: "Chernobyl accident", value: 1986, why: "It happened on 26 April 1986." }
+
+  - id: katastrofy-poradie-21-storocie
+    basis: "dbd194ea"
+    type: order
+    prompt: "Put these 21st-century disasters in order, oldest first."
+    direction: asc
+    difficulty: 1
+    source: "https://www.ncei.noaa.gov/sites/default/files/2024-11/IO_Poster_20241030_final_lowres.pdf; https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf; https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_eyjafjallajokull.html; https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident; https://www.hrw.org/report/2021/08/03/they-killed-us-inside/investigation-august-4-beirut-blast; https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+    items:
+      - { text: "Indian Ocean tsunami", value: 2004, why: "It struck on 26 December 2004." }
+      - { text: "Hurricane Katrina", value: 2005, why: "It made landfall in Louisiana on 29 August 2005." }
+      - { text: "Eruption of Eyjafjallajökull", value: 2010, why: "Its ash stopped flights over Europe in April 2010." }
+      - { text: "Fukushima nuclear accident", value: 2011, why: "It began on 11 March 2011." }
+      - { text: "Beirut port explosion", value: 2020, why: "It happened on 4 August 2020." }
+
+  # ---------------------------------------------------------------- NUMBER
+  - id: katastrofy-krakatoa-hluk
+    basis: "62eccfec"
+    type: number
+    prompt: "How far away (in km) could the explosions of Krakatoa on 26 and 27 August 1883 be heard, for example on the island of Rodrigues near Mauritius?"
+    answer: 4800
+    unit: "km"
+    scale: log
+    tolerance: 0.15
+    why: "The biggest explosion was heard on Rodrigues, about 4,800 km away; the sound took about four hours to get there."
+    difficulty: 3
+    source: "https://volcano.oregonstate.edu/historical-eruption-sounds; https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883; https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+
+  - id: katastrofy-aral-plocha
+    basis: "fbf44d50"
+    type: number
+    prompt: "What area did the Aral Sea cover in 1960, when it was the world's fourth-largest lake?"
+    answer: 68000
+    unit: "km²"
+    scale: log
+    tolerance: 0.15
+    why: "It covered 68,000 km²; by 2007 it had shrunk to about a tenth of that."
+    difficulty: 2
+    source: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684718/; http://www.cawater-info.net/bk/water_land_resources_use/english/docs/aral_sea.html; https://en.wikipedia.org/wiki/Aral_Sea"
+
+  - id: katastrofy-ropa-dni
+    basis: "0ecceb9f"
+    type: number
+    prompt: "Roughly how many days did oil leak from the Macondo well after the explosion of the Deepwater Horizon rig in 2010?"
+    answer: 87
+    unit: "days"
+    scale: log
+    tolerance: 0.15
+    why: "Oil flowed into the sea for 87 days; a capping stack was fitted on 15 July 2010."
+    difficulty: 3
+    source: "https://www.epa.gov/enforcement/deepwater-horizon-bp-gulf-mexico-oil-spill; https://en.wikipedia.org/wiki/Deepwater_Horizon_oil_spill"
+
+  - id: katastrofy-cernobyl-zona
+    basis: "a9528b34"
+    type: number
+    prompt: "What was the radius (in km) of the zone around the Chernobyl power station from which more than 100,000 people had been evacuated by 14 May 1986?"
+    answer: 30
+    unit: "km"
+    scale: log
+    tolerance: 0.1
+    why: "About 116,000 people had been evacuated from the 30-kilometre zone by 14 May 1986."
+    difficulty: 2
+    source: "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident; https://en.wikipedia.org/wiki/Chernobyl_disaster"
+
+  # ---------------------------------------------------------------- CHOICE
+  - id: katastrofy-plinius
+    basis: "019769d7"
+    type: choice
+    prompt: "Who left an eyewitness account of the eruption of Vesuvius in 79 AD?"
+    difficulty: 3
+    source: "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm; https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+    correct: { text: "Pliny the Younger", why: "He watched the eruption from Misenum and described it in letters to the historian Tacitus." }
+    wrong:
+      - { text: "Pliny the Elder", why: "He was the author's uncle; he died on a rescue mission, and it was his nephew who wrote about his death." }
+      - { text: "Suetonius", why: "He is known for his lives of the emperors, but he left no eyewitness account of the eruption." }
+      - { text: "Flavius Josephus", why: "He was a Jewish historian; we know of no eyewitness account of the eruption by him." }
+
+  - id: katastrofy-katrina-mesto
+    basis: "485729be"
+    type: choice
+    prompt: "Which American city was flooded when its levees failed during Hurricane Katrina?"
+    difficulty: 1
+    source: "https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf; https://en.wikipedia.org/wiki/Hurricane_Katrina"
+    correct: { text: "New Orleans", why: "According to the National Hurricane Center report, about 80% of the city was flooded." }
+    wrong:
+      - { text: "Houston", why: "The main blow fell on Louisiana and Mississippi, not Texas." }
+      - { text: "Miami", why: "Katrina crossed southern Florida, but the devastating floods from broken levees were in Louisiana." }
+      - { text: "Charleston", why: "The city is on the Atlantic coast, while Katrina's main blow fell on the Gulf Coast." }
+
+  - id: katastrofy-halifax-priciny
+    basis: "1c363d35"
+    type: choice
+    prompt: "What caused the devastating explosion in Halifax harbour in 1917?"
+    difficulty: 1
+    source: "https://parks.canada.ca/culture/designation/evenement-event/halifax-explosion; https://en.wikipedia.org/wiki/Halifax_Explosion"
+    correct: { text: "A collision between two ships, one carrying explosives", why: "A fire broke out on the French ship Mont-Blanc after it collided with the Imo, and about 20 minutes later it blew up." }
+    wrong:
+      - { text: "A torpedo from a German submarine", why: "The cause was a collision between ships in the harbour." }
+      - { text: "An explosion at an ammunition store on shore", why: "It was the ship Mont-Blanc, full of explosives, that blew up." }
+      - { text: "A fire at a refinery by the harbour", why: "A ship in the harbour exploded, not an installation on shore." }
+
+  - id: katastrofy-tambora-rok-bez-leta
+    basis: "bc2c5142"
+    type: choice
+    prompt: "Which volcano's eruption was behind 1816, known as the Year Without a Summer?"
+    difficulty: 2
+    source: "https://www.nature.com/articles/s41598-023-30729-2; https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer; https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+    correct: { text: "Tambora", why: "The eruption of April 1815 cooled the climate in 1816 and contributed to famines in Europe, India and China." }
+    wrong:
+      - { text: "Krakatoa", why: "Its famous eruption was in 1883." }
+      - { text: "Vesuvius", why: "Its famous eruption was in 79 AD." }
+      - { text: "Mount St. Helens", why: "Its famous eruption was in 1980." }
+
+  - id: katastrofy-fukusima-priciny
+    basis: "b37b53af"
+    type: choice
+    prompt: "What triggered the Fukushima Daiichi nuclear accident in 2011?"
+    difficulty: 1
+    source: "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident; https://en.wikipedia.org/wiki/Fukushima_nuclear_accident"
+    correct: { text: "An earthquake followed by a tsunami", why: "The tsunami flooded the backup power supply and reactor cooling failed." }
+    wrong:
+      - { text: "An error during a reactor test", why: "That is how the 1986 Chernobyl accident happened." }
+      - { text: "A terrorist attack", why: "The cause was a natural event." }
+      - { text: "A plane crashing into a reactor", why: "The causes were the earthquake and tsunami." }
+
+  - id: katastrofy-aral-priciny
+    basis: "0e8b1ba5"
+    type: choice
+    prompt: "What contributed most to the drying up of the Aral Sea?"
+    difficulty: 1
+    source: "https://earthobservatory.nasa.gov/world-of-change/AralSea; https://en.wikipedia.org/wiki/Aral_Sea"
+    correct: { text: "Diverting the Amu Darya and Syr Darya rivers to irrigate fields", why: "From the 1960s, Soviet planners drew off the water, mainly to grow cotton." }
+    wrong:
+      - { text: "An earthquake that changed the course of rivers", why: "Irrigation canals were the cause, not an earthquake." }
+      - { text: "Drilling for oil beneath the seabed", why: "The cause was the diversion of rivers." }
+      - { text: "A volcanic eruption", why: "No eruption dried it out." }

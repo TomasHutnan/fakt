@@ -1,0 +1,579 @@
+id: ludske-telo
+title: The human body
+description: "Organs, bones, blood, the senses, record figures, medical discoveries and myths about what goes on inside us."
+category: veda
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+questions:
+  - id: telo-chute
+    basis: "98aabaaa"
+    type: pick
+    prompt: "Which of these does the human tongue sense as a taste, through its taste buds?"
+    difficulty: 1
+    tags: [zmysly]
+    source: "https://www.nidcd.nih.gov/health/taste-disorders; https://my.clevelandclinic.org/health/body/22845-tongue; https://en.wikipedia.org/wiki/Taste"
+    correct:
+      - { text: "sweet", why: "One of the five basic tastes." }
+      - { text: "salty", why: "One of the five basic tastes." }
+      - { text: "sour", why: "One of the five basic tastes." }
+      - { text: "bitter", why: "One of the five basic tastes." }
+      - { text: "umami", why: "The fifth basic taste; it senses glutamate, found for example in meat broth and cheese." }
+    wrong:
+      - { text: "the burn of chilli", why: "The burning is picked up by the “common chemical sense”: nerves, not taste buds." }
+      - { text: "the cool of menthol", why: "The chill of mint is picked up by special nerves, not by taste buds." }
+      - { text: "the heat of hot tea", why: "Heat and cold are sensed by nerves, not by taste cells." }
+      - { text: "the sting of alcohol", why: "Ethanol irritates nerves much like capsaicin does; it is not a taste." }
+      - { text: "the crunch of crisps", why: "Texture is sensed by special nerves in the mouth, not by taste cells." }
+
+  - id: telo-krv-zlozky
+    basis: "494532b9"
+    type: pick
+    prompt: "Which of these are part of human blood?"
+    difficulty: 1
+    tags: [krv]
+    source: "https://my.clevelandclinic.org/health/body/24836-blood; https://my.clevelandclinic.org/health/body/22865-plasma; https://www.msdmanuals.com/home/blood-disorders/biology-of-blood/components-of-blood; https://en.wikipedia.org/wiki/Blood"
+    correct:
+      - { text: "red blood cells", why: "They carry oxygen and make up about 44% of the blood's volume." }
+      - { text: "white blood cells", why: "They defend the body against infections and make up less than 1% of the blood's volume." }
+      - { text: "platelets", why: "They help the blood to clot when we are hurt." }
+      - { text: "plasma", why: "The liquid part of blood, about 92% water." }
+      - { text: "albumin", why: "The most plentiful protein in the liquid part of blood; it keeps water inside the blood vessels." }
+      - { text: "antibodies", why: "Proteins of the immune system that the blood carries all around the body." }
+    wrong:
+      - { text: "bile", why: "It is made by the liver and collects in the gallbladder; it does not belong in the blood." }
+      - { text: "saliva", why: "It is released into the mouth by the salivary glands." }
+      - { text: "urine", why: "The kidneys filter it out of the blood, but it is not blood." }
+      - { text: "sweat", why: "It is released by sweat glands in the skin." }
+      - { text: "cerebrospinal fluid", why: "The fluid around the brain and spinal cord; it circulates separately from the blood." }
+
+  - id: telo-dvojice
+    basis: "6a10f005"
+    type: pick
+    prompt: "Which of these organs, glands or parts of organs does a person normally have two of?"
+    difficulty: 2
+    tags: [orgány]
+    source: "https://my.clevelandclinic.org/health/body/21201-endocrine-system; https://www.ncbi.nlm.nih.gov/sites/books/NBK470197/; https://www.ncbi.nlm.nih.gov/sites/books/NBK532914/; https://en.wikipedia.org/wiki/Adrenal_gland; https://en.wikipedia.org/wiki/Kidney; https://en.wikipedia.org/wiki/Lung; https://en.wikipedia.org/wiki/Thyroid"
+    correct:
+      - { text: "kidney", why: "We have two kidneys, but can manage with one." }
+      - { text: "lung", why: "The right one has three lobes, the left only two and a notch in its side, so that its neighbour fits in the chest." }
+      - { text: "adrenal gland", why: "Two small triangular glands that control, among other things, the stress response and blood pressure." }
+      - { text: "tear gland", why: "Each eye has its own, in the upper outer part of the eye socket." }
+      - { text: "cerebral hemisphere", why: "The brain has a right and a left half, joined by nerve fibres." }
+    wrong:
+      - { text: "thyroid gland", why: "There is only one; its two lobes are joined by a narrow bridge, so it is easy to mistake for a pair." }
+      - { text: "liver", why: "Just one, although it has two unequal lobes." }
+      - { text: "spleen", why: "We have one, in the upper left part of the belly." }
+      - { text: "pancreas", why: "Just one." }
+      - { text: "stomach", why: "Only one." }
+      - { text: "heart", why: "One, with four chambers." }
+
+  - id: telo-zlazy-hormony
+    basis: "99192b4c"
+    type: pick
+    prompt: "Which of these glands make hormones and release them straight into the blood?"
+    difficulty: 2
+    tags: [hormóny, orgány]
+    source: "https://my.clevelandclinic.org/health/body/21201-endocrine-system; https://en.wikipedia.org/wiki/Endocrine_system"
+    correct:
+      - { text: "thyroid gland", why: "It makes hormones that help control metabolism." }
+      - { text: "pituitary gland", why: "A pea-sized gland under the brain that triggers the hormones of many other glands." }
+      - { text: "adrenal glands", why: "They make hormones that control the stress response and blood pressure." }
+      - { text: "pineal gland", why: "A tiny gland in the brain; it makes melatonin, the sleep hormone." }
+      - { text: "parathyroid glands", why: "Four tiny pea-sized glands that regulate calcium in the blood." }
+      - { text: "pancreas", why: "Besides digestive juices it also makes insulin and glucagon." }
+    wrong:
+      - { text: "salivary glands", why: "They release saliva into the mouth, not hormones into the blood." }
+      - { text: "sweat glands", why: "They release sweat onto the surface of the skin." }
+      - { text: "tear glands", why: "They release tears onto the surface of the eye." }
+      - { text: "sebaceous glands", why: "They release the skin's oil into the hair follicles." }
+      - { text: "mammary glands", why: "They release milk out of the body, not hormones into the blood." }
+
+  - id: telo-svaly
+    basis: "35ea5bdd"
+    type: pick
+    prompt: "Which of these are actual muscles?"
+    difficulty: 2
+    tags: [svaly]
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12839929/; https://en.wikipedia.org/wiki/List_of_muscles_of_the_human_body"
+    correct:
+      - { text: "biceps", why: "The two-headed muscle of the upper arm." }
+      - { text: "triceps", why: "The three-headed muscle at the back of the upper arm." }
+      - { text: "deltoid", why: "The rounded muscle on the shoulder." }
+      - { text: "trapezius", why: "A large muscle between the neck, the shoulders and the back." }
+      - { text: "gluteus maximus", why: "The largest muscle in the human body, in your bottom." }
+      - { text: "rectus abdominis", why: "When very well trained, this muscle shows as the “six-pack” on the belly." }
+    wrong:
+      - { text: "Achilles tendon", why: "A tendon that joins the calf muscle to the heel bone; it is not a muscle itself." }
+      - { text: "anterior cruciate ligament", why: "A ligament in the knee; it joins bones and is not a muscle." }
+      - { text: "meniscus", why: "A cushion of cartilage in the knee." }
+      - { text: "spinal disc", why: "A cushion of cartilage between the vertebrae." }
+      - { text: "kneecap", why: "A bone, not a muscle." }
+
+  - id: telo-oko-nie-ucho
+    basis: "6539afb6"
+    type: pick
+    prompt: "Which of these parts belong to the eye, not the ear?"
+    difficulty: 1
+    tags: [zmysly]
+    source: "https://my.clevelandclinic.org/health/body/21823-eyes; https://my.clevelandclinic.org/health/body/24048-ear; https://en.wikipedia.org/wiki/Human_eye; https://en.wikipedia.org/wiki/Ear"
+    correct:
+      - { text: "cornea", why: "The clear front layer of the eye." }
+      - { text: "iris", why: "The coloured part of the eye; its muscles control how much light gets in." }
+      - { text: "pupil", why: "The dark circle in the middle of the eye, where light enters." }
+      - { text: "lens", why: "It focuses the light that has entered the eye onto the back of it." }
+      - { text: "retina", why: "The light-sensitive layer at the back of the eye." }
+      - { text: "vitreous body", why: "A jelly-like mass that fills the inside of the eye." }
+    wrong:
+      - { text: "tympanic membrane", why: "Better known as the eardrum: it vibrates with sound." }
+      - { text: "cochlea", why: "Named after the Latin for snail; the organ of hearing in the inner ear." }
+      - { text: "semicircular canals", why: "Fluid-filled canals in the inner ear that help with balance." }
+      - { text: "Eustachian tube", why: "It connects the middle ear to the throat, which is why our ears “pop” on a plane." }
+      - { text: "hammer", why: "A tiny bone in the middle ear." }
+
+  - id: telo-najviac
+    basis: "1387a353"
+    type: pick
+    prompt: "Which of these “biggest and most” claims about the human body are true?"
+    difficulty: 1
+    tags: [rekordy, anatómia]
+    source: "https://my.clevelandclinic.org/health/body/10978-skin; https://my.clevelandclinic.org/health/body/25176-bones; https://my.clevelandclinic.org/health/body/24798-tooth-enamel; https://my.clevelandclinic.org/health/body/21481-liver; https://pmc.ncbi.nlm.nih.gov/articles/PMC12839929/; https://en.wikipedia.org/wiki/Human_skin; https://en.wikipedia.org/wiki/Bone"
+    correct:
+      - { text: "The skin is the body's largest organ.", why: "It protects the body from bacteria and helps regulate its temperature." }
+      - { text: "The thigh bone is the longest bone.", why: "It is about 46 cm long, and the strongest too." }
+      - { text: "The stirrup, in the middle ear, is the smallest bone.", why: "It is one of three tiny hearing bones, the smallest in the body." }
+      - { text: "Tooth enamel is the hardest substance in the body.", why: "It is 95% minerals." }
+      - { text: "The liver is the heaviest internal organ.", why: "It weighs roughly 1.4 to 2.3 kg." }
+      - { text: "The body's largest muscle is in the buttocks.", why: "It is the gluteus maximus." }
+    wrong:
+      - { text: "The liver is the body's largest organ.", why: "The liver is the largest internal organ, but the skin is bigger." }
+      - { text: "The shin bone is the longest bone.", why: "It is the second longest; the thigh bone is longer." }
+      - { text: "The hammer is the smallest bone.", why: "The stirrup is the smallest of the three hearing bones." }
+      - { text: "Bone is the hardest substance in the body.", why: "Tooth enamel is harder." }
+      - { text: "The biceps is the largest muscle.", why: "The biceps is famous, but the gluteus maximus is bigger." }
+
+  - id: telo-mozog-pravda
+    basis: "1e534f00"
+    type: pick
+    prompt: "Which of these statements about the human brain are true?"
+    difficulty: 2
+    tags: [mozog]
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3046985/; https://www.ncbi.nlm.nih.gov/sites/books/NBK551718/; https://pmc.ncbi.nlm.nih.gov/articles/PMC10870962/; https://pmc.ncbi.nlm.nih.gov/articles/PMC13639092; https://my.clevelandclinic.org/health/body/22638-brain; https://en.wikipedia.org/wiki/Human_brain"
+    correct:
+      - { text: "An adult brain weighs about 1.4 kg.", why: "About as much as three large grapefruits." }
+      - { text: "The brain is only about 2% of body weight.", why: "A small share, yet the brain is one of the largest organs in the body." }
+      - { text: "The brain uses up to 20% of the body's energy.", why: "Even during sleep; it is the most energy-hungry organ." }
+      - { text: "The blood-brain barrier shields the brain from some substances in the blood.", why: "Oxygen and carbon dioxide pass freely, while many other substances and most germs are stopped." }
+      - { text: "In most people, language is linked to the left hemisphere.", why: "The right hemisphere, for its part, is more involved in spatial attention." }
+    wrong:
+      - { text: "An adult brain weighs around 5 kg.", why: "It weighs about 1.4 kg." }
+      - { text: "The brain is a quarter of body weight.", why: "Only about 2%." }
+      - { text: "The brain is the largest organ in the human body.", why: "The skin is the largest, and the heaviest internal organ is the liver." }
+      - { text: "The brain has only about a billion neurons.", why: "Around 86 billion." }
+      - { text: "The brain switches off completely during sleep.", why: "It is active in sleep and changes modes; it cannot be switched off." }
+
+  - id: telo-mytus
+    basis: "7dc50745"
+    type: pick
+    prompt: "Which of these popular claims about the body and health are MYTHS?"
+    difficulty: 1
+    tags: [mýty]
+    source: "https://www.aao.org/eye-health/tips-prevention/common-eye-vision-myths-facts; https://pubmed.ncbi.nlm.nih.gov/7474248/; https://www.redcross.org/take-a-class/resources/articles/eating-before-swimming-myth; https://health.clevelandclinic.org/having-a-cold-one-out-in-the-cold-5-safety-tips; https://www.cdc.gov/clean-hands/faq/index.html; https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics"
+    correct:
+      - { text: "Carrots noticeably improve night vision", why: "The body needs only a little vitamin A to see, and many other foods contain it." }
+      - { text: "Reading in dim light permanently damages your eyes", why: "Eyes get tired in dim light, but they are not damaged." }
+      - { text: "Sugar makes children hyperactive", why: "A 1995 meta-analysis of 23 studies found no effect of sugar on children's behaviour; parents see it because they expect it." }
+      - { text: "You must not swim after eating, or you risk cramps and drowning", why: "According to the Red Cross, swimming within an hour of a meal does not raise the risk of drowning." }
+      - { text: "Alcohol warms you up", why: "It widens the blood vessels in the skin, so we feel warm, but heat is drawn away from the body's core." }
+      - { text: "Warm water and soap clean bacteria off your hands better than cold water and soap", why: "According to the CDC, warm and cold water remove the same number of germs." }
+    wrong:
+      - { text: "The liver can regrow after being damaged", why: "True: the liver has a great ability to regenerate." }
+      - { text: "The human heart has four chambers", why: "True: two atria and two ventricles." }
+      - { text: "An adult has fewer bones than a newborn baby", why: "True: many of a child's bones fuse over time." }
+      - { text: "Tooth enamel is harder than bone", why: "True: it is the hardest substance in the body." }
+      - { text: "Bones are rebuilt throughout life", why: "True: cells called osteoclasts break down old tissue and osteoblasts make new." }
+
+  - id: telo-lekarske-objavy
+    basis: "b7ac32be"
+    type: pick
+    prompt: "Which of these pairings of a person and an achievement are correct?"
+    difficulty: 2
+    tags: [dejiny medicíny]
+    source: "https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/; https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts/; https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/; https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/; https://pmc.ncbi.nlm.nih.gov/articles/PMC4200566/; https://pmc.ncbi.nlm.nih.gov/articles/PMC6053623/; https://en.wikipedia.org/wiki/Alexander_Fleming; https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen; https://en.wikipedia.org/wiki/Edward_Jenner; https://en.wikipedia.org/wiki/Karl_Landsteiner; https://en.wikipedia.org/wiki/Christiaan_Barnard; https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+    correct:
+      - { text: "Alexander Fleming discovered penicillin", why: "In 1928; penicillin later became the first mass-produced antibiotic." }
+      - { text: "Wilhelm Röntgen discovered X-rays", why: "In 1895 in Würzburg; the discovery earned him the first Nobel Prize in Physics." }
+      - { text: "Edward Jenner developed the smallpox vaccine", why: "In May 1796 he inoculated a boy with material from cowpox." }
+      - { text: "Karl Landsteiner described the ABO blood groups", why: "In 1901; he later received a Nobel Prize for it." }
+      - { text: "Christiaan Barnard performed the first human heart transplant", why: "In December 1967 in Cape Town." }
+      - { text: "Ignaz Semmelweis introduced hand disinfection in maternity wards", why: "From May 1847 he ordered doctors in Vienna to wash their hands in a chlorinated lime solution, cutting the death rate of mothers." }
+    wrong:
+      - { text: "Louis Pasteur discovered penicillin", why: "Pasteur is linked with the rabies vaccine and pasteurisation; Fleming discovered penicillin." }
+      - { text: "Marie Curie discovered X-rays", why: "Curie discovered radium and polonium; Röntgen discovered X-rays." }
+      - { text: "Edward Jenner described the blood groups", why: "Jenner is linked with vaccination; Landsteiner described the blood groups." }
+      - { text: "Alexander Fleming performed the first heart transplant", why: "Fleming is linked with penicillin; Barnard did the first heart transplant." }
+      - { text: "Karl Landsteiner introduced hand disinfection in maternity wards", why: "That was Semmelweis; Landsteiner studied blood groups." }
+
+  - id: telo-srdce
+    basis: "06a67061"
+    type: pick
+    prompt: "Which of these statements about the human heart are true?"
+    difficulty: 1
+    tags: [srdce]
+    source: "https://my.clevelandclinic.org/health/body/21704-heart; https://health.clevelandclinic.org/fun-facts-about-your-heart; https://www.ncbi.nlm.nih.gov/sites/books/NBK482452/; https://en.wikipedia.org/wiki/Heart"
+    correct:
+      - { text: "The heart has four chambers: two atria and two ventricles.", why: "The right side sends blood to the lungs, the left to the whole body." }
+      - { text: "An adult heart weighs roughly 250 to 350 grams.", why: "About as much as three big bars of chocolate." }
+      - { text: "The heart sits in the middle of the chest, slightly off to the left.", why: "That is why we feel it on the left; its tip points that way." }
+      - { text: "Valves in the heart make sure blood flows in one direction.", why: "They stop it from flowing back." }
+      - { text: "The heart starts beating in the embryo, in the first weeks of development.", why: "It starts to beat on its own at the end of the fourth week of development." }
+    wrong:
+      - { text: "The heart has only three chambers.", why: "Four: two atria and two ventricles." }
+      - { text: "The whole heart lies on the left side of the chest.", why: "It is in the middle; only its tip is a little to the left." }
+      - { text: "Arteries always carry oxygen-rich blood.", why: "The pulmonary artery takes oxygen-poor blood from the right ventricle to the lungs." }
+      - { text: "An adult heart weighs around 3 kg.", why: "About ten times less." }
+      - { text: "The heart only starts beating after birth.", why: "It is already beating in the embryo, long before birth." }
+
+  - id: telo-odtlacky
+    basis: "22588d54"
+    type: pick
+    prompt: "Which of these statements about fingerprints are true?"
+    difficulty: 2
+    tags: [koža, kriminalistika]
+    source: "https://www.ojp.gov/pdffiles1/nij/225320.pdf; https://en.wikipedia.org/wiki/Fingerprint; https://en.wikipedia.org/wiki/Jan_Evangelista_Purkyn%C4%9B"
+    correct:
+      - { text: "They form before birth.", why: "The unique features of the skin are set between about the 10th and 16th week of pregnancy." }
+      - { text: "Identical twins have them too, but they are not the same.", why: "Not even identical twins have matching fingerprints." }
+      - { text: "They stay essentially unchanged throughout life.", why: "They remain basically the same until death." }
+      - { text: "The first classification of fingerprints was proposed by the Czech physiologist Jan Evangelista Purkyně.", why: "In 1823 he distinguished nine basic types." }
+      - { text: "The police use them to identify people.", why: "They are unique and hard to change." }
+    wrong:
+      - { text: "Identical twins have exactly the same fingerprints.", why: "Similar, yes; identical, no." }
+      - { text: "Fingerprints form only after birth.", why: "They are already formed in the womb." }
+      - { text: "Fingerprints change every ten years.", why: "The pattern stays the same for life." }
+      - { text: "The first classification of fingerprints was created by Alexander Fleming.", why: "Fleming discovered penicillin; Purkyně classified fingerprints." }
+      - { text: "Only adults have fingerprints.", why: "They form before birth, so babies have them too." }
+
+  - id: telo-krvne-skupiny
+    basis: "2b28e0ed"
+    type: pick
+    prompt: "Which of these statements about blood groups are true?"
+    difficulty: 2
+    tags: [krv]
+    source: "https://www.nhs.uk/conditions/blood-groups/; https://www.blood.co.uk/why-give-blood/blood-types/; https://www.redcrossblood.org/donate-blood/blood-types.html; https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts/; https://www.arib.eu/science/jan-jansky/; https://en.wikipedia.org/wiki/Blood_type; https://en.wikipedia.org/wiki/Karl_Landsteiner"
+    correct:
+      - { text: "O negative is the universal donor group for red blood cells.", why: "It can be given to people with other blood groups, which makes it precious to hospitals." }
+      - { text: "AB positive is called the universal recipient.", why: "People with it can receive red cells from all four groups." }
+      - { text: "The basic blood groups A, B and O were described by Karl Landsteiner.", why: "The 1901 discovery won him a Nobel Prize three decades later." }
+      - { text: "ABO groups are determined by which antigens are present on red blood cells.", why: "The antigens on the cells decide whether the group is A, B, AB or O." }
+      - { text: "A child inherits its blood group from its parents.", why: "The group is set by genes inherited from the parents." }
+    wrong:
+      - { text: "Group AB is the universal donor of red blood cells.", why: "It can donate only to people in group AB; it is the universal recipient." }
+      - { text: "Louis Pasteur discovered blood groups.", why: "Landsteiner described them in 1901." }
+      - { text: "Group O has both the A and the B antigen on its red blood cells.", why: "Quite the opposite: it has neither." }
+      - { text: "A person's blood group changes during life with their diet.", why: "It stays the same for life." }
+      - { text: "Landsteiner did not describe blood groups until after the Second World War.", why: "He did it back in 1901." }
+
+  - id: telo-pecen
+    basis: "48e1b125"
+    type: pick
+    prompt: "Which of these are true? The liver …"
+    difficulty: 2
+    tags: [orgány]
+    source: "https://my.clevelandclinic.org/health/body/21481-liver; https://en.wikipedia.org/wiki/Liver"
+    correct:
+      - { text: "makes bile", why: "Bile helps to digest fats." }
+      - { text: "breaks down toxins and harmful substances", why: "The body then gets rid of them in urine and stool." }
+      - { text: "stores glucose as glycogen", why: "When needed, the glucose is released into the blood to keep the sugar level steady." }
+      - { text: "makes some of the proteins in blood plasma", why: "Albumin, for example." }
+      - { text: "partly regrows after being damaged", why: "It has a great ability to regenerate." }
+    wrong:
+      - { text: "makes insulin", why: "The pancreas makes insulin." }
+      - { text: "filters the blood to make urine", why: "The kidneys do that." }
+      - { text: "makes adrenaline", why: "The adrenal glands make it." }
+      - { text: "stores urine", why: "Urine collects in the bladder." }
+      - { text: "makes hydrochloric acid", why: "The stomach does that." }
+
+  - id: telo-zuby
+    basis: "4fad1a34"
+    type: pick
+    prompt: "Which of these statements about teeth are true?"
+    difficulty: 1
+    tags: [zuby]
+    source: "https://my.clevelandclinic.org/health/body/24655-teeth; https://my.clevelandclinic.org/health/body/24798-tooth-enamel; https://health.clevelandclinic.org/are-teeth-bones; https://en.wikipedia.org/wiki/Human_tooth; https://en.wikipedia.org/wiki/Tooth_enamel"
+    correct:
+      - { text: "A child has 20 baby teeth.", why: "They come through between the ages of 4 months and 6 years and are later replaced by permanent ones." }
+      - { text: "A full adult set is 32 permanent teeth, wisdom teeth included.", why: "Some people, though, have fewer or more." }
+      - { text: "Tooth enamel is the hardest substance in the body.", why: "It is 95% minerals." }
+      - { text: "Teeth are not bones.", why: "They are made of enamel, dentine and pulp." }
+      - { text: "Damaged enamel does not grow back by itself.", why: "Destroyed enamel does not regrow; dentists can only help enamel that is slightly damaged." }
+    wrong:
+      - { text: "An adult has 36 teeth.", why: "A full set is 32." }
+      - { text: "Teeth are bones covered in enamel.", why: "Teeth are a different tissue from bones." }
+      - { text: "Damaged enamel regenerates like the liver.", why: "Destroyed enamel does not grow back." }
+      - { text: "A child is born with 32 teeth.", why: "Baby teeth grow in the first years of life; a child has 20 of them." }
+      - { text: "Every person has wisdom teeth.", why: "Some people are born with teeth missing." }
+
+  - id: telo-kosti-pravda
+    basis: "1cebeb5d"
+    type: pick
+    prompt: "Which of these statements about bones are true?"
+    difficulty: 2
+    tags: [kosti]
+    source: "https://my.clevelandclinic.org/health/body/25176-bones; https://health.clevelandclinic.org/how-many-bones-does-a-baby-have; https://my.clevelandclinic.org/health/body/22818-bone-marrow; https://my.clevelandclinic.org/health/body/rib-cage; https://www.ncbi.nlm.nih.gov/sites/books/NBK499834/; https://en.wikipedia.org/wiki/Bone; https://en.wikipedia.org/wiki/Skull"
+    correct:
+      - { text: "A newborn baby has about 270 to 300 bones.", why: "Many fuse during growth, so an adult usually has 206." }
+      - { text: "Bones are living tissue that is rebuilt throughout life.", why: "Cells called osteoclasts break down old bone and osteoblasts make new." }
+      - { text: "Bone marrow is where blood cells are made.", why: "Red bone marrow produces blood." }
+      - { text: "An adult skull is made up of 22 bones (not counting the tiny ear bones).", why: "Eight bones of the braincase and fourteen facial bones." }
+      - { text: "The rib cage has twelve pairs of ribs.", why: "24 ribs altogether." }
+    wrong:
+      - { text: "A newborn has fewer bones than an adult.", why: "A newborn has more; many fuse over time." }
+      - { text: "Adult bone is dead and does not change.", why: "It is constantly renewed." }
+      - { text: "The skull is a single solid bone.", why: "It is made up of 22 bones." }
+      - { text: "Blood cells are made in the ligaments of the joints.", why: "They are made in the bone marrow." }
+      - { text: "An adult has 12 ribs.", why: "An adult has 24: twelve pairs." }
+
+  - id: telo-objavy-roky
+    basis: "7ed7bbdd"
+    type: order
+    prompt: "Put these medical breakthroughs in order, oldest first."
+    direction: asc
+    difficulty: 2
+    tags: [dejiny medicíny]
+    source: "https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/; https://pmc.ncbi.nlm.nih.gov/articles/PMC6053623/; https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/; https://www.sciencemuseum.org.uk/objects-and-stories/how-was-penicillin-developed; https://pmc.ncbi.nlm.nih.gov/articles/PMC4200566/; https://en.wikipedia.org/wiki/Edward_Jenner"
+    note: "Years: Jenner 1796, Semmelweis 1847, Röntgen 1895 (https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen), Fleming 1928 (https://en.wikipedia.org/wiki/Alexander_Fleming), Barnard 1967 (https://en.wikipedia.org/wiki/Christiaan_Barnard)."
+    items:
+      - { text: "the first vaccine (against smallpox)", value: 1796, why: "Edward Jenner gave it on 14 May 1796." }
+      - { text: "hand disinfection in maternity wards", value: 1847, why: "Ignaz Semmelweis introduced it in Vienna." }
+      - { text: "the discovery of X-rays", value: 1895, why: "Wilhelm Röntgen discovered them in Würzburg." }
+      - { text: "the discovery of penicillin", value: 1928, why: "In London, Alexander Fleming noticed bacteria destroyed by a mould." }
+      - { text: "the first heart transplant", value: 1967, why: "Christiaan Barnard operated in Cape Town." }
+
+  - id: telo-hmotnost-organov
+    basis: "044da4c6"
+    type: order
+    prompt: "Put these organs of an adult in order, heaviest first."
+    direction: desc
+    unit: "g"
+    difficulty: 2
+    tags: [orgány]
+    source: "https://my.clevelandclinic.org/health/body/21481-liver; https://my.clevelandclinic.org/health/body/21704-heart; https://pmc.ncbi.nlm.nih.gov/articles/PMC7372852/; https://www.ncbi.nlm.nih.gov/sites/books/NBK470452/; https://en.wikipedia.org/wiki/Liver"
+    note: "Values are approximate: liver 3 to 5 pounds (Cleveland Clinic), heart about 10 ounces, kidney in a Swiss autopsy study 165 g (men) and 122 g (women), thyroid gland about 25 g (StatPearls)."
+    items:
+      - { text: "liver", value: 1500, why: "The largest internal organ, roughly 1.4 to 2.3 kg." }
+      - { text: "heart", value: 280, why: "About 280 grams." }
+      - { text: "kidney (one)", value: 145, why: "On average about 165 g in men and 122 g in women." }
+      - { text: "thyroid gland", value: 25, why: "In an adult it weighs about 25 grams." }
+
+  - id: telo-zivot-buniek
+    basis: "530b01d2"
+    type: order
+    prompt: "Put these in order by roughly how long they take to be replaced, quickest first."
+    direction: asc
+    unit: "days"
+    difficulty: 3
+    tags: [bunky]
+    source: "https://pubmed.ncbi.nlm.nih.gov/28273069/; https://my.clevelandclinic.org/health/body/22879-platelets; https://my.clevelandclinic.org/health/body/10978-skin; https://my.clevelandclinic.org/health/body/24836-blood; https://en.wikipedia.org/wiki/Intestinal_epithelium"
+    note: "Values are average estimates: lining of the small intestine 4 to 5 days, platelets 7 to 10 days, skin about 30 days, red blood cells about 120 days."
+    items:
+      - { text: "lining of the small intestine", value: 4, why: "It is renewed every four to five days." }
+      - { text: "platelets", value: 8, why: "They circulate for about 7 to 10 days." }
+      - { text: "top layer of the skin", value: 30, why: "New skin grows in about 30 days." }
+      - { text: "red blood cells", value: 120, why: "They last about 120 days in circulation." }
+
+  - id: telo-prvy-transplant
+    basis: "c72d38a9"
+    type: number
+    prompt: "In which year was the first human heart transplant carried out?"
+    answer: 1967
+    scale: linear
+    tolerance: 2
+    why: "In Cape Town, in the early hours of 3 December 1967, Christiaan Barnard moved the heart of Denise Darvall, who had died, into the chest of Louis Washkansky."
+    difficulty: 2
+    tags: [dejiny medicíny]
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4200566/; https://en.wikipedia.org/wiki/Christiaan_Barnard"
+
+  - id: telo-tep-za-den
+    basis: "3f13bf23"
+    type: number
+    prompt: "Roughly how many times a day does a resting adult's heart beat?"
+    answer: 100000
+    unit: "beats"
+    scale: log
+    tolerance: 0.2
+    why: "The heart beats roughly 100,000 times a day: over 2.6 billion beats in an average lifetime."
+    difficulty: 1
+    tags: [srdce]
+    source: "https://health.clevelandclinic.org/fun-facts-about-your-heart; https://en.wikipedia.org/wiki/Heart"
+
+  - id: telo-litre-krvi
+    basis: "917fb364"
+    type: number
+    prompt: "How many litres of blood does an adult have in their body?"
+    answer: 5
+    unit: "litres"
+    scale: log
+    tolerance: 0.2
+    why: "An adult man has about five litres of blood on average, a woman around four."
+    difficulty: 1
+    tags: [krv]
+    source: "https://my.clevelandclinic.org/health/body/24836-blood; https://en.wikipedia.org/wiki/Blood_volume"
+
+  - id: telo-pocet-neuronov
+    basis: "2acdef2a"
+    type: number
+    prompt: "Roughly how many billion neurons does the human brain have?"
+    answer: 86
+    unit: "billion"
+    scale: log
+    tolerance: 0.3
+    why: "A 2009 estimate puts it at 86 billion neurons; most of them are in the cerebellum."
+    difficulty: 3
+    tags: [mozog]
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2776484/; https://my.clevelandclinic.org/health/body/22638-brain; https://en.wikipedia.org/wiki/Neuron"
+
+  - id: telo-calment
+    basis: "5cb9a985"
+    type: number
+    prompt: "Jeanne Calment of France is the oldest person ever whose age has been verified. To what age, in years, did she live?"
+    answer: 122
+    unit: "years"
+    scale: linear
+    tolerance: 3
+    asOf: "2026-11"
+    why: "She lived 122 years and 164 days; she died in 1997 and still holds the record."
+    difficulty: 1
+    tags: [rekordy]
+    source: "https://www.guinnessworldrecords.com/news/icons/jeanne-calment-the-oldest-person-ever; https://www.guinnessworldrecords.com/world-records/oldest-person; https://en.wikipedia.org/wiki/Jeanne_Calment"
+
+  - id: telo-krvinky-za-sekundu
+    basis: "4dba8748"
+    type: number
+    prompt: "Roughly how many new red blood cells does an adult's body make every second?"
+    answer: 2000000
+    unit: "cells"
+    scale: log
+    tolerance: 0.3
+    why: "The bone marrow makes about two million red blood cells a second (estimates go up to 2.5 million)."
+    difficulty: 3
+    tags: [krv]
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6139082/; https://en.wikipedia.org/wiki/Red_blood_cell"
+
+  - id: telo-dlzka-travenia
+    basis: "82fd831e"
+    type: number
+    prompt: "How many metres long would the whole digestive tract, from mouth to anus, be if it were relaxed and stretched out?"
+    answer: 9
+    unit: "metres"
+    scale: log
+    tolerance: 0.25
+    why: "Stretched out it measures about 9 metres; in a living body it is shorter because the muscles of the gut are tensed."
+    difficulty: 2
+    tags: [trávenie]
+    source: "https://my.clevelandclinic.org/health/body/7041-digestive-system; https://en.wikipedia.org/wiki/Gastrointestinal_tract"
+
+  - id: telo-farboslepost
+    basis: "4e5feb73"
+    type: number
+    prompt: "What percentage of men have a colour vision deficiency, known as colour blindness?"
+    answer: 8
+    unit: "%"
+    scale: linear
+    tolerance: 2
+    why: "It affects about one man in twelve, roughly 8%; women far less often."
+    difficulty: 2
+    tags: [zmysly]
+    source: "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness; https://en.wikipedia.org/wiki/Color_blindness"
+
+  - id: telo-pocet-zubov
+    basis: "0603ff78"
+    type: number
+    prompt: "How many permanent teeth does an adult have if none are missing and the wisdom teeth have come through too?"
+    answer: 32
+    unit: "teeth"
+    scale: linear
+    tolerance: 1
+    why: "Eight incisors, four canines, eight premolars and twelve molars, wisdom teeth included."
+    difficulty: 1
+    tags: [zuby]
+    source: "https://my.clevelandclinic.org/health/body/24655-teeth; https://en.wikipedia.org/wiki/Human_tooth"
+
+  - id: telo-vitamin-slnko
+    basis: "f8f16f2e"
+    type: choice
+    prompt: "Which vitamin can the body make by itself in the skin when sunlight falls on it?"
+    difficulty: 1
+    tags: [vitamíny]
+    source: "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/; https://medlineplus.gov/vitamind.html; https://en.wikipedia.org/wiki/Vitamin_D"
+    correct: { text: "vitamin D", why: "The skin makes it in the sun; in many places the winter sun is often too weak for that." }
+    wrong:
+      - { text: "vitamin C", why: "We have to get it from food, such as citrus fruit and peppers." }
+      - { text: "vitamin A", why: "We get it from food, such as carrots and liver." }
+      - { text: "vitamin B12", why: "The body does not make it; it is found in animal foods." }
+
+  - id: telo-inzulin
+    basis: "483cda36"
+    type: choice
+    prompt: "Which organ makes insulin, the hormone that regulates blood sugar?"
+    difficulty: 1
+    tags: [hormóny, orgány]
+    source: "https://my.clevelandclinic.org/health/body/22601-insulin; https://en.wikipedia.org/wiki/Insulin"
+    correct: { text: "pancreas", why: "It is made by beta cells in the islets of Langerhans." }
+    wrong:
+      - { text: "liver", why: "It stores glycogen, but does not make insulin." }
+      - { text: "kidney", why: "It filters the blood and makes urine." }
+      - { text: "gallbladder", why: "It collects and concentrates bile." }
+
+  - id: telo-hemoglobin
+    basis: "a348cd44"
+    type: choice
+    prompt: "Which protein in red blood cells carries oxygen from the lungs to the tissues?"
+    difficulty: 1
+    tags: [krv]
+    source: "https://medlineplus.gov/lab-tests/hemoglobin-test/; https://www.msdmanuals.com/home/blood-disorders/biology-of-blood/components-of-blood; https://en.wikipedia.org/wiki/Hemoglobin"
+    correct: { text: "haemoglobin", why: "It is rich in iron and gives blood its red colour." }
+    wrong:
+      - { text: "albumin", why: "The main protein of blood plasma, which holds fluid in the blood vessels." }
+      - { text: "collagen", why: "The basic protein of connective tissue, tendons and skin." }
+      - { text: "keratin", why: "The protein of hair and nails." }
+
+  - id: telo-kde-krvinky
+    basis: "ad282cc8"
+    type: choice
+    prompt: "Where are blood cells made in an adult's body?"
+    difficulty: 1
+    tags: [krv, kosti]
+    source: "https://my.clevelandclinic.org/health/body/22818-bone-marrow; https://my.clevelandclinic.org/health/body/24836-blood; https://en.wikipedia.org/wiki/Bone_marrow"
+    correct: { text: "in the bone marrow", why: "Red bone marrow produces blood." }
+    wrong:
+      - { text: "in the spleen", why: "The spleen filters blood; blood cells are not made in it." }
+      - { text: "in the pancreas", why: "The pancreas makes digestive juices and hormones." }
+      - { text: "in the thyroid gland", why: "It makes hormones, not blood cells." }
+
+  - id: telo-jesenius
+    basis: "442f0ebf"
+    type: choice
+    prompt: "In 1600, what made the doctor Jan Jesenius famous in Prague?"
+    difficulty: 3
+    tags: [dejiny medicíny, Slovensko]
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7361665/; https://pmc.ncbi.nlm.nih.gov/articles/PMC7850318/; https://en.wikipedia.org/wiki/Jan_Jesenius"
+    correct: { text: "he carried out a public dissection", why: "He dissected the body of a hanged man before an audience; a year later this led to the book Anatomiae Pragae." }
+    wrong:
+      - { text: "he discovered the circulation of the blood", why: "That was described by the Englishman William Harvey." }
+      - { text: "he invented vaccination against smallpox", why: "That was Edward Jenner of England, almost two hundred years later." }
+      - { text: "he discovered X-rays", why: "Wilhelm Röntgen did that in 1895." }
+
+  - id: telo-jansky
+    basis: "76ea75d8"
+    type: choice
+    prompt: "What is the Czech doctor Jan Janský remembered for in medical history?"
+    difficulty: 3
+    tags: [krv, dejiny medicíny]
+    source: "https://english.radio.cz/mailbox-8588826; https://www.arib.eu/science/jan-jansky/; https://en.wikipedia.org/wiki/Jan_Jansk%C3%BD"
+    correct: { text: "dividing human blood into four groups", why: "He labelled them with the Roman numerals I to IV; today the letters A, B, AB and O are used." }
+    wrong:
+      - { text: "inventing soft contact lenses", why: "That was the Czech chemist Otto Wichterle." }
+      - { text: "discovering penicillin", why: "The Scotsman Alexander Fleming discovered penicillin." }
+      - { text: "performing the first heart transplant", why: "The South African Christiaan Barnard did that in 1967." }

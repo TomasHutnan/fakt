@@ -1,5 +1,5 @@
 // Each design lives in src/designs/<id>/ with:
-//   meta.ts    export default { id, name, description, themeColor } satisfies DesignMeta
+//   meta.ts    export default { id, name, description, en: { name, description }, themeColor } satisfies DesignMeta
 //   design.css every rule scoped under :root[data-design="<id>"]
 // See src/designs/README.md for the class vocabulary.
 
@@ -7,6 +7,7 @@ export interface DesignMeta {
   id: string;
   name: string;
   description: string;
+  en: { name: string; description: string };
   /** Colour for the browser toolbar / PWA theme. */
   themeColor: string;
   /** Optional toolbar colour when the design is in dark mode. */

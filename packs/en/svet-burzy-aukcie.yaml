@@ -1,0 +1,680 @@
+id: svet-burzy-aukcie
+title: "Markets, auctions and pricey things"
+description: "Wall Street and its crashes, the bitcoin pizza and record auctions of paintings, cars and collectibles."
+category: peniaze
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+questions:
+  - id: ba-nad-10-mil
+    basis: "fe2c3fb0"
+    type: pick
+    prompt: "Which of these have ever sold at auction for more than $10 million (prices at the time of sale)?"
+    difficulty: 2
+    source: "https://www.npr.org/2022/05/09/1096617152/a-warhol-marilyn-brings-a-record-auction-price-195-million https://rmsothebys.com/media-center/press-releases/rm-sotheby-s-announces-the-sale-of-the-most-valuable-car-in-the-world-the-1955-mercedes-benz-300-slr-uhlenhaut-coupé-is-sold-for-135-000-000"
+    correct:
+      - text: "Warhol's Shot Sage Blue Marilyn"
+        why: "It went for $195 million at Christie's in May 2022."
+      - text: "The Mercedes 300 SLR Uhlenhaut Coupé"
+        why: "It sold for €135 million in May 2022, which made it the world's most expensive car."
+      - text: "A 1952 Mickey Mantle baseball card"
+        why: "It sold for $12.6 million at Heritage Auctions in August 2022."
+      - text: "A 1933 Double Eagle gold coin"
+        why: "It fetched $18.9 million at Sotheby's in June 2021."
+      - text: "Banksy's shredded work Love is in the Bin"
+        why: "It sold for about $25.4 million in October 2021."
+      - text: "Van Gogh's Portrait of Dr Gachet"
+        why: "It sold for $82.5 million in 1990 and was then the world's most expensive painting."
+      - text: "Klimt's Portrait of Elisabeth Lederer"
+        why: "It sold for $236.4 million in November 2025."
+    wrong:
+      - text: "A Honus Wagner T206 baseball card"
+        why: "The 2022 record was $7.25 million, and that was a private sale."
+      - text: "The British Guiana 1c magenta, the most expensive stamp"
+        why: "It sold for $8.3 million at Sotheby's in 2021, short of the $10 million mark."
+      - text: "Cattelan's banana duct-taped to a wall"
+        why: "It sold for $6.2 million in November 2024."
+      - text: "Banksy's Girl with Balloon in October 2018"
+        why: "It sold for £1,042,000, about $1.4 million, at Sotheby's in London, and then partly shredded itself."
+
+  - id: ba-obrazy-nad-100-mil
+    basis: "237777d9"
+    type: pick
+    prompt: "Which of these works have sold at auction for more than $100 million (prices at the time of sale)?"
+    difficulty: 2
+    source: "https://www.npr.org/sections/thetwo-way/2017/11/16/564527819/da-vinci-portrait-of-christ-sells-for-record-shattering-450-million https://www.npr.org/2022/05/09/1096617152/a-warhol-marilyn-brings-a-record-auction-price-195-million https://www.sothebys.com/en/articles/the-new-york-sales-november-2025-breuer-results"
+    correct:
+      - text: "Leonardo's Salvator Mundi"
+        why: "It went for $450.3 million at Christie's in 2017, still the record."
+      - text: "Klimt's Portrait of Elisabeth Lederer"
+        why: "It sold for $236.4 million in November 2025."
+      - text: "Warhol's Shot Sage Blue Marilyn"
+        why: "$195 million in May 2022."
+      - text: "Picasso's Les Femmes d'Alger (Version O)"
+        why: "$179.4 million in 2015."
+      - text: "Munch's The Scream (pastel version)"
+        why: "It sold for $119.9 million at Sotheby's in 2012."
+      - text: "Basquiat's untitled 1982 painting of a skull"
+        why: "It sold for $110.5 million in 2017."
+    wrong:
+      - text: "Van Gogh's Portrait of Dr Gachet"
+        why: "It sold for $82.5 million in 1990, short of $100 million."
+      - text: "Banksy's Love is in the Bin"
+        why: "About $25.4 million in 2021."
+      - text: "Cattelan's Comedian (the banana)"
+        why: "About $6.2 million."
+      - text: "Banksy's Girl with Balloon in 2018"
+        why: "Around $1.4 million."
+      - text: "Mona Lisa"
+        why: "It has never been up for auction; it belongs to the French state and hangs in the Louvre."
+
+  - id: ba-americke-indexy
+    basis: "849cbe41"
+    type: pick
+    prompt: "Which of these indices belong to the US stock market?"
+    difficulty: 2
+    source: "https://www.nasdaq.com/solutions/nasdaq-100 https://www.lseg.com/en/ftse-russell/indices/uk https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225 https://www.hsi.com.hk/eng/indexes/all-indexes/hsi"
+    correct:
+      - text: "Dow Jones Industrial Average"
+        why: "The best-known Wall Street index (since 1896); it follows 30 big companies."
+      - text: "S&P 500"
+        why: "It covers 500 large American companies and is the main gauge of the market."
+      - text: "Nasdaq-100"
+        why: "Large companies from the Nasdaq exchange, mostly in technology."
+      - text: "Russell 2000"
+        why: "American small companies."
+    wrong:
+      - text: "FTSE 100"
+        why: "The 100 largest companies on the London Stock Exchange."
+      - text: "Nikkei 225"
+        why: "The main index of the Tokyo exchange."
+      - text: "Hang Seng"
+        why: "The main index of the Hong Kong exchange."
+      - text: "DAX"
+        why: "A German index from Frankfurt; it has tracked 40 companies since 2021."
+      - text: "CAC 40"
+        why: "A French index from Paris."
+      - text: "IBEX 35"
+        why: "A Spanish index from Madrid."
+      - text: "SMI"
+        why: "A Swiss index."
+
+  - id: ba-europske-indexy
+    basis: "51dcec2c"
+    type: pick
+    prompt: "Which of these stock market indices belong to European exchanges?"
+    difficulty: 2
+    source: "https://www.lseg.com/en/ftse-russell/indices/uk https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225 https://www.hsi.com.hk/eng/indexes/all-indexes/hsi https://www.nasdaq.com/solutions/nasdaq-100"
+    correct:
+      - text: "FTSE 100"
+        why: "The London index of the 100 largest listed companies; the British call it the Footsie."
+      - text: "DAX"
+        why: "The Frankfurt index; it has tracked 40 companies since 2021, though it kept its old name."
+      - text: "CAC 40"
+        why: "The main index of the Paris exchange."
+      - text: "IBEX 35"
+        why: "The main Spanish index, from Madrid."
+      - text: "SMI"
+        why: "The index of the largest Swiss companies."
+    wrong:
+      - text: "Nikkei 225"
+        why: "The main index of the Tokyo exchange."
+      - text: "Hang Seng"
+        why: "The main index of the Hong Kong exchange."
+      - text: "S&P 500"
+        why: "An index of 500 large American companies."
+      - text: "Nasdaq-100"
+        why: "Big companies from the American Nasdaq exchange."
+      - text: "Bovespa"
+        why: "The main index of the Brazilian exchange in São Paulo."
+      - text: "Sensex"
+        why: "The index of the exchange in Mumbai (India)."
+
+  - id: ba-nasdaq-vs-nyse
+    basis: "f1fae6f0"
+    type: pick
+    prompt: "Which of these companies have their shares listed on Nasdaq (and not on the NYSE)?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://stockanalysis.com/stocks/aapl/ https://stockanalysis.com/stocks/ko/ https://www.nasdaq.com/solutions/nasdaq-100"
+    correct:
+      - text: "Apple"
+        why: "Nasdaq, ticker AAPL."
+      - text: "Microsoft"
+        why: "Nasdaq, ticker MSFT."
+      - text: "Amazon"
+        why: "Nasdaq, ticker AMZN."
+      - text: "Nvidia"
+        why: "Nasdaq, ticker NVDA."
+      - text: "Tesla"
+        why: "Nasdaq, ticker TSLA."
+      - text: "Netflix"
+        why: "Nasdaq, ticker NFLX."
+      - text: "Starbucks"
+        why: "Nasdaq, ticker SBUX."
+      - text: "PepsiCo"
+        why: "Nasdaq, ticker PEP."
+    wrong:
+      - text: "Coca-Cola"
+        why: "Listed on the NYSE (KO)."
+      - text: "Disney"
+        why: "Listed on the NYSE (DIS)."
+      - text: "McDonald's"
+        why: "Listed on the NYSE (MCD)."
+      - text: "Nike"
+        why: "Listed on the NYSE (NKE)."
+      - text: "Ford"
+        why: "Listed on the NYSE (F)."
+      - text: "Boeing"
+        why: "Listed on the NYSE (BA)."
+
+  - id: ba-nyse-firmy
+    basis: "f9a57ba6"
+    type: pick
+    prompt: "Which of these companies have their shares listed on the New York Stock Exchange, or NYSE (and not on Nasdaq)?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://stockanalysis.com/stocks/v/ https://stockanalysis.com/stocks/googl/ https://www.nasdaq.com/solutions/nasdaq-100"
+    correct:
+      - text: "Visa"
+        why: "NYSE, ticker V."
+      - text: "JPMorgan Chase"
+        why: "NYSE, ticker JPM."
+      - text: "Exxon Mobil"
+        why: "NYSE, ticker XOM."
+      - text: "IBM"
+        why: "NYSE, ticker IBM."
+      - text: "McDonald's"
+        why: "NYSE, ticker MCD."
+      - text: "Boeing"
+        why: "NYSE, ticker BA."
+    wrong:
+      - text: "Alphabet (Google)"
+        why: "Nasdaq, ticker GOOGL."
+      - text: "Meta (Facebook)"
+        why: "Nasdaq, ticker META."
+      - text: "Costco"
+        why: "Nasdaq, ticker COST."
+      - text: "Netflix"
+        why: "Nasdaq, ticker NFLX."
+      - text: "Tesla"
+        why: "Nasdaq, ticker TSLA."
+      - text: "Nvidia"
+        why: "Nasdaq, ticker NVDA."
+
+  - id: ba-banky-2008
+    basis: "0d5987c1"
+    type: pick
+    prompt: "Which of these banks or investment banks failed in 2008 or were bought by a rival in an emergency?"
+    difficulty: 2
+    source: "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath https://www.cfr.org/timelines/us-financial-crisis https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000950144-08-007081/g15091k1exv99w1.htm"
+    correct:
+      - text: "Lehman Brothers"
+        why: "It filed for bankruptcy in September 2008, setting off the worst phase of the crisis."
+      - text: "Bear Stearns"
+        why: "A big rival took it over with the Fed's help in spring 2008; it was the first major shock of the crisis."
+      - text: "Washington Mutual"
+        why: "The FDIC shut it down in September 2008; it was the largest bank failure in US history."
+      - text: "Merrill Lynch"
+        why: "In September 2008 it agreed to be sold to a large American bank ($50 billion in shares)."
+      - text: "Wachovia"
+        why: "Wells Fargo bought it a few days after the largest bank failure in US history."
+    wrong:
+      - text: "JPMorgan Chase"
+        why: "Quite the opposite, it was buying: it took over Bear Stearns and the banking assets of Washington Mutual."
+      - text: "Bank of America"
+        why: "It bought Merrill Lynch."
+      - text: "Goldman Sachs"
+        why: "It survived without going bankrupt or being sold."
+      - text: "Morgan Stanley"
+        why: "It survived as an independent firm."
+      - text: "HSBC"
+        why: "A large British bank; it neither went bust nor was sold in 2008."
+      - text: "Barclays"
+        why: "A British bank that stayed independent."
+
+  - id: ba-pravda-1929
+    basis: "6f4518b0"
+    type: pick
+    prompt: "Which statements about the 1929 stock market crash are true?"
+    difficulty: 2
+    source: "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+    correct:
+      - text: "The Dow Jones index rose about sixfold from August 1921 to September 1929"
+        why: "From 63 points to 381 points."
+      - text: "On Black Monday, 28 October 1929, the Dow fell nearly 13%"
+        why: "That is how the Federal Reserve's history puts it."
+      - text: "On Black Tuesday, 29 October 1929, the Dow fell nearly 12%"
+        why: "Another plunge followed the very next day."
+      - text: "By mid-November 1929 the Dow had lost almost half its value"
+        why: "And the fall was not over yet."
+      - text: "The Dow did not get back to its 1929 peak until November 1954"
+        why: "It took more than a quarter of a century."
+    wrong:
+      - text: "The Dow was back at its 1929 peak as early as 1931"
+        why: "It only passed the 1929 peak in November 1954."
+      - text: "The Dow hit its lowest point as early as November 1929"
+        why: "The bottom came in summer 1932, when the Dow fell to 41.22 points."
+      - text: "Over the whole crash the Dow fell only about 10%"
+        why: "By 1932 it had lost 89% of its value."
+      - text: "The economist Irving Fisher warned of an overheated market shortly before the crash"
+        why: "Quite the opposite: he declared that stock prices had reached \"what looks like a permanently high plateau\"."
+      - text: "Black Monday in 1929 fell on 19 October"
+        why: "That is the date of the 1987 crash; in 1929 it was 28 October."
+
+  - id: ba-pravda-1987
+    basis: "d4565b8e"
+    type: pick
+    prompt: "Which statements about Black Monday, 19 October 1987, are true?"
+    difficulty: 2
+    source: "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987"
+    correct:
+      - text: "The Dow Jones fell 22.6% (508 points) in a single day"
+        why: "It is the biggest one-day percentage fall in the history of the index."
+      - text: "By the end of August 1987 the Dow had jumped 44% in seven months"
+        why: "That is why people were already talking about a bubble."
+      - text: "Asian markets plunged before the American ones opened"
+        why: "The chain reaction went around the world."
+      - text: "New Zealand's stock market fell 60% in the crash"
+        why: "It was the worst case."
+      - text: "A popular product called \"portfolio insurance\" sped up the fall"
+        why: "The first losses triggered further selling."
+      - text: "After the crash, exchanges introduced rules to halt trading temporarily"
+        why: "They are called circuit breakers."
+    wrong:
+      - text: "The American market suffered the biggest fall, with smaller losses elsewhere"
+        why: "New Zealand's market dropped 60%."
+      - text: "Exchanges already had rules for halting trading before the crash"
+        why: "They were only introduced afterwards."
+      - text: "The Dow Jones fell 2.26% that day"
+        why: "The fall was 22.6%."
+      - text: "The crash was triggered by the collapse of a large US bank"
+        why: "The trigger was news about the trade deficit and a weaker dollar."
+
+  - id: ba-pravda-2008
+    basis: "c97dd25a"
+    type: pick
+    prompt: "Which statements about the 2008 financial crisis are true?"
+    difficulty: 2
+    source: "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath https://www.cfr.org/timelines/us-financial-crisis https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000950144-08-007081/g15091k1exv99w1.htm"
+    correct:
+      - text: "JPMorgan Chase took over Bear Stearns with help from the Federal Reserve"
+        why: "This happened in spring 2008."
+      - text: "Lehman Brothers filed for bankruptcy in September 2008"
+        why: "Nobody rescued it."
+      - text: "The day after Lehman's bankruptcy, the Fed propped up the insurer AIG"
+        why: "AIG was too closely tied to the rest of the market."
+      - text: "The FDIC shut down Washington Mutual on 25 September 2008"
+        why: "It was the largest bank failure in US history."
+      - text: "Merrill Lynch agreed to be sold to Bank of America"
+        why: "The deal was worth $50 billion in shares."
+      - text: "Wachovia ended up in the hands of Wells Fargo"
+        why: "A few days after the largest bank failure in US history."
+    wrong:
+      - text: "Bank of America rescued Lehman Brothers"
+        why: "Bank of America chose to buy Merrill Lynch instead; Lehman went bankrupt."
+      - text: "The Federal Reserve let AIG go under"
+        why: "The day after Lehman, the Fed gave it support."
+      - text: "Goldman Sachs filed for bankruptcy in September 2008"
+        why: "Goldman Sachs survived."
+      - text: "Bank of America took over Bear Stearns"
+        why: "Bear Stearns was taken over by JPMorgan Chase."
+
+  - id: ba-pravda-bitcoin
+    basis: "4ff5f90e"
+    type: pick
+    prompt: "Which statements about bitcoin are true?"
+    difficulty: 2
+    source: "https://bitcoin.org/en/faq https://guinnessworldrecords.com/world-records/696240-first-commercial-bitcoin-transaction"
+    correct:
+      - text: "There can never be more than 21 million bitcoins"
+        why: "Issuance stops completely once the cap is reached."
+      - text: "The number of new bitcoins created each year is automatically halved over time"
+        why: "Until issuance ends altogether."
+      - text: "The first known commercial transaction using bitcoin took place on 22 May 2010"
+        why: "The bitcoin community celebrates the day every year."
+      - text: "Laszlo Hanyecz offered 10,000 bitcoins for two large pizzas"
+        why: "At the time those bitcoins were worth about $41."
+      - text: "Another user of the Bitcointalk forum ordered the pizzas for Hanyecz and paid $25"
+        why: "Hanyecz sent him the bitcoins."
+    wrong:
+      - text: "There can never be more than 210 million bitcoins"
+        why: "The cap is 21 million."
+      - text: "The first commercial bitcoin transaction was the purchase of a car"
+        why: "It was two pizzas."
+      - text: "Hanyecz paid 100 bitcoins for the pizzas"
+        why: "He paid 10,000 bitcoins."
+      - text: "Bitcoin issuance never ends and speeds up every year"
+        why: "Issuance slows down and will one day end."
+      - text: "Bitcoin is run by a central bank that can change the rules"
+        why: "No central authority controls it."
+
+  - id: ba-pravda-diamanty
+    basis: "307be2dd"
+    type: pick
+    prompt: "Which statements about diamonds are true?"
+    difficulty: 3
+    source: "https://www.gia.edu/diamond-quality-factor https://www.mining-technology.com/features/featurethe-ten-biggest-diamonds-ever-found-4757140/"
+    correct:
+      - text: "One metric carat weighs 0.2 grams"
+        why: "That is 200 milligrams."
+      - text: "The Cullinan diamond weighed 3,106 carats in the rough"
+        why: "It is the largest gem-quality rough diamond ever found."
+      - text: "The Cullinan was found in 1905 in a mine near Pretoria, South Africa"
+        why: "It was the Premier mine."
+      - text: "The Koh-i-Noor was found in India"
+        why: "In the Kollur mine in Andhra Pradesh."
+      - text: "The Cullinan is named after the mine's owner, Thomas Cullinan"
+        why: "It carries the name of the man who ran the mine."
+    wrong:
+      - text: "One metric carat weighs one gram"
+        why: "A carat is only 0.2 grams."
+      - text: "The Cullinan weighed 310 carats in the rough"
+        why: "It was ten times that: 3,106 carats."
+      - text: "The Cullinan was found in Brazil"
+        why: "It was found in South Africa."
+      - text: "The Koh-i-Noor was found in Siberia"
+        why: "Its recorded history traces it to India."
+      - text: "Diamonds are weighed in ounces"
+        why: "They are measured in carats."
+
+  - id: ba-pravda-zberatelske
+    basis: "9d780d19"
+    type: pick
+    prompt: "Which statements about expensive collectibles are true?"
+    difficulty: 2
+    source: "https://bleacherreport.com/articles/10046875-mickey-mantle-1952-topps-card-sells-for-126m-to-shatter-725m-honus-wagner-record https://www.si.com/mlb/2022/08/04/honus-wagner-t206-card-sells-record-price https://www.npr.org/2021/06/08/1002985432/british-guiana-1-cent-stamp-falls-well-short-of-anticipated-auction-bounty https://www.aljazeera.com/economy/2021/6/8/us-double-eagle-gold-coin-sells-for-record-smashing-18-9-million https://www.npr.org/2024/11/21/nx-s1-5199568/a-duct-taped-banana-sells-for-6-2-million-at-an-art-auction"
+    correct:
+      - text: "A 1952 Mickey Mantle baseball card sold for $12.6 million in 2022"
+        why: "It was sold at Heritage Auctions; the card was graded SGC 9.5."
+      - text: "The record $7.25 million paid for a Honus Wagner T206 card in 2022 was a private sale"
+        why: "The company Goldin announced it in August 2022."
+      - text: "The British Guiana 1c magenta stamp sold for less in 2021 than in 2014"
+        why: "It went for $8.3 million, down from $9.5 million in 2014."
+      - text: "A 1933 Double Eagle coin was auctioned on the same day as the 1c magenta stamp"
+        why: "Both were sold at Sotheby's on 8 June 2021."
+      - text: "The buyer of Cattelan's banana got mainly a certificate of authenticity"
+        why: "The banana can be replaced; you pay for the right to display the work."
+    wrong:
+      - text: "A Honus Wagner card was sold at public auction for $25 million"
+        why: "The record was $7.25 million, and it was a private sale."
+      - text: "The 1c magenta stamp fetched more in 2021 than in 2014"
+        why: "It sold for over a million less."
+      - text: "Cattelan's banana sold for $62,000"
+        why: "It sold for $6.2 million."
+      - text: "A 1933 Double Eagle coin was sold for less than $1 million"
+        why: "It sold for $18.9 million."
+      - text: "The Mickey Mantle card that went for $12.6 million dates from 1992"
+        why: "It is from 1952."
+
+  - id: ba-pravda-banksy
+    basis: "bcffd840"
+    type: pick
+    prompt: "Which statements about Banksy's work Girl with Balloon are true?"
+    difficulty: 2
+    source: "https://www.sothebys.com/en/articles/sothebys-gets-banksyed-at-contemporary-art-auction-in-london https://www.npr.org/2021/10/14/1046134451/banksy-shredded-auction-sold-record https://www.theartnewspaper.com/2018/10/17/banksy-sellers-stringent-instructions-for-sothebys-revealed"
+    correct:
+      - text: "It sold for £1,042,000 at Sotheby's in London in October 2018"
+        why: "That is around $1.4 million."
+      - text: "A shredder hidden in the frame went off right after the bidding ended"
+        why: "The picture was partly shredded."
+      - text: "After being shredded it was renamed Love is in the Bin"
+        why: "Banksy gave the work a new title."
+      - text: "In 2021 it sold again at Sotheby's, for about $25.4 million"
+        why: "It was a record for the artist."
+      - text: "Banksy said there was “categorically no collusion” with the auction house"
+        why: "Sotheby's also said it had no prior knowledge of the stunt."
+    wrong:
+      - text: "A gallery cut up the picture after the auction at the buyer's request"
+        why: "The shredder was built into the frame itself."
+      - text: "The shredder went off a week after the auction, in a gallery"
+        why: "It went off right after the sale."
+      - text: "Sotheby's knew about the shredder in advance and staged it"
+        why: "Sotheby's said it had no prior knowledge, and Banksy denied any collusion."
+      - text: "After the shredding the buyer returned it, and it fetched less at the next sale"
+        why: "It later sold for far more."
+      - text: "It sold for about $2.5 million in 2021"
+        why: "It sold for about $25.4 million."
+
+  - id: ba-pravda-rekordy
+    basis: "956bed5b"
+    type: pick
+    prompt: "Which statements about record auction sales are true?"
+    difficulty: 3
+    source: "https://www.npr.org/sections/thetwo-way/2017/11/16/564527819/da-vinci-portrait-of-christ-sells-for-record-shattering-450-million https://www.npr.org/2022/05/09/1096617152/a-warhol-marilyn-brings-a-record-auction-price-195-million https://rmsothebys.com/media-center/press-releases/rm-sotheby-s-announces-the-sale-of-the-most-valuable-car-in-the-world-the-1955-mercedes-benz-300-slr-uhlenhaut-coupé-is-sold-for-135-000-000 https://www.sothebys.com/en/articles/the-new-york-sales-november-2025-breuer-results"
+    correct:
+      - text: "Salvator Mundi broke the record set by Picasso's Les Femmes d'Alger in 2015"
+        why: "The previous record, from 2015, was about $179 million."
+      - text: "The Salvator Mundi auctioned in 2017 was sold by the Russian billionaire Dmitry Rybolovlev, who had bought it for $127.5 million in 2013"
+        why: "The 2013 purchase was a private sale."
+      - text: "The Uhlenhaut Coupé is one of two cars built, and it was sold on 5 May 2022 in Stuttgart"
+        why: "The auction was held at the Mercedes-Benz Museum."
+      - text: "According to RM Sotheby's, the price of the Uhlenhaut Coupé beat the previous record for a car by more than €90 million"
+        why: "That is what the auction house says in its press release."
+      - text: "Klimt's Portrait of Elisabeth Lederer was returned to her brother in 1948, after the war"
+        why: "The Nazis had seized it; it was given back to Erich Lederer."
+      - text: "Warhol's Marilyn beat the previous record for an American artist, held by Basquiat"
+        why: "Basquiat's record was $110.5 million, from 2017."
+    wrong:
+      - text: "Salvator Mundi sold for $45 million"
+        why: "It sold for $450.3 million."
+      - text: "Salvator Mundi was sold at Sotheby's in London"
+        why: "It was sold at Christie's in New York."
+      - text: "The Uhlenhaut Coupé is one of a hundred cars built"
+        why: "Only two were built."
+      - text: "Warhol's Marilyn was sold in 2012"
+        why: "It sold in May 2022."
+      - text: "Klimt's Portrait of Elisabeth Lederer sold for $24 million in 2005"
+        why: "It sold for $236.4 million in November 2025."
+
+  - id: ba-order-obrazy
+    basis: "a9aff1c3"
+    type: order
+    prompt: "Rank these works by auction price at the time of sale, most expensive first."
+    direction: desc
+    unit: "million USD"
+    difficulty: 2
+    source: "https://www.npr.org/sections/thetwo-way/2017/11/16/564527819/da-vinci-portrait-of-christ-sells-for-record-shattering-450-million https://www.sothebys.com/en/articles/the-new-york-sales-november-2025-breuer-results https://www.npr.org/2022/05/09/1096617152/a-warhol-marilyn-brings-a-record-auction-price-195-million https://www.npr.org/2012/05/02/151894486/the-scream-scoops-record-119m-at-n-y-auction https://www.deseret.com/1990/5/16/18861888/portrait-draws-top-dollar"
+    items:
+      - text: "Leonardo – Salvator Mundi (2017)"
+        value: 450.3
+        why: "The most expensive work ever sold at auction."
+      - text: "Klimt – Portrait of Elisabeth Lederer (2025)"
+        value: 236.4
+        why: "The second most expensive work at auction."
+      - text: "Warhol – Shot Sage Blue Marilyn (2022)"
+        value: 195
+        why: "The most expensive American work at auction."
+      - text: "Munch – The Scream, pastel version (2012)"
+        value: 119.9
+        why: "The most expensive work at auction at the time."
+      - text: "Van Gogh – Portrait of Dr Gachet (1990)"
+        value: 82.5
+        why: "The world's most expensive painting in 1990."
+
+  - id: ba-order-zberatelske
+    basis: "7fdd08e8"
+    type: order
+    prompt: "Rank these collectibles and curiosities by price, most expensive first."
+    direction: desc
+    unit: "million USD"
+    difficulty: 2
+    source: "https://www.npr.org/2021/10/14/1046134451/banksy-shredded-auction-sold-record https://www.aljazeera.com/economy/2021/6/8/us-double-eagle-gold-coin-sells-for-record-smashing-18-9-million https://bleacherreport.com/articles/10046875-mickey-mantle-1952-topps-card-sells-for-126m-to-shatter-725m-honus-wagner-record https://www.si.com/mlb/2022/08/04/honus-wagner-t206-card-sells-record-price https://www.npr.org/2021/06/08/1002985432/british-guiana-1-cent-stamp-falls-well-short-of-anticipated-auction-bounty https://www.npr.org/2024/11/21/nx-s1-5199568/a-duct-taped-banana-sells-for-6-2-million-at-an-art-auction"
+    items:
+      - text: "Banksy's Love is in the Bin (2021)"
+        value: 25.4
+        why: "The shredded picture from 2018."
+      - text: "A 1933 Double Eagle coin (2021)"
+        value: 18.9
+        why: "The world's most expensive coin."
+      - text: "A 1952 Mickey Mantle card (2022)"
+        value: 12.6
+        why: "A record for a sports trading card at the time of sale."
+      - text: "The British Guiana 1c magenta stamp (2021)"
+        value: 8.3
+        why: "The world's most expensive stamp."
+      - text: "A Honus Wagner T206 card (2022)"
+        value: 7.25
+        why: "A private sale, not an auction."
+      - text: "Cattelan's duct-taped banana (2024)"
+        value: 6.2
+        why: "The buyer got mainly a certificate of authenticity."
+
+  - id: ba-order-kovy
+    basis: "6ee11229"
+    type: order
+    prompt: "Rank these metals by price per kilogram, most expensive first (average for October 2026)."
+    direction: desc
+    unit: "USD per kg"
+    difficulty: 2
+    asOf: "2026-10"
+    source: "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf"
+    note: "World Bank (Pink Sheet, 3 November 2026), average for October 2026: gold $4,105, platinum $1,621 and silver $57.0 per troy ounce, copper $14,508 per tonne. Converted to kilograms (1 troy ounce = 31.1035 g)."
+    items:
+      - text: "Gold"
+        value: 131979
+        why: "Around $4,105 per troy ounce."
+      - text: "Platinum"
+        value: 52116
+        why: "Around $1,621 per troy ounce."
+      - text: "Silver"
+        value: 1833
+        why: "Around $57 per troy ounce."
+      - text: "Copper"
+        value: 14.5
+        why: "Around $14,500 per tonne, or $14.5 per kilogram."
+
+  - id: ba-order-poklesy
+    basis: "05902921"
+    type: order
+    prompt: "Rank these one-day falls of the Dow Jones index, biggest first (in per cent)."
+    direction: desc
+    unit: "%"
+    difficulty: 2
+    source: "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987 https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+    note: "The Fed gives \"nearly 13\" and \"nearly 12\" per cent for 28 and 29 October 1929; the values 12.8 and 11.7 are rounded official index data."
+    items:
+      - text: "Black Monday 1987 (19 October)"
+        value: 22.6
+        why: "The biggest one-day percentage fall in the history of the index."
+      - text: "Monday, 28 October 1929"
+        value: 12.8
+        why: "Nearly 13%."
+      - text: "Black Tuesday 1929 (29 October)"
+        value: 11.7
+        why: "Nearly 12%."
+      - text: "The Friday before the 1987 crash (16 October)"
+        value: 4.6
+        why: "A prelude to the crash: mounting sell-offs and options expiring that day."
+
+  - id: ba-salvator-mundi
+    basis: "b7c17ddf"
+    type: number
+    prompt: "How many million US dollars did Leonardo's painting Salvator Mundi fetch at auction in 2017?"
+    answer: 450
+    unit: "million USD"
+    scale: log
+    tolerance: 0.15
+    difficulty: 2
+    why: "Exactly $450.3 million at Christie's in New York; it is still the most expensive painting sold at auction."
+    source: "https://www.npr.org/sections/thetwo-way/2017/11/16/564527819/da-vinci-portrait-of-christ-sells-for-record-shattering-450-million"
+
+  - id: ba-bitcoin-pizza
+    basis: "d8c7d8ba"
+    type: number
+    prompt: "How many bitcoins did Laszlo Hanyecz pay for two pizzas in May 2010?"
+    answer: 10000
+    unit: "BTC"
+    scale: log
+    tolerance: 0.2
+    difficulty: 2
+    why: "It was 10,000 bitcoins, in the first known commercial transaction using bitcoin. Today that sum would be worth hundreds of millions of dollars."
+    source: "https://guinnessworldrecords.com/world-records/696240-first-commercial-bitcoin-transaction"
+
+  - id: ba-dow-1932-pod-vrcholom
+    basis: "223853ed"
+    type: number
+    prompt: "By what percentage was the Dow Jones index below its September 1929 peak in summer 1932?"
+    answer: 89
+    unit: "%"
+    scale: linear
+    tolerance: 4
+    difficulty: 2
+    why: "The Dow dropped from 381.17 points to 41.22 points (8 July 1932), a fall of 89%."
+    source: "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+
+  - id: ba-uhlenhaut
+    basis: "83ebf996"
+    type: number
+    prompt: "How many million euros did the Mercedes 300 SLR Uhlenhaut Coupé, the world's most expensive car, sell for in 2022?"
+    answer: 135
+    unit: "million EUR"
+    scale: log
+    tolerance: 0.15
+    difficulty: 2
+    why: "€135 million (around $143 million); the proceeds went to scholarships."
+    source: "https://rmsothebys.com/media-center/press-releases/rm-sotheby-s-announces-the-sale-of-the-most-valuable-car-in-the-world-the-1955-mercedes-benz-300-slr-uhlenhaut-coupé-is-sold-for-135-000-000"
+
+  - id: ba-magenta
+    basis: "c438854b"
+    type: number
+    prompt: "How many million US dollars did the world's most expensive stamp, the British Guiana 1c magenta, sell for in 2021?"
+    answer: 8
+    unit: "million USD"
+    scale: log
+    tolerance: 0.25
+    difficulty: 3
+    why: "About $8.3 million; it had fetched $9.5 million in 2014, so it lost value at the next sale."
+    source: "https://www.npr.org/2021/06/08/1002985432/british-guiana-1-cent-stamp-falls-well-short-of-anticipated-auction-bounty"
+
+  - id: ba-prva-burza
+    basis: "669ffceb"
+    type: choice
+    prompt: "In which city were shares in the Dutch East India Company (VOC) traded regularly from 1602?"
+    difficulty: 2
+    source: "https://www.euronext.com/en/about/media/bell-ceremony-archive/417th-anniversary-amsterdam-exchange"
+    correct:
+      text: "Amsterdam"
+      why: "The VOC was the first company whose shares were traded publicly and regularly; its exchange is regarded as the first modern one."
+    wrong:
+      - text: "London"
+        why: "The London Stock Exchange came decades later."
+      - text: "New York"
+        why: "Wall Street only took shape at the end of the 18th century."
+      - text: "Venice"
+        why: "Venice was a great trading city, but not home to the VOC."
+
+  - id: ba-banksy-skartovanie
+    basis: "093a0ec4"
+    type: choice
+    prompt: "What happened to Banksy's Girl with Balloon right after it was auctioned at Sotheby's in 2018?"
+    difficulty: 1
+    source: "https://www.sothebys.com/en/articles/sothebys-gets-banksyed-at-contemporary-art-auction-in-london https://www.npr.org/2021/10/14/1046134451/banksy-shredded-auction-sold-record"
+    correct:
+      text: "Its own frame partly shredded it"
+      why: "A shredder hidden in the frame went off right after the bidding ended; the work was renamed Love is in the Bin."
+    wrong:
+      - text: "It was stolen from the saleroom"
+        why: "It stayed at Sotheby's and was later sold again."
+      - text: "It was damaged in a fire"
+        why: "Banksy used a mechanism, not fire."
+      - text: "The buyer sent it back"
+        why: "The sale stood, and the work later rose in value."
+
+  - id: ba-cierny-utorok
+    basis: "146db35f"
+    type: choice
+    prompt: "What is 29 October 1929, the day the Dow Jones fell nearly 12%, known as?"
+    difficulty: 1
+    source: "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+    correct:
+      text: "Black Tuesday"
+      why: "It followed a fall of nearly 13% the day before (28 October)."
+    wrong:
+      - text: "Black Monday"
+        why: "That is the name for 28 October 1929, and also for 19 October 1987."
+      - text: "Black Friday"
+        why: "The name belongs to other events, not to the crash of 29 October."
+      - text: "Black Wednesday"
+        why: "The name of a different day in market history."

@@ -61,8 +61,9 @@ export interface ChoiceCard extends CardBase {
 
 export type Card = PickCard | OrderCard | NumberCard | ChoiceCard;
 
-export function formatNumber(n: number): string {
-  return n.toLocaleString("sk-SK", { maximumFractionDigits: 6 });
+/** `lang`: the pack's language for labels baked into a card, the UI language elsewhere. */
+export function formatNumber(n: number, lang = "sk"): string {
+  return n.toLocaleString(lang === "en" ? "en-GB" : "sk-SK", { maximumFractionDigits: 6 });
 }
 
 /**
@@ -104,7 +105,7 @@ export function makeCard(pack: Pack, q: Question, rng: Rng): Card {
       const items = chosen.map((it) => ({
         text: it.text,
         value: it.value,
-        label: it.label ?? `${formatNumber(it.value)}${q.unit ? ` ${q.unit}` : ""}`,
+        label: it.label ?? `${formatNumber(it.value, pack.lang)}${q.unit ? ` ${q.unit}` : ""}`,
         ...(it.why ? { why: it.why } : {}),
       }));
       const dir = q.direction ?? "desc";

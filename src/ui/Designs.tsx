@@ -1,27 +1,9 @@
 import { useState } from "preact/hooks";
 import { DESIGNS } from "../designs/index.ts";
 import { DEMO_SCREENS, type DemoScreen } from "./demo.ts";
-import { sk } from "./sk.ts";
+import { designText, ui } from "./i18n.ts";
 
 // Gallery: every design side by side, each screen rendered in a phone-sized iframe.
-
-const LABELS: Record<DemoScreen, string> = {
-  home: "Domov",
-  setup: "Nová hra",
-  handover: "Podaj telefón",
-  play: "Výber",
-  busted: "Vedľa",
-  order: "Poradie",
-  number: "Číslo",
-  choice: "Jedna zo štyroch",
-  compare: "Čo je viac?",
-  answer: "Odpoveď po ťahu",
-  reveal: "Výsledky kola",
-  over: "Koniec",
-  packs: "Balíčky",
-  settings: "Nastavenia",
-  rules: "Pravidlá",
-};
 
 export function Designs({ onBack }: { onBack: () => void }) {
   const [screen, setScreen] = useState<DemoScreen>("play");
@@ -30,13 +12,13 @@ export function Designs({ onBack }: { onBack: () => void }) {
     <div class="gallery">
       <header class="gallery__head">
         <button type="button" class="gallery__back" onClick={onBack}>
-          ← {sk.back}
+          ← {ui.back}
         </button>
-        <h1 class="gallery__title">{sk.designs}</h1>
+        <h1 class="gallery__title">{ui.designs}</h1>
         <div class="gallery__tabs" role="tablist">
           {DEMO_SCREENS.map((s) => (
             <button type="button" role="tab" aria-selected={s === screen} class="gallery__tab" onClick={() => setScreen(s)}>
-              {LABELS[s]}
+              {ui.demoLabels[s]}
             </button>
           ))}
         </div>
@@ -46,15 +28,15 @@ export function Designs({ onBack }: { onBack: () => void }) {
           <figure class="gallery__item">
             <iframe
               class="gallery__frame"
-              title={`${d.name}: ${LABELS[screen]}`}
+              title={`${designText(d).name}: ${ui.demoLabels[screen]}`}
               src={`${base}?design=${d.id}&demo=${screen}`}
               loading="lazy"
             />
             <figcaption class="gallery__caption">
-              <strong>{d.name}</strong>
-              <span>{d.description}</span>
+              <strong>{designText(d).name}</strong>
+              <span>{designText(d).description}</span>
               <a href={`${base}?design=${d.id}`} target="_blank" rel="noopener">
-                Otvoriť ↗
+                {ui.open} ↗
               </a>
             </figcaption>
           </figure>

@@ -1,9 +1,11 @@
-// All UI texts. Slovak only for now; keep every visible string here.
+// Slovak UI texts, the master list; en.ts mirrors it. Keep every visible string here and use it as `ui` from i18n.ts.
 import type { Category, ContentWarning } from "../content/types.ts";
+import type { DemoScreen } from "./demo.ts";
 
 export const sk = {
   appName: "Fakt?",
   tagline: "Vedomostná hra pre partiu aj pre jedného",
+  language: "Jazyk",
   newGame: "Nová hra",
   quickGame: "Rýchla hra",
   longGame: "Dlhá hra",
@@ -108,11 +110,11 @@ export const sk = {
   correctTitle: "Správne!",
   yourGuess: (g: string) => `Tvoj ${g}`,
   pointsAfterRound: "Body sa rozdelia po kole podľa toho, kto bol najbližšie.",
-  compareHint: (dir: "asc" | "desc") =>
+  compareHint: (dir: "asc" | "desc"): string =>
     dir === "desc" ? "Ktorá z dvoch je v tomto poradí vyššie?" : "Ktorá z dvoch je v tomto poradí skôr?",
-  compareLabel: (dir: "asc" | "desc") => (dir === "desc" ? "Čo je viac?" : "Čo je menej?"),
+  compareLabel: (dir: "asc" | "desc"): string => (dir === "desc" ? "Čo je viac?" : "Čo je menej?"),
   dragHint: "Potiahni riadok na správne miesto.",
-  orderHint: (dir: "asc" | "desc") => (dir === "desc" ? "Najvyššie hore." : "Najnižšie hore."),
+  orderHint: (dir: "asc" | "desc"): string => (dir === "desc" ? "Najvyššie hore." : "Najnižšie hore."),
   moveUp: "Posunúť vyššie",
   moveDown: "Posunúť nižšie",
   submit: "Potvrdiť",
@@ -160,6 +162,7 @@ export const sk = {
   quit: "Ukončiť hru",
   quitConfirm: "Naozaj ukončiť? Skóre sa stratí.",
   yes: "Áno, ukončiť",
+  yesClear: "Áno, vymazať",
   no: "Nie",
   picks: "Výber",
   noAnswer: "bez odpovede",
@@ -271,6 +274,7 @@ export const sk = {
   importHint: "Súbor YAML alebo JSON vo formáte balíčka. Ostane len v tomto zariadení.",
   importOk: (title: string, n: number) => `Pridaný balíček „${title}“ (${n} otázok).`,
   importFailed: "Balíček sa nepodarilo pridať:",
+  importUnreadable: (msg: string) => `Súbor sa nedá prečítať: ${msg}`,
   importClash: (id: string) => `Vstavaný balíček s id „${id}“ už existuje. Zmeň id v súbore.`,
   importNotSaved: "!Úložisko prehliadača je plné, balíček zmizne po obnovení stránky.",
   remove: "Odstrániť",
@@ -293,6 +297,8 @@ export const sk = {
   groupAdult: "18+",
   groupImported: "Importované",
   groupOther: "Ostatné",
+  /** Packs without a version in the UI language; the Slovak UI never shows any. */
+  groupForeign: "V inom jazyku",
   groupMeta: (on: number, total: number, questions: number) =>
     `${on}/${total} zapnuté · ${questions} ${plural(questions, "otázka", "otázky", "otázok")}`,
   groupOn: "Zapnúť",
@@ -367,7 +373,29 @@ export const sk = {
   aboutText: "Fakt? je bezplatná hra bez reklám. Kód je pod licenciou MIT, otázky CC0.",
   sourceCode: "Zdrojový kód a otázky",
   reportQuestion: "Nahlásiť chybu v otázke",
+
+  // design gallery
+  open: "Otvoriť",
+  demoLabels: {
+    home: "Domov",
+    setup: "Nová hra",
+    handover: "Podaj telefón",
+    play: "Výber",
+    busted: "Vedľa",
+    order: "Poradie",
+    number: "Číslo",
+    choice: "Jedna zo štyroch",
+    compare: "Čo je viac?",
+    answer: "Odpoveď po ťahu",
+    reveal: "Výsledky kola",
+    over: "Koniec",
+    packs: "Balíčky",
+    settings: "Nastavenia",
+    rules: "Pravidlá",
+  } as Partial<Record<DemoScreen, string>>,
 };
+
+export type Texts = typeof sk;
 
 export function plural(n: number, one: string, few: string, many: string): string {
   const a = Math.abs(n);

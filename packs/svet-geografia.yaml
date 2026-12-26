@@ -664,7 +664,7 @@ questions:
         why: Jazdí sa vľavo, hoci Kambodža, Laos aj Mjanmarsko jazdia vpravo.
     wrong:
       - text: Švédsko
-        why: Vľavo sa jazdilo až do roku 1967, potom sa celá krajina prešla na pravú stranu.
+        why: Vľavo sa jazdilo až do roku 1967, potom celá krajina prešla na pravú stranu.
       - text: USA
         why: Pravostranná premávka.
       - text: Kanada
@@ -673,8 +673,8 @@ questions:
         why: Pravostranná premávka.
       - text: Brazília
         why: Pravostranná premávka.
-      - text: Čína
-        why: Pravostranná premávka.
+      - text: Čína (pevninská)
+        why: V pevninskej Číne sa jazdí vpravo, v Hongkongu a Macau vľavo.
       - text: Mexiko
         why: Pravostranná premávka.
 

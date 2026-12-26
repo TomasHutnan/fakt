@@ -1,0 +1,877 @@
+id: svet-sportovci
+title: "Sporting legends"
+description: "Jordan, Gretzky, Federer, Pelé, Merckx and more of the world's stars: titles, clubs, nicknames and records."
+category: sport
+lang: en
+version: 1
+questions:
+  - id: f1-majstri-sveta
+    basis: "a71ff8b6"
+    type: pick
+    prompt: "Which of these drivers have been Formula One world champion?"
+    difficulty: 1
+    asOf: "2026-11"
+    source: "https://www.formula1.com/en/drivers/hall-of-fame; https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions"
+    correct:
+      - text: "Ayrton Senna"
+        why: "Three titles with McLaren: 1988, 1990 and 1991."
+      - text: "Alain Prost"
+        why: "Four titles, the last one in 1993."
+      - text: "Niki Lauda"
+        why: "The Austrian took the title in 1975, 1977 and 1984."
+      - text: "Mika Häkkinen"
+        why: "The Finn won two titles in a row, in 1998 and 1999."
+      - text: "Fernando Alonso"
+        why: "The Spaniard has two titles, from 2005 and 2006."
+      - text: "Jenson Button"
+        why: "Won his only title in 2009."
+      - text: "Nico Rosberg"
+        why: "Champion in 2016; his father Keke was world champion in 1982."
+      - text: "Lando Norris"
+        why: "Won his first world title in 2025."
+      - text: "Kimi Antonelli"
+        why: "Took the 2026 title with Mercedes as the youngest world champion ever."
+      - text: "Juan Manuel Fangio"
+        why: "The Argentine won five titles in the 1950s."
+    wrong:
+      - text: "Stirling Moss"
+        why: "Regarded as one of the best drivers never to win the title."
+      - text: "Felipe Massa"
+        why: "In 2008 he lost the title by a single point, on the last lap of the last Grand Prix."
+      - text: "Gilles Villeneuve"
+        why: "Never won the title; it was his son Jacques who became champion, in 1997."
+      - text: "Rubens Barrichello"
+        why: "He started 322 Grands Prix and won 11, but never the title."
+      - text: "Charles Leclerc"
+        why: "The driver from Monaco leads Ferrari but has not been world champion yet."
+
+  - id: zlata-lopta-vitazi
+    basis: "b9eb822e"
+    type: pick
+    prompt: "Which of these footballers have won the Ballon d'Or?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.francefootball.fr/ballon-d-or/palmares/; https://en.wikipedia.org/wiki/Ballon_d%27Or"
+    correct:
+      - text: "Zinedine Zidane"
+        why: "Won it in 1998, the year he became a world champion with France."
+      - text: "Ronaldinho"
+        why: "The 2005 Ballon d'Or, for his magical performances at Barcelona."
+      - text: "Kaká"
+        why: "Won it in 2007 as an AC Milan player."
+      - text: "Pavel Nedvěd"
+        why: "The Czech from Juventus won it in 2003."
+      - text: "Andriy Shevchenko"
+        why: "The Ukrainian striker, winner in 2004."
+      - text: "Fabio Cannavaro"
+        why: "The Italian defender, winner in 2006."
+      - text: "Luka Modrić"
+        why: "The Croatian, winner in 2018."
+      - text: "Rodri"
+        why: "Manchester City's defensive midfielder, winner in 2024."
+      - text: "Ousmane Dembélé"
+        why: "The 2025 Ballon d'Or, as a Paris Saint-Germain player."
+      - text: "Harry Kane"
+        why: "The 2026 Ballon d'Or, the fifth Englishman to win it."
+      - text: "Roberto Baggio"
+        why: "The Italian forward, winner in 1993."
+      - text: "Michael Owen"
+        why: "Liverpool's English striker, winner in 2001."
+    wrong:
+      - text: "Thierry Henry"
+        why: "He came closest in 2003, finishing second behind Nedvěd."
+      - text: "Paolo Maldini"
+        why: "He was third in 2003 and never finished higher."
+      - text: "Andrés Iniesta"
+        why: "A 2010 world champion, but he never won the Ballon d'Or."
+      - text: "Gianluigi Buffon"
+        why: "A 2006 world champion, but the only goalkeeper ever to win it is Lev Yashin."
+      - text: "Neymar"
+        why: "Better known for his record €222 million transfer to PSG."
+      - text: "Robert Lewandowski"
+        why: "He never won it; the 2020 award was not given at all because of Covid."
+      - text: "Zlatan Ibrahimović"
+        why: "He played for Barcelona, Juventus, Inter, AC Milan and PSG, but never won the Ballon d'Or."
+
+  - id: wimbledon-vitazi
+    basis: "2e54d7c0"
+    type: pick
+    prompt: "Which of these tennis players have won a Wimbledon singles title?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.wimbledon.com/en_GB/about/history/1990s; https://www.espn.com/tennis/story/_/id/39364315/who-won-most-grand-slams-tennis-history; https://www.aljazeera.com/sports/2026/7/12/sinner-beats-zverev-to-defend-wimbledon-mens-singles-tennis-title; https://www.aljazeera.com/sports/2026/7/11/noskova-defeats-muchova-in-wimbledon-final-to-record-first-grand-slam-title; https://www.wtatennis.com/news/4310066/swiatek-storms-past-anisimova-to-first-wimbledon-title; https://www.wtatennis.com/news/3591946/vondrousova-defeats-jabeur-at-wimbledon-wins-first-grand-slam-title; https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen%27s_singles_champions"
+    correct:
+      - text: "Roger Federer"
+        why: "Eight titles, the men's record, the last one in 2017."
+      - text: "Pete Sampras"
+        why: "Seven titles between 1993 and 2000."
+      - text: "Boris Becker"
+        why: "Won his first title in 1985 and three in all."
+      - text: "Goran Ivanišević"
+        why: "Lost three finals and finally won at the fourth attempt, in 2001."
+      - text: "Andre Agassi"
+        why: "Won in 1992 after a five-set battle in the final."
+      - text: "Jannik Sinner"
+        why: "Won in 2025 and 2026, taking his fifth Grand Slam title."
+      - text: "Steffi Graf"
+        why: "Seven Wimbledon titles."
+      - text: "Martina Hingis"
+        why: "Won in 1997 aged 16, the youngest women's champion since 1887."
+      - text: "Jana Novotná"
+        why: "Lost two finals before finally winning in 1998."
+      - text: "Maria Sharapova"
+        why: "Beat Serena Williams in the 2004 final."
+      - text: "Petra Kvitová"
+        why: "The Czech left-hander won in 2011 and 2014."
+      - text: "Linda Nosková"
+        why: "Won her first Grand Slam title in 2026, in an all-Czech final."
+    wrong:
+      - text: "Ivan Lendl"
+        why: "Eight Grand Slam titles, but he lost the Wimbledon final in both 1986 and 1987."
+      - text: "Alexander Zverev"
+        why: "Lost the 2026 final to Sinner after winning the first set."
+      - text: "Gustavo Kuerten"
+        why: "The Brazilian won Roland Garros three times, but not Wimbledon."
+      - text: "Ons Jabeur"
+        why: "The Tunisian lost the 2023 final, and the 2022 final the year before."
+      - text: "Karolína Muchová"
+        why: "Lost the 2026 final to her compatriot Nosková in three sets."
+      - text: "Amanda Anisimova"
+        why: "She did not win a single game against Świątek in the 2025 final."
+
+  - id: prezyvky-sportovcov
+    basis: "f8a917e1"
+    type: pick
+    prompt: "Which of these nicknames are matched with the right athlete?"
+    difficulty: 2
+    source: "https://www.foxsports.com/stories/other/what-100-best-athlete-nicknames-all-time; https://www.skysports.com/football/news/13044245/franz-beckenbauer-germany-football-legend-dies-aged-78; https://www.domestiquecycling.com/en/features/from-the-cannibal-to-the-manx-missile-the-top-10-rider-nicknames-in-cycling-history/; https://worldsnooker.com/ronnie-osullivan; https://sports.yahoo.com/articles/jack-nicklaus-nickname-explained-golden-090002511.html; https://www.cnn.com/2020/11/25/football/diego-maradona-death-argentina-spt-intl/index.html; https://www.formula1.com/en/information/drivers-hall-of-fame-kimi-raikkonen.4Ykdt9U76gWO40cNbjaMXf; https://en.wikipedia.org/wiki/Michael_Jordan"
+    correct:
+      - text: "Air Jordan – Michael Jordan"
+        why: "Nike made him his own shoe in 1984."
+      - text: "El Pibe de Oro – Diego Maradona"
+        why: "The “Golden Boy” got the nickname as a teenager."
+      - text: "Der Kaiser – Franz Beckenbauer"
+        why: "The “Emperor” won the World Cup as a player in 1974 and as a manager in 1990."
+      - text: "The Cannibal – Eddy Merckx"
+        why: "He did not leave his rivals even a crumb, hence Le Cannibale."
+      - text: "Iron Mike – Mike Tyson"
+        why: "The youngest world heavyweight champion."
+      - text: "The Rocket – Ronnie O'Sullivan"
+        why: "Seven-time world champion, a modern-era snooker record that he shares with one other player."
+      - text: "The Golden Bear – Jack Nicklaus"
+        why: "Six green jackets from the Masters, which is a record."
+      - text: "Black Mamba – Kobe Bryant"
+        why: "He is said to have chosen the nickname himself."
+      - text: "The Iceman – Kimi Räikkönen"
+        why: "Named for his icy calm; F1 world champion in 2007."
+    wrong:
+      - text: "Iron Mike – Muhammad Ali"
+        why: "Ali called himself The Greatest; Iron Mike is Tyson."
+      - text: "The Golden Bear – Tiger Woods"
+        why: "Tiger is itself a nickname (his real name is Eldrick); the bear is Nicklaus."
+      - text: "The Cannibal – Bernard Hinault"
+        why: "Hinault was Le Blaireau, the Badger, and also Le Patron."
+      - text: "The Real Deal – Lennox Lewis"
+        why: "The Real Deal is Evander Holyfield, the only four-time world heavyweight champion."
+
+  - id: stanley-cup-hviezdy
+    basis: "e6b5c5e0"
+    type: pick
+    prompt: "Which of these ice hockey stars have won the Stanley Cup?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.hockey-reference.com/playoffs/; https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions"
+    correct:
+      - text: "Wayne Gretzky"
+        why: "Won it four times with Edmonton, the first in 1984."
+      - text: "Mario Lemieux"
+        why: "Led the Penguins to the title in 1991 and 1992."
+      - text: "Sidney Crosby"
+        why: "His first Cup came in 2009 with Pittsburgh, and he has won two more since."
+      - text: "Alexander Ovechkin"
+        why: "In 2018 he won Washington's first title ever, plus the Conn Smythe Trophy."
+      - text: "Jaromír Jágr"
+        why: "As a youngster with Pittsburgh in 1991 and 1992."
+      - text: "Dominik Hašek"
+        why: "In 2002 with Detroit; he won the Stanley Cup twice."
+      - text: "Bobby Orr"
+        why: "Led Boston to the 1970 and 1972 titles and was named most valuable player in both play-offs."
+      - text: "Teemu Selänne"
+        why: "The Finn won the Cup in 2007 with Anaheim."
+    wrong:
+      - text: "Marcel Dionne"
+        why: "A great goalscorer who never lifted the Stanley Cup."
+      - text: "Henrik Lundqvist"
+        why: "Played his whole NHL career in goal for the Rangers, who have not won since 1994."
+      - text: "Mats Sundin"
+        why: "A Swedish legend in Toronto who never lifted the Cup."
+      - text: "Pavel Bure"
+        why: "Lost the 1994 final with Vancouver."
+      - text: "Eric Lindros"
+        why: "Reached the 1997 final with Philadelphia, but no further."
+      - text: "Connor McDavid"
+        why: "Lost two finals in a row to Florida and went out in the first round in 2026."
+
+  - id: tour-de-france-vitazi
+    basis: "c7af9074"
+    type: pick
+    prompt: "Which of these cyclists have won the Tour de France?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.cyclingweekly.com/racing/tour-de-france/tour-de-france-list-winners-128885; https://www.skysports.com/more-sports/cycling/news/15264/13567235/tour-de-france-2026-tadej-pogacar-wins-record-equalling-fifth-title-and-third-in-a-row-after-race-completed-in-paris; https://en.wikipedia.org/wiki/List_of_Tour_de_France_general_classification_winners"
+    correct:
+      - text: "Eddy Merckx"
+        why: "Five wins, the first back in 1969."
+      - text: "Miguel Induráin"
+        why: "Five in a row, from 1991 to 1995."
+      - text: "Bernard Hinault"
+        why: "Five titles; in 1984 his compatriot Fignon beat him."
+      - text: "Greg LeMond"
+        why: "In 1986 the first winner from outside Europe; in 1989 he won by 8 seconds."
+      - text: "Bradley Wiggins"
+        why: "The first British winner, in 2012."
+      - text: "Chris Froome"
+        why: "Won the 100th edition in 2013."
+      - text: "Cadel Evans"
+        why: "The first Australian winner, in 2011."
+      - text: "Egan Bernal"
+        why: "In 2019 the first Colombian to win the Tour."
+      - text: "Jonas Vingegaard"
+        why: "Won the Tour in 2022 and 2023."
+      - text: "Tadej Pogačar"
+        why: "A fifth title in 2026, equalling the record."
+    wrong:
+      - text: "Mark Cavendish"
+        why: "A record 35 stage wins, but he never won overall."
+      - text: "Raymond Poulidor"
+        why: "The eternal runner-up: second three times, third five times, and never in the yellow jersey."
+      - text: "Remco Evenepoel"
+        why: "Finished second in the 2026 Tour."
+      - text: "Primož Roglič"
+        why: "A former ski jumper who has won the Vuelta, but not the Tour."
+      - text: "Wout van Aert"
+        why: "The Belgian is a multiple cyclo-cross world champion."
+      - text: "Fabian Cancellara"
+        why: "The Swiss rider nicknamed Spartacus."
+
+  - id: nba-mvp-finale
+    basis: "b9e61829"
+    type: pick
+    prompt: "Which of these basketball players have been named Most Valuable Player (MVP) of the NBA Finals?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.nba.com/news/history-finals-mvp-winners; https://en.wikipedia.org/wiki/Bill_Russell_NBA_Finals_Most_Valuable_Player_Award"
+    correct:
+      - text: "Michael Jordan"
+        why: "MVP of all six Finals he won with Chicago."
+      - text: "Kobe Bryant"
+        why: "Twice, in 2009 and 2010."
+      - text: "Shaquille O'Neal"
+        why: "Three times in a row with the Lakers, 2000 to 2002."
+      - text: "Tim Duncan"
+        why: "Three-time Finals MVP with San Antonio."
+      - text: "Dirk Nowitzki"
+        why: "In 2011 the German led Dallas to its only title."
+      - text: "Tony Parker"
+        why: "San Antonio's Frenchman, MVP of the 2007 Finals."
+      - text: "Giannis Antetokounmpo"
+        why: "The Greek, with Milwaukee in 2021."
+      - text: "Nikola Jokić"
+        why: "The Serb, with Denver in 2023."
+      - text: "Stephen Curry"
+        why: "Received the award in 2022."
+      - text: "Hakeem Olajuwon"
+        why: "Twice in a row with Houston, 1994 and 1995."
+    wrong:
+      - text: "Scottie Pippen"
+        why: "Six titles with Chicago, but Jordan got the award every time."
+      - text: "Dennis Rodman"
+        why: "Five titles and seven straight seasons as the league's top rebounder, but no Finals MVP."
+      - text: "Karl Malone"
+        why: "193 play-off games without a title, the most in history."
+      - text: "John Stockton"
+        why: "Like Malone, one of the best players never to win a title."
+      - text: "Charles Barkley"
+        why: "Season MVP in 1993, but lost in the Finals."
+      - text: "Steve Nash"
+        why: "Regular-season MVP twice in a row, in 2005 and 2006."
+      - text: "Allen Iverson"
+        why: "Season MVP in 2000/01, but the Finals MVP was Shaquille O'Neal."
+      - text: "Luka Dončić"
+        why: "Lost the 2024 Finals to Boston with Dallas."
+
+  - id: zlatan-kluby
+    basis: "aaa5c9e5"
+    type: pick
+    prompt: "Which of these clubs has Zlatan Ibrahimović played for?"
+    difficulty: 2
+    source: "https://www.aljazeera.com/sports/2023/6/5/ac-milan-striker-zlatan-ibrahimovic-retires-from-football-at-41; https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
+    correct:
+      - text: "Malmö FF"
+        why: "His first club, in his home city."
+      - text: "Ajax"
+        why: "His first move abroad, to the Netherlands."
+      - text: "Juventus"
+        why: "His first spell in Italy."
+      - text: "Inter Milan"
+        why: "The Italian club in blue and black shirts."
+      - text: "FC Barcelona"
+        why: "The only Spanish club of his career."
+      - text: "AC Milan"
+        why: "He had two spells here, returning at the end of his career."
+      - text: "Paris Saint-Germain"
+        why: "His only French club."
+      - text: "Manchester United"
+        why: "His only English club."
+      - text: "LA Galaxy"
+        why: "His American club in MLS."
+    wrong:
+      - text: "Real Madrid"
+        why: "In Spain he played only for Barcelona."
+      - text: "Bayern Munich"
+        why: "He never played in Germany."
+      - text: "Chelsea"
+        why: "In England he played only for Manchester United."
+      - text: "Celtic"
+        why: "He never played in Scotland."
+      - text: "Benfica"
+        why: "He never played in Portugal."
+
+  - id: ronaldo-kluby
+    basis: "1a29bdeb"
+    type: pick
+    prompt: "Which of these clubs has Cristiano Ronaldo played for?"
+    difficulty: 1
+    asOf: "2026-11"
+    source: "https://foxsports.com/articles/soccer/a-clubbyclub-look-at-cristiano-ronaldos-glittering-career; https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+    correct:
+      - text: "Sporting CP"
+        why: "Where he started, before moving to England."
+      - text: "Manchester United"
+        why: "He had two spells here."
+      - text: "Real Madrid"
+        why: "Signed for a then world record £80 million and stayed for nine years."
+      - text: "Juventus"
+        why: "Moved here in 2018 for €112 million."
+      - text: "Al-Nassr"
+        why: "The Saudi club he joined in 2023."
+    wrong:
+      - text: "FC Barcelona"
+        why: "In Spain he played only for Real Madrid."
+      - text: "Paris Saint-Germain"
+        why: "He never played in France."
+      - text: "Bayern Munich"
+        why: "He never played in Germany."
+      - text: "Chelsea"
+        why: "In England he played only for Manchester United."
+      - text: "Benfica"
+        why: "In Lisbon he played for their rivals Sporting."
+      - text: "Inter Milan"
+        why: "In Italy he played only for Juventus."
+
+  - id: tazka-vaha-majstri
+    basis: "94820cdf"
+    type: pick
+    prompt: "Which of these boxers have been world heavyweight champion?"
+    difficulty: 1
+    source: "https://www.dazn.com/en-US/news/boxing/undisputed-heavyweight-boxing-champions/1bp95jwm5r3tl182kyg5kfbwoi; https://history.com/this-day-in-history/mike-tyson-becomes-the-youngest-heavyweight-champ-in-history; https://www.guinnessworldrecords.com/world-records/64525-oldest-heavyweight-boxing-world-champion; https://www.topendsports.com/athletes/boxing/holyfield-evander.htm; https://www.guinnessworldrecords.com/world-records/most-boxing-world-titles-in-different-weight-divisions/; https://www.bostonglobe.com/sports/2015/11/28/log/UljsuiLz8RjudiyJbL4xfP/story.html; https://www.olympedia.org/athletes/122655; https://www.olympedia.org/athletes/1202; https://en.wikipedia.org/wiki/List_of_world_heavyweight_boxing_champions"
+    correct:
+      - text: "Muhammad Ali"
+        why: "Won the heavyweight title three times in all."
+      - text: "Mike Tyson"
+        why: "The youngest world heavyweight champion, at 20."
+      - text: "George Foreman"
+        why: "Also the oldest world heavyweight champion."
+      - text: "Joe Frazier"
+        why: "Became WBC and WBA world champion in 1970."
+      - text: "Evander Holyfield"
+        why: "The only four-time world heavyweight champion."
+      - text: "Lennox Lewis"
+        why: "He won Olympic gold in 1988 while still boxing for Canada."
+      - text: "Wladimir Klitschko"
+        why: "Ruled the heavyweights for almost ten years, until 2015."
+      - text: "Tyson Fury"
+        why: "Won the WBA, IBF and WBO belts in 2015."
+      - text: "Anthony Joshua"
+        why: "Olympic champion at London 2012."
+      - text: "Oleksandr Usyk"
+        why: "In May 2024 he became the first undisputed heavyweight champion of the four-belt era."
+      - text: "Rocky Marciano"
+        why: "World heavyweight champion from 1952 to 1956."
+    wrong:
+      - text: "Floyd Mayweather"
+        why: "Unbeaten at 50–0, but in much lighter divisions."
+      - text: "Manny Pacquiao"
+        why: "World titles in a record eight weight divisions, but heavyweight is not one of them."
+      - text: "Canelo Álvarez"
+        why: "World champion in four divisions, the highest being light heavyweight."
+      - text: "Oscar De La Hoya"
+        why: "The Golden Boy, a champion in lighter divisions."
+      - text: "Marvin Hagler"
+        why: "A middleweight legend who legally changed his name to Marvelous Marvin Hagler."
+
+  - id: sach-majstri-sveta
+    basis: "c3577f9d"
+    type: pick
+    prompt: "Which of these chess players have been world champion?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.chess.com/article/view/world-chess-champions; https://www.chess.com/news/view/fide-world-chess-championship-2024-game-14; https://en.wikipedia.org/wiki/World_Chess_Championship"
+    correct:
+      - text: "Garry Kasparov"
+        why: "Became world champion in 1985 and held the title until 2000."
+      - text: "Anatoly Karpov"
+        why: "Became champion in 1975 without a match and defended the title in 1978 and 1981."
+      - text: "Bobby Fischer"
+        why: "Became world champion in 1972 but never defended the title."
+      - text: "Magnus Carlsen"
+        why: "The Norwegian gave up the title voluntarily and did not defend it in 2023."
+      - text: "Viswanathan Anand"
+        why: "He played for the title as early as 1995 and became world champion later."
+      - text: "Vladimir Kramnik"
+        why: "World champion from 2000 to 2007."
+      - text: "Mikhail Tal"
+        why: "World champion in 1960–1961."
+      - text: "Boris Spassky"
+        why: "World champion from 1969 to 1972."
+      - text: "Ding Liren"
+        why: "World champion from 2023 to 2024."
+      - text: "Gukesh Dommaraju"
+        why: "World champion since December 2024, the youngest ever at 18."
+    wrong:
+      - text: "Viktor Korchnoi"
+        why: "Lost two title matches to Karpov, in 1978 and 1981."
+      - text: "Fabiano Caruana"
+        why: "Lost the 2018 title match to Carlsen in a rapid tiebreak."
+      - text: "Ian Nepomniachtchi"
+        why: "Played for the title twice, against Carlsen and against Ding, and lost both times."
+      - text: "Judit Polgár"
+        why: "Considered the strongest female chess player in history, but never world champion."
+      - text: "Nigel Short"
+        why: "Challenged Kasparov in 1993 and lost the match."
+      - text: "Hikaru Nakamura"
+        why: "American grandmaster and well-known streamer, never world champion."
+
+  - id: lyzovanie-celkovy-svetovy-pohar
+    basis: "43bbcd83"
+    type: pick
+    prompt: "Which of these skiers have won the overall Alpine Skiing World Cup at least once?"
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.fis-ski.com/alpine-skiing/news/2025-26/-another-amazing-season-cements-odermatt-s-status-as-all-time-great; https://www.olympics.com/en/news/hirscher-record-eighth-consecutive-world-cup-overall; https://www.nbcnewyork.com/news/sports/mikaela-shiffrin-wins-record-world-cup-skiing-title/6481217/; https://en.wikipedia.org/wiki/List_of_FIS_Alpine_Ski_World_Cup_men%27s_champions"
+    correct:
+      - text: "Marcel Hirscher"
+        why: "A record eight overall titles in a row."
+      - text: "Marco Odermatt"
+        why: "The Swiss has five overall titles."
+      - text: "Hermann Maier"
+        why: "The Austrian, a four-time overall winner."
+      - text: "Ingemar Stenmark"
+        why: "Three overall titles, plus 86 race wins."
+      - text: "Alberto Tomba"
+        why: "“Tomba la Bomba” won the overall title once, in 1995."
+      - text: "Aksel Lund Svindal"
+        why: "The Norwegian won the overall title twice."
+      - text: "Mikaela Shiffrin"
+        why: "Has won the overall title at least six times, equalling the record of Austria's Moser-Pröll."
+      - text: "Lindsey Vonn"
+        why: "Four overall titles."
+      - text: "Janica Kostelić"
+        why: "The Croatian won the overall title three times."
+      - text: "Tina Maze"
+        why: "The Slovenian won the overall title in 2013."
+    wrong:
+      - text: "Franz Klammer"
+        why: "The downhill king won Olympic gold at home in Innsbruck in 1976, but never the overall title."
+      - text: "Didier Cuche"
+        why: "The downhiller won the famous Hahnenkamm race in Kitzbühel, but never the overall title."
+      - text: "Ted Ligety"
+        why: "Olympic giant slalom champion at Sochi 2014."
+      - text: "Henrik Kristoffersen"
+        why: "Five discipline titles, but never better than second overall."
+      - text: "Sofia Goggia"
+        why: "Olympic downhill champion at Pyeongchang 2018."
+      - text: "Deborah Compagnoni"
+        why: "Olympic gold at three Games in a row, but never the overall title."
+
+  - id: plavci-olympijske-zlato
+    basis: "dc839cf3"
+    type: pick
+    prompt: "Which of these Olympic stars have won an Olympic medal in swimming? (Diving does not count.)"
+    difficulty: 1
+    source: "https://www.olympedia.org/athletes/93860; https://www.olympedia.org/athletes/51572; https://www.olympedia.org/athletes/126653; https://www.olympedia.org/athletes/93280; https://www.olympedia.org/athletes/142925; https://www.olympedia.org/athletes/103271; https://www.olympedia.org/athletes/134063; https://www.olympedia.org/athletes/51611; https://www.olympedia.org/athletes/51429; https://www.olympedia.org/athletes/51468; https://en.wikipedia.org/wiki/Mark_Spitz"
+    correct:
+      - text: "Mark Spitz"
+        why: "Seven golds at a single Games, in Munich 1972."
+      - text: "Michael Phelps"
+        why: "28 Olympic medals, the most in history."
+      - text: "Ian Thorpe"
+        why: "Five Olympic golds for Australia."
+      - text: "Katie Ledecky"
+        why: "Nine Olympic golds, more than any other female swimmer."
+      - text: "Léon Marchand"
+        why: "Won four individual golds at Paris 2024."
+      - text: "Federica Pellegrini"
+        why: "Gold in the 200 m freestyle at Beijing 2008."
+      - text: "Adam Peaty"
+        why: "Olympic 100 m breaststroke champion at Rio 2016."
+      - text: "Johnny Weissmuller"
+        why: "Five Olympic golds, then he played Tarzan in twelve films."
+      - text: "Duke Kahanamoku"
+        why: "The Hawaiian won the 100 m freestyle in Stockholm 1912 and was the first to enter both the swimming and surfing halls of fame."
+    wrong:
+      - text: "Greg Louganis"
+        why: "A diver, with four golds at the 1984 and 1988 Olympics."
+      - text: "Tom Daley"
+        why: "A diver, Olympic champion in the 10 m synchronised event."
+      - text: "Fu Mingxia"
+        why: "A Chinese diver, Olympic champion in 1992 and 1996."
+      - text: "Apolo Ohno"
+        why: "An American short track speed skater."
+      - text: "Katarina Witt"
+        why: "A figure skater, twice Olympic champion."
+
+  - id: ms-futbal-majstri
+    basis: "92b1331b"
+    type: pick
+    prompt: "Which of these footballers have won the World Cup?"
+    difficulty: 1
+    asOf: "2026-11"
+    source: "https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026; https://www.skysports.com/football/news/13044245/franz-beckenbauer-germany-football-legend-dies-aged-78; https://www.espn.com/story/_/id/49397462; https://www.foxsports.com/stories/soccer/frances-kylian-mbappe-wins-golden-boot-world-cups-top-goalscorer; https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"
+    correct:
+      - text: "Pelé"
+        why: "Three times: 1958, 1962 and 1970."
+      - text: "Diego Maradona"
+        why: "In 1986; in the quarter-final he scored against England with his hand and after a solo run from halfway."
+      - text: "Lionel Messi"
+        why: "In 2022; in 2026 he lost the final to Spain."
+      - text: "Ronaldo (Brazil)"
+        why: "World champion in 1994 and 2002."
+      - text: "Zinedine Zidane"
+        why: "Scored twice in the 1998 final."
+      - text: "Gianluigi Buffon"
+        why: "The Italian goalkeeper, world champion in 2006."
+      - text: "Andrés Iniesta"
+        why: "World champion with Spain in 2010."
+      - text: "Kylian Mbappé"
+        why: "World champion in 2018 at 19."
+      - text: "Lamine Yamal"
+        why: "World champion in 2026, when Spain won its second title."
+      - text: "Franz Beckenbauer"
+        why: "As a player in 1974, as a manager in 1990."
+    wrong:
+      - text: "Johan Cruyff"
+        why: "Lost the 1974 final with the Netherlands."
+      - text: "Ferenc Puskás"
+        why: "Silver with Hungary in the 1954 final."
+      - text: "Eusébio"
+        why: "Bronze with Portugal in 1966."
+      - text: "Michel Platini"
+        why: "His best was third place in 1986."
+      - text: "Luka Modrić"
+        why: "Silver in 2018, bronze in 2022."
+      - text: "Roberto Baggio"
+        why: "Missed the decisive penalty against Brazil in the 1994 final."
+      - text: "Cristiano Ronaldo"
+        why: "He has no World Cup medal."
+
+  - id: brazilcania
+    basis: "8005f794"
+    type: pick
+    prompt: "Which of these sports stars are Brazilian?"
+    difficulty: 1
+    source: "https://www.formula1.com/en/drivers/hall-of-fame; https://www.espn.com/tennis/story/_/id/39364315/who-won-most-grand-slams-tennis-history; https://www.francefootball.fr/ballon-d-or/palmares/; https://www.espn.com/olympics/story/_/id/17355404/neymar-gives-brazil-soccer-gold-penalty-shootout; https://www.cfpublic.org/2022-12-21/marta-is-back-marta-vieira-da-silva-returns-to-orlando-pride; https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions"
+    correct:
+      - text: "Ayrton Senna"
+        why: "Three-time F1 world champion, with titles in 1988, 1990 and 1991."
+      - text: "Nelson Piquet"
+        why: "He also has three F1 titles."
+      - text: "Emerson Fittipaldi"
+        why: "F1 world champion in 1972 and 1974."
+      - text: "Gustavo Kuerten"
+        why: "“Guga” won Roland Garros three times."
+      - text: "Marta"
+        why: "One of the most decorated women footballers in the world."
+      - text: "Kaká"
+        why: "The 2007 Ballon d'Or."
+      - text: "Neymar"
+        why: "As captain he led Brazil to its first Olympic football gold, at Rio 2016."
+      - text: "Ronaldinho"
+        why: "The 2005 Ballon d'Or."
+    wrong:
+      - text: "Juan Manuel Fangio"
+        why: "An Argentine, five-time F1 world champion."
+      - text: "Gabriela Sabatini"
+        why: "An Argentine, winner of the 1990 US Open."
+      - text: "Juan Pablo Montoya"
+        why: "A Colombian who has won the Indianapolis 500."
+      - text: "Carlos Valderrama"
+        why: "A Colombian footballer nicknamed El Pibe."
+      - text: "Diego Maradona"
+        why: "An Argentine, world champion in 1986."
+
+  - id: svedi
+    basis: "1900bf0b"
+    type: pick
+    prompt: "Which of these Nordic sports stars are Swedish?"
+    difficulty: 2
+    source: "https://www.tennisfame.com/hall-of-famers/inductees/bjorn-borg; https://www.tennisfame.com/hall-of-famers/inductees/stefan-edberg; https://www.hockey-reference.com/players/l/lidstni01.html; https://www.hockey-reference.com/players/f/forsbpe01.html; https://www.espn.com/golfonline/tours/s/2001/0316/1156481.html; https://www.nbcsports.com/olympics/news/ingemar-stenmark-marcel-hirscher-world-cup-wins-record; https://www.formula1.com/en/information/drivers-hall-of-fame-kimi-raikkonen.4Ykdt9U76gWO40cNbjaMXf; https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg"
+    correct:
+      - text: "Björn Borg"
+        why: "Five Wimbledon titles."
+      - text: "Stefan Edberg"
+        why: "A master of serve and volley, Wimbledon champion in 1988 and 1990."
+      - text: "Ingemar Stenmark"
+        why: "86 World Cup race wins."
+      - text: "Peter Forsberg"
+        why: "Born in Örnsköldsvik in 1973."
+      - text: "Nicklas Lidström"
+        why: "Four Stanley Cups in the NHL."
+      - text: "Annika Sörenstam"
+        why: "The first woman to shoot a round of 59 in competition (2001)."
+    wrong:
+      - text: "Teemu Selänne"
+        why: "A Finn who scored a record 76 goals as an NHL rookie."
+      - text: "Kimi Räikkönen"
+        why: "A Finn, the Iceman, F1 world champion in 2007."
+      - text: "Mika Häkkinen"
+        why: "A Finn, F1 world champion in 1998 and 1999."
+      - text: "Caroline Wozniacki"
+        why: "A Dane, winner of the 2018 Australian Open."
+      - text: "Peter Schmeichel"
+        why: "A Danish goalkeeper, European champion in 1992."
+      - text: "Magnus Carlsen"
+        why: "A Norwegian chess player and former world champion."
+      - text: "Erling Haaland"
+        why: "A Norwegian, although he was born in Leeds, England."
+
+  - id: prvenstva-a-milniky
+    basis: "fee25f33"
+    type: pick
+    prompt: "Which of these statements about sporting firsts and records are true?"
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.olympedia.org/athletes/28995; https://www.francefootball.fr/ballon-d-or/palmares/; https://www.foxsports.com/stories/soccer/frances-kylian-mbappe-wins-golden-boot-world-cups-top-goalscorer; https://www.cbsnews.com/newyork/news/lee-westwood-goes-to-no-1-overtakes-woods/; https://www.olympics.com/en/news/hirscher-record-eighth-consecutive-world-cup-overall; https://sports.yahoo.com/articles/masters-winners-player-won-most-220105952.html; https://www.formula1.com/en/latest/article/from-surviving-setbacks-to-making-history-antonellis-incredible-journey-to-his-maiden-f1-title.7as9Pn0nJF9dFsCv2F6Uis; https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci"
+    correct:
+      - text: "Nadia Comăneci received the first perfect 10 in Olympic gymnastics history"
+        why: "Aged 14 at Montreal 1976, and she added six more at the same Games."
+      - text: "George Weah is the only African to have won the Ballon d'Or"
+        why: "The Liberian won it in 1995 as the first player from outside Europe."
+      - text: "Josef Masopust of Dukla Prague won the Ballon d'Or"
+        why: "In 1962, ahead of Eusébio."
+      - text: "Kylian Mbappé has twice been the top scorer at a World Cup"
+        why: "In 2022 and 2026, the only player in history to do so."
+      - text: "Lee Westwood was golf's world number one without ever winning a major"
+        why: "He topped the rankings in 2010 but never won a major."
+      - text: "Marcel Hirscher won the overall Alpine Skiing World Cup eight times"
+        why: "Eight overall titles, the most in history."
+      - text: "Kimi Antonelli is the youngest F1 world champion"
+        why: "He won the title in 2026, in his second F1 season."
+    wrong:
+      - text: "Nadia Comăneci received the first Olympic perfect 10 at Moscow 1980"
+        why: "It was at Montreal 1976."
+      - text: "Kimi Antonelli is the first Italian to win the F1 title"
+        why: "Alberto Ascari did it before him, in 1952 and 1953; Antonelli is the first Italian since."
+      - text: "Ingemar Stenmark won the overall Alpine Skiing World Cup eight times"
+        why: "He won it three times; the man with eight titles is Hirscher."
+      - text: "Roger Federer won Wimbledon ten times"
+        why: "He won it eight times, which is still the men's record."
+      - text: "Tiger Woods has won the Masters more times than Jack Nicklaus"
+        why: "Woods has five wins, Nicklaus six."
+      - text: "Tadej Pogačar has won the Tour de France six times"
+        why: "Five times, the same as fellow record holders Anquetil, Merckx, Hinault and Induráin."
+
+  - id: f1-pocet-titulov
+    basis: "0fbd9d2c"
+    type: order
+    prompt: "Order these F1 drivers by number of world titles, most first."
+    direction: desc
+    unit: "titles"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.formula1.com/en/drivers/lewis-hamilton; https://www.formula1.com/en/information/drivers-hall-of-fame-juan-manuel-fangio.6SSng3B5E6j6pxPNbyqQIv; https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions"
+    items:
+      - { text: "Lewis Hamilton", value: 7, why: "The same number as Michael Schumacher." }
+      - { text: "Juan Manuel Fangio", value: 5, why: "Five titles in the 1950s." }
+      - { text: "Sebastian Vettel", value: 4, why: "Four in a row with Red Bull, 2010 to 2013." }
+      - { text: "Ayrton Senna", value: 3, why: "Three titles with McLaren." }
+      - { text: "Fernando Alonso", value: 2, why: "Titles from 2005 and 2006." }
+      - { text: "Jenson Button", value: 1, why: "A single title, in 2009." }
+
+  - id: grandslamy-legend
+    basis: "04cc59c4"
+    type: order
+    prompt: "Order these tennis legends by number of Grand Slam singles titles, most first."
+    direction: desc
+    unit: "titles"
+    difficulty: 2
+    source: "https://www.espn.com/tennis/story/_/id/39364315/who-won-most-grand-slams-tennis-history; https://en.wikipedia.org/wiki/List_of_Grand_Slam_men%27s_singles_champions"
+    items:
+      - { text: "Roger Federer", value: 20, why: "Including eight Wimbledons." }
+      - { text: "Pete Sampras", value: 14, why: "Including seven Wimbledons." }
+      - { text: "Björn Borg", value: 11, why: "Six French Opens and five Wimbledons." }
+      - { text: "Ivan Lendl", value: 8, why: "The same as Agassi, but never Wimbledon." }
+      - { text: "John McEnroe", value: 7, why: "Including three Wimbledons." }
+      - { text: "Boris Becker", value: 6, why: "Won his first Wimbledon in 1985." }
+      - { text: "Andy Murray", value: 3, why: "Two of them at Wimbledon, in 2013 and 2016." }
+
+  - id: olympijske-zlata-hviezd
+    basis: "7b91ccce"
+    type: order
+    prompt: "Order these Olympians by number of Olympic gold medals, most first."
+    direction: desc
+    unit: "golds"
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.olympedia.org/statistics/medal/athlete; https://www.olympedia.org/athletes/28995; https://www.olympedia.org/athletes/83053; https://en.wikipedia.org/wiki/Michael_Phelps"
+    items:
+      - { text: "Michael Phelps", value: 23, why: "Including eight at a single Games, in Beijing." }
+      - { text: "Katie Ledecky", value: 9, why: "The most successful female swimmer in history." }
+      - { text: "Marit Bjørgen", value: 8, why: "A cross-country skier whose 15 medals are the most by any woman at the Winter Olympics." }
+      - { text: "Simone Biles", value: 7, why: "Four golds at Rio 2016 and three at Paris 2024." }
+      - { text: "Nadia Comăneci", value: 5, why: "All in individual events." }
+      - { text: "Katarina Witt", value: 2, why: "Sarajevo 1984 and Calgary 1988." }
+
+  - id: zlata-lopta-pocet
+    basis: "88b32bf4"
+    type: order
+    prompt: "Order these footballers by number of Ballons d'Or won, most first."
+    direction: desc
+    unit: "Ballons d'Or"
+    difficulty: 1
+    asOf: "2026-11"
+    source: "https://www.goal.com/en/news/who-has-won-the-most-ballons-d-or/blt78966a20d4735e44; https://en.wikipedia.org/wiki/Ballon_d%27Or"
+    items:
+      - { text: "Lionel Messi", value: 8, why: "The record; he won his first in 2009." }
+      - { text: "Cristiano Ronaldo", value: 5, why: "Won the Ballon d'Or in 2008, 2013, 2014, 2016 and 2017." }
+      - { text: "Johan Cruyff", value: 3, why: "The first three-time winner." }
+      - { text: "Franz Beckenbauer", value: 2, why: "Won the Ballon d'Or in 1972 and 1976." }
+      - { text: "Zinedine Zidane", value: 1, why: "In 1998, the year he won the World Cup." }
+
+  - id: ms-futbal-strelci
+    basis: "2691e87a"
+    type: order
+    prompt: "Order these footballers by number of goals scored at World Cups, most first."
+    direction: desc
+    unit: "goals"
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://africa.espn.com/football/story/_/id/49019838/who-scored-most-goals-men-world-cup-history; https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"
+    items:
+      - { text: "Kylian Mbappé", value: 22, why: "Became the new record holder at the 2026 World Cup." }
+      - { text: "Lionel Messi", value: 21, why: "Reached 21 goals at the 2026 World Cup and overtook Klose." }
+      - { text: "Miroslav Klose", value: 16, why: "Held the record from 2014 to 2026." }
+      - { text: "Ronaldo (Brazil)", value: 15, why: "Scored at the 1998, 2002 and 2006 World Cups." }
+      - { text: "Just Fontaine", value: 13, why: "All 13 at a single tournament, the 1958 World Cup." }
+      - { text: "Pelé", value: 12, why: "Played at four World Cups and won three." }
+
+  - id: hokej-legendy-narodenie
+    basis: "cd78e799"
+    type: order
+    prompt: "Order these ice hockey legends by year of birth, oldest first."
+    direction: asc
+    difficulty: 2
+    source: "https://www.hockey-reference.com/players/h/howego01.html; https://www.hockey-reference.com/players/o/orrbo01.html; https://www.hockey-reference.com/players/g/gretzwa01.html; https://www.olympedia.org/athletes/102199; https://www.hockey-reference.com/players/j/jagrja01.html; https://www.hockey-reference.com/players/c/crosbsi01.html; https://www.hockey-reference.com/players/m/mcdavco01.html; https://en.wikipedia.org/wiki/Gordie_Howe"
+    items:
+      - { text: "Gordie Howe", value: 1928, why: "Born on 31 March 1928 in Floral." }
+      - { text: "Bobby Orr", value: 1948, why: "Born on 20 March 1948 in Parry Sound." }
+      - { text: "Wayne Gretzky", value: 1961, why: "Born on 26 January 1961 in Brantford." }
+      - { text: "Mario Lemieux", value: 1965, why: "Born on 5 October 1965 in Montreal." }
+      - { text: "Jaromír Jágr", value: 1972, why: "Born on 15 February 1972 in Kladno." }
+      - { text: "Sidney Crosby", value: 1987, why: "Born on 7 August 1987 in Cole Harbour." }
+      - { text: "Connor McDavid", value: 1997, why: "Born on 13 January 1997 in Richmond Hill." }
+
+  - id: cislo-phelps-peking
+    basis: "874be8a2"
+    type: number
+    prompt: "How many gold medals did Michael Phelps win at the 2008 Beijing Olympics?"
+    answer: 8
+    unit: "golds"
+    scale: linear
+    tolerance: 1
+    why: "That beat the record of Mark Spitz, who won seven in Munich in 1972."
+    difficulty: 1
+    source: "https://www.olympedia.org/athletes/93860; https://www.olympedia.org/athletes/51572; https://en.wikipedia.org/wiki/Michael_Phelps"
+
+  - id: cislo-tyson-vek
+    basis: "1c5bf5dc"
+    type: number
+    prompt: "How old was Mike Tyson when he became the youngest world heavyweight champion?"
+    answer: 20
+    unit: "years old"
+    scale: linear
+    tolerance: 2
+    why: "He was 20 years and not quite 5 months old; the record still stands."
+    difficulty: 2
+    source: "https://history.com/this-day-in-history/mike-tyson-becomes-the-youngest-heavyweight-champ-in-history; https://en.wikipedia.org/wiki/Mike_Tyson"
+
+  - id: cislo-cavendish-etapy
+    basis: "b71fe066"
+    type: number
+    prompt: "Mark Cavendish holds the record for Tour de France stage wins. How many has he got?"
+    answer: 35
+    unit: "stages"
+    scale: linear
+    tolerance: 3
+    why: "He won them between 2008 and 2024, but never the overall race."
+    difficulty: 3
+    source: "https://www.skysports.com/more-sports/news/15264/13163004/sir-mark-cavendish-makes-cycling-history-at-tour-de-france-with-record-breaking-35th-stage-win; https://en.wikipedia.org/wiki/Mark_Cavendish"
+
+  - id: cislo-deep-blue
+    basis: "1999bd5f"
+    type: number
+    prompt: "In which year did Garry Kasparov lose a match to the computer Deep Blue?"
+    answer: 1997
+    scale: linear
+    tolerance: 3
+    why: "The rematch in New York ended 3½–2½; Kasparov had won the first match a year earlier."
+    difficulty: 2
+    source: "https://www.ibm.com/history/deep-blue; https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov"
+
+  - id: velky-jeden
+    basis: "c6a9367c"
+    type: choice
+    prompt: "Which ice hockey player was nicknamed “The Great One”?"
+    difficulty: 1
+    source: "https://www.foxsports.com/stories/other/what-100-best-athlete-nicknames-all-time; https://www.yardbarker.com/nba/articles/the_75_best_sports_nicknames_of_all_time/s1__27581885; https://www.hockey-reference.com/players/g/gretzwa01.html; https://en.wikipedia.org/wiki/Wayne_Gretzky"
+    correct: { text: "Wayne Gretzky", why: "Born in Brantford in January 1961." }
+    wrong:
+      - { text: "Mario Lemieux", why: "He was Super Mario." }
+      - { text: "Gordie Howe", why: "His nickname was Mr. Hockey." }
+      - { text: "Bobby Orr", why: "The Boston defenceman, twice a Stanley Cup winner." }
+
+  - id: pogacar-krajina
+    basis: "48a95c32"
+    type: choice
+    prompt: "Which country does the cyclist Tadej Pogačar come from?"
+    difficulty: 2
+    source: "https://www.skysports.com/more-sports/cycling/news/15264/13567235/tour-de-france-2026-tadej-pogacar-wins-record-equalling-fifth-title-and-third-in-a-row-after-race-completed-in-paris; https://en.wikipedia.org/wiki/Tadej_Poga%C4%8Dar"
+    correct: { text: "Slovenia", why: "The Slovenian won his fifth Tour de France title in 2026." }
+    wrong:
+      - { text: "Croatia", why: "A neighbouring country, but Pogačar is from Slovenia." }
+      - { text: "Slovakia", why: "Slovenia and Slovakia are often mixed up, in cycling too." }
+      - { text: "Serbia", why: "Serbia's star is Jokić in basketball, not a cyclist." }
+
+  - id: osullivan-sport
+    basis: "4be7265b"
+    type: choice
+    prompt: "In which sport is Ronnie O'Sullivan a star?"
+    difficulty: 2
+    source: "https://worldsnooker.com/ronnie-osullivan; https://en.wikipedia.org/wiki/Ronnie_O%27Sullivan"
+    correct: { text: "Snooker", why: "Seven-time world champion, a modern-era record he shares with Stephen Hendry." }
+    wrong:
+      - { text: "Darts", why: "That also fills arenas, but the Rocket plays snooker." }
+      - { text: "Golf", why: "The nickname The Rocket belongs to a snooker player." }
+      - { text: "Ten-pin bowling", why: "His speed made him famous at the snooker table, not on the bowling lane." }
+
+  - id: pele-druhy-klub
+    basis: "a4cafba5"
+    type: choice
+    prompt: "Apart from Santos in Brazil, which club did Pelé play for?"
+    difficulty: 2
+    source: "https://www.nycosmos.com/history; https://en.wikipedia.org/wiki/Pel%C3%A9"
+    correct: { text: "New York Cosmos", why: "He finished his career in the United States." }
+    wrong:
+      - { text: "Real Madrid", why: "Pelé never played for a European club." }
+      - { text: "Benfica", why: "His only clubs were Santos and New York Cosmos." }
+      - { text: "Juventus", why: "He never played in Italy." }

@@ -23,7 +23,7 @@ const IMMUTABLE = "public, max-age=31536000, immutable";
 /** Vite's hashed assets and hashed pack files never change; everything else is revalidated. */
 export function cacheControl(urlPath: string): string {
   if (urlPath.startsWith("/assets/")) return IMMUTABLE;
-  if (/^\/packs\/[^/]+\.[0-9a-f]{8,}\.json$/.test(urlPath)) return IMMUTABLE;
+  if (/^\/packs\/(en\/)?[^/]+\.[0-9a-f]{8,}\.json$/.test(urlPath)) return IMMUTABLE;
   return "no-cache";
 }
 

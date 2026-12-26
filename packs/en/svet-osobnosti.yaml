@@ -1,0 +1,876 @@
+id: svet-osobnosti
+title: "Figures of world history"
+description: "Painters, composers, rulers, scientists and explorers: who created what, when they lived and what they really did."
+category: historia
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+questions:
+  - id: leonardo-diela
+    basis: "b5483d99"
+    type: pick
+    prompt: "Which of these works are by Leonardo da Vinci?"
+    difficulty: 1
+    source: "https://www.nationalgallery.org.uk/artists/leonardo-da-vinci; https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-virgin-of-the-rocks; https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+    correct:
+      - text: "Mona Lisa"
+        why: "A portrait of a Florentine official's wife, famous for its mysterious expression."
+      - text: "The Last Supper"
+        why: "He painted it on a refectory wall in the convent of Santa Maria delle Grazie in Milan."
+      - text: "Lady with an Ermine"
+        why: "A portrait of Cecilia Gallerani from the late 15th century."
+      - text: "The Virgin of the Rocks"
+        why: "There are two versions: the earlier one is in the Louvre, the later one, finished in 1508, is in London."
+      - text: "Vitruvian Man"
+        why: "A drawing of a male figure set inside a circle and a square."
+    wrong:
+      - text: "The Creation of Adam"
+        why: "A painting on the Sistine Chapel ceiling by Michelangelo."
+      - text: "The School of Athens"
+        why: "A fresco in the Vatican by Raphael."
+      - text: "The Birth of Venus"
+        why: "A famous Botticelli painting in Florence."
+      - text: "Girl with a Pearl Earring"
+        why: "By the Dutchman Vermeer, more than a hundred years later."
+      - text: "The Night Watch"
+        why: "Rembrandt's huge group portrait in Amsterdam."
+      - text: "The Starry Night"
+        why: "Van Gogh painted it in 1889, 370 years after Leonardo's death."
+
+  - id: michelangelo-diela
+    basis: "1f68ad28"
+    type: pick
+    prompt: "Which of these works are by Michelangelo?"
+    difficulty: 2
+    source: "https://www.nationalgallery.org.uk/artists/michelangelo; https://www.accademia.org/explore-museum/artworks/michelangelos-david/; https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html; https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/giudizio-universale.html; https://en.wikipedia.org/wiki/Michelangelo"
+    correct:
+      - text: "The statue of David"
+        why: "A marble statue more than five metres tall, made from 1501 to 1504; today it stands in Florence."
+      - text: "The Pietà in St Peter's Basilica"
+        why: "He carved it in Rome, where he had gone in 1496 as a young sculptor."
+      - text: "The Creation of Adam"
+        why: "One of the nine central scenes from Genesis on the Sistine Chapel ceiling, which he painted from 1508 to 1512."
+      - text: "The Last Judgement"
+        why: "A huge fresco that he painted from 1536 to 1541."
+      - text: "The Madonna of Bruges"
+        why: "A marble sculpture that made its way to Belgium and is still there today."
+    wrong:
+      - text: "The Birth of Venus"
+        why: "Botticelli, not Michelangelo."
+      - text: "Mona Lisa"
+        why: "Leonardo da Vinci."
+      - text: "The Thinker"
+        why: "A 19th-century bronze by Auguste Rodin."
+      - text: "Vitruvian Man"
+        why: "Leonardo's drawing."
+      - text: "The School of Athens"
+        why: "Raphael's fresco, also in the Vatican, but by another hand."
+      - text: "The Night Watch"
+        why: "Rembrandt was not born until 1606, more than four decades after Michelangelo died in 1564."
+
+  - id: van-gogh-diela
+    basis: "c7e6389a"
+    type: pick
+    prompt: "Which of these paintings are by Vincent van Gogh?"
+    difficulty: 1
+    source: "https://www.vangoghmuseum.nl/en/collection/s0047V1962; https://www.vangoghmuseum.nl/en/collection/s0005V1962; https://www.vangoghmuseum.nl/en/collection/s0149V1962; https://www.nationalgallery.org.uk/artists/vincent-van-gogh; https://en.wikipedia.org/wiki/Vincent_van_Gogh"
+    correct:
+      - text: "The Starry Night"
+        why: "Painted in 1889 during his stay at the asylum in Saint-Rémy."
+      - text: "Sunflowers"
+        why: "He painted the famous series in Arles in 1888; for him yellow stood for happiness."
+      - text: "The Bedroom"
+        why: "Painted in October 1888, it shows his room in the Yellow House in Arles; the bright colours were meant to suggest rest and sleep."
+      - text: "Wheatfield with Crows"
+        why: "He painted it in July 1890 in Auvers-sur-Oise, shortly before he died."
+      - text: "The Potato Eaters"
+        why: "A dark picture of poor peasants in Nuenen, 1885; he saw it as an important showcase of his skill."
+    wrong:
+      - text: "The Scream"
+        why: "Edvard Munch, a Norwegian painter."
+      - text: "Impression, Sunrise"
+        why: "Claude Monet's painting, which gave Impressionism its name."
+      - text: "Water Lilies"
+        why: "Claude Monet's series from his garden at Giverny."
+      - text: "The Persistence of Memory"
+        why: "The famous melting clocks were painted by Dalí."
+      - text: "The Kiss"
+        why: "Gustav Klimt's golden painting."
+      - text: "Guernica"
+        why: "Picasso's painting from 1937."
+
+  - id: holandski-maliari
+    basis: "d00dd44f"
+    type: pick
+    prompt: "Which of these painters and printmakers were born in what is now the Netherlands?"
+    difficulty: 2
+    source: "https://www.nationalgallery.org.uk/artists/rembrandt; https://www.nationalgallery.org.uk/artists/johannes-vermeer; https://www.nationalgallery.org.uk/artists/frans-hals; https://www.nationalgallery.org.uk/artists/peter-paul-rubens; https://www.nationalgallery.org.uk/artists/hieronymus-bosch; https://www.theartstory.org/artist/van-gogh-vincent/; https://www.theartstory.org/artist/mondrian-piet/; https://mcescher.com/about/biography/; https://en.wikipedia.org/wiki/Johannes_Vermeer"
+    correct:
+      - text: "Rembrandt"
+        why: "Born in Leiden, he spent most of his life in Amsterdam."
+      - text: "Johannes Vermeer"
+        why: "Born in Delft; only about 35 paintings are attributed to him."
+      - text: "Vincent van Gogh"
+        why: "Born in Zundert in the province of North Brabant."
+      - text: "Piet Mondrian"
+        why: "Born in Amersfoort; known for paintings of coloured squares and black lines."
+      - text: "M. C. Escher"
+        why: "Born in Leeuwarden; famous for impossible staircases and shapes that turn into other shapes."
+      - text: "Hieronymus Bosch"
+        why: "He came from the town of 's-Hertogenbosch, which also gave him his name."
+    wrong:
+      - text: "Frans Hals"
+        why: "Haarlem's master of laughing portraits, though he was born in Antwerp, in today's Belgium."
+      - text: "Peter Paul Rubens"
+        why: "A Flemish painter, born in Siegen in Germany, who worked in Antwerp."
+      - text: "Francisco Goya"
+        why: "A Spaniard."
+      - text: "Claude Monet"
+        why: "A Frenchman."
+      - text: "Edvard Munch"
+        why: "A Norwegian."
+      - text: "Gustav Klimt"
+        why: "An Austrian, born near Vienna."
+      - text: "Albrecht Dürer"
+        why: "A German from Nuremberg."
+
+  - id: beethoven-diela
+    basis: "2aef2507"
+    type: pick
+    prompt: "Which of these works are by Ludwig van Beethoven?"
+    difficulty: 1
+    source: "https://classicfm.com/composers/beethoven/guides/beethoven-20-facts-about-great-composer/eroica-dedication-napoleon; https://www.classicfm.com/composers/beethoven/guides/beethoven-20-facts-about-great-composer/moonlight/; https://www.classical-music.com/features/works/fidelio; https://www.beethoven.de/en/work/view/4984496705241088; https://european-union.europa.eu/principles-countries-history/symbols/european-anthem_en; https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+    correct:
+      - text: "Eroica (Symphony No. 3)"
+        why: "He first dedicated it to Napoleon, but when Napoleon was declared emperor, he is said to have scratched the name off the title page."
+      - text: "Moonlight Sonata"
+        why: "It only got its poetic nickname in 1832, five years after the composer's death."
+      - text: "Fidelio"
+        why: "His only opera; it premiered on 20 November 1805 in Vienna, which the French army was occupying at the time."
+      - text: "Missa solemnis"
+        why: "A large-scale mass for choir, soloists and orchestra."
+      - text: "Symphony No. 9 with the Ode to Joy"
+        why: "He added a choir and soloists to the finale; the European Union's anthem takes its melody from it."
+      - text: "Für Elise"
+        why: "A little piano piece that almost everyone knows."
+    wrong:
+      - text: "Eine kleine Nachtmusik"
+        why: "Mozart, 1787."
+      - text: "The Magic Flute"
+        why: "Mozart's opera."
+      - text: "The Four Seasons"
+        why: "Vivaldi."
+      - text: "Swan Lake"
+        why: "Tchaikovsky."
+      - text: "Boléro"
+        why: "Ravel, a hundred years later."
+      - text: "Requiem"
+        why: "Beethoven never wrote a requiem; the famous ones are by Mozart and Verdi."
+
+  - id: mozart-diela
+    basis: "946086fc"
+    type: pick
+    prompt: "Which of these works did Wolfgang Amadeus Mozart compose?"
+    difficulty: 1
+    source: "https://www.eno.org/operas/the-marriage-of-figaro/; https://www.eno.org/operas/cosi-fan-tutte/; https://www.eno.org/operas/the-magic-flute/; https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/; https://readingsymphony.org/25-26-classics-2-program-notes/; https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+    correct:
+      - text: "The Marriage of Figaro"
+        why: "An opera based on a play by Beaumarchais, called Le nozze di Figaro in the original."
+      - text: "Don Giovanni"
+        why: "An opera about a seducer, written to a libretto by Lorenzo Da Ponte."
+      - text: "Così fan tutte"
+        why: "His third opera with the librettist Da Ponte; it premiered in Vienna on 26 January 1790."
+      - text: "The Magic Flute"
+        why: "He wrote it in 1791, three months before his death; the Queen of the Night's aria is flying through space on the Voyager probes' golden records."
+      - text: "Eine kleine Nachtmusik"
+        why: "He completed this serenade in August 1787, when he was 31."
+      - text: "Jupiter Symphony"
+        why: "His 41st symphony, which was given that nickname."
+    wrong:
+      - text: "Fidelio"
+        why: "Beethoven's opera."
+      - text: "La traviata"
+        why: "Verdi."
+      - text: "Carmen"
+        why: "The Frenchman Bizet."
+      - text: "Swan Lake"
+        why: "Tchaikovsky."
+      - text: "Tosca"
+        why: "Puccini, composed more than a hundred years later."
+      - text: "The Barber of Seville"
+        why: "Rossini's opera, although Mozart wrote The Marriage of Figaro with the same character."
+
+  - id: cajkovskij-diela
+    basis: "62c939d4"
+    type: pick
+    prompt: "Which of these works are by Pyotr Ilyich Tchaikovsky?"
+    difficulty: 2
+    source: "http://en.tchaikovsky-research.net/pages/Swan_Lake; http://en.tchaikovsky-research.net/pages/The_Nutcracker; http://en.tchaikovsky-research.net/pages/The_Sleeping_Beauty; http://en.tchaikovsky-research.net/pages/Eugene_Onegin; http://en.tchaikovsky-research.net/pages/The_Queen_of_Spades; http://en.tchaikovsky-research.net/pages/1812_Overture; https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky"
+    correct:
+      - text: "Swan Lake"
+        why: "First performed on 4 March 1877 at the Bolshoi Theatre in Moscow; the composer himself later did not think it perfect."
+      - text: "The Nutcracker"
+        why: "A Christmas ballet with the Dance of the Sugar Plum Fairy."
+      - text: "The Sleeping Beauty"
+        why: "A ballet based on Charles Perrault's fairy tale."
+      - text: "Eugene Onegin"
+        why: "An opera based on Pushkin's novel in verse."
+      - text: "1812 Overture"
+        why: "The score has a part for cannon and an optional one for military band, so it is often played with cannon fire."
+      - text: "The Queen of Spades"
+        why: "An opera based on a story by Pushkin."
+    wrong:
+      - text: "Peter and the Wolf"
+        why: "Sergei Prokofiev's symphonic fairy tale for children."
+      - text: "Boléro"
+        why: "Maurice Ravel."
+      - text: "The Moldau (Vltava)"
+        why: "By the Czech composer Bedřich Smetana."
+      - text: "A Midsummer Night's Dream"
+        why: "Mendelssohn wrote the music."
+      - text: "Rhapsody in Blue"
+        why: "The American George Gershwin."
+      - text: "Hungarian Rhapsodies"
+        why: "Franz Liszt."
+
+  - id: verdi-opery
+    basis: "fa4715f9"
+    type: pick
+    prompt: "Which of these operas are by Giuseppe Verdi?"
+    difficulty: 2
+    source: "https://www.eno.org/operas/la-traviata/; https://www.eno.org/operas/rigoletto/; https://www.eno.org/operas/aida/; https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+    correct:
+      - text: "Nabucco"
+        why: "Its Chorus of the Hebrew Slaves, Va, pensiero, is one of the best-known opera choruses."
+      - text: "Rigoletto"
+        why: "It premiered on 11 March 1851 at La Fenice in Venice and contains the famous aria La donna è mobile."
+      - text: "Il trovatore"
+        why: "An opera about a troubadour and his rival in love."
+      - text: "La traviata"
+        why: "Its premiere at La Fenice in Venice in 1853 was not a success, yet today it is one of his best-known works."
+      - text: "Aida"
+        why: "It is set in ancient Egypt and was first performed in Egypt."
+      - text: "Otello"
+        why: "A tragedy after Shakespeare about a Venetian general."
+      - text: "Macbeth"
+        why: "An opera based on Shakespeare's play about a Scottish king."
+    wrong:
+      - text: "Carmen"
+        why: "The Frenchman Georges Bizet."
+      - text: "Tosca"
+        why: "Giacomo Puccini."
+      - text: "Madama Butterfly"
+        why: "Giacomo Puccini."
+      - text: "La bohème"
+        why: "Giacomo Puccini."
+      - text: "The Barber of Seville"
+        why: "Gioachino Rossini."
+      - text: "Der Freischütz"
+        why: "The German Carl Maria von Weber."
+
+  - id: nobelova-cena
+    basis: "5e28b62c"
+    type: pick
+    prompt: "Which of these scientists were awarded a Nobel Prize?"
+    difficulty: 2
+    source: "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/; https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/; https://www.nobelprize.org/prizes/physics/1921/einstein/facts/; https://www.nobelprize.org/prizes/physics/1922/bohr/facts/; https://www.nobelprize.org/prizes/physics/1918/planck/facts/; https://www.nobelprize.org/prizes/medicine/1904/pavlov/facts/; https://www.nobelprize.org/prizes/physics/1938/fermi/biographical/; https://www.nobelprize.org/prizes/physics/1932/heisenberg/facts/; https://en.wikipedia.org/wiki/Marie_Curie"
+    correct:
+      - text: "Marie Curie"
+        why: "She won it twice: for physics in 1903 and for chemistry in 1911."
+      - text: "Albert Einstein"
+        why: "The 1921 physics prize, not for relativity but for the photoelectric effect."
+      - text: "Niels Bohr"
+        why: "The Dane won the physics prize in 1922 for his model of the atom."
+      - text: "Max Planck"
+        why: "The 1918 physics prize, for discovering energy quanta."
+      - text: "Ivan Pavlov"
+        why: "He won the prize in physiology or medicine in 1904 for research on digestion."
+      - text: "Enrico Fermi"
+        why: "He won the physics prize in 1938; after the ceremony he emigrated to the USA with his family."
+      - text: "Werner Heisenberg"
+        why: "He won the physics prize in 1932."
+    wrong:
+      - text: "Isaac Newton"
+        why: "He died in 1727; Nobel Prizes have been awarded since 1901."
+      - text: "Charles Darwin"
+        why: "He died in 1882, long before the first prize."
+      - text: "Galileo Galilei"
+        why: "He died in 1642."
+      - text: "Nikola Tesla"
+        why: "He never won the prize."
+      - text: "Thomas Edison"
+        why: "He never received the prize."
+      - text: "Sigmund Freud"
+        why: "He was nominated repeatedly, but never received it."
+      - text: "Stephen Hawking"
+        why: "World-famous, yet he did not win it."
+
+  - id: tesla-tvrdenia
+    basis: "0c768499"
+    type: pick
+    prompt: "Which statements about Nikola Tesla are true?"
+    difficulty: 2
+    source: "https://ethw.org/Nikola_Tesla; https://patents.google.com/patent/US613809A/en; https://en.wikipedia.org/wiki/Nikola_Tesla"
+    correct:
+      - text: "He was born in Smiljan, in today's Croatia"
+        why: "When he was born, in 1856, it was part of the Austrian Empire."
+      - text: "He worked briefly for Thomas Edison"
+        why: "He got the job as soon as he arrived in New York in 1884, but Edison would not back his work on arc lighting."
+      - text: "He developed an alternating current induction motor"
+        why: "His patents for motors running on polyphase alternating current are his best-known work."
+      - text: "In 1898 he patented radio control of vessels"
+        why: "He filed the patent for remote control of vessels and vehicles on 1 July 1898."
+      - text: "A high-voltage coil is named after him"
+        why: "The Tesla coil turns low voltage into high voltage and today is also used to produce spectacular electric arcs."
+      - text: "He died in New York in 1943"
+        why: "He was 86."
+    wrong:
+      - text: "He invented the light bulb"
+        why: "Several inventors developed light bulbs, the best known being Edison and Swan; Tesla was not one of them."
+      - text: "He won the Nobel Prize in Physics"
+        why: "He never won it."
+      - text: "He invented the telephone"
+        why: "Alexander Graham Bell was granted the telephone patent in 1876."
+      - text: "He was born in the USA"
+        why: "He came to the USA at the age of 27."
+      - text: "He discovered X-rays"
+        why: "Wilhelm Röntgen, 1895."
+
+  - id: napoleon-tvrdenia
+    basis: "34ea8cf5"
+    type: pick
+    prompt: "Which statements about Napoleon Bonaparte are true?"
+    difficulty: 2
+    source: "https://www.napoleon.org/en/history-of-the-two-empires/biographies/napoleon-i/; https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-coronation-of-napoleon-i/; https://history.state.gov/milestones/1801-1829/louisiana-purchase; https://en.wikipedia.org/wiki/Napoleon"
+    correct:
+      - text: "He was born on Corsica"
+        why: "In Ajaccio in 1769."
+      - text: "He won the Battle of Austerlitz"
+        why: "On 2 December 1805 he defeated the Austrian and Russian armies near what is now Slavkov u Brna in Czechia."
+      - text: "In 1803 he sold Louisiana to the USA"
+        why: "The USA gained a territory of 530 million acres, about 2.1 million km²."
+      - text: "In 1804 he crowned himself emperor"
+        why: "The coronation was held on 2 December 1804 in Notre-Dame; Napoleon put the crown on his own head."
+      - text: "He was exiled to the island of Elba"
+        why: "He arrived on Elba in May 1814 and escaped from the island in February 1815."
+      - text: "He died on the island of Saint Helena"
+        why: "He died there on 5 May 1821, far from Europe."
+      - text: "He lost the Battle of Waterloo in June 1815"
+        why: "The French defeat on 18 June 1815 ended his rule; he abdicated four days later."
+    wrong:
+      - text: "He won the naval Battle of Trafalgar"
+        why: "At Trafalgar in October 1805 the French and Spanish fleet was defeated."
+      - text: "He sold Alaska to the USA"
+        why: "It was Russia that sold Alaska to the USA, in 1867."
+      - text: "He died in the Battle of Waterloo"
+        why: "He left Waterloo alive and died six years later in exile."
+      - text: "The Pope placed the crown on his head"
+        why: "The Pope attended the coronation in 1804, but Napoleon crowned himself."
+      - text: "He was born in Paris"
+        why: "He was no Parisian: he was born in Ajaccio."
+
+  - id: alexander-velky
+    basis: "fa542dfc"
+    type: pick
+    prompt: "Which statements about Alexander the Great are true?"
+    difficulty: 1
+    source: "https://classics.mit.edu/Plutarch/alexandr.html; https://www.livius.org/articles/person/alexander-the-great/; https://en.wikipedia.org/wiki/Alexander_the_Great"
+    correct:
+      - text: "His tutor was Aristotle"
+        why: "Aristotle taught him at Mieza, where Aristotle's stone benches were still shown long afterwards."
+      - text: "He was king of Macedon"
+        why: "He reigned from 336 to 323 BC."
+      - text: "His horse was called Bucephalus"
+        why: "A dealer offered it to his father for thirteen talents; it was so wild that nobody could mount it."
+      - text: "He died in Babylon"
+        why: "He died in 323 BC; the cause of death is still disputed."
+      - text: "He died at the age of 32"
+        why: "Born in 356 BC, he reigned for about thirteen years, in which he conquered Persia."
+      - text: "He founded Alexandria in Egypt"
+        why: "It is the most famous of the cluster of cities he named after himself."
+    wrong:
+      - text: "He was born in Athens"
+        why: "He was born in Pella in Macedon."
+      - text: "His tutor was Socrates"
+        why: "Socrates died more than forty years before he was born."
+      - text: "He conquered Rome"
+        why: "He never marched into Italy."
+      - text: "He died in battle"
+        why: "He died in bed in Babylon."
+      - text: "His armies reached China"
+        why: "He got as far as India, where his troops refused to go any further."
+
+  - id: portugalski-moreplavci
+    basis: "4e6874b0"
+    type: pick
+    prompt: "Which of these seafarers and explorers were born in Portugal?"
+    difficulty: 2
+    source: "https://exploration.marinersmuseum.org/subject/ferdinand-magellan/; https://exploration.marinersmuseum.org/subject/vasco-da-gama/; https://exploration.marinersmuseum.org/subject/bartolomeu-dias/; https://exploration.marinersmuseum.org/subject/pedro-alvares-cabral/; https://exploration.marinersmuseum.org/subject/christopher-columbus/; https://exploration.marinersmuseum.org/subject/james-cook/; https://exploration.marinersmuseum.org/subject/roald-amundsen/; https://exploration.marinersmuseum.org/subject/marco-polo/; https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+    correct:
+      - text: "Vasco da Gama"
+        why: "He reached India on 20 May 1498."
+      - text: "Bartolomeu Dias"
+        why: "In 1488 he proved that a sea trade route from Europe to Asia was possible."
+      - text: "Ferdinand Magellan"
+        why: "A Portuguese explorer in Spanish service; his expedition was the first to sail round the world, though he himself never made it back."
+      - text: "Pedro Álvares Cabral"
+        why: "Born in the town of Belmonte; in 1500 he led a fleet that reached the coast of Brazil."
+    wrong:
+      - text: "Christopher Columbus"
+        why: "He was born in Genoa."
+      - text: "Hernán Cortés"
+        why: "A Spaniard from Extremadura."
+      - text: "James Cook"
+        why: "An Englishman."
+      - text: "Roald Amundsen"
+        why: "A Norwegian who reached the South Pole on 14 December 1911."
+      - text: "Marco Polo"
+        why: "A Venetian."
+      - text: "Abel Tasman"
+        why: "A Dutchman."
+
+  - id: dostojevskij-diela
+    basis: "0ca55add"
+    type: pick
+    prompt: "Which of these books did Fyodor Dostoevsky write?"
+    difficulty: 2
+    source: "https://www.gutenberg.org/ebooks/search/?query=Dostoyevsky; https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+    correct:
+      - text: "Crime and Punishment"
+        why: "A novel about the poor student Raskolnikov."
+      - text: "The Brothers Karamazov"
+        why: "His last novel, published a few months before his death."
+      - text: "The Idiot"
+        why: "A novel about the kind-hearted Prince Myshkin."
+      - text: "Demons"
+        why: "English translators have also called it The Devils."
+      - text: "The Gambler"
+        why: "He wrote it under pressure from a deadline and gambling debts; he was a keen roulette player himself."
+      - text: "Notes from Underground"
+        why: "A short novel about an embittered official who has shut himself away from the world."
+    wrong:
+      - text: "Anna Karenina"
+        why: "Leo Tolstoy."
+      - text: "War and Peace"
+        why: "Tolstoy."
+      - text: "The Government Inspector"
+        why: "A comedy by Nikolai Gogol."
+      - text: "Dead Souls"
+        why: "Gogol."
+      - text: "The Master and Margarita"
+        why: "Mikhail Bulgakov, 20th century."
+      - text: "Doctor Zhivago"
+        why: "Boris Pasternak."
+
+  - id: grecki-mysitelia
+    basis: "2b486a75"
+    type: pick
+    prompt: "Which of these thinkers and scholars belonged to the ancient Greek world?"
+    difficulty: 1
+    source: "https://plato.stanford.edu/entries/socrates/; https://plato.stanford.edu/entries/plato/; https://plato.stanford.edu/entries/aristotle/; https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/; https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/; https://pmc.ncbi.nlm.nih.gov/articles/PMC11526839; https://en.wikipedia.org/wiki/Hippocrates"
+    correct:
+      - text: "Socrates"
+        why: "He wrote nothing himself; we know his ideas from his pupils."
+      - text: "Plato"
+        why: "He ran the famous Academy in Athens."
+      - text: "Aristotle"
+        why: "He came to Athens to study at seventeen and later taught the thirteen-year-old Alexander the Great."
+      - text: "Archimedes"
+        why: "From the Greek city of Syracuse in Sicily; he wrote a treatise called On Floating Bodies."
+      - text: "Pythagoras"
+        why: "He came from the island of Samos; a famous theorem about right-angled triangles is named after him."
+      - text: "Hippocrates"
+        why: "From the island of Kos; the Hippocratic Oath is named after him."
+    wrong:
+      - text: "Cicero"
+        why: "A Roman orator and politician."
+      - text: "Seneca"
+        why: "A Roman philosopher, tutor to the emperor Nero."
+      - text: "Marcus Aurelius"
+        why: "A Roman emperor and philosopher, although he wrote in Greek."
+      - text: "Confucius"
+        why: "A Chinese philosopher."
+      - text: "Avicenna"
+        why: "A Persian physician of the Middle Ages."
+      - text: "Lucretius"
+        why: "A Roman poet and philosopher."
+
+  - id: panovnicky
+    basis: "ce2d986a"
+    type: pick
+    prompt: "Which of these women ruled as monarchs in their own right, not as a monarch's wife?"
+    difficulty: 2
+    source: "https://www.ebsco.com/research-starters/history/catherine-great/; https://www.habsburger.net/en/persons/habsburg-emperor/maria-theresa; https://www.royal.uk/queen-victoria; https://www.royal.uk/elizabeth-i; https://www.ebsco.com/research-starters/history/cleopatra-vii/; https://api.parliament.uk/regnal-years/monarchs/1; https://en.wikipedia.org/wiki/Catherine_the_Great"
+    correct:
+      - text: "Maria Theresa"
+        why: "As queen of Hungary and Bohemia she ruled the Habsburg monarchy from 1740 to 1780."
+      - text: "Catherine II of Russia"
+        why: "Empress from 1762 to 1796; she came to power in June 1762 in a coup against her husband, backed by the Guards."
+      - text: "Victoria"
+        why: "British queen from 1837 to 1901; her reign lasted almost 64 years."
+      - text: "Elizabeth I"
+        why: "Queen of England from 1558 to 1603, the last Tudor monarch."
+      - text: "Cleopatra VII"
+        why: "The last active ruler of Ptolemaic Egypt."
+      - text: "Elizabeth II"
+        why: "She reigned from 6 February 1952 to 8 September 2022: that is 70 years and 214 days."
+    wrong:
+      - text: "Joan of Arc"
+        why: "A soldier and martyr who never ruled any country."
+      - text: "Margaret Thatcher"
+        why: "A British prime minister, not a monarch."
+      - text: "Angela Merkel"
+        why: "A German chancellor."
+      - text: "Marie Antoinette"
+        why: "Wife of Louis XVI and daughter of Maria Theresa, but only a queen consort."
+      - text: "Eva Perón"
+        why: "First lady of Argentina, not a monarch."
+      - text: "Indira Gandhi"
+        why: "An Indian prime minister, not a monarch."
+
+  - id: newton-objavy
+    basis: "36892e1a"
+    type: pick
+    prompt: "Which of these are among Isaac Newton's achievements?"
+    difficulty: 2
+    source: "https://www.newtonproject.ox.ac.uk/his-life-and-work-at-a-glance; https://discovery.nationalarchives.gov.uk/details/c/F257055; https://pictures.royalsociety.org/image-rs-8462; https://en.wikipedia.org/wiki/Isaac_Newton"
+    correct:
+      - text: "The law of universal gravitation"
+        why: "One law that links objects falling on Earth with planets orbiting the Sun."
+      - text: "The three laws of motion"
+        why: "The foundation of classical mechanics."
+      - text: "Writing the Principia"
+        why: "The book came out in July 1687, at Halley's urging and expense."
+      - text: "Splitting white light with a prism"
+        why: "He showed that white light can be broken down into rays of different colours."
+      - text: "The foundations of calculus"
+        why: "He developed it at the same time as Leibniz, and there was a long quarrel over who was first."
+      - text: "The reflecting telescope"
+        why: "He built the first one in 1668; most observatory telescopes today rely on mirrors."
+      - text: "Running the Royal Mint"
+        why: "He was Warden of the Mint from 1696 and Master from Christmas 1699 until his death; he took the fight against corruption very seriously."
+    wrong:
+      - text: "The theory of relativity"
+        why: "Einstein, 1905 and 1915."
+      - text: "Evolution by natural selection"
+        why: "Charles Darwin."
+      - text: "The discovery of radioactivity"
+        why: "Becquerel and the Curies."
+      - text: "Penicillin"
+        why: "Alexander Fleming, 1928."
+      - text: "The Sun-centred model of the universe"
+        why: "Copernicus, more than a hundred years earlier."
+      - text: "The discovery of the electron"
+        why: "J. J. Thomson, 1897."
+
+  - id: spanielski-umelci
+    basis: "9a12fee0"
+    type: pick
+    prompt: "Which of these painters were Spanish?"
+    difficulty: 1
+    source: "https://www.nationalgallery.org.uk/artists/pablo-picasso; https://www.nationalgallery.org.uk/artists/francisco-de-goya; https://www.nationalgallery.org.uk/artists/diego-velazquez; https://www.nationalgallery.org.uk/artists/bartolome-esteban-murillo; https://www.nationalgallery.org.uk/artists/claude-monet; https://www.nationalgallery.org.uk/artists/peter-paul-rubens; https://www.salvador-dali.org/en/dali/; https://en.wikipedia.org/wiki/Pablo_Picasso"
+    correct:
+      - text: "Pablo Picasso"
+        why: "Born in Málaga, although he spent most of his life in France."
+      - text: "Salvador Dalí"
+        why: "From Figueres, home of his Theatre-Museum; famous for melting clocks and his moustache."
+      - text: "Francisco Goya"
+        why: "Court painter to the Spanish kings, who also recorded the horrors of war."
+      - text: "Diego Velázquez"
+        why: "Court painter to Philip IV; his most famous work is Las Meninas."
+      - text: "Joan Miró"
+        why: "A Catalan painter and sculptor."
+      - text: "Bartolomé Esteban Murillo"
+        why: "The leading painter of Seville in the second half of the 17th century."
+    wrong:
+      - text: "Claude Monet"
+        why: "A Frenchman."
+      - text: "Henri Matisse"
+        why: "A Frenchman."
+      - text: "Gustav Klimt"
+        why: "An Austrian."
+      - text: "Peter Paul Rubens"
+        why: "Born in Siegen in Germany and raised in Antwerp, not in Spain."
+      - text: "Caravaggio"
+        why: "An Italian."
+      - text: "Rembrandt"
+        why: "A Dutchman."
+
+  - id: impresionisti
+    basis: "72f14521"
+    type: pick
+    prompt: "Which of these painters were Impressionists?"
+    difficulty: 2
+    source: "https://www.nationalgallery.org.uk/artists/claude-monet; https://www.nationalgallery.org.uk/artists/pierre-auguste-renoir; https://www.nationalgallery.org.uk/artists/edgar-degas; https://www.nationalgallery.org.uk/artists/camille-pissarro; https://www.nationalgallery.org.uk/artists/alfred-sisley; https://www.nationalgallery.org.uk/artists/berthe-morisot; https://www.nationalgallery.org.uk/artists/vincent-van-gogh; https://www.marmottan.fr/en/impression-soleil-levant; https://en.wikipedia.org/wiki/Claude_Monet"
+    correct:
+      - text: "Claude Monet"
+        why: "His Impression, Sunrise of 1872 gave the movement its name."
+      - text: "Pierre-Auguste Renoir"
+        why: "He painted landscapes and figures; he was born in Limoges."
+      - text: "Edgar Degas"
+        why: "Famous for scenes of contemporary life, especially dancers."
+      - text: "Camille Pissarro"
+        why: "Born on the Caribbean island of St Thomas, then Danish, he spent most of his life near Paris."
+      - text: "Alfred Sisley"
+        why: "Born in Paris to British parents; he painted mainly landscapes."
+      - text: "Berthe Morisot"
+        why: "A founding member of the movement; she showed at all but one of the eight Impressionist exhibitions."
+    wrong:
+      - text: "Vincent van Gogh"
+        why: "He is counted among the Post-Impressionists, not the movement itself."
+      - text: "Pablo Picasso"
+        why: "Cubism, 20th century."
+      - text: "Salvador Dalí"
+        why: "Surrealism."
+      - text: "Edvard Munch"
+        why: "Symbolism and Expressionism."
+      - text: "Gustav Klimt"
+        why: "Art Nouveau."
+      - text: "Wassily Kandinsky"
+        why: "A pioneer of abstract art."
+
+  - id: frida-kahlo
+    basis: "91b385f3"
+    type: pick
+    prompt: "Which statements about the painter Frida Kahlo are true?"
+    difficulty: 2
+    source: "https://www.museofridakahlo.org.mx/wp/wp-content/uploads/2022/08/Biografias-Frida-Kahlo-ingles.pdf; https://nmwa.org/art/artists/frida-kahlo/; https://en.wikipedia.org/wiki/Frida_Kahlo"
+    correct:
+      - text: "She was born in Coyoacán, Mexico"
+        why: "Today it is a district of Mexico City; her Blue House there is now a museum."
+      - text: "She painted many self-portraits"
+        why: "They are among her best-known works; she said she painted herself because she knew herself best."
+      - text: "She was badly injured in a bus accident"
+        why: "A tram crashed into her bus on 17 September 1925, when she was 18."
+      - text: "Her husband was the painter Diego Rivera"
+        why: "They married in 1929; he was known for his large murals."
+      - text: "She died in 1954"
+        why: "She was 47."
+    wrong:
+      - text: "She was born in Spain"
+        why: "She was born in Mexico."
+      - text: "Her husband was Pablo Picasso"
+        why: "Her husband was the Mexican painter Diego Rivera."
+      - text: "Her husband was Salvador Dalí"
+        why: "He was not; her husband was Diego Rivera."
+      - text: "She founded Cubism"
+        why: "Cubism grew up in Paris around Picasso and Braque."
+      - text: "She lived in Paris all her life"
+        why: "She spent most of her life in Mexico."
+
+  - id: habsburgovci
+    basis: "ada6208f"
+    adapted: "Wrong options drop the dynasty names from the Slovak option texts, which gave the answer away; emperors are marked as such so that Leopold II is not taken for the Belgian king."
+    type: pick
+    prompt: "Which of these rulers belonged to the House of Habsburg?"
+    difficulty: 3
+    source: "https://www.habsburger.net/en/persons/habsburg-emperor/franz-joseph-i; https://www.habsburger.net/en/persons/habsburg-emperor/joseph-ii; https://www.habsburger.net/en/persons/habsburg-emperor/leopold-ii; https://www.habsburger.net/en/persons/habsburg-emperor/charles-vi; https://www.habsburger.net/en/persons/habsburg-emperor/ferdinand-i-0; https://www.habsburger.net/en/persons/habsburg-emperor/karl-i; https://en.wikipedia.org/wiki/Francis_Joseph_I_of_Austria"
+    correct:
+      - text: "Franz Joseph I"
+        why: "He ruled from the revolution of 1848 until his death in 1916, nearly 68 years."
+      - text: "Joseph II"
+        why: "Son of Maria Theresa; he ruled alone after her death in 1780, having long been her co-regent."
+      - text: "Emperor Leopold II"
+        why: "Previously Grand Duke of Tuscany, he was emperor from 1790 until his death in 1792."
+      - text: "Emperor Charles VI"
+        why: "Father of Maria Theresa; he ruled from 1711 to 1740 and was the last Habsburg in the direct male line."
+      - text: "Ferdinand I the Benign"
+        why: "Emperor from 1835 to 1848; after abdicating he retired to Prague."
+      - text: "Emperor Charles I, on the throne from 1916 to 1918"
+        why: "Austria's last emperor and also king of Hungary; he died on Madeira in 1922."
+    wrong:
+      - text: "Napoleon III"
+        why: "A Bonaparte, Emperor of the French."
+      - text: "Matthias Corvinus"
+        why: "A king of Hungary from the Hunyadi family."
+      - text: "Emperor Charles IV"
+        why: "An emperor of the House of Luxembourg, under whom Bohemia had its golden age."
+      - text: "Emperor Sigismund"
+        why: "King of Hungary and emperor, of the House of Luxembourg."
+      - text: "Louis II of Hungary"
+        why: "He fell at Mohács in 1526; a member of the Jagiellonian dynasty."
+      - text: "Louis XIV"
+        why: "A Frenchman of the House of Bourbon."
+
+  - id: maliari-narodenie
+    basis: "d8d2b84c"
+    type: order
+    prompt: "Put these painters in order of birth, earliest first."
+    direction: asc
+    difficulty: 2
+    source: "https://www.nationalgallery.org.uk/artists/leonardo-da-vinci; https://www.nationalgallery.org.uk/artists/michelangelo; https://www.nationalgallery.org.uk/artists/rembrandt; https://www.nationalgallery.org.uk/artists/claude-monet; https://www.nationalgallery.org.uk/artists/vincent-van-gogh; https://www.nationalgallery.org.uk/artists/pablo-picasso"
+    items:
+      - { text: "Leonardo da Vinci", value: 1452, why: "A Renaissance painter, sculptor, architect and scientist." }
+      - { text: "Michelangelo", value: 1475, why: "Twenty-three years younger than Leonardo." }
+      - { text: "Rembrandt", value: 1606, why: "Born in Leiden in 1606." }
+      - { text: "Claude Monet", value: 1840, why: "Born in Paris and raised in Le Havre." }
+      - { text: "Vincent van Gogh", value: 1853, why: "He died young, in 1890." }
+      - { text: "Pablo Picasso", value: 1881, why: "He died in 1973, aged 91." }
+
+  - id: skladatelia-narodenie
+    basis: "cad9fe9f"
+    type: order
+    prompt: "Put these composers in order of birth, earliest first."
+    direction: asc
+    difficulty: 2
+    source: "https://www.classicfm.com/composers/bach/; https://www.classicfm.com/composers/mozart/; https://www.classicfm.com/composers/beethoven/; https://www.classicfm.com/composers/chopin/; http://en.tchaikovsky-research.net/pages/Swan_Lake; https://www.classicfm.com/composers/stravinsky/"
+    items:
+      - { text: "Johann Sebastian Bach", value: 1685, why: "A Baroque master, born in Eisenach." }
+      - { text: "Wolfgang Amadeus Mozart", value: 1756, why: "Born in Salzburg." }
+      - { text: "Ludwig van Beethoven", value: 1770, why: "Born in Bonn and baptised on 17 December 1770." }
+      - { text: "Frédéric Chopin", value: 1810, why: "A Polish pianist and composer." }
+      - { text: "Pyotr Ilyich Tchaikovsky", value: 1840, why: "A Russian Romantic." }
+      - { text: "Igor Stravinsky", value: 1882, why: "Composer of The Rite of Spring, 20th century." }
+
+  - id: vek-pri-umrti
+    basis: "6dd4e480"
+    type: order
+    prompt: "Put these people in order of the age at which they died, oldest first."
+    direction: desc
+    unit: "years"
+    difficulty: 3
+    source: "https://www.classicfm.com/composers/mozart/; https://www.classicfm.com/composers/bach/; https://www.classicfm.com/composers/beethoven/; https://www.classicfm.com/composers/chopin/; https://www.nationalgallery.org.uk/artists/vincent-van-gogh; https://www.nationalgallery.org.uk/artists/pablo-picasso"
+    items:
+      - { text: "Pablo Picasso", value: 91, why: "He died in 1973." }
+      - { text: "Johann Sebastian Bach", value: 65, why: "He died in Leipzig in 1750." }
+      - { text: "Ludwig van Beethoven", value: 56, why: "He died in Vienna in March 1827." }
+      - { text: "Frédéric Chopin", value: 39, why: "He died in Paris in 1849." }
+      - { text: "Vincent van Gogh", value: 37, why: "He took up painting only as an adult, yet produced hundreds of pictures in a few years." }
+      - { text: "Wolfgang Amadeus Mozart", value: 35, why: "He died in Vienna in December 1791." }
+
+  - id: dlzka-vlady
+    basis: "f3cd3cb1"
+    type: order
+    prompt: "Put these monarchs in order of length of reign, longest first."
+    direction: desc
+    unit: "years"
+    difficulty: 3
+    source: "https://www.ebsco.com/research-starters/history/louis-xiv; https://api.parliament.uk/regnal-years/monarchs/1; https://www.habsburger.net/en/persons/habsburg-emperor/franz-joseph-i; https://www.royal.uk/queen-victoria; https://www.royal.uk/elizabeth-i; https://www.habsburger.net/en/persons/habsburg-emperor/maria-theresa; https://en.wikipedia.org/wiki/Louis_XIV"
+    items:
+      - { text: "Louis XIV", value: 72, why: "The Sun King reigned from 1643 to 1715; some sources count 72 years, others 73, and call it the longest reign known." }
+      - { text: "Elizabeth II", value: 70, why: "From 6 February 1952 to 8 September 2022: 70 years and 214 days." }
+      - { text: "Franz Joseph I", value: 67, why: "Nearly 68 years, from 1848 until his death in 1916." }
+      - { text: "Queen Victoria", value: 63, why: "From 1837 to 1901; almost 64 years." }
+      - { text: "Elizabeth I", value: 44, why: "She reigned from 1558 to 1603." }
+      - { text: "Maria Theresa", value: 40, why: "From 1740 to 1780." }
+
+  - id: vedci-narodenie
+    basis: "60213eec"
+    type: order
+    prompt: "Put these scientists in order of birth, earliest first."
+    direction: asc
+    difficulty: 3
+    source: "https://sci.esa.int/web/xmm-newton/-/13605-galileo-galilei; https://www.newtonproject.ox.ac.uk/his-life-and-work-at-a-glance; https://darwin-online.org.uk/timeline.html; https://ethw.org/Nikola_Tesla; https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/; https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"
+    items:
+      - { text: "Galileo Galilei", value: 1564, why: "Born in Pisa." }
+      - { text: "Isaac Newton", value: 1643, why: "Born on 4 January 1643 by the Gregorian calendar, on Christmas Day 1642 by the English calendar of the time." }
+      - { text: "Charles Darwin", value: 1809, why: "Born on 12 February 1809 in Shrewsbury." }
+      - { text: "Nikola Tesla", value: 1856, why: "Born in Smiljan." }
+      - { text: "Marie Curie", value: 1867, why: "Born in Warsaw, the daughter of a secondary school teacher." }
+      - { text: "Albert Einstein", value: 1879, why: "Born in Ulm." }
+
+  - id: waterloo-rok
+    basis: "a02f1a66"
+    type: number
+    prompt: "In which year was the Battle of Waterloo, Napoleon's final defeat?"
+    answer: 1815
+    scale: linear
+    tolerance: 2
+    why: "The battle was fought on 18 June 1815; Napoleon abdicated four days later and reached Saint Helena in October."
+    difficulty: 1
+    source: "https://www.napoleon.org/en/history-of-the-two-empires/biographies/napoleon-i/; https://en.wikipedia.org/wiki/Napoleon"
+
+  - id: terezia-deti
+    basis: "f455e9bd"
+    type: number
+    prompt: "How many children did Maria Theresa give birth to?"
+    answer: 16
+    unit: "children"
+    scale: linear
+    tolerance: 1
+    why: "Eleven daughters and five sons in less than twenty years; ten of them reached adulthood, and one of the daughters was Marie Antoinette."
+    difficulty: 2
+    source: "https://www.habsburger.net/en/chapter/maria-theresas-children; https://en.wikipedia.org/wiki/Maria_Theresa"
+
+  - id: bach-deti
+    basis: "67c2a2a8"
+    type: number
+    prompt: "How many children did Johann Sebastian Bach have?"
+    answer: 20
+    unit: "children"
+    scale: linear
+    tolerance: 2
+    why: "From two marriages; the first child was born in 1708, the last in 1742."
+    difficulty: 3
+    source: "https://www.classicfm.com/composers/bach/guides/children/; https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+
+  - id: origin-rok
+    basis: "3a77fc68"
+    type: number
+    prompt: "In which year was Darwin's On the Origin of Species published?"
+    answer: 1859
+    scale: linear
+    tolerance: 3
+    why: "According to a scholarly study, the entire first edition of 1,250 copies sold out on the very first day."
+    difficulty: 3
+    source: "https://darwin-online.org.uk/timeline.html; https://pmc.ncbi.nlm.nih.gov/articles/PMC2672905/; https://en.wikipedia.org/wiki/Charles_Darwin"
+
+  - id: magellan-okolo-sveta
+    basis: "e18e7844"
+    type: number
+    prompt: "In which year did Ferdinand Magellan's expedition get back to Spain, completing the first voyage around the world?"
+    answer: 1522
+    scale: linear
+    tolerance: 3
+    why: "Magellan himself never returned: he was killed in the Philippines on 27 April 1521. The ship Victoria, under Juan Sebastián Elcano, arrived on 6 September 1522 with only 18 men."
+    difficulty: 3
+    source: "https://exploration.marinersmuseum.org/subject/ferdinand-magellan/; https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+
+  - id: vivaldi-obdobia
+    basis: "3518e9d6"
+    type: choice
+    prompt: "Who composed The Four Seasons?"
+    difficulty: 1
+    source: "https://www.classicfm.com/composers/vivaldi/; https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+    correct: { text: "Antonio Vivaldi", why: "A Venetian (1678 to 1741) who was ordained as a priest and nicknamed the Red Priest." }
+    wrong:
+      - { text: "Johann Sebastian Bach", why: "He wrote many concertos, but The Four Seasons is not one of his." }
+      - { text: "George Frideric Handel", why: "The composer of Messiah." }
+      - { text: "Joseph Haydn", why: "He wrote an oratorio called The Seasons, but that is a different work." }
+
+  - id: vermeer-dievca
+    basis: "7007ebc5"
+    type: choice
+    prompt: "Who painted Girl with a Pearl Earring?"
+    difficulty: 1
+    source: "https://www.theartstory.org/artist/vermeer-johannes/; https://www.nationalgallery.org.uk/artists/johannes-vermeer; https://en.wikipedia.org/wiki/Johannes_Vermeer"
+    correct: { text: "Johannes Vermeer", why: "A painter from Delft; the picture is also known as the Mona Lisa of the North." }
+    wrong:
+      - { text: "Rembrandt", why: "He leaned towards dramatic portraits and group scenes." }
+      - { text: "Frans Hals", why: "A master of free and lively portraits." }
+      - { text: "Vincent van Gogh", why: "He lived more than two hundred years later." }
+
+  - id: prvy-rimsky-cisar
+    basis: "7a29015c"
+    type: choice
+    prompt: "Who was the first Roman emperor?"
+    difficulty: 1
+    source: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus*.html; https://en.wikipedia.org/wiki/Augustus"
+    correct: { text: "Augustus", why: "Born Octavius, he became Gaius Caesar on adoption; he got his famous name later and died at Nola in August AD 14, 35 days before his 76th birthday." }
+    wrong:
+      - { text: "Julius Caesar", why: "He was dictator, but never held the title of emperor." }
+      - { text: "Nero", why: "The last of the Julio-Claudian line." }
+      - { text: "Constantine the Great", why: "The first Christian emperor, three hundred years later." }
+
+  - id: penicilin-objavitel
+    basis: "b10f5d51"
+    type: choice
+    prompt: "Who discovered penicillin in 1928?"
+    difficulty: 1
+    source: "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/; https://www.nobelprize.org/prizes/medicine/1945/fleming/biographical/; https://en.wikipedia.org/wiki/Alexander_Fleming"
+    correct: { text: "Alexander Fleming", why: "In 1928 the Scottish bacteriologist noticed that a mould on a culture dish had stopped bacteria growing around it." }
+    wrong:
+      - { text: "Louis Pasteur", why: "He invented pasteurisation and a rabies vaccine." }
+      - { text: "Robert Koch", why: "He identified the germ that causes tuberculosis." }
+      - { text: "Marie Curie", why: "She discovered polonium and radium." }

@@ -1,0 +1,706 @@
+id: svet-doprava
+title: "World transport"
+description: "Airports, aircraft, metros, tunnels, bridges, canals and fast trains from all over the world."
+category: veda
+lang: en
+version: 1
+license: CC0-1.0
+adult: false
+questions:
+  - id: letiska-top5-2024
+    basis: "8b97881a"
+    type: pick
+    tags: ["airports"]
+    note: "Ranking according to ACI World (2024). The top three places are also confirmed by https://aci.aero/2025/04/14/the-busiest-airports-in-the-world-defy-global-uncertainty-and-hold-top-rankings/ ."
+    prompt: "Which of these airports were among the five busiest in the world by passenger numbers in 2024?"
+    difficulty: 2
+    asOf: "2024"
+    source: "https://blog.aci.aero/airport-economics/busiest-airports-in-the-world-2024/"
+    correct:
+      - text: "Atlanta (Hartsfield-Jackson)"
+        why: "The world's busiest airport, with over 108 million passengers in 2024."
+      - text: "Dubai (DXB)"
+        why: "The second busiest airport in the world."
+      - text: "Dallas/Fort Worth"
+        why: "The third busiest airport in the world, a huge hub for American airlines."
+      - text: "London Heathrow"
+        why: "One of the five busiest airports in the world."
+      - text: "Tokyo Haneda"
+        why: "The main airport of the Japanese capital, in the world's top five."
+    wrong:
+      - text: "Frankfurt"
+        why: "A big European hub, but it did not make the top five."
+      - text: "Amsterdam Schiphol"
+        why: "Busy, but far behind the top five in the world ranking."
+      - text: "Singapore Changi"
+        why: "Famous for its quality, but not in the top five for passenger numbers."
+      - text: "Hong Kong"
+        why: "Number one for cargo, not for passengers."
+      - text: "Madrid Barajas"
+        why: "Spain's largest airport, but not in the world's top five."
+      - text: "Vienna Schwechat"
+        why: "A major Central European airport, but far below the top five in the world ranking."
+      - text: "Bratislava (M. R. Štefánik)"
+        why: "A small airport, tens of millions of passengers short of the top five."
+
+  - id: letiska-aci-tvrdenia
+    basis: "2b5a38bf"
+    type: pick
+    tags: ["airports"]
+    note: "International traffic (Dubai 92.3 million) and the ranking behind Dubai are described by https://moodiedavittreport.com/dubai-tops-airport-international-passenger-traffic-rankings-atlanta-busiest-overall ; Pudong and the top 10 - https://aci.aero/2025/04/14/the-busiest-airports-in-the-world-defy-global-uncertainty-and-hold-top-rankings/ ."
+    prompt: "Which statements about airports, based on the ACI World rankings for 2024, are true?"
+    difficulty: 3
+    asOf: "2024"
+    source: "https://blog.aci.aero/airport-economics/busiest-airports-in-the-world-2024/"
+    correct:
+      - text: "Dubai was the world's busiest airport for international passengers"
+        why: "It handled 92.3 million international passengers."
+      - text: "Heathrow was the second busiest airport for international passengers"
+        why: "It came second in that ranking, ahead of Incheon, Changi and Schiphol."
+      - text: "Hong Kong handled the most cargo"
+        why: "It was the world's number one cargo airport that year."
+      - text: "Shanghai Pudong moved up from 21st to 10th place"
+        why: "That was the biggest jump into the top ten."
+      - text: "About 9.4 billion passengers passed through the world's airports (preliminary data)"
+        why: "8.4% more than in 2023 and 2.7% more than in 2019."
+    wrong:
+      - text: "Dubai was the world's busiest airport by total passenger numbers"
+        why: "By total numbers Atlanta was first and Dubai second."
+      - text: "Memphis handled the most cargo"
+        why: "Memphis is third for cargo."
+      - text: "Frankfurt made it into the world's top five"
+        why: "The top five are Atlanta, Dubai, Dallas/Fort Worth, Heathrow and Haneda."
+      - text: "World passenger numbers stayed below the 2019 level"
+        why: "2024 was 2.7% above 2019."
+      - text: "Europe's busiest airport is in Bratislava"
+        why: "Bratislava is a small airport, far from the European leaders."
+      - text: "The top ten airports handled more than half of all the world's passengers"
+        why: "The ten busiest airports handled 855 million passengers, only about 9% of world traffic."
+
+  - id: kody-letisk
+    basis: "48cc604b"
+    type: pick
+    tags: ["airports"]
+    note: "BTS - the official website of Bratislava Airport; ATL, DXB, LHR, HND - https://blog.aci.aero/airport-economics/busiest-airports-in-the-world-2024/ ; SIN, JFK - https://www.flightradar24.com/blog/flight-tracking-news/tracking-the-worlds-five-longest-flights/ ."
+    prompt: "Which of these three-letter IATA codes are matched with the right airport?"
+    difficulty: 2
+    source: "https://www.bts.aero/en/"
+    correct:
+      - text: "BTS - Bratislava"
+        why: "M. R. Štefánik Airport uses the code BTS."
+      - text: "ATL - Atlanta"
+        why: "The busiest airport in the world."
+      - text: "DXB - Dubai"
+        why: "The second busiest airport in the world and number one for international passengers."
+      - text: "LHR - London Heathrow"
+        why: "The best known of London's airports."
+      - text: "HND - Tokyo Haneda"
+        why: "The main airport of the Japanese capital."
+      - text: "SIN - Singapore Changi"
+        why: "The world's longest scheduled flight route starts or ends here."
+    wrong:
+      - text: "BTS - Budapest"
+        why: "Budapest's code is BUD."
+      - text: "LHR - Los Angeles"
+        why: "Los Angeles has the code LAX."
+      - text: "JFK - Frankfurt"
+        why: "JFK is John F. Kennedy Airport in New York."
+      - text: "HND - Hong Kong"
+        why: "Hong Kong has the code HKG."
+      - text: "DXB - Doha"
+        why: "Doha has the code DOH; DXB is Dubai."
+
+  - id: airbus-lietadla
+    basis: "3608ce54"
+    type: pick
+    tags: ["aircraft"]
+    note: "The Airbus range (A220, A320, A330, A350, A380). Boeing has its own range https://www.boeing.com/commercial ."
+    prompt: "Which of these aircraft are part of the Airbus range (built by Airbus now or in the past)?"
+    difficulty: 1
+    source: "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft"
+    correct:
+      - text: "A380"
+        why: "The world's largest passenger plane, with two full decks."
+      - text: "A350"
+        why: "A modern long-range twin-engine airliner."
+      - text: "A320"
+        why: "The best-known narrow-body airliner, also flown by many low-cost airlines."
+      - text: "A330"
+        why: "A twin-engine wide-body, today built as the A330neo."
+      - text: "A220"
+        why: "A smaller narrow-body, originally developed as the Bombardier CSeries."
+    wrong:
+      - text: "737"
+        why: "The Boeing 737, the best-known rival of the A320."
+      - text: "747"
+        why: "The Boeing 747, the famous jumbo jet."
+      - text: "777"
+        why: "The Boeing 777, a long-haul wide-body."
+      - text: "787"
+        why: "The Boeing 787 Dreamliner, a wide-body."
+      - text: "Embraer E190"
+        why: "A regional jet from the Brazilian company Embraer."
+      - text: "Tu-154"
+        why: "The Tupolev Tu-154, a Soviet three-engine airliner."
+
+  - id: lietadla-uz-sa-nevyrabaju
+    basis: "c353125f"
+    type: pick
+    tags: ["aircraft"]
+    note: "A380 - Airbus (last aircraft on 16 December 2021); 747 - https://boeing.mediaroom.com/2023-01-31-Boeing,-Atlas-Air-Celebrate-Delivery-of-Final-747,-an-Airplane-that-Transformed-Aviation-and-Global-Air-Travel ; 757 - https://boeing.mediaroom.com/2005-04-28-Boeing-Closes-Chapter-in-Aviation-History-with-Final-757-Delivery ; A340 - https://www.ainonline.com/aviation-news/air-transport/2011-11-10/airbus-terminates-a340 ; Tu-154 - https://aviationnews.eu/news/2013/02/roll-out-last-soviet-era-tu-154-airliner/ ; the Airbus and Boeing ranges - https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft , https://www.boeing.com/commercial ."
+    prompt: "Which of these aircraft are no longer being built?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.airbus.com/en/newsroom/stories/2021-12-the-a380-emirates-and-flying-public-a-winning-combination"
+    correct:
+      - text: "Airbus A380"
+        why: "The last one went to Emirates in December 2021."
+      - text: "Boeing 747"
+        why: "The last one was handed over to Atlas Air in January 2023."
+      - text: "Boeing 757"
+        why: "The last one was handed over to Shanghai Airlines in April 2005."
+      - text: "Airbus A340"
+        why: "Airbus ended production of the four-engine A340 in 2011."
+      - text: "Tupolev Tu-154"
+        why: "The last one was built in Samara in February 2013."
+    wrong:
+      - text: "Boeing 737"
+        why: "Still in production, as the 737 MAX family."
+      - text: "Boeing 777"
+        why: "Still in production, with the 777X version on the way."
+      - text: "Boeing 787"
+        why: "Still in production."
+      - text: "Airbus A320"
+        why: "Still in production, as the A320neo."
+      - text: "Airbus A350"
+        why: "Still in production."
+      - text: "Airbus A330"
+        why: "Still in production, as the A330neo."
+
+  - id: concorde-tvrdenia
+    basis: "8a5cdde0"
+    type: pick
+    tags: ["aircraft"]
+    prompt: "Which statements about the supersonic airliner Concorde are true?"
+    difficulty: 2
+    source: "https://www.npr.org/2023/11/24/1211551109/concorde-last-flight-2003"
+    correct:
+      - text: "It flew from New York to London in about 3.5 hours"
+        why: "It crossed the Atlantic twice as fast as an ordinary airliner."
+      - text: "It flew at twice the speed of sound"
+        why: "It broke the sound barrier over the Atlantic."
+      - text: "It was a joint British-French project"
+        why: "That is why it is linked with two airlines."
+      - text: "It was flown by British Airways and Air France"
+        why: "Airlines from both countries behind the project."
+      - text: "Its first commercial flight to the USA was in May 1976"
+        why: "It flew from London and landed at Dulles Airport near Washington."
+      - text: "It flew for the last time on 26 November 2003"
+        why: "It took off from Heathrow and landed in Bristol."
+    wrong:
+      - text: "It was made by the American company Boeing"
+        why: "It was a British-French project."
+      - text: "It could carry more than 400 passengers"
+        why: "It had only about 100 seats."
+      - text: "It flew about as fast as ordinary airliners"
+        why: "It flew at twice the speed of sound."
+      - text: "It made its last flight in 2010"
+        why: "The last flight was in 2003."
+      - text: "Its first commercial flight to the USA was not until the 1990s"
+        why: "It was already flying to the USA in May 1976."
+
+  - id: tenerife-tvrdenia
+    basis: "f4e3a467"
+    type: pick
+    tags: ["accidents"]
+    note: "Account of the accident according to the US aviation authority FAA (Lessons Learned)."
+    prompt: "Which statements about the deadliest accident in aviation history (a collision of two planes in the Canary Islands) are true?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.faa.gov/lessons_learned/transport_airplane/accidents/PH-BUF"
+    correct:
+      - text: "The two planes were both Boeing 747s"
+        why: "One belonged to KLM, the other to Pan Am."
+      - text: "The planes were diverted to Tenerife because of a bomb at the airport on Gran Canaria"
+        why: "Their destination, Las Palmas, was temporarily closed after the explosion."
+      - text: "The collision happened on a runway, not in the air"
+        why: "One plane was on its take-off run while the other was taxiing on the same runway."
+      - text: "583 people were killed"
+        why: "It was the deadliest accident in the history of aviation."
+      - text: "Nobody on the KLM plane survived"
+        why: "All 248 people on board died."
+      - text: "61 people on the Pan Am plane survived"
+        why: "The other 335 victims were on board the Pan Am plane."
+    wrong:
+      - text: "The planes collided in mid-air over the ocean"
+        why: "They collided on the airport runway."
+      - text: "The collision happened at Las Palmas airport on Gran Canaria"
+        why: "It happened on Tenerife; the bomb was on Gran Canaria."
+      - text: "One of the planes was a Concorde"
+        why: "They were two Boeing 747s."
+      - text: "Nobody on the Pan Am plane survived"
+        why: "61 people survived."
+      - text: "The accident happened in 1987"
+        why: "It happened in 1977."
+
+  - id: prieplavy-umele
+    basis: "d9695a0b"
+    adapted: "Options are bare names without 'Canal' or 'Strait', which would give the answers away; the English Channel appears under its French name, La Manche."
+    type: pick
+    tags: ["ships", "canals"]
+    note: "Panama Canal https://pancanal.com/en/panama-canal-turns-90/ , Corinth https://www.visitgreece.gr/en/experiences/activities/sport-activities/corinth-canal , Kiel https://www.hafen-hamburg.de/en/portofhamburg/kiel-canal/ ."
+    prompt: "Each of these names belongs to a waterway. Which of the waterways were dug by people?"
+    difficulty: 1
+    source: "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalCharacteristics.aspx"
+    correct:
+      - text: "Suez"
+        why: "A canal linking the Mediterranean and the Red Sea."
+      - text: "Panama"
+        why: "A canal linking the Atlantic and the Pacific."
+      - text: "Kiel"
+        why: "A canal linking the North Sea and the Baltic across Germany."
+      - text: "Corinth"
+        why: "A narrow canal cut through an isthmus in Greece."
+    wrong:
+      - text: "Gibraltar"
+        why: "A natural strait between Spain and Morocco."
+      - text: "Bosphorus"
+        why: "A natural strait running through Istanbul."
+      - text: "Dardanelles"
+        why: "A natural strait between the Aegean Sea and the Sea of Marmara."
+      - text: "La Manche"
+        why: "The French name of the natural channel between Britain and France; a tunnel runs under it."
+      - text: "Magellan"
+        why: "A natural strait near the southern tip of South America."
+      - text: "Hormuz"
+        why: "A natural strait between the Persian Gulf and the Gulf of Oman."
+      - text: "Bering"
+        why: "A natural strait between Asia and America."
+
+  - id: suez-ever-given
+    basis: "89a32664"
+    type: pick
+    tags: ["canals", "ships"]
+    note: "Ever Given - https://www.aljazeera.com/news/2021/3/29/traffic-in-suez-canal-resumes-after-stranded-ship-refloated ."
+    prompt: "Which statements about the Suez Canal and the ship Ever Given are true?"
+    difficulty: 2
+    asOf: "2021"
+    source: "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalCharacteristics.aspx"
+    correct:
+      - text: "The canal first opened to shipping in November 1869"
+        why: "On 17 November 1869, to be exact."
+      - text: "Since its expansion in 2015 it has been about 193 km long"
+        why: "It measures 193.3 km; when it opened in 1869 it was 164 km."
+      - text: "It is the shortest sea route between Europe and Asia"
+        why: "That is why the 2021 blockage hit world trade so hard."
+      - text: "Ever Given got stuck in the canal on 23 March 2021"
+        why: "In strong winds it became wedged diagonally across the southern part."
+      - text: "Ever Given was 400 metres long"
+        why: "A giant container ship."
+      - text: "At least 369 ships were waiting to pass by the time it was freed"
+        why: "The ship was freed on 29 March after dredging and work by tugboats."
+    wrong:
+      - text: "The canal opened in 1914"
+        why: "1914 was the year the Panama Canal opened."
+      - text: "The Suez Canal links the Atlantic with the Pacific"
+        why: "It links the Mediterranean and the Red Sea."
+      - text: "The canal was closed for two months after Ever Given got stuck"
+        why: "The blockage lasted less than a week."
+      - text: "It is about 80 km long"
+        why: "That is the length of the Panama Canal."
+      - text: "Ever Given blocked the canal for three weeks"
+        why: "It took almost a week."
+
+  - id: metro-mesta
+    basis: "b313fb5f"
+    type: pick
+    tags: ["metro"]
+    note: "List of European metros according to UrbanRail.net, without light tram systems; opening years from the individual UrbanRail.net pages (Prague, Warsaw, Kyiv, Sofia, Lisbon, Athens, Vienna)."
+    prompt: "Which of these European cities have a metro (an underground railway)?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.urbanrail.net/eu/euromet.htm"
+    correct:
+      - text: "Budapest"
+        why: "The oldest metro on the European mainland, opened in 1896."
+      - text: "Prague"
+        why: "The first section of the metro opened in 1974."
+      - text: "Vienna"
+        why: "Today's U-Bahn was built step by step from the 1970s."
+      - text: "Warsaw"
+        why: "The first line opened in April 1995."
+      - text: "Sofia"
+        why: "The first line opened in 1998."
+      - text: "Kyiv"
+        why: "The first section opened in 1960."
+      - text: "Athens"
+        why: "One line grew out of the first Greek railway of 1869; two modern ones were added later."
+      - text: "Lisbon"
+        why: "The first section opened in 1959."
+    wrong:
+      - text: "Bratislava"
+        why: "There is no metro, only trams, trolleybuses and buses."
+      - text: "Brno"
+        why: "The second-largest Czech city relies on trams and trolleybuses and has no metro."
+      - text: "Zurich"
+        why: "It has trams and an S-Bahn, but no metro."
+      - text: "Geneva"
+        why: "Public transport relies on trams and trolleybuses, not a metro."
+      - text: "Edinburgh"
+        why: "It has a tram, but no metro."
+      - text: "Kraków"
+        why: "A large Polish city without a metro."
+      - text: "Ljubljana"
+        why: "The Slovenian capital has no metro."
+
+  - id: metro-pred-1910
+    basis: "fd9b7642"
+    type: pick
+    tags: ["metro"]
+    note: "London and Glasgow - UrbanRail.net (London); Budapest https://www.urbanrail.net/eu/hu/budapest/budapest.htm ; Paris https://www.urbanrail.net/eu/fr/paris/paris.htm ; Berlin https://www.urbanrail.net/eu/de/b/berlin.htm ; New York https://www.asme.org/about-asme/engineering-history/landmarks/31-interborough-rapid-transit-system ; Madrid https://www.urbanrail.net/eu/es/mad/madrid.htm ; Moscow https://www.urbanrail.net/eu/ru/mos/moskva.htm ; Prague, Warsaw, Kyiv, Sofia, Lisbon on their UrbanRail.net pages."
+    prompt: "Which of these cities already had an underground railway (metro) before 1910?"
+    difficulty: 3
+    source: "https://www.urbanrail.net/eu/uk/lon/london.htm"
+    correct:
+      - text: "London"
+        why: "The world's first underground railway, from 1863."
+      - text: "Budapest"
+        why: "The first electric metro on the European mainland, 1896."
+      - text: "Glasgow"
+        why: "Its cable-hauled Subway opened in 1896."
+      - text: "Paris"
+        why: "The first metro line opened in 1900."
+      - text: "Berlin"
+        why: "The first U-Bahn line dates from 1902."
+      - text: "New York"
+        why: "The first subway line opened on 27 October 1904."
+    wrong:
+      - text: "Madrid"
+        why: "The oldest line dates from 1919."
+      - text: "Moscow"
+        why: "The first line opened on 15 May 1935."
+      - text: "Prague"
+        why: "The first metro section did not open until 1974."
+      - text: "Kyiv"
+        why: "The first section opened in 1960."
+      - text: "Lisbon"
+        why: "The first section opened in 1959."
+      - text: "Warsaw"
+        why: "The first line did not open until 1995."
+      - text: "Sofia"
+        why: "The first line opened in 1998."
+
+  - id: tunely-zeleznicne
+    basis: "2c2e2d0c"
+    type: pick
+    tags: ["tunnels"]
+    note: "Gotthard, Lötschberg and Ceneri Base Tunnels - railway-technology.com; Channel Tunnel https://www.getlinkgroup.com/uk/the-channel-tunnel/ ; Seikan https://structurae.net/en/structures/seikan-tunnel ; road tunnels - https://www.vegvesen.no/en/road-projects/project/e16lardalstunnelen/ , https://tunnelmb.net/public/files/301/08-2024-carta-dei-servizi-ing.pdf , https://structurae.net/structures/eiksund-tunnel , https://www.newsd.admin.ch/newsd/message/attachments/21556.pdf ."
+    prompt: "Which of these are railway tunnels (with trains running through them)?"
+    difficulty: 2
+    source: "https://www.railway-technology.com/projects/gotthard-base-tunnel/"
+    correct:
+      - text: "Gotthard Base Tunnel"
+        why: "An Alpine tunnel in Switzerland, with trains running under the mountain."
+      - text: "Channel Tunnel"
+        why: "Used by Eurostar trains and by Le Shuttle trains carrying cars and lorries."
+      - text: "Seikan Tunnel"
+        why: "It links the Japanese islands of Honshu and Hokkaido."
+      - text: "Lötschberg Base Tunnel"
+        why: "A Swiss railway tunnel 34.6 km long."
+      - text: "Ceneri Base Tunnel"
+        why: "Part of a Swiss rail route across the Alps, 15.4 km long."
+    wrong:
+      - text: "Lærdal Tunnel"
+        why: "A Norwegian road tunnel for cars."
+      - text: "Mont Blanc Tunnel"
+        why: "A road tunnel between France and Italy."
+      - text: "Eiksund Tunnel"
+        why: "A Norwegian road tunnel under a fjord."
+      - text: "Gotthard Tunnel (opened in 1980)"
+        why: "A road tunnel for cars between Göschenen and Airolo."
+      - text: "Gran Sasso Tunnel"
+        why: "Part of the Italian A24 motorway."
+
+  - id: tunely-tvrdenia
+    basis: "dea63bfa"
+    type: pick
+    tags: ["tunnels"]
+    note: "Mont Blanc - https://tunnelmb.net/public/files/301/08-2024-carta-dei-servizi-ing.pdf ; Gotthard (road) - https://www.newsd.admin.ch/newsd/message/attachments/21556.pdf ; Eiksund - https://structurae.net/structures/eiksund-tunnel ; Channel Tunnel - https://www.getlinkgroup.com/uk/the-channel-tunnel/ ; Ceneri - https://www.railway-technology.com/projects/gotthard-base-tunnel/ ."
+    prompt: "Which statements about famous tunnels are true?"
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.vegvesen.no/en/road-projects/project/e16lardalstunnelen/"
+    correct:
+      - text: "The Lærdal Tunnel in Norway is the longest road tunnel in the world"
+        why: "It is 24.5 km long and opened in November 2000."
+      - text: "The Channel Tunnel has the longest undersea section in the world"
+        why: "About 37 km of it runs under the sea."
+      - text: "The Mont Blanc Tunnel opened in 1965"
+        why: "A road tunnel 11.6 km long between France and Italy."
+      - text: "The Gotthard Road Tunnel is about 16.9 km long"
+        why: "It opened in September 1980."
+      - text: "The Ceneri Base Tunnel opened in 2020"
+        why: "It added another link to the rail route across the Alps."
+      - text: "The Eiksund Tunnel in Norway runs under a fjord and is about 7.8 km long"
+        why: "It opened in 2008; its deepest point is 287 m below sea level."
+    wrong:
+      - text: "The Lærdal Tunnel is a railway tunnel"
+        why: "It is a road tunnel for cars."
+      - text: "The Channel Tunnel is about 100 km long"
+        why: "It is around 50 km long, about 37 km of that under the sea."
+      - text: "The Mont Blanc Tunnel links Switzerland and Italy"
+        why: "It links Chamonix in France with Courmayeur in Italy."
+      - text: "The Gotthard Road Tunnel opened in 2016"
+        why: "2016 saw the opening of the rail base tunnel; the road tunnel dates from 1980."
+      - text: "The Ceneri Tunnel is the longest tunnel in the world"
+        why: "It is 15.4 km long, far shorter than the Gotthard (57 km)."
+
+  - id: vlaky-rekordy-tvrdenia
+    basis: "4f088148"
+    type: pick
+    tags: ["trains"]
+    note: "Maglev - https://www.guinnessworldrecords.com/world-records/fastest-maglev-train/ ."
+    prompt: "Which statements about train speed records are true?"
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.alstom.com/press-releases-news/2007/4/alstom-rff-and-sncf-set-a-new-world-rail-speed-record-of-574kmh"
+    correct:
+      - text: "The record of 574.8 km/h from 2007 was set on the French LGV Est line"
+        why: "Near the village of Le Chemin, in April 2007."
+      - text: "The train that set the 574.8 km/h record was designated V150"
+        why: "A specially modified TGV."
+      - text: "The French had held the previous record for conventional trains since May 1990"
+        why: "A TGV Atlantique train reached 515.3 km/h then."
+      - text: "The maglev with the 603 km/h record is run by Central Japan Railway"
+        why: "An L0 series train set the record on 21 April 2015."
+      - text: "The maglev record was set in Japan's Yamanashi Prefecture"
+        why: "On the Yamanashi Maglev Line."
+    wrong:
+      - text: "The record of 574.8 km/h was set by a German ICE"
+        why: "It was set by a French TGV."
+      - text: "The record of 603 km/h was set by a Chinese maglev"
+        why: "It was set by a Japanese maglev."
+      - text: "The previous record from 1990 belonged to a German ICE"
+        why: "It belonged to a French TGV Atlantique train."
+      - text: "The maglev with the 603 km/h record is in regular service between Tokyo and Osaka"
+        why: "Ordinary Shinkansen trains run between Tokyo and Osaka, not maglevs."
+      - text: "The record of 574.8 km/h was set by a maglev"
+        why: "That record for a train on wheels was set by a TGV."
+
+  - id: panamsky-prieplav-tvrdenia
+    basis: "e116e426"
+    type: pick
+    tags: ["canals"]
+    note: "Opening and the ship SS Ancon - https://pancanal.com/en/panama-canal-turns-90/ ."
+    prompt: "Which statements about the Panama Canal are true?"
+    difficulty: 2
+    source: "https://pancanal.com/en/history-of-the-panama-canal/"
+    correct:
+      - text: "The first official transit took place on 15 August 1914"
+        why: "It was made by the ship SS Ancon."
+      - text: "It is about 80 km long"
+        why: "It links the Atlantic with the Pacific."
+      - text: "Locks raise ships to the level of Gatun Lake"
+        why: "The lake lies 26 metres above sea level."
+      - text: "The Gatun Locks are on the Atlantic side"
+        why: "The Pedro Miguel and Miraflores locks are on the Pacific side."
+      - text: "The chambers of the original locks are about 305 metres long"
+        why: "They measure 33.53 × 304.8 metres."
+      - text: "The Culebra Cut is about 13.7 km long"
+        why: "It was dug through the rock of the Cordillera Central mountains."
+    wrong:
+      - text: "It opened in 1869"
+        why: "1869 was the year the Suez Canal opened."
+      - text: "It is about 193 km long"
+        why: "That is the length of the Suez Canal."
+      - text: "It has no locks and ships stay at sea level all the way"
+        why: "It uses a system of locks."
+      - text: "The Gatun Locks are on the Pacific side"
+        why: "They are on the Atlantic side."
+      - text: "The first ship sailed from the Pacific side to the Atlantic side"
+        why: "SS Ancon set out from the Atlantic entrance at Cristóbal."
+
+  - id: najdlhsie-lety-tvrdenia
+    basis: "0840b8eb"
+    type: pick
+    tags: ["air routes"]
+    note: "Second source https://www.flightradar24.com/blog/flight-tracking-news/tracking-the-worlds-five-longest-flights/ (October 2025)."
+    prompt: "Which statements about the world's longest scheduled flights (summer 2025 ranking) are true?"
+    difficulty: 3
+    asOf: "2025-10"
+    source: "https://www.oag.com/blog/exploring-the-worlds-10-longest-non-stop-airline-routes"
+    correct:
+      - text: "The longest route, New York (JFK) - Singapore, is flown by Singapore Airlines"
+        why: "It is about 15,332 km and is flown with the A350-900."
+      - text: "Newark - Singapore is the second longest route and only 3 km shorter than the longest"
+        why: "Singapore Airlines flies this one too."
+      - text: "The flight from New York to Singapore takes about 18 hours 40 minutes on average"
+        why: "Flying into the headwinds takes longer."
+      - text: "Qantas flies from Perth to London on a Boeing 787-9"
+        why: "The scheduled flight time is 17 hours 45 minutes."
+      - text: "Qantas also flies from Dallas to Melbourne, scheduled at 17 hours 35 minutes"
+        why: "The fifth longest route in the ranking."
+      - text: "Auckland - Doha used to be the longest route in the world"
+        why: "It is flown by Qatar Airways."
+    wrong:
+      - text: "The world's longest route is flown by Emirates"
+        why: "It is flown by Singapore Airlines."
+      - text: "The world's longest route runs from Perth to London"
+        why: "Perth - London is only fourth."
+      - text: "The flight from New York to Singapore takes about 10 hours"
+        why: "It takes almost 19 hours."
+      - text: "Air New Zealand flies Auckland - New York on an Airbus A380"
+        why: "It uses the Boeing 787-9."
+      - text: "The Perth - London route ran unchanged for the whole of 2024"
+        why: "It was temporarily suspended because of tension in the Middle East."
+
+  - id: najdlhsie-zeleznicne-tunely
+    basis: "907807ec"
+    type: order
+    tags: ["tunnels"]
+    note: "Seikan - https://structurae.net/en/structures/seikan-tunnel ; Channel Tunnel - https://www.getlinkgroup.com/uk/the-channel-tunnel/ (3 tunnels of 50 km each); Lötschberg - https://www.railway-technology.com/projects/gotthard-base-tunnel/ ."
+    prompt: "Order these railway tunnels from longest to shortest."
+    direction: desc
+    unit: km
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/longest-rail-tunnel"
+    items:
+      - { text: "Gotthard Base Tunnel (Switzerland)", value: 57, why: "The longest railway tunnel in the world, opened in 2016." }
+      - { text: "Seikan Tunnel (Japan)", value: 53.85, why: "It links Honshu and Hokkaido and is 53.85 km long." }
+      - { text: "Channel Tunnel (France - UK)", value: 50, why: "Around 50 km, about 37 km of that under the sea." }
+      - { text: "Lötschberg Base Tunnel (Switzerland)", value: 34.6, why: "The Gotthard's little brother, 34.6 km long." }
+
+  - id: rekordy-rychlost-vlakov
+    basis: "d5686c10"
+    type: order
+    tags: ["trains"]
+    note: "TGV 2007 and 1990 - https://www.alstom.com/press-releases-news/2007/4/alstom-rff-and-sncf-set-a-new-world-rail-speed-record-of-574kmh ; Shinkansen - https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/211-tokaido-shinkansen (about 210 km/h at opening)."
+    prompt: "Order these trains by the top speed they reached, fastest first."
+    direction: desc
+    unit: km/h
+    difficulty: 3
+    asOf: "2026-11"
+    source: "https://www.guinnessworldrecords.com/world-records/fastest-maglev-train/"
+    items:
+      - { text: "Japanese L0 maglev", value: 603, why: "A levitating train, record set in 2015, the fastest train of all." }
+      - { text: "French TGV V150", value: 574.8, why: "The 2007 record for a train on wheels." }
+      - { text: "French TGV Atlantique", value: 515.3, why: "A record from 1990 that stood until 2007." }
+      - { text: "Japanese Shinkansen at its opening", value: 210, why: "The world's first high-speed line, with trains running at about 210 km/h." }
+
+  - id: dlzky-prieplavov
+    basis: "2c9bf95b"
+    type: order
+    tags: ["canals"]
+    note: "Kiel - https://mykn.kuehne-nagel.com/news/article/anchored-in-history-the-kiel-canal-02-Oct-2024 (about 98 km); Panama - https://pancanal.com/en/history-of-the-panama-canal/ (about 80 km); Corinth - https://www.visitgreece.gr/en/experiences/activities/sport-activities/corinth-canal (6,346 m)."
+    prompt: "Order these canals from longest to shortest."
+    direction: desc
+    unit: km
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalCharacteristics.aspx"
+    items:
+      - { text: "Suez Canal (Egypt)", value: 193.3, why: "Since the 2015 expansion it has measured 193.3 km." }
+      - { text: "Kiel Canal (Germany)", value: 98, why: "It links the North Sea and the Baltic, about 98 km." }
+      - { text: "Panama Canal (Panama)", value: 80, why: "About 80 km between the Atlantic and the Pacific." }
+      - { text: "Corinth Canal (Greece)", value: 6.3, why: "A narrow cut 6,346 m long." }
+
+  - id: vyrobene-lietadla
+    basis: "35a634ab"
+    type: order
+    tags: ["aircraft"]
+    note: "757 - https://boeing.mediaroom.com/2005-04-28-Boeing-Closes-Chapter-in-Aviation-History-with-Final-757-Delivery (aircraft number 1,050); A340 - https://www.ainonline.com/aviation-news/air-transport/2011-11-10/airbus-terminates-a340 (377 built); A380 - https://www.airbus.com/en/newsroom/stories/2021-12-the-a380-emirates-and-flying-public-a-winning-combination (251st aircraft delivered)."
+    prompt: "Order these aircraft by the number built (for the A380, delivered), most first."
+    direction: desc
+    unit: "aircraft"
+    difficulty: 3
+    source: "https://boeing.mediaroom.com/2023-01-31-Boeing,-Atlas-Air-Celebrate-Delivery-of-Final-747,-an-Airplane-that-Transformed-Aviation-and-Global-Air-Travel"
+    items:
+      - { text: "Boeing 747", value: 1574, why: "The Everett factory built 1,574 of them; the last was handed over in January 2023." }
+      - { text: "Boeing 757", value: 1050, why: "The last one, number 1,050, was handed over in April 2005." }
+      - { text: "Airbus A340", value: 377, why: "A four-engine airliner; production ended in 2011." }
+      - { text: "Airbus A380", value: 251, why: "The largest passenger plane; the last one, number 251, went to Emirates in December 2021." }
+
+  - id: atlanta-cestujuci
+    basis: "8902a2e4"
+    type: number
+    tags: ["airports"]
+    note: "ACI World 2024 figure; the ranking is confirmed by https://aci.aero/2025/04/14/the-busiest-airports-in-the-world-defy-global-uncertainty-and-hold-top-rankings/ ."
+    prompt: "How many million passengers did the world's busiest airport, Atlanta, handle in 2024?"
+    answer: 108
+    unit: "million"
+    scale: log
+    tolerance: 0.05
+    asOf: "2024"
+    why: "According to ACI World it was just over 108 million."
+    difficulty: 2
+    source: "https://moodiedavittreport.com/dubai-tops-airport-international-passenger-traffic-rankings-atlanta-busiest-overall"
+
+  - id: concorde-rekord-minuty
+    basis: "f3cbceed"
+    type: number
+    tags: ["aircraft"]
+    prompt: "How many minutes did Concorde take to fly from New York to London in 1996, still the fastest Atlantic crossing by a passenger plane?"
+    answer: 173
+    unit: "minutes"
+    scale: log
+    tolerance: 0.1
+    asOf: "2026-11"
+    why: "A British Airways Concorde did it in 2 hours 52 minutes and 59 seconds."
+    difficulty: 3
+    source: "https://www.npr.org/2023/11/24/1211551109/concorde-last-flight-2003"
+
+  - id: holandsko-bicykle
+    basis: "d1d9eb64"
+    type: number
+    tags: ["bicycles"]
+    prompt: "According to the UN, roughly how many million bicycles are there in the Netherlands, a country of about 18 million people?"
+    answer: 22
+    unit: "million"
+    scale: log
+    tolerance: 0.1
+    asOf: "2018"
+    why: "The Netherlands has more bicycles than people; the figure is from 2018."
+    difficulty: 2
+    source: "https://www.unep.org/en/news-and-stories/story/fridayfact-netherlands-home-more-bicycles-people"
+
+  - id: canakkale-rozpatie
+    basis: "d22ffe3b"
+    type: number
+    tags: ["bridges"]
+    prompt: "How many metres long is the main span of the 1915 Çanakkale Bridge in Turkey, the longest suspension bridge in the world?"
+    answer: 2023
+    unit: "metres"
+    scale: log
+    tolerance: 0.05
+    asOf: "2026-11"
+    why: "The figure 2023 is deliberate: it marks the 100th anniversary of the Turkish Republic."
+    difficulty: 3
+    source: "https://www.guinnessworldrecords.com/world-records/longest-bridge-cable-suspension-bridge"
+
+  - id: prve-metro-pevnina
+    basis: "acd27a0a"
+    type: choice
+    tags: ["metro"]
+    note: "Second source UNESCO https://whc.unesco.org/en/list/400/ (Millennium Underground Railway, the first in continental Europe)."
+    prompt: "Which city opened the first metro on the European mainland (excluding Britain) in 1896?"
+    difficulty: 2
+    source: "https://www.urbanrail.net/eu/hu/budapest/budapest.htm"
+    correct: { text: "Budapest", why: "Line M1 was the first electric underground railway on the European mainland." }
+    wrong:
+      - { text: "Berlin", why: "The first U-Bahn line did not open until 1902." }
+      - { text: "Paris", why: "Its metro opened four years later, in 1900." }
+      - { text: "Prague", why: "Its metro did not open until 1974." }
+
+  - id: prva-vysokorychlostna
+    basis: "bfda76a8"
+    type: choice
+    tags: ["trains"]
+    prompt: "Which country opened the world's first high-speed railway (in 1964)?"
+    difficulty: 1
+    source: "https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/211-tokaido-shinkansen"
+    correct: { text: "Japan", why: "The Tokyo - Shin-Osaka Shinkansen was the world's first high-speed system." }
+    wrong:
+      - { text: "France", why: "The famous TGV came only after the Japanese Shinkansen." }
+      - { text: "Germany", why: "Germany's ICE came only after the Japanese Shinkansen." }
+      - { text: "China", why: "China's high-speed lines arrived decades later." }

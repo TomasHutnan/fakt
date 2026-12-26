@@ -30,7 +30,7 @@ questions:
       - { text: Mexiko, why: "Približne 1,8 bilióna dolárov; viac ľudí než Nemecko, ale menšie HDP." }
       - { text: Austrália, why: "Približne 1,8 bilióna dolárov." }
       - { text: Turecko, why: "Približne 1,6 bilióna dolárov." }
-      - { text: Indonézia, why: "Aj pri 285 miliónoch obyvateľov má HDP len okolo 1,4 bilióna dolárov." }
+      - { text: Indonézia, why: "Aj pri 286 miliónoch obyvateľov má HDP len okolo 1,4 bilióna dolárov." }
       - { text: Saudská Arábia, why: "Približne 1,3 bilióna dolárov, napriek ropnému bohatstvu." }
       - { text: Holandsko, why: "Približne 1,3 bilióna dolárov." }
 
@@ -570,7 +570,7 @@ questions:
   # ================================================================ CHOICE
   - id: ek-vyber-auta-na-hlavu
     type: choice
-    prompt: Ktorá krajina vyrába najviac áut na obyvateľa na svete (v rokoch 2007 – 2024)?
+    prompt: Ktorá krajina vyrobila v roku 2024 najviac áut na obyvateľa na svete?
     difficulty: 1
     asOf: "2024"
     tags: [autá, priemysel]

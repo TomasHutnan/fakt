@@ -1,0 +1,522 @@
+id: koktaily
+title: Cocktails
+description: "What goes into famous cocktails, where they were born and which glass they are served in."
+category: jedlo
+lang: en
+license: CC0-1.0
+adult: false
+defaultOn: true
+version: 1
+omitted:
+  bavorak: "Czech bar slang; a player from elsewhere has nothing to go on."
+questions:
+  - id: mojito-suroviny
+    basis: "d082403b"
+    type: pick
+    prompt: "Which ingredients go into a classic Mojito, according to the official IBA (International Bartenders Association) recipe?"
+    difficulty: 1
+    source: "https://iba-world.com/iba-cocktail/mojito/"
+    correct:
+      - { text: "White rum", why: "The base of the drink: the IBA calls for 45 ml of white Cuban rum." }
+      - { text: "Lime juice", why: "Freshly squeezed, 20 ml." }
+      - { text: "Mint", why: "The sprigs are gently muddled to release their aroma." }
+      - { text: "White cane sugar", why: "Two teaspoons, stirred in the glass with everything else." }
+      - { text: "Soda water", why: "The drink is topped up with it, which is why it is so refreshing." }
+    wrong:
+      - { text: "Tonic water", why: "Tonic belongs in a gin and tonic; a Mojito is topped up with soda water." }
+      - { text: "Gin", why: "A Mojito is a rum cocktail, with no gin in it." }
+      - { text: "Orange juice", why: "The only citrus in a Mojito is lime." }
+      - { text: "Elderflower syrup", why: "Elderflower with mint is a Hugo, not a Mojito." }
+      - { text: "Angostura bitters", why: "These bitters belong in an Old Fashioned or a Manhattan." }
+      - { text: "Ginger beer", why: "That goes into a Moscow Mule." }
+      - { text: "Coconut cream", why: "That goes into a Piña Colada." }
+
+  - id: pina-colada-suroviny
+    basis: "5b47d049"
+    type: pick
+    prompt: "Which ingredients go into a Piña Colada, according to the IBA recipe?"
+    difficulty: 1
+    source: "https://iba-world.com/iba-cocktail/pina-colada/"
+    correct:
+      - { text: "White rum", why: "The IBA lists 50 ml of white rum." }
+      - { text: "Coconut cream", why: "It gives the typical coconut flavour and thickness, 30 ml." }
+      - { text: "Pineapple juice", why: "The name means “strained pineapple” in Spanish." }
+    wrong:
+      - { text: "Vodka", why: "A Piña Colada is a rum drink, with no vodka." }
+      - { text: "Orange juice", why: "The only fruit in it besides coconut is pineapple." }
+      - { text: "Grenadine", why: "This pomegranate syrup makes the colourful layers in a Tequila Sunrise." }
+      - { text: "Tequila", why: "Tequila has no place in a Piña Colada." }
+      - { text: "Mint", why: "Mint goes into a Mojito, not a Piña Colada." }
+      - { text: "Triple sec", why: "This orange liqueur goes into a Margarita or a Cosmopolitan." }
+      - { text: "Banana", why: "There is no banana in the IBA recipe, only rum, coconut and pineapple blended with ice." }
+      - { text: "Soda water", why: "A Piña Colada is blended with ice, not topped up with soda." }
+
+  - id: negroni-suroviny
+    basis: "959f8393"
+    type: pick
+    prompt: "Which ingredients go into a classic Negroni, according to the IBA recipe?"
+    difficulty: 2
+    source: "https://iba-world.com/iba-cocktail/negroni/"
+    correct:
+      - { text: "Gin", why: "A third of the drink, 30 ml." }
+      - { text: "Campari", why: "A bitter red liqueur, also 30 ml." }
+      - { text: "Sweet red vermouth", why: "The final third: a Negroni is exactly equal parts of all three." }
+    wrong:
+      - { text: "Vodka", why: "A Negroni is a gin cocktail." }
+      - { text: "Aperol", why: "Aperol goes into a spritz; a Negroni takes Campari." }
+      - { text: "Prosecco", why: "Prosecco replaces the gin in the Negroni Sbagliato variant, not in the classic." }
+      - { text: "Dry vermouth", why: "Dry vermouth goes into a martini; a Negroni takes sweet red." }
+      - { text: "Soda water", why: "Campari with vermouth and soda water is an Americano." }
+      - { text: "Tonic water", why: "There is no tonic in the recipe; a Negroni is just stirred with ice." }
+      - { text: "Bourbon", why: "With bourbon instead of gin it is a Boulevardier." }
+      - { text: "Lime juice", why: "A Negroni has no citrus juice, only a slice of orange as a garnish." }
+
+  - id: margarita-suroviny
+    basis: "2f6e768f"
+    type: pick
+    prompt: "Which ingredients go into a Margarita, according to the IBA recipe?"
+    difficulty: 1
+    source: "https://iba-world.com/iba-cocktail/margarita/"
+    correct:
+      - { text: "Tequila", why: "The IBA calls for 50 ml of 100% agave tequila." }
+      - { text: "Triple sec", why: "An orange liqueur, 20 ml." }
+      - { text: "Lime juice", why: "Freshly squeezed, 15 ml." }
+    wrong:
+      - { text: "Rum", why: "Rum is for a Daiquiri; a Margarita is built on tequila." }
+      - { text: "Vodka", why: "Vodka does not belong in a Margarita." }
+      - { text: "Grenadine", why: "Grenadine with tequila is a Tequila Sunrise." }
+      - { text: "Orange juice", why: "The only orange in a Margarita comes from the triple sec liqueur." }
+      - { text: "Coconut cream", why: "That goes into a Piña Colada." }
+      - { text: "Grapefruit soda", why: "Tequila with grapefruit soda is a Paloma." }
+      - { text: "Mint", why: "Mint is in a Mojito, not a Margarita." }
+      - { text: "Agave syrup", why: "That is in Tommy's Margarita; the classic gets its sweetness from triple sec." }
+
+  - id: bloody-mary-suroviny
+    basis: "8343cc88"
+    type: pick
+    prompt: "Which ingredients go into a Bloody Mary, according to the IBA recipe?"
+    difficulty: 2
+    source: "https://iba-world.com/iba-cocktail/bloody-mary/"
+    correct:
+      - { text: "Vodka", why: "The base, 45 ml." }
+      - { text: "Tomato juice", why: "It makes up most of the drink, 90 ml." }
+      - { text: "Lemon juice", why: "The IBA lists 15 ml of fresh lemon juice." }
+      - { text: "Worcestershire sauce", why: "Two dashes for a salty, tangy taste." }
+      - { text: "Tabasco", why: "A hot sauce, added to taste." }
+      - { text: "Celery salt", why: "Together with a celery garnish, it gives the typical flavour." }
+      - { text: "Black pepper", why: "Ground, to taste." }
+    wrong:
+      - { text: "Gin", why: "The version with gin is called a Red Snapper." }
+      - { text: "Tequila", why: "With tequila it is a Bloody Maria." }
+      - { text: "Ketchup", why: "A Bloody Mary takes tomato juice, not ketchup." }
+      - { text: "Orange juice", why: "The only citrus in a Bloody Mary is lemon." }
+      - { text: "Soy sauce", why: "It is not in the IBA recipe; the savoury taste comes from Worcestershire sauce." }
+      - { text: "Sugar syrup", why: "A Bloody Mary is a savoury drink with no syrup." }
+      - { text: "Soda water", why: "A Bloody Mary is not topped up with soda." }
+
+  - id: hugo-suroviny
+    basis: "746a2eb4"
+    type: pick
+    prompt: "Which ingredients go into a Hugo?"
+    difficulty: 1
+    source: "https://www.diffordsguide.com/cocktails/recipe/5039/hugo-spritz; https://en.wikipedia.org/wiki/Hugo_(cocktail)"
+    correct:
+      - { text: "Prosecco", why: "The drink is built on this Italian sparkling wine." }
+      - { text: "Elderflower syrup or liqueur", why: "It was first made with lemon balm syrup, which elderflower later replaced." }
+      - { text: "Mint", why: "Mint leaves are typical of a Hugo." }
+      - { text: "Soda water", why: "Fizzy water makes the drink lighter." }
+    wrong:
+      - { text: "Aperol", why: "Prosecco with Aperol is an Aperol Spritz, not a Hugo." }
+      - { text: "Campari", why: "Campari goes into a Negroni and an Americano." }
+      - { text: "Rum", why: "Rum with mint is a Mojito; a Hugo has no spirits." }
+      - { text: "Gin", why: "There is no gin in a Hugo." }
+      - { text: "Orange juice", why: "Prosecco with orange juice is a Mimosa." }
+      - { text: "Grenadine", why: "This pomegranate syrup does not belong in a Hugo." }
+      - { text: "Ginger beer", why: "That goes into a Moscow Mule." }
+      - { text: "Peach purée", why: "Prosecco with peach purée is a Bellini." }
+
+  - id: long-island-suroviny
+    basis: "92b9d5c9"
+    type: pick
+    prompt: "What goes into a Long Island Iced Tea, according to the IBA recipe?"
+    difficulty: 2
+    source: "https://iba-world.com/iba-cocktail/long-island-iced-tea/"
+    correct:
+      - { text: "Vodka", why: "One of five spirits and liqueurs in the drink, 15 ml each." }
+      - { text: "Tequila", why: "Tequila gets its 15 ml in this drink too." }
+      - { text: "White rum", why: "Another of the five spirits and liqueurs." }
+      - { text: "Gin", why: "Gin is also part of this strong mix." }
+      - { text: "Cointreau", why: "This orange liqueur completes the five." }
+      - { text: "Lemon juice", why: "25 ml of it." }
+      - { text: "Cola", why: "It tops up the drink and gives it its typical brown colour." }
+    wrong:
+      - { text: "Tea", why: "There is no tea in it; the colour just makes it look like iced tea." }
+      - { text: "Whisky", why: "Whisky is not among the five spirits and liqueurs." }
+      - { text: "Cognac", why: "Cognac does not belong in this drink." }
+      - { text: "Campari", why: "This bitter liqueur does not belong in this drink." }
+      - { text: "Tonic water", why: "It is topped up with cola, not tonic." }
+      - { text: "Orange juice", why: "The only orange in it comes from the Cointreau liqueur." }
+      - { text: "Ginger beer", why: "That goes into a Moscow Mule." }
+
+  - id: sex-on-the-beach-suroviny
+    basis: "f762ebbb"
+    type: pick
+    prompt: "Which ingredients go into a Sex on the Beach, according to the IBA recipe?"
+    difficulty: 2
+    source: "https://iba-world.com/iba-cocktail/sex-on-the-beach/"
+    correct:
+      - { text: "Vodka", why: "The base of the drink, 40 ml." }
+      - { text: "Peach schnapps", why: "A peach liqueur, 20 ml." }
+      - { text: "Orange juice", why: "Fresh orange juice, 40 ml." }
+      - { text: "Cranberry juice", why: "It gives the drink its red colour, 40 ml." }
+    wrong:
+      - { text: "Rum", why: "Sex on the Beach is a vodka drink." }
+      - { text: "Coconut cream", why: "Coconut belongs in a Piña Colada." }
+      - { text: "Pineapple juice", why: "There is no pineapple in the IBA recipe." }
+      - { text: "Grenadine", why: "The red colour here comes from cranberry juice, not grenadine." }
+      - { text: "Tequila", why: "There is no tequila in this drink." }
+      - { text: "Cream", why: "Cream goes into a White Russian." }
+      - { text: "Soda water", why: "The drink is not topped up with soda; it is all juice and alcohol." }
+
+  - id: zaklad-rum
+    basis: "02a893c3"
+    type: pick
+    prompt: "Which of these cocktails are based on rum, according to the IBA recipes?"
+    difficulty: 1
+    source: "https://iba-world.com/cocktails/all-cocktails/"
+    correct:
+      - { text: "Mojito", why: "45 ml of white Cuban rum." }
+      - { text: "Daiquiri", why: "Rum, lime and sugar, nothing more." }
+      - { text: "Cuba Libre", why: "White rum with cola and lime." }
+      - { text: "Piña Colada", why: "White rum with coconut and pineapple." }
+      - { text: "Mai Tai", why: "It even has two rums, one from Jamaica and one from Martinique." }
+      - { text: "Dark 'n' Stormy", why: "Dark Goslings rum floating on ginger beer." }
+      - { text: "Hemingway Special", why: "Rum with grapefruit, lime and maraschino liqueur." }
+    wrong:
+      - { text: "Margarita", why: "A Margarita is built on tequila." }
+      - { text: "Cosmopolitan", why: "The base is lemon-flavoured vodka." }
+      - { text: "Negroni", why: "A Negroni is a gin cocktail." }
+      - { text: "Moscow Mule", why: "A Moscow Mule is vodka with ginger beer." }
+      - { text: "Tequila Sunrise", why: "As the name suggests, the base is tequila." }
+      - { text: "Bloody Mary", why: "A Bloody Mary is vodka with tomato juice." }
+      - { text: "Old Fashioned", why: "An Old Fashioned is a whisky cocktail." }
+      - { text: "Paloma", why: "A Paloma is tequila with grapefruit soda." }
+
+  - id: zaklad-vodka
+    basis: "c5d937a9"
+    type: pick
+    prompt: "Which of these cocktails are based on vodka, according to the IBA recipes?"
+    difficulty: 1
+    source: "https://iba-world.com/cocktails/all-cocktails/"
+    correct:
+      - { text: "Moscow Mule", why: "The IBA even names Smirnoff vodka, with ginger beer." }
+      - { text: "Cosmopolitan", why: "Lemon-flavoured vodka with Cointreau, lime and cranberry." }
+      - { text: "Bloody Mary", why: "Vodka with tomato juice." }
+      - { text: "Sex on the Beach", why: "Vodka with peach liqueur and fruit juices." }
+      - { text: "Espresso Martini", why: "Vodka, coffee liqueur and espresso." }
+      - { text: "Black Russian", why: "Vodka with coffee liqueur; add cream and you get a White Russian." }
+      - { text: "Porn Star Martini", why: "Vanilla vodka with passion fruit." }
+    wrong:
+      - { text: "Dry Martini", why: "The IBA's classic martini is gin with dry vermouth." }
+      - { text: "Caipirinha", why: "The base is Brazilian cachaça; the vodka version is called a Caipiroska." }
+      - { text: "Mojito", why: "A Mojito is a rum drink." }
+      - { text: "Margarita", why: "A Margarita is made with tequila." }
+      - { text: "Negroni", why: "A Negroni is made with gin." }
+      - { text: "Daiquiri", why: "A Daiquiri is a rum drink." }
+      - { text: "Manhattan", why: "A Manhattan is made with rye whisky." }
+      - { text: "Whiskey Sour", why: "As the name suggests, it is made with whisky." }
+
+  - id: zaklad-gin
+    basis: "203506ca"
+    type: pick
+    prompt: "Which of these cocktails are based on gin, according to the IBA recipes?"
+    difficulty: 2
+    source: "https://iba-world.com/cocktails/all-cocktails/; https://iba-world.com/iba-cocktail/clover-club/"
+    correct:
+      - { text: "Negroni", why: "Equal parts of gin, Campari and sweet vermouth." }
+      - { text: "Dry Martini", why: "60 ml of gin and just 10 ml of dry vermouth." }
+      - { text: "Clover Club", why: "Gin with lemon, raspberry syrup and a little egg white." }
+      - { text: "French 75", why: "Gin with lemon, topped up with Champagne." }
+      - { text: "Bramble", why: "Gin with lemon and blackberry liqueur over crushed ice." }
+    wrong:
+      - { text: "Mojito", why: "A Mojito is a rum drink." }
+      - { text: "Cosmopolitan", why: "A Cosmopolitan is made with lemon-flavoured vodka." }
+      - { text: "Margarita", why: "A Margarita is made with tequila." }
+      - { text: "Manhattan", why: "A Manhattan is made with rye whisky." }
+      - { text: "Old Fashioned", why: "An Old Fashioned is made with bourbon or rye whisky." }
+      - { text: "Moscow Mule", why: "A Moscow Mule is a vodka drink." }
+      - { text: "Mai Tai", why: "A Mai Tai is made with two rums." }
+      - { text: "Paloma", why: "A Paloma is made with tequila." }
+      - { text: "Espresso Martini", why: "Despite the name, it is vodka with coffee, not gin." }
+
+  - id: zaklad-whisky
+    basis: "759881a6"
+    type: pick
+    prompt: "Which of these cocktails are based on whisky, according to the IBA recipes?"
+    difficulty: 2
+    source: "https://iba-world.com/cocktails/all-cocktails/; https://iba-world.com/iba-cocktail/mint-julep/"
+    correct:
+      - { text: "Manhattan", why: "Rye whisky with sweet vermouth and Angostura bitters." }
+      - { text: "Old Fashioned", why: "Bourbon or rye whisky with a sugar cube and Angostura bitters." }
+      - { text: "Mint Julep", why: "Bourbon stirred with mint, sugar, water and cracked ice." }
+      - { text: "Irish Coffee", why: "Irish whiskey with hot coffee and cream." }
+    wrong:
+      - { text: "Horse's Neck", why: "The IBA makes it with cognac and ginger ale." }
+      - { text: "Negroni", why: "A Negroni is made with gin; the bourbon version is called a Boulevardier." }
+      - { text: "Daiquiri", why: "A Daiquiri is a rum drink." }
+      - { text: "Cosmopolitan", why: "A Cosmopolitan is a vodka drink." }
+      - { text: "Margarita", why: "A Margarita is made with tequila." }
+      - { text: "Mojito", why: "A Mojito is a rum drink." }
+      - { text: "Moscow Mule", why: "A Moscow Mule is a vodka drink." }
+      - { text: "Espresso Martini", why: "Here the coffee comes with vodka, not with whisky as in an Irish Coffee." }
+      - { text: "Mai Tai", why: "A Mai Tai is a rum drink." }
+
+  - id: sumive-vino
+    basis: "84cdde52"
+    type: pick
+    prompt: "Which of these drinks contain sparkling wine (such as Prosecco or Champagne)?"
+    difficulty: 2
+    source: "https://iba-world.com/cocktails/all-cocktails/"
+    correct:
+      - { text: "Aperol Spritz", why: "IBA: 90 ml of Prosecco, 60 ml of Aperol and a splash of soda water." }
+      - { text: "Bellini", why: "Prosecco with white peach purée." }
+      - { text: "Mimosa", why: "Orange juice and sparkling wine, half and half." }
+      - { text: "Hugo", why: "Prosecco with elderflower, mint and soda water." }
+      - { text: "French 75", why: "Gin with lemon, topped up with Champagne." }
+      - { text: "Kir Royal", why: "Blackcurrant liqueur with Champagne." }
+    wrong:
+      - { text: "Kir", why: "A plain Kir uses still white wine; Champagne comes only in the Kir Royal." }
+      - { text: "Americano", why: "Campari with vermouth is topped up with soda water, not wine." }
+      - { text: "Negroni", why: "The classic Negroni has gin; only the Sbagliato variant has Prosecco." }
+      - { text: "Cuba Libre", why: "Rum with cola." }
+      - { text: "Piña Colada", why: "Rum with coconut and pineapple." }
+      - { text: "Moscow Mule", why: "Vodka with ginger beer." }
+      - { text: "Cosmopolitan", why: "Vodka, Cointreau, lime and cranberry." }
+      - { text: "Long Island Iced Tea", why: "Five spirits and liqueurs with cola, and no wine among them." }
+
+  - id: vznik-kuba
+    basis: "b1e41e2e"
+    type: pick
+    prompt: "Which of these cocktails were created in Cuba, according to the most common account?"
+    difficulty: 1
+    source: "https://www.diffordsguide.com/g.1228/mojito-cocktail/mojito-cocktail-history; https://www.diffordsguide.com/g/1083/daiquiri-cocktail/story; https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre; https://en.wikipedia.org/wiki/Mojito"
+    correct:
+      - { text: "Mojito", why: "Havana is regarded as its birthplace, although its exact origin is disputed." }
+      - { text: "Daiquiri", why: "Jennings Cox, an American mining engineer, invented it in Cuba and named it after Daiquirí, a mining area near Santiago de Cuba." }
+      - { text: "Cuba Libre", why: "It was created in Cuba in the early 20th century, after the Spanish–American War." }
+    wrong:
+      - { text: "Piña Colada", why: "It comes from Puerto Rico, which made it its official drink in 1978." }
+      - { text: "Caipirinha", why: "The national cocktail of Brazil." }
+      - { text: "Margarita", why: "According to most accounts, it was created in Mexico." }
+      - { text: "Mai Tai", why: "By his own account, Trader Vic invented it in Oakland, California." }
+      - { text: "Negroni", why: "It was created in Florence." }
+      - { text: "Bellini", why: "It was created at Harry's Bar in Venice." }
+      - { text: "Espresso Martini", why: "Dick Bradsell invented it in London." }
+      - { text: "Moscow Mule", why: "Despite its name, it was created in the USA." }
+
+  - id: vznik-taliansko
+    basis: "2e05673f"
+    type: pick
+    prompt: "Which of these drinks were invented in Italy?"
+    difficulty: 2
+    source: "https://www.diffordsguide.com/g/1078/negroni-cocktail/history; https://www.diffordsguide.com/cocktails/recipe/5039/hugo-spritz; https://www.diffordsguide.com/g/1255/spritz/history; https://en.wikipedia.org/wiki/Negroni"
+    correct:
+      - { text: "Negroni", why: "In the best-known account, it was mixed in 1919 at Caffè Casoni in Florence for Count Camillo Negroni." }
+      - { text: "Bellini", why: "Giuseppe Cipriani invented it at Harry's Bar in Venice." }
+      - { text: "Americano", why: "It was first served at Gaspare Campari's bar in Milan." }
+      - { text: "Hugo", why: "Roland Gruber, a bartender, invented it in Naturns, South Tyrol." }
+      - { text: "Spritz", why: "It appeared in the 19th century in the Veneto, when the region belonged to the Austrian Empire." }
+    wrong:
+      - { text: "Mojito", why: "Havana is regarded as the birthplace of the Mojito." }
+      - { text: "Cuba Libre", why: "It was created in Cuba." }
+      - { text: "Piña Colada", why: "It comes from Puerto Rico." }
+      - { text: "Mai Tai", why: "It comes from California." }
+      - { text: "Espresso Martini", why: "Despite the espresso, it was created in London." }
+      - { text: "Caipirinha", why: "It is the national cocktail of Brazil." }
+      - { text: "Long Island Iced Tea", why: "It comes from Long Island in the USA." }
+      - { text: "Cosmopolitan", why: "All the versions of its origin story are set in the USA." }
+
+  - id: pohar-highball
+    basis: "ed814b56"
+    type: pick
+    prompt: "Which of these cocktails are served in a highball glass, according to the IBA recipes?"
+    difficulty: 3
+    source: "https://iba-world.com/cocktails/all-cocktails/"
+    correct:
+      - { text: "Cuba Libre", why: "Rum and cola are built straight in a highball with ice." }
+      - { text: "Sex on the Beach", why: "It is built in a highball full of ice." }
+      - { text: "Tequila Sunrise", why: "A tall glass shows off the change of colours, like a sunrise." }
+      - { text: "Paloma", why: "Tequila with grapefruit soda in a highball." }
+      - { text: "Long Island Iced Tea", why: "Everything is poured into a highball with ice." }
+      - { text: "Dark 'n' Stormy", why: "Ginger beer in a highball with rum on top." }
+      - { text: "Horse's Neck", why: "Cognac with ginger ale in a highball." }
+    wrong:
+      - { text: "Margarita", why: "It is served chilled in a stemmed cocktail glass." }
+      - { text: "Dry Martini", why: "It comes in the classic stemmed martini glass." }
+      - { text: "Cosmopolitan", why: "It comes in a large stemmed cocktail glass." }
+      - { text: "Caipirinha", why: "It is mixed directly in a short old fashioned glass." }
+      - { text: "Negroni", why: "It is served in a short old fashioned glass." }
+      - { text: "Bellini", why: "It is served in a tall, narrow champagne flute." }
+      - { text: "Aperol Spritz", why: "It is served in a wine glass with ice." }
+      - { text: "Espresso Martini", why: "It is served in a chilled cocktail glass." }
+
+  - id: nazov-miesto
+    basis: "29b54b74"
+    type: pick
+    prompt: "Which of these cocktails have a geographical place (a city, island, country or locality) in their name?"
+    difficulty: 2
+    source: "https://www.diffordsguide.com/g/1083/daiquiri-cocktail/story; https://www.diffordsguide.com/g/1221/manhattan-cocktail/history; https://www.diffordsguide.com/cocktails/recipe/1366/moscow-mule; https://www.danspapers.com/2022/07/hamptons-inventing-long-island-iced-tea; https://en.wikipedia.org/wiki/Daiquiri"
+    correct:
+      - { text: "Manhattan", why: "A New York borough; according to one unconfirmed legend, the drink was created at the Manhattan Club there." }
+      - { text: "Long Island Iced Tea", why: "An island in New York State, where Robert Butt is said to have invented it in 1972." }
+      - { text: "Moscow Mule", why: "Moscow is in the name, although the drink was created in the USA." }
+      - { text: "Cuba Libre", why: "It means “Free Cuba”, a slogan of the Cuban fight for independence." }
+      - { text: "Daiquiri", why: "Daiquirí is a mining area near Santiago de Cuba, where the drink's inventor worked." }
+    wrong:
+      - { text: "Negroni", why: "It is named after Count Camillo Negroni." }
+      - { text: "Bellini", why: "Named after the Venetian painter Giovanni Bellini." }
+      - { text: "Mai Tai", why: "From a Tahitian word for “good” or “excellent”." }
+      - { text: "Margarita", why: "Spanish for “daisy”, and possibly a woman's name." }
+      - { text: "Mimosa", why: "Named after the yellow flowers of the mimosa (acacia)." }
+      - { text: "Caipirinha", why: "A diminutive of caipira, a word for country people, originally from inland São Paulo state." }
+      - { text: "Cosmopolitan", why: "According to one legend, the first taster exclaimed “how cosmopolitan”." }
+      - { text: "Hugo", why: "A man's name, not a place." }
+
+  - id: nazov-umelec
+    basis: "409aa241"
+    type: pick
+    prompt: "Which of these drinks are named after a famous artist (a painter, composer or writer)?"
+    difficulty: 3
+    source: "https://iba-world.com/iba-cocktail/bellini/; https://www.diffordsguide.com/encyclopedia/2869/people/giuseppe-cipriani; https://en.wikipedia.org/wiki/Rossini_(cocktail)"
+    correct:
+      - { text: "Bellini", why: "Giuseppe Cipriani named it after the Venetian painter Giovanni Bellini." }
+      - { text: "Rossini", why: "Prosecco with strawberry purée, named after the composer Gioachino Rossini." }
+      - { text: "Puccini", why: "Prosecco with mandarin juice, named after the composer of the opera Tosca." }
+      - { text: "Tintoretto", why: "Sparkling wine with pomegranate, named after a Venetian painter." }
+      - { text: "Hemingway Special", why: "This rum drink is named after the writer Ernest Hemingway." }
+    wrong:
+      - { text: "Negroni", why: "Camillo Negroni was a count, not an artist." }
+      - { text: "Vesper", why: "Vesper Lynd is a fictional character from the James Bond novel Casino Royale." }
+      - { text: "Margarita", why: "Spanish for “daisy”, not an artist." }
+      - { text: "Manhattan", why: "It is named after a New York borough." }
+      - { text: "Mai Tai", why: "Tahitian for “good”." }
+      - { text: "Daiquiri", why: "It is named after a place in Cuba." }
+      - { text: "Cosmopolitan", why: "It means “worldly”; it is not anyone's name." }
+
+  - id: rok-vzniku-koktailov
+    basis: "3fdcbcf3"
+    type: order
+    prompt: "Order these cocktails by the year they were created (according to the most common account), oldest first."
+    direction: asc
+    difficulty: 3
+    source: "https://www.diffordsguide.com/g/1078/negroni-cocktail/history; https://www.diffordsguide.com/encyclopedia/1257/cocktails/mai-tai-cocktail-and-its-history; https://stories.hilton.com/hilton-history/the-birthplace-of-the-pia-colada; https://www.danspapers.com/2022/07/hamptons-inventing-long-island-iced-tea; https://www.diffordsguide.com/cocktails/recipe/725/espresso-martini; https://en.wikipedia.org/wiki/Mai_Tai"
+    note: "Negroni 1919 Florence; Mai Tai 1944 Trader Vic's; Piña Colada 1954 Caribe Hilton; Long Island 1972 (Robert Butt); Espresso Martini around 1983 (Soho Brasserie)."
+    items:
+      - { text: "Negroni", value: 1919 }
+      - { text: "Mai Tai", value: 1944 }
+      - { text: "Piña Colada", value: 1954 }
+      - { text: "Long Island Iced Tea", value: 1972 }
+      - { text: "Espresso Martini", value: 1983 }
+
+  - id: likery-alkohol
+    basis: "c3f27dd5"
+    type: order
+    prompt: "Order these liqueurs and bitters by alcohol content, strongest first."
+    direction: desc
+    unit: "% ABV"
+    asOf: "2026-12"
+    difficulty: 2
+    source: "https://www.becherovka.com/en/nutritional-information/; https://www.diffordsguide.com/beer-wine-spirits/868/cointreau-liqueur; https://pressemappe.mast-jaegermeister.de/download/66/seiten-en/1029/1_jm-pressekit_en_history.pdf; https://www.diffordsguide.com/beer-wine-spirits/526/baileys-original-irish-cream-liqueur-; https://www.aperol.com/our-products/aperol/; https://en.wikipedia.org/wiki/Becherovka"
+    note: "Cointreau 40%, Becherovka 38%, Jägermeister 35%, Baileys 17%, Aperol 11% (en.wikipedia)."
+    items:
+      - { text: "Cointreau", value: 40 }
+      - { text: "Becherovka", value: 38 }
+      - { text: "Jägermeister", value: 35 }
+      - { text: "Baileys", value: 17 }
+      - { text: "Aperol", value: 11 }
+
+  - id: likery-rok
+    basis: "116623b9"
+    type: order
+    prompt: "Order these drinks by the year they were created, oldest first."
+    direction: asc
+    difficulty: 2
+    source: "https://www.becherovka.com/cs/historie; https://www.campari.com/our-history/; https://www.aperol.com/; https://pressemappe.mast-jaegermeister.de/download/58/downloads/2551/history_facsheet_20250619_en.pdf; https://www.diffordsguide.com/beer-wine-spirits/526/baileys-original-irish-cream-liqueur-; https://en.wikipedia.org/wiki/Campari"
+    note: "Becherovka 1807, Campari 1860, Aperol 1919, Jägermeister 1935 (developed in 1934), Baileys 1974 (en.wikipedia)."
+    items:
+      - { text: "Becherovka", value: 1807 }
+      - { text: "Campari", value: 1860 }
+      - { text: "Aperol", value: 1919 }
+      - { text: "Jägermeister", value: 1935 }
+      - { text: "Baileys", value: 1974 }
+
+  - id: long-island-pocet-alkoholov
+    basis: "66c0fa89"
+    type: number
+    prompt: "How many different spirits and liqueurs go into a Long Island Iced Tea, according to the IBA recipe?"
+    answer: 5
+    unit: "spirits and liqueurs"
+    scale: linear
+    tolerance: 1
+    why: "Vodka, tequila, white rum, gin and Cointreau, 15 ml each, with cola on top."
+    difficulty: 1
+    source: "https://iba-world.com/iba-cocktail/long-island-iced-tea/"
+
+  - id: vesper-rok
+    basis: "211288b1"
+    type: number
+    prompt: "In which year was Casino Royale published? It is the novel in which James Bond invents the Vesper cocktail."
+    answer: 1953
+    scale: linear
+    tolerance: 3
+    why: "In it, Ian Fleming gave Bond a recipe of three measures of Gordon's gin, one of vodka and half a measure of Kina Lillet."
+    difficulty: 2
+    source: "https://www.diffordsguide.com/cocktails/recipe/2597/vesper-dry-martini; https://en.wikipedia.org/wiki/Vesper_(cocktail)"
+
+  - id: espresso-martini-zrnka
+    basis: "9a37d612"
+    type: number
+    prompt: "How many coffee beans should float on an Espresso Martini, according to the IBA recipe?"
+    answer: 3
+    unit: "beans"
+    scale: linear
+    tolerance: 1
+    why: "Three beans on the foam are the only garnish the IBA lists for this drink."
+    difficulty: 2
+    source: "https://iba-world.com/iba-cocktail/espresso-martini/"
+
+  - id: beton
+    basis: "deea3a85"
+    type: choice
+    prompt: "What is the popular name for the mix of Becherovka, a Czech herbal liqueur, and tonic water?"
+    difficulty: 2
+    source: "https://www.diffordsguide.com/cocktails/recipe/188/be-ton; https://punchdrink.com/articles/beton-becherovka-tonic-cocktail-czech-republic/; https://en.wikipedia.org/wiki/Becherovka"
+    correct: { text: "Beton", why: "“Beton” also means “concrete” in Czech and Slovak." }
+    wrong:
+      - { text: "Bavorák", why: "A Bavorák is Fernet with tonic." }
+      - { text: "Hugo", why: "A Hugo is Prosecco with elderflower and mint." }
+      - { text: "Spritz", why: "A spritz is wine with soda water and a liqueur, such as Aperol." }
+
+  - id: bellini-meno
+    basis: "5cecc907"
+    type: choice
+    prompt: "Who is the Bellini, a cocktail from Harry's Bar in Venice, named after?"
+    difficulty: 2
+    source: "https://www.diffordsguide.com/encyclopedia/2869/people/giuseppe-cipriani; https://en.wikipedia.org/wiki/Bellini_(cocktail)"
+    correct: { text: "The painter Giovanni Bellini", why: "Giuseppe Cipriani named it after this 15th-century Venetian painter." }
+    wrong:
+      - { text: "The composer Vincenzo Bellini", why: "The composer of the opera Norma has nothing to do with the drink; its strawberry version, the Rossini, is named after the composer Rossini." }
+      - { text: "The actress Monica Bellucci", why: "The Bellini was created by 1948 at the latest, before she was born." }
+      - { text: "The bar's founder, Giuseppe Bellini", why: "Harry's Bar was founded, and the Bellini invented, by Giuseppe Cipriani." }
+
+  - id: cuba-libre-vyznam
+    basis: "6879649d"
+    type: choice
+    prompt: "What does the name Cuba Libre mean?"
+    difficulty: 1
+    source: "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre; https://en.wikipedia.org/wiki/Cuba_Libre"
+    correct: { text: "Free Cuba", why: "It was a slogan of the Cuban independence movement." }
+    wrong:
+      - { text: "Cuban night", why: "“Libre” is Spanish for “free”." }
+      - { text: "Cuban library", why: "A library is a “biblioteca” in Spanish; “libre” means free." }
+      - { text: "Cuban rum", why: "Rum is “ron” in Spanish; “libre” means free." }

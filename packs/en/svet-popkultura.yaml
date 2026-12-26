@@ -1,0 +1,635 @@
+id: svet-popkultura
+title: World pop culture
+description: "Films, TV series, hit songs, video games, Eurovision and cartoon legends."
+category: kultura
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+questions:
+  - id: filmy-spielberg
+    basis: "bf3104a6"
+    type: pick
+    prompt: "Which of these films did Steven Spielberg direct?"
+    difficulty: 1
+    source: "https://www.cbsnews.com/pictures/the-films-of-steven-spielberg; https://sk.wikipedia.org/wiki/Steven_Spielberg"
+    correct:
+      - text: "Jaws"
+        why: "A 1975 film that Spielberg directed."
+      - text: "Raiders of the Lost Ark"
+        why: "A 1981 film that Spielberg directed."
+      - text: "E.T. the Extra-Terrestrial"
+        why: "A 1982 film that Spielberg directed."
+      - text: "Jurassic Park"
+        why: "A 1993 film that Spielberg directed."
+      - text: "Schindler's List"
+        why: "A 1993 film that won Spielberg the Oscar for Best Director."
+      - text: "Saving Private Ryan"
+        why: "A 1998 film that won Spielberg his second Best Director Oscar."
+      - text: "Catch Me If You Can"
+        why: "A 2002 film that Spielberg directed."
+    wrong:
+      - text: "Back to the Future"
+        why: "Directed by Robert Zemeckis; Spielberg was only an executive producer."
+      - text: "Forrest Gump"
+        why: "This 1994 film was directed by Robert Zemeckis."
+      - text: "The Terminator"
+        why: "This 1984 film was directed by James Cameron."
+      - text: "Titanic"
+        why: "This 1997 film was directed by James Cameron."
+      - text: "Gladiator"
+        why: "This 2000 film was directed by Ridley Scott."
+      - text: "The Lord of the Rings: The Fellowship of the Ring"
+        why: "This 2001 film was directed by Peter Jackson."
+      - text: "Aliens"
+        why: "This 1986 film was directed by James Cameron."
+
+  - id: tarantino-filmy
+    basis: "6b35169b"
+    type: pick
+    prompt: "Which of these films did Quentin Tarantino direct?"
+    difficulty: 2
+    source: "https://www.biography.com/movies-tv/quentin-tarantino; https://en.wikipedia.org/wiki/Quentin_Tarantino_filmography"
+    correct:
+      - text: "Reservoir Dogs"
+        why: "Tarantino's debut as a director, from 1992."
+      - text: "Pulp Fiction"
+        why: "This 1994 film won the Palme d'Or at Cannes and the Oscar for Best Original Screenplay."
+      - text: "Jackie Brown"
+        why: "A 1997 film that Tarantino directed."
+      - text: "Kill Bill"
+        why: "Released as two films: Volume 1 in 2003 and Volume 2 in 2004."
+      - text: "Inglourious Basterds"
+        why: "A 2009 film that Tarantino directed."
+      - text: "Django Unchained"
+        why: "This 2012 film won Tarantino his second Oscar for Best Original Screenplay."
+      - text: "Once Upon a Time... in Hollywood"
+        why: "A 2019 film that Tarantino directed."
+    wrong:
+      - text: "From Dusk Till Dawn"
+        why: "Tarantino wrote the script and acted in it, but Robert Rodriguez directed it."
+      - text: "True Romance"
+        why: "Tarantino wrote the script, but Tony Scott directed the film."
+      - text: "Fight Club"
+        why: "This 1999 film was directed by David Fincher."
+      - text: "Goodfellas"
+        why: "This 1990 film was directed by Martin Scorsese."
+      - text: "Desperado"
+        why: "This 1995 film was directed by Robert Rodriguez; Tarantino only has a small part in it."
+      - text: "Se7en"
+        why: "This 1995 film was directed by David Fincher."
+
+  - id: harry-potter-herci
+    basis: "7559d1f3"
+    type: pick
+    prompt: "Which of these actors appeared in the original eight-film Harry Potter series (2001–2011)?"
+    difficulty: 2
+    source: "https://www.harrypotter.com/features/actors-of-the-wizarding-world-part-three-the-household-names; https://www.harrypotter.com/features/actors-of-the-wizarding-world-part-one-the-stars-that-rose; https://www.harrypotter.com/features/13-moments-from-harry-potter-twentieth-anniversary-return-to-hogwarts; https://en.wikipedia.org/wiki/List_of_Harry_Potter_(film_series)_cast_members"
+    correct:
+      - text: "Alan Rickman"
+        why: "Played Professor Snape."
+      - text: "Maggie Smith"
+        why: "Played Professor McGonagall."
+      - text: "Gary Oldman"
+        why: "Played Sirius Black, who appears from the third film, Prisoner of Azkaban."
+      - text: "Ralph Fiennes"
+        why: "Played Lord Voldemort."
+      - text: "Helena Bonham Carter"
+        why: "Played Bellatrix Lestrange, who appears from the fifth film."
+      - text: "Emma Thompson"
+        why: "Played Professor Trelawney."
+      - text: "Robert Pattinson"
+        why: "Played Cedric Diggory in the fourth film, Goblet of Fire."
+    wrong:
+      - text: "Ian McKellen"
+        why: "Not on the cast list of the series."
+      - text: "Christopher Lee"
+        why: "Not on the cast list of the series."
+      - text: "Patrick Stewart"
+        why: "Not on the cast list of the series."
+      - text: "Sean Connery"
+        why: "Not on the cast list of the series."
+      - text: "Liam Neeson"
+        why: "Not on the cast list of the series."
+      - text: "Anthony Hopkins"
+        why: "Not on the cast list of the series."
+      - text: "Morgan Freeman"
+        why: "Not on the cast list of the series."
+
+  - id: star-wars-povodna-trilogia
+    basis: "e145ea01"
+    type: pick
+    prompt: "Which of these characters appeared in the original Star Wars trilogy (Episodes IV–VI, 1977–1983)?"
+    difficulty: 1
+    source: "https://www.starwars.com/databank/boba-fett; https://www.starwars.com/databank/yoda; https://www.starwars.com/databank/grogu; https://www.starwars.com/databank/padme-amidala; https://sk.wikipedia.org/wiki/Hviezdne_vojny_(film)"
+    correct:
+      - text: "Darth Vader"
+        why: "Appears from the very first film in 1977."
+      - text: "Luke Skywalker"
+        why: "Played by Mark Hamill in the first film."
+      - text: "Princess Leia Organa"
+        why: "Played by Carrie Fisher in the first film."
+      - text: "Han Solo"
+        why: "Played by Harrison Ford in the first film."
+      - text: "Yoda"
+        why: "Appears in The Empire Strikes Back (1980) and Return of the Jedi (1983)."
+      - text: "Boba Fett"
+        why: "Reached cinemas in The Empire Strikes Back (1980) and also appeared in Return of the Jedi (1983)."
+    wrong:
+      - text: "Darth Maul"
+        why: "Did not appear until The Phantom Menace (1999)."
+      - text: "Kylo Ren"
+        why: "Did not appear until 2015."
+      - text: "Rey"
+        why: "Did not appear until 2015."
+      - text: "Grogu (Baby Yoda)"
+        why: "Did not appear until the series The Mandalorian (2019)."
+      - text: "Padmé Amidala"
+        why: "Played by Natalie Portman, she first appears in The Phantom Menace (1999)."
+      - text: "Jar Jar Binks"
+        why: "Did not appear until The Phantom Menace (1999)."
+      - text: "Mace Windu"
+        why: "Played by Samuel L. Jackson, he first appears in The Phantom Menace (1999)."
+
+  - id: marvel-mcu-filmy
+    basis: "6b3fcd59"
+    type: pick
+    prompt: "Which of these comic-book films are officially part of the Marvel Cinematic Universe (MCU)?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.tomsguide.com/news/marvel-movies-in-order; https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+    correct:
+      - text: "Iron Man (2008)"
+        why: "Part of Phase One of the MCU."
+      - text: "Guardians of the Galaxy (2014)"
+        why: "Part of Phase Two of the MCU."
+      - text: "Doctor Strange (2016)"
+        why: "Part of Phase Three of the MCU."
+      - text: "Spider-Man: Homecoming (2017)"
+        why: "Part of Phase Three of the MCU."
+      - text: "Thor: Ragnarok (2017)"
+        why: "Part of Phase Three of the MCU."
+      - text: "Black Panther (2018)"
+        why: "Part of Phase Three of the MCU."
+      - text: "Avengers: Endgame (2019)"
+        why: "Part of Phase Three of the MCU."
+    wrong:
+      - text: "Spider-Man (2002)"
+        why: "Not on the list of MCU films."
+      - text: "X-Men (2000)"
+        why: "Not on the list of MCU films."
+      - text: "Deadpool (2016)"
+        why: "Not on the list of MCU films; only Deadpool & Wolverine (2024) joined the MCU."
+      - text: "Logan (2017)"
+        why: "Not on the list of MCU films."
+      - text: "Venom (2018)"
+        why: "Not on the list of MCU films."
+      - text: "Fantastic Four (2005)"
+        why: "Not on the list of MCU films; the MCU one is The Fantastic Four: First Steps (2025)."
+      - text: "Blade (1998)"
+        why: "Not on the list of released MCU films."
+
+  - id: oscar-najlepsi-film
+    basis: "9aa9df98"
+    type: pick
+    prompt: "Which of these films won the Oscar for Best Picture?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://abc7.com/post/oscar-best-picture-winners-list-heres-every-movie-win/15874643/; https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture"
+    correct:
+      - text: "The Godfather (1972)"
+        why: "On the list of Best Picture winners; the film is from 1972."
+      - text: "Forrest Gump (1994)"
+        why: "On the list of Best Picture winners; the film is from 1994."
+      - text: "Titanic (1997)"
+        why: "On the list of Best Picture winners; the film is from 1997."
+      - text: "Gladiator (2000)"
+        why: "On the list of Best Picture winners; the film is from 2000."
+      - text: "The Lord of the Rings: The Return of the King (2003)"
+        why: "On the list of Best Picture winners; the film is from 2003."
+      - text: "Parasite (2019)"
+        why: "It was the first non-English-language film to win."
+      - text: "Oppenheimer (2023)"
+        why: "On the list of Best Picture winners; the film is from 2023."
+    wrong:
+      - text: "The Shawshank Redemption (1994)"
+        why: "Only nominated; Forrest Gump won."
+      - text: "Pulp Fiction (1994)"
+        why: "Only nominated; Forrest Gump won."
+      - text: "Saving Private Ryan (1998)"
+        why: "Only nominated; Shakespeare in Love won."
+      - text: "The Lord of the Rings: The Fellowship of the Ring (2001)"
+        why: "Only nominated; A Beautiful Mind won."
+
+  - id: pixar-filmy
+    basis: "29ac3b30"
+    type: pick
+    prompt: "Which of these animated films were made by Pixar?"
+    difficulty: 1
+    source: "https://www.pixar.com/feature-films; https://www.pixar.com/our-story; https://www.guinnessworldrecords.com/news/2026/2/pixar-animation-studios-celebrate-40-years-of-filmmaking-and-record-breaking; https://en.wikipedia.org/wiki/List_of_Pixar_films"
+    correct:
+      - text: "Toy Story"
+        why: "A 1995 film, considered the first fully computer-animated feature film."
+      - text: "Finding Nemo"
+        why: "This 2003 film won the Oscar for Best Animated Feature."
+      - text: "The Incredibles"
+        why: "A 2004 film on the list of Pixar films."
+      - text: "Ratatouille"
+        why: "A 2007 film on the list of Pixar films."
+      - text: "WALL-E"
+        why: "A 2008 film on the list of Pixar films."
+      - text: "Inside Out"
+        why: "A 2015 film on the list of Pixar films."
+      - text: "Coco"
+        why: "A 2017 film on the list of Pixar films."
+    wrong:
+      - text: "Shrek"
+        why: "Not on the list of Pixar films."
+      - text: "Frozen"
+        why: "Not on the list of Pixar films."
+      - text: "The Lion King"
+        why: "Not on the list of Pixar films."
+      - text: "Ice Age"
+        why: "Not on the list of Pixar films."
+      - text: "Despicable Me"
+        why: "Not on the list of Pixar films."
+      - text: "Madagascar"
+        why: "Not on the list of Pixar films."
+      - text: "How to Train Your Dragon"
+        why: "Not on the list of Pixar films."
+
+  - id: kreslene-postavy-looney-tunes
+    basis: "9e020f7b"
+    type: pick
+    prompt: "Which of these cartoon characters belong to Warner Bros.' Looney Tunes?"
+    difficulty: 1
+    source: "https://www.avclub.com/looney-tunes-best-characters-ranked-1850290213; https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters"
+    correct:
+      - text: "Bugs Bunny"
+        why: "On the list of Looney Tunes characters; he debuted in 1940 in the short A Wild Hare."
+      - text: "Daffy Duck"
+        why: "On the list of Looney Tunes characters and one of the main stars of the series."
+      - text: "Porky Pig"
+        why: "On the list of Looney Tunes characters."
+      - text: "Sylvester"
+        why: "On the list of Looney Tunes characters."
+      - text: "Tweety"
+        why: "On the list of Looney Tunes characters."
+      - text: "Wile E. Coyote"
+        why: "On the list of Looney Tunes characters."
+      - text: "Tasmanian Devil (Taz)"
+        why: "On the list of Looney Tunes characters."
+    wrong:
+      - text: "Mickey Mouse"
+        why: "The mascot of The Walt Disney Company, not of Warner Bros."
+      - text: "Donald Duck"
+        why: "A character from Walt Disney's world."
+      - text: "Tom and Jerry"
+        why: "Created in 1940 at the MGM studio by William Hanna and Joseph Barbera."
+      - text: "Scooby-Doo"
+        why: "Created in 1969 at the Hanna-Barbera studio."
+      - text: "Fred Flintstone"
+        why: "The main character of The Flintstones, made by Hanna-Barbera."
+      - text: "Goofy"
+        why: "A character from Walt Disney's world."
+
+  - id: kapely-velka-britania
+    basis: "4f7d8a4f"
+    type: pick
+    prompt: "Which of these famous music groups come from the United Kingdom?"
+    difficulty: 1
+    source: "https://www.rockhall.com/inductees/beatles; https://www.vam.ac.uk/mused/music/7-fabulous-facts-about-queen/; https://www.biography.com/musicians/a70011206/rolling-stones-origin-story; https://archive.pinkfloyd.com/history/biography; https://artsandculture.google.com/story/hAWB13UlX5S1Jw; https://www.vam.ac.uk/mused/music/oasis-all-you-need-to-know; https://planetradio.co.uk/absolute-radio/music/news/coldplay-career; https://en.wikipedia.org/wiki/The_Beatles"
+    correct:
+      - text: "The Beatles"
+        why: "A four-piece from Liverpool."
+      - text: "Queen"
+        why: "Formed in London in 1970."
+      - text: "The Rolling Stones"
+        why: "Formed in London in 1962."
+      - text: "Pink Floyd"
+        why: "Formed in London in 1965."
+      - text: "Depeche Mode"
+        why: "Formed in Basildon, England, and played their first gig together in 1980."
+      - text: "Coldplay"
+        why: "Formed in London, where the members met at UCL (in 1996)."
+      - text: "Oasis"
+        why: "Formed in Manchester in 1991."
+    wrong:
+      - text: "ABBA"
+        why: "Formed in 1972 in Stockholm, Sweden."
+      - text: "U2"
+        why: "Formed in 1976 in Dublin, Ireland."
+      - text: "AC/DC"
+        why: "Formed in 1973 in Sydney, Australia."
+      - text: "Nirvana"
+        why: "Formed in 1987 in Aberdeen, in the US state of Washington."
+      - text: "Metallica"
+        why: "Formed in 1981 in Los Angeles, USA."
+      - text: "Rammstein"
+        why: "Formed in 1994 in Berlin, Germany."
+      - text: "Daft Punk"
+        why: "Formed in 1993 in Paris, France."
+
+  - id: hity-90-rokov
+    basis: "16b58538"
+    type: pick
+    prompt: "Which of these worldwide hits were first released as a single in the 1990s (1990–1999)?"
+    difficulty: 2
+    source: "https://www.officialcharts.com/songs/nirvana-smells-like-teen-spirit/; https://www.officialcharts.com/songs/oasis-wonderwall/; https://www.officialcharts.com/songs/spice-girls-wannabe/; https://www.officialcharts.com/songs/aqua-barbie-girl/; https://www.officialcharts.com/songs/cher-believe/; https://www.billboard.com/music/rock/nirvana-smells-like-teen-spirit-25th-anniversary-7503611/; https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit"
+    correct:
+      - text: "Nirvana – Smells Like Teen Spirit"
+        why: "Released as a single on 10 September 1991."
+      - text: "R.E.M. – Losing My Religion"
+        why: "Released in early 1991 (it entered the UK chart in March 1991)."
+      - text: "Oasis – Wonderwall"
+        why: "Released in 1995, it reached number 2 in the UK."
+      - text: "Spice Girls – Wannabe"
+        why: "The group's debut single came out in 1996 and topped the UK chart for seven weeks."
+      - text: "Aqua – Barbie Girl"
+        why: "Released in April 1997."
+      - text: "Cher – Believe"
+        why: "Released in 1998, it was the best-selling single of the year in the UK."
+    wrong:
+      - text: "Eminem – Stan"
+        why: "Not released until 20 November 2000."
+      - text: "Avril Lavigne – Complicated"
+        why: "Not released until 11 March 2002."
+      - text: "The White Stripes – Seven Nation Army"
+        why: "Not released until February 2003."
+      - text: "Michael Jackson – Billie Jean"
+        why: "Released back on 2 January 1983."
+      - text: "a-ha – Take On Me"
+        why: "The first version came out in 1984 and a new version in 1985."
+      - text: "Queen – Bohemian Rhapsody"
+        why: "Released back in 1975."
+
+  - id: eurovizia-vitazne-krajiny
+    basis: "30663ead"
+    type: pick
+    prompt: "Which of these countries have won the Eurovision Song Contest at least once?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.officialcharts.com/chart-news/every-winner-of-the-eurovision-song-contest/; https://www.guinnessworldrecords.com/world-records/74217-most-successful-eurovision-country; https://www.rte.ie/entertainment/2026/0516/1573733-bulgaria-wins-eurovision-song-contest-in-vienna/; https://en.wikipedia.org/wiki/List_of_Eurovision_Song_Contest_winners"
+    correct:
+      - text: "Sweden"
+        why: "Has won seven times (1974 to 2023)."
+      - text: "Ireland"
+        why: "Has won seven times (1970 to 1996), including 1992, 1993 and 1994."
+      - text: "Ukraine"
+        why: "Has won three times (2004, 2016 and 2022)."
+      - text: "Austria"
+        why: "Has won three times (1966, 2014 and 2025)."
+      - text: "Finland"
+        why: "Has won once, in 2006."
+      - text: "Serbia"
+        why: "Has won once, in 2007."
+      - text: "Bulgaria"
+        why: "Has won once, in 2026."
+    wrong:
+      - text: "Slovakia"
+        why: "Not on the list of winners."
+      - text: "Czechia"
+        why: "Not on the list of winners."
+      - text: "Poland"
+        why: "Not on the list of winners."
+      - text: "Croatia"
+        why: "Not on the list of winners."
+      - text: "Iceland"
+        why: "Not on the list of winners; it has finished second twice."
+      - text: "Malta"
+        why: "Not on the list of winners."
+      - text: "Lithuania"
+        why: "Not on the list of winners."
+
+  - id: videohry-80-roky
+    basis: "17323da0"
+    type: pick
+    prompt: "Which of these famous video games or game series started in the 1980s (1980–1989)?"
+    difficulty: 2
+    source: "https://www.historyhit.com/gaming/1980s-pre-playstation-state-of-play/; https://news.ubisoft.com/en-gb/article/6yLrRf7b0U1MBYxmlxE225/prince-of-persia-35th-anniversary---a-look-back-at-the-original-game; https://en.wikipedia.org/wiki/Pac-Man"
+    correct:
+      - text: "Pac-Man"
+        why: "Namco's arcade game came out in 1980."
+      - text: "Donkey Kong"
+        why: "A 1981 arcade game that introduced Nintendo's most famous mascot."
+      - text: "Super Mario Bros."
+        why: "Released in Japan in 1985 on the Famicom console."
+      - text: "Tetris"
+        why: "Created by the Soviet programmer Alexey Pajitnov in the mid-1980s (1984–1985)."
+      - text: "The Legend of Zelda"
+        why: "Released in Japan in 1986 on the Famicom."
+      - text: "Final Fantasy"
+        why: "Released in Japan in 1987."
+      - text: "Prince of Persia"
+        why: "Released in North America on 3 October 1989 for the Apple II computer."
+    wrong:
+      - text: "Sonic the Hedgehog"
+        why: "Released in 1991."
+      - text: "Mortal Kombat"
+        why: "The arcade game came out in August 1992."
+      - text: "Doom"
+        why: "Released on 10 December 1993."
+      - text: "Warcraft"
+        why: "The first game (Orcs & Humans) came out on 15 November 1994."
+      - text: "Tomb Raider"
+        why: "The first game came out in 1996."
+      - text: "Pokémon"
+        why: "The first games (Red and Green) came out in Japan on 27 February 1996."
+      - text: "Grand Theft Auto (GTA)"
+        why: "The first game came out in Europe on 28 November 1997."
+
+  - id: vreckove-herne-konzoly
+    basis: "cb5a7024"
+    adapted: "\"PlayStation Portable (PSP)\" shortened to \"PSP\": the word \"Portable\" gives the answer away in English."
+    type: pick
+    prompt: "Which of these are handheld game consoles rather than home consoles?"
+    difficulty: 1
+    source: "https://www.denofgeek.com/games/the-evolution-of-handheld-video-gaming-in-17-consoles/; https://en.wikipedia.org/wiki/Handheld_game_console"
+    correct:
+      - text: "Game Boy"
+        why: "Released in 1989."
+      - text: "Sega Game Gear"
+        why: "Released in 1990 (in Japan)."
+      - text: "Nintendo DS"
+        why: "Released in 2004."
+      - text: "PSP"
+        why: "Released in 2004 (in Japan)."
+      - text: "Nintendo 3DS"
+        why: "Released in 2011."
+      - text: "PlayStation Vita"
+        why: "Released in 2011."
+    wrong:
+      - text: "Atari 2600"
+        why: "A home console from 1977 that plugs into a TV."
+      - text: "Nintendo 64"
+        why: "A home console from 1996."
+      - text: "PlayStation 2"
+        why: "A home console."
+      - text: "GameCube"
+        why: "A home console from 2001."
+      - text: "Xbox 360"
+        why: "A home console from 2005."
+
+  - id: order-herne-konzoly
+    basis: "44ff3464"
+    type: order
+    prompt: "Put these game consoles in order of first release, oldest first."
+    direction: asc
+    difficulty: 2
+    source: "https://press.nintendo.com/en-CA/CompanyHistory; https://www.history.com/this-day-in-history/december-3/sony-playstation-released; https://computinghistory.org.uk/det/71805/Atari%20launches%20the%20VCS/2600%20console; https://www.pen-and-sword.co.uk/anniversary/700/Sega-Mega-Drive-released; https://windowscentral.com/xbox-360-10-years-old-today-while-xbox-one-celebrates-its-2nd-birthday; https://en.wikipedia.org/wiki/History_of_video_game_consoles"
+    note: "Mega Drive – https://en.wikipedia.org/wiki/Sega_Genesis"
+    items:
+      - text: "Atari 2600"
+        value: 1977
+        why: "Released in 1977 as the Atari VCS; it only got the name Atari 2600 in 1982."
+      - text: "NES (Famicom)"
+        value: 1983
+        why: "Released in Japan in 1983 as the Famicom, and in North America in 1985 as the NES."
+      - text: "PlayStation"
+        value: 1994
+        why: "Released in Japan on 3 December 1994."
+      - text: "Sega Mega Drive (Genesis)"
+        value: 1988
+        why: "Released in Japan in October 1988, and not until 1990 in Europe."
+      - text: "Xbox 360"
+        value: 2005
+        why: "Released on 22 November 2005."
+      - text: "Nintendo Wii"
+        value: 2006
+        why: "Released in November 2006."
+
+  - id: order-filmy-trzby
+    basis: "f86a9210"
+    type: order
+    prompt: "Put these box-office hits in order of worldwide cinema takings, highest first (not adjusted for inflation)."
+    direction: desc
+    unit: "billion USD"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/; https://en.wikipedia.org/wiki/List_of_highest-grossing_films"
+    items:
+      - text: "Avatar (2009)"
+        value: 2.92
+        label: "$2.92 billion"
+        why: "Grossed about $2,923,700,000."
+      - text: "Titanic (1997)"
+        value: 2.26
+        label: "$2.26 billion"
+        why: "Grossed about $2,264,800,000."
+      - text: "Inside Out 2 (2024)"
+        value: 1.7
+        label: "$1.70 billion"
+        why: "Grossed about $1,698,900,000."
+      - text: "Barbie (2023)"
+        value: 1.45
+        label: "$1.45 billion"
+        why: "Grossed about $1,447,100,000."
+
+  - id: order-serialy-premiera
+    basis: "5ce12af4"
+    type: order
+    prompt: "Put these famous TV series in order of their TV premiere, earliest first."
+    direction: asc
+    difficulty: 1
+    source: "https://www.historyhit.com/culture/first-episode-simpsons-airs/; https://www.history.com/this-day-in-history/september-22/friends-debuts; https://interviews.televisionacademy.com/shows/how-i-met-your-mother; https://blog.sitcomsonline.com/2007/09/cbs-fall-pilot-review-big-bang-theory.html; https://www.hollywoodreporter.com/news/breaking-bad-first-episode-thrs-815936; https://cordcuttersnews.com/14-years-ago-today-game-of-thrones-premieres-on-hbo/; https://en.wikipedia.org/wiki/The_Simpsons"
+    items:
+      - text: "The Simpsons"
+        value: 1989
+        why: "The series premiered on 17 December 1989."
+      - text: "Friends"
+        value: 1994
+        why: "The series premiered on 22 September 1994."
+      - text: "How I Met Your Mother"
+        value: 2005
+        why: "The series premiered on 19 September 2005."
+      - text: "The Big Bang Theory"
+        value: 2007
+        why: "The series premiered on 24 September 2007."
+      - text: "Breaking Bad"
+        value: 2008
+        why: "The series premiered on 20 January 2008."
+      - text: "Game of Thrones"
+        value: 2011
+        why: "The series premiered on 17 April 2011."
+
+  - id: rok-prvy-star-wars
+    basis: "fe232a98"
+    type: number
+    prompt: "In which year did the very first Star Wars film (later subtitled A New Hope) open in American cinemas?"
+    answer: 1977
+    scale: linear
+    tolerance: 2
+    difficulty: 1
+    why: "The film opened on 25 May 1977; the subtitle Episode IV – A New Hope was added only for a later release."
+    source: "https://www.starwars.com/films/star-wars-episode-iv-a-new-hope; https://sk.wikipedia.org/wiki/Hviezdne_vojny_(film)"
+
+  - id: pocet-epizod-priatelia
+    basis: "68e71b2b"
+    type: number
+    prompt: "How many episodes are there in total across all 10 seasons of Friends (not counting the 2021 reunion special)?"
+    answer: 236
+    unit: "episodes"
+    scale: linear
+    tolerance: 10
+    difficulty: 2
+    why: "The series ran from 1994 to 2004, with ten seasons and 236 episodes."
+    source: "https://www.looper.com/1366545/friends-how-many-episodes-total/; https://en.wikipedia.org/wiki/List_of_Friends_episodes"
+
+  - id: pocet-pokemonov-prva-generacia
+    basis: "582e284d"
+    type: number
+    prompt: "How many Pokémon species made up the original first generation (in the Pokédex from Bulbasaur to Mew)?"
+    answer: 151
+    unit: "Pokémon"
+    scale: linear
+    tolerance: 5
+    difficulty: 2
+    why: "The first generation has 151 species, from Bulbasaur (No. 1) to Mew (No. 151)."
+    source: "https://www.serebii.net/pokemon/gen1pokemon.shtml; https://pokemondb.net/pokedex/game/red-blue-yellow; https://en.wikipedia.org/wiki/List_of_generation_I_Pok%C3%A9mon"
+
+  - id: predaje-playstation-2
+    basis: "8aa8b845"
+    type: number
+    prompt: "How many million PlayStation 2 consoles have been sold worldwide (the best-selling console in history)?"
+    answer: 160
+    unit: "million units"
+    scale: log
+    tolerance: 0.1
+    difficulty: 3
+    asOf: "2026-11"
+    why: "Sony confirmed the figure of 160 million in November 2024, on its website for PlayStation's 30th anniversary."
+    source: "https://digitaltrends.com/gaming/playstation-ps2-sales-numbers-160-million; https://en.wikipedia.org/wiki/PlayStation_2"
+
+  - id: priatelia-kaviaren
+    basis: "0a00eb4d"
+    type: choice
+    prompt: "What is the name of the New York coffee house where the gang in Friends regularly meets?"
+    difficulty: 1
+    source: "https://www.hollywoodreporter.com/lifestyle/real-estate/friends-tv-series-filming-locations-1234959673/; https://en.wikipedia.org/wiki/Friends"
+    correct:
+      text: "Central Perk"
+      why: "The coffee house where the gang regularly met; its set can now be seen on the Warner Bros. Studio Tour."
+    wrong:
+      - text: "Central Park Café"
+        why: "That is not what the coffee house in the series is called."
+      - text: "Monk's Café"
+        why: "That is not what the coffee house in the series is called."
+      - text: "Coffee Bean"
+        why: "That is not what the coffee house in the series is called."
+
+  - id: mario-povodne-meno
+    basis: "075ce57a"
+    type: choice
+    prompt: "What was Mario called when he first appeared, in the 1981 arcade game Donkey Kong?"
+    difficulty: 2
+    source: "https://www.mentalfloss.com/fun/video-games/13-things-you-might-not-know-about-donkey-kong; https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)"
+    correct:
+      text: "Jumpman"
+      why: "He was Jumpman in the original arcade game; the name Mario came from Mario Segale, the landlord of Nintendo of America."
+    wrong:
+      - text: "Plumber Joe"
+        why: "He was not called that; besides, in Donkey Kong he was a carpenter."
+      - text: "Luigi"
+        why: "Luigi does not appear in Donkey Kong at all; he debuted in Mario Bros. (1983)."
+      - text: "Red Cap"
+        why: "He was not called that; he got a red cap so that no hair had to be drawn."
