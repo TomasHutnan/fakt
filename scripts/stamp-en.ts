@@ -26,11 +26,14 @@ const basis = new Map(sk.questions.map((q) => [q.id, basisOf(q)]));
 const done: string[] = [];
 
 const out: string[] = [];
+let indent = "";
 let stamping = false; // inside a card that gets a new basis: its old line is dropped
 for (const line of text.split(/\r?\n/)) {
   const id = /^( *)- id: *["']?([a-z0-9-]+)["']? *$/.exec(line);
+  if (line.startsWith(`${indent}- `)) stamping = false; // the next card
+  if (id) indent = id[1]!;
   if (id) stamping = basis.has(id[2]!) && (only.length ? only.includes(id[2]!) : !known[id[2]!]);
-  else if (stamping && /^ *basis:/.test(line)) continue;
+  else if (stamping && line.startsWith(`${indent}  basis:`)) continue;
   out.push(line);
   if (id && stamping) {
     out.push(`${id[1]}  basis: "${basis.get(id[2]!)}"`);

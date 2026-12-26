@@ -65,14 +65,14 @@ const MEASURES: Record<string, string> = Object.fromEntries(
     W: "W", kW: "kW", MW: "MW", GW: "GW", kWh: "kWh", MWh: "MWh", kB: "kB", MB: "MB", GB: "GB", TB: "TB",
     EUR: "€ eur euro euros", eurocent: "eurocentov cents", USD: "USD $ dolárov dollars", GBP: "GBP £ libier pounds", CZK: "Kč CZK", CSK: "Kčs", SKK: "Sk korún koruna korunas", BTC: "BTC",
     SHU: "SHU",
-  }).flatMap(([name, words]) => words.split(" ").map((w) => [w, name])),
+  }).flatMap(([name, words]) => [name, ...words.split(" ")].map((w) => [w, name])),
 );
 
 /** The measures in a unit, in canonical names: "mil. km2" and "million km²" are both "million km²". */
 export function unitKey(unit: string): string {
   return unit
     .replace(/\bm n\. m\./, "m")
-    .split(/\s+|(?<=\p{L}{1,2})\/(?=rok|year)/u)
+    .split(/\s+|\/(?=rok|year)/)
     .map((w) => MEASURES[w] ?? (w === "rok" ? "year" : ""))
     .filter(Boolean)
     .join(" ");
@@ -80,7 +80,8 @@ export function unitKey(unit: string): string {
 
 function unitError(sk: string | undefined, en: string | undefined): boolean {
   // A year card ("rok", "rok narodenia") needs no unit in English.
-  if (!sk || /^rok( |$)/.test(sk)) return !!en && unitKey(en).replace(/^year$/, "") !== "";
+  if (!sk) return !!en;
+  if (/^rok( |$)/.test(sk)) return !!en && unitKey(en).replace(/^year$/, "") !== "";
   return !en || unitKey(sk) !== unitKey(en);
 }
 
