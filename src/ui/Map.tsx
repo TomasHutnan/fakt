@@ -205,6 +205,7 @@ export function MapInput({ map, color, onSubmit, onDraft }: { map: MapId; color:
         onPointerMove={(e) => down && e.isPrimary && follow(e)}
         onPointerUp={(e) => e.isPrimary && setDown(false)}
         onPointerCancel={(e) => e.isPrimary && setDown(false)}
+        onLostPointerCapture={(e) => e.isPrimary && setDown(false)}
         onKeyDown={onKey}
       >
         <div class="map__window">

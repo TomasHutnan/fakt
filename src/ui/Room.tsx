@@ -148,7 +148,8 @@ export function RoomBody(props: RoomBodyProps) {
     case "choosePack":
       return <RoomPackPick {...props} banner={banner} />;
     case "question":
-      return <Question {...props} banner={banner} />;
+      // A new card starts clean, even when a reconnect skips the answers in between.
+      return <Question key={view.card?.key} {...props} banner={banner} />;
     case "reveal":
       return <RoomReveal {...props} banner={banner} />;
     case "over":
@@ -1086,7 +1087,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
     );
   }
   return (
-    <div class={`screen screen--tv screen--tv-${view.phase}`} style={{ zoom, height: `${height}px` }}>
+    <div class={`screen screen--tv screen--tv-${view.phase}`} style={{ zoom, height: `${height}px`, "--tv-height": `${height}px` }}>
       <TvTools onLeave={onLeave} />
       {banner}
       {body}

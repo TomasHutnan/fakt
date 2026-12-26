@@ -238,8 +238,8 @@
 .map__loupe::before, .map__loupe::after { content: ""; position: absolute; left: 50%; top: 50%; background: #d3202a; }
 .map__loupe::before { width: 2px; height: 26px; margin: -13px 0 0 -1px; }
 .map__loupe::after { width: 26px; height: 2px; margin: -1px 0 0 -13px; }
-/* Big screen: the whole map fits above the fold. */
-.screen--tv .map__frame { max-width: min(100%, calc(46vh * var(--map-ratio, 1))); margin-inline: auto; }
+/* Big screen: the whole map fits above the fold (vh would ignore the zoom of the screen). */
+.screen--tv .map__frame { max-width: min(100%, calc(0.46 * var(--tv-height, 100vh) * var(--map-ratio, 1))); margin-inline: auto; }
 
 /* "Which is more": two options side by side */
 :where(.options--compare) { grid-template-columns: 1fr 1fr; }
