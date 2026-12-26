@@ -260,7 +260,7 @@
 /* Big screen: the whole map fits above the fold (vh would ignore the zoom of the screen). */
 .screen--tv .map__frame { max-width: min(100%, calc(0.46 * var(--tv-height, 100vh) * var(--map-ratio, 1))); margin-inline: auto; }
 /* Where the browser can measure it: as tall as the space the question leaves, or most of it next to the results (the reason goes below). */
-@supports (container-type: size) {
+@supports (container-type: size) and selector(:has(*)) {
   .screen--tv > :is(.q--map, .q--country).tv-card { flex: 1 1 auto; }
   .screen--tv :is(.q--map, .q--country) .autoscroll:has(.map__frame) { container-type: size; }
   .screen--tv :is(.q--map, .q--country) .map__frame { max-width: min(100%, calc((100cqh - 4px) * var(--map-ratio, 1))); }
