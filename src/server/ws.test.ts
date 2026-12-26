@@ -7,10 +7,11 @@ import { DEFAULT_ROOM_SETTINGS, type RoomSettings, type RoomView } from "../engi
 import { PROTOCOL, WS_PATH, type ServerMessage } from "../net/protocol.ts";
 import { Hub } from "./rooms.ts";
 import { PACK } from "./rooms.test.ts";
+import { allBut } from "../engine/game.ts";
 import { attachRooms } from "./ws.ts";
 
 const ORIGIN = "https://fakt.test";
-const SETTINGS: RoomSettings = { ...DEFAULT_ROOM_SETTINGS, mode: "classic", rounds: 2, packIds: ["t"], lastPicks: false };
+const SETTINGS: RoomSettings = { ...DEFAULT_ROOM_SETTINGS, offFormats: allBut("pick"), rounds: 2, packIds: ["t"], lastPicks: false };
 
 let server: Server;
 let hub: Hub;

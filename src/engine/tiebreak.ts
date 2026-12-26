@@ -17,7 +17,7 @@ export function tiedLeaders(scores: number[]): number[] {
 
 /**
  * Key of the tie-break question: the next number question still in the deck, or else
- * (Classic decks hold no number questions) one from the enabled packs, chosen by the
+ * (number cards can be switched off) one from the enabled packs, chosen by the
  * seed, avoiding `avoid` (cards played or seen) while any other is left. Null when the
  * packs have none.
  */

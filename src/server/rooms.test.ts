@@ -4,6 +4,7 @@ import type { PickCard } from "../engine/cards.ts";
 import { ANSWER_SECONDS, DEFAULT_ROOM_SETTINGS, GRACE_MS, type ClientAction, type RoomSettings, type RoomView } from "../engine/room.ts";
 import { CODE_ALPHABET, PROTOCOL, type ServerMessage } from "../net/protocol.ts";
 import { cleanSettings } from "../engine/room.ts";
+import { allBut } from "../engine/game.ts";
 import { CLOSE, Hub } from "./rooms.ts";
 
 const opt = (text: string) => ({ text, why: `${text} why` });
@@ -24,7 +25,7 @@ export const PACK: Pack = {
     wrong: ["v", "w", "x", "y", "z", "q"].map(opt),
   })),
 };
-const SETTINGS: RoomSettings = { ...DEFAULT_ROOM_SETTINGS, mode: "classic", rounds: 3, packIds: ["t"], lastPicks: false };
+const SETTINGS: RoomSettings = { ...DEFAULT_ROOM_SETTINGS, offFormats: allBut("pick"), rounds: 3, packIds: ["t"], lastPicks: false };
 
 /** A connection that records what the hub sends. */
 class FakeConn {
@@ -233,7 +234,7 @@ describe("cleanSettings", () => {
     expect(cleanSettings({ ...SETTINGS, difficulties: [1, 1, 2], packIds: ["t", "t"] })).toEqual({ ...SETTINGS, difficulties: [1, 2], packIds: ["t"] });
   });
   it("rejects anything odd", () => {
-    for (const patch of [{ mode: "x" }, { rounds: 1.5 }, { target: -1 }, { wipe: "never" }, { pace: "slow" }, { difficulties: [] }, { difficulties: [4] }, { packIds: [] }, { packIds: [1] }, { showCorrectCount: "yes" }, { lastPicks: 1 }]) {
+    for (const patch of [{ offFormats: "pick" }, { rounds: 1.5 }, { target: -1 }, { wipe: "never" }, { pace: "slow" }, { difficulties: [] }, { difficulties: [4] }, { packIds: [] }, { packIds: [1] }, { showCorrectCount: "yes" }, { lastPicks: 1 }]) {
       expect(cleanSettings({ ...SETTINGS, ...patch }), JSON.stringify(patch)).toBeNull();
     }
     expect(cleanSettings(null)).toBeNull();

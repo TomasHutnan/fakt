@@ -4,6 +4,8 @@
 // creation limits for repeated runs, e.g. FAKT_ROOMS_PER_IP=50 FAKT_CREATES_PER_10MIN=100.
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
+import { allBut } from "../src/engine/game.ts";
+import { sk } from "../src/ui/sk.ts";
 import { chromium, type Browser, type Page } from "playwright";
 
 const base = process.argv[2] ?? "http://localhost:8080/";
@@ -25,14 +27,15 @@ async function phone(b: Browser, label: string, viewport = { width: 390, height:
   return page;
 }
 
-async function createRoom(host: Page, mode: "Mix" | "Klasika", pace: string, rounds: string): Promise<string> {
+async function createRoom(host: Page, mode: "Mix" | "Výber", pace: string, rounds: string): Promise<string> {
   await host.goto(base);
   await host.evaluate(() => localStorage.clear());
   await host.goto(base);
   await host.getByRole("button", { name: "Nová hra" }).click();
   await host.getByRole("button", { name: "Každý na svojom" }).click();
   await host.locator("#room-name").fill("Jano");
-  await host.getByRole("button", { name: mode, exact: true }).click();
+  // All question types are on at first; "Výber" leaves only the pick cards.
+  if (mode === "Výber") for (const f of allBut("pick")) await host.locator("#formats").getByRole("button", { name: sk.formatNames[f], exact: true }).click();
   await host.getByRole("button", { name: rounds }).click();
   await host.getByRole("button", { name: pace, exact: true }).click();
   await host.getByRole("button", { name: "Vytvoriť hru" }).click();
@@ -129,7 +132,7 @@ async function scores(p: Page): Promise<string> {
   return (await p.locator(".scoreboard").innerText()).replace(/\s+/g, " ");
 }
 
-async function playRoom(mode: "Mix" | "Klasika", pace: string) {
+async function playRoom(mode: "Mix" | "Výber", pace: string) {
   const host = await phone(browser, "host");
   const zuzka = await phone(browser, "zuzka");
   const miro = await phone(browser, "miro");
@@ -192,6 +195,13 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
   await host.locator("#lobby-length").getByRole("button", { name: "20 kôl" }).click();
   await zuzka.locator(".field__hint", { hasText: "20 kôl" }).waitFor();
   if (shots) await host.screenshot({ path: join(shots, `lobby-settings-${mode}.png`), fullPage: true });
+  if (mode === "Mix") {
+    // Three quick taps on question types all count, and one tap turns everything back on.
+    for (const name of ["Mapa", "Krajina", "Číslo"]) await host.locator("#lobby-formats").getByRole("button", { name, exact: true }).click();
+    await zuzka.locator(".field__hint", { hasText: "4 zo 7 typov otázok" }).waitFor();
+    await host.getByRole("button", { name: "Zapnúť všetky" }).click();
+    await zuzka.locator(".field__hint", { hasText: "Všetky typy otázok" }).waitFor();
+  } else await zuzka.locator(".field__hint", { hasText: "Výber · " }).waitFor();
   await host.locator("#lobby-length").getByRole("button", { name: "10 kôl" }).click();
   await zuzka.locator(".field__hint", { hasText: "10 kôl" }).waitFor();
 
@@ -287,7 +297,7 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
 }
 
 await playRoom("Mix", "Bez limitu");
-await playRoom("Klasika", "Rýchlo");
+await playRoom("Výber", "Rýchlo");
 // About one Mix game in four deals no number card, so no bets: play on until some come.
 for (let i = 0; !bets && !errors.length && i < 4; i++) await playRoom("Mix", "Bez limitu");
 await browser.close();

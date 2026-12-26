@@ -115,7 +115,7 @@ function game(type: "pick" | "order" | "number" | "choice" | "map" | "country"):
   const pack: Pack = { ...DEMO_PACK, questions: DEMO_PACK.questions.filter((q) => q.type === type) };
   const s = newGame({
     players,
-    settings: { ...DEFAULT_SETTINGS, mode: "mix", packIds: ["demo"] },
+    settings: { ...DEFAULT_SETTINGS, packIds: ["demo"] },
     packs: [pack],
     seen: new Set(),
     seed: 4,
@@ -227,7 +227,7 @@ function roomWith(type: "pick" | "number" | "choice" | "order"): { s: RoomState;
     code: "KTVR",
     hostId: "jano",
     hostName: "Jano",
-    settings: { ...DEFAULT_ROOM_SETTINGS, packIds: ["demo"], mode: "mix", rounds: 10 },
+    settings: { ...DEFAULT_ROOM_SETTINGS, packIds: ["demo"], rounds: 10 },
     packs,
     seen: [],
     seed: 3,

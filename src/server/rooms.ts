@@ -13,6 +13,7 @@ import {
   type RoomSettings,
   type RoomState,
 } from "../engine/room.ts";
+import { allBut } from "../engine/game.ts";
 import { CODE_ALPHABET, CODE_LENGTH, isCode, normalizeCode, PROTOCOL, type ClientMessage, type ErrorCode, type ServerMessage } from "../net/protocol.ts";
 
 // All rooms of this process. Transport-agnostic: a connection is anything that can
@@ -529,7 +530,12 @@ export class Hub {
       pickedBy: r.state.pickedBy ?? null,
       tiebreak: r.state.tiebreak ?? null,
       paused: r.state.paused ?? null,
-      settings: { ...r.state.settings, lastPicks: r.state.settings?.lastPicks ?? false },
+      settings: {
+        ...r.state.settings,
+        lastPicks: r.state.settings?.lastPicks ?? false,
+        // Rooms from before question types could be chosen had a Classic mode with pick cards only.
+        ...((r.state.settings as { mode?: string } | undefined)?.mode === "classic" ? { offFormats: allBut("pick") } : {}),
+      },
       players: r.state.players.map((p) => ({ ...p, connected: false })),
     };
     if ((state.phase === "question" || state.phase === "bet" || state.phase === "choosePack" || state.phase === "reveal") && state.deadline != null) state = { ...state, deadline: Math.max(state.deadline, now + 15_000) };

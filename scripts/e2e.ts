@@ -2,6 +2,7 @@
 // A scenario name (e.g. english, review, mix/2) runs just that one.
 // Needs a running server (npm run build && npx vite preview).
 import { chromium, type Page } from "playwright";
+import { allBut } from "../src/engine/game.ts";
 import { en } from "../src/ui/en.ts";
 import { sk, type Texts } from "../src/ui/sk.ts";
 
@@ -30,7 +31,7 @@ async function newPage(locale = "sk-SK"): Promise<Page> {
   return page;
 }
 
-async function playGame(page: Page, mode: "classic" | "mix", players: string[], revealEach: boolean, t: Texts = sk) {
+async function playGame(page: Page, mode: "picks" | "mix", players: string[], revealEach: boolean, t: Texts = sk) {
   await page.goto(base);
   await page.evaluate(() => localStorage.clear());
   await page.goto(base);
@@ -45,7 +46,8 @@ async function playGame(page: Page, mode: "classic" | "mix", players: string[], 
   while ((await inputs.count()) > players.length) await page.locator(".player-row .btn--icon").last().click();
   while ((await inputs.count()) < players.length) await page.getByRole("button", { name: t.addPlayer }).click();
   for (let i = 0; i < players.length; i++) await inputs.nth(i).fill(players[i]);
-  await page.getByRole("button", { name: mode === "classic" ? t.modeClassic : t.modeMix, exact: true }).click();
+  // All question types are on at first; "picks" leaves only the pick cards.
+  if (mode === "picks") for (const f of allBut("pick")) await page.locator("#formats").getByRole("button", { name: t.formatNames[f], exact: true }).click();
   await page.getByRole("button", { name: t.rounds(5) }).click();
   await page.getByRole("button", { name: t.start }).click();
   // Fail at once when the game cannot start (no questions), not after 400 idle steps.
@@ -194,12 +196,12 @@ async function dragFirstToLast(page: Page) {
 /** Independent scenarios, each on its own page; four run at a time. */
 const scenarios: { name: string; run: () => Promise<void> }[] = (
   [
-    ["classic", ["Ana", "Bo", "Cyril"], true],
+    ["picks", ["Ana", "Bo", "Cyril"], true],
     ["mix", ["Ana", "Bo"], true],
     ["mix", ["Ana", "Bo", "Cyril"], false],
     ["mix", ["Sólo"], true],
     ["mix", ["Sólo"], false],
-    ["classic", ["Sólo"], true],
+    ["picks", ["Sólo"], true],
   ] as const
 ).map(([mode, players, revealEach]) => ({
   name: `${mode}/${players.length}`,
@@ -220,7 +222,7 @@ scenarios.push({
   run: async () => {
     const page = await newPage();
     page.on("pageerror", (e) => errors.push(`review: ${e.message}`));
-    await playGame(page, "classic", ["Ana", "Bo"], true);
+    await playGame(page, "picks", ["Ana", "Bo"], true);
     await page.locator(".review__btn").first().click();
     // Leaving the screen sends the rating right away instead of after the delay.
     await page.getByRole("button", { name: "Domov" }).click();

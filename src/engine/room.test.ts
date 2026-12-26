@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Pack } from "../content/types.ts";
 import type { Card, NumberCard, OrderCard, PickCard } from "./cards.ts";
-import { DEFAULT_SETTINGS, newGame } from "./game.ts";
+import { allBut, DEFAULT_SETTINGS, newGame } from "./game.ts";
 import {
   allAnswered,
   ANSWER_SECONDS,
@@ -250,8 +250,8 @@ describe("room lobby", () => {
   it("lets the controller change the settings in the lobby, but not the packs", () => {
     const sim = new Sim(["Jano", "Zuzka"]);
     const packIds = sim.s.settings.packIds;
-    sim.act("h", { type: "settings", settings: { mode: "classic", rounds: 5, pace: "fast", wipe: "firstFree", showCorrectCount: true, lastPicks: false } });
-    expect(sim.s.settings).toEqual({ ...sim.s.settings, mode: "classic", rounds: 5, target: null, pace: "fast", wipe: "firstFree", showCorrectCount: true, lastPicks: false, packIds });
+    sim.act("h", { type: "settings", settings: { offFormats: allBut("pick"), rounds: 5, pace: "fast", wipe: "firstFree", showCorrectCount: true, lastPicks: false } });
+    expect(sim.s.settings).toEqual({ ...sim.s.settings, offFormats: allBut("pick"), rounds: 5, target: null, pace: "fast", wipe: "firstFree", showCorrectCount: true, lastPicks: false, packIds });
     sim.act("h", { type: "settings", settings: { target: 50 } });
     expect(sim.s.settings.target).toBe(50);
     // Packs cannot be changed, unknown keys are ignored.
@@ -265,7 +265,7 @@ describe("room lobby", () => {
     const sim = new Sim(["Jano", "Zuzka"]);
     for (const settings of [
       { rounds: 0 },
-      { mode: "bluff" },
+      { offFormats: "pick" },
       { difficulties: [] },
       { difficulties: [3] }, // no question of difficulty 3 in the pack
       null,
@@ -275,9 +275,9 @@ describe("room lobby", () => {
       sim.act("h", { type: "settings", settings: settings as never });
       expect(sim.s, JSON.stringify(settings)).toBe(before);
     }
-    // Classic plays only pick cards: the pack has none of difficulty 2.
+    // The pack has no pick cards of difficulty 2.
     const before = sim.s;
-    sim.act("h", { type: "settings", settings: { mode: "classic", difficulties: [2] } });
+    sim.act("h", { type: "settings", settings: { offFormats: allBut("pick"), difficulties: [2] } });
     expect(sim.s).toBe(before);
     sim.act("p1", { type: "settings", settings: { rounds: 5 } });
     expect(sim.s).toBe(before);
@@ -288,7 +288,7 @@ describe("room lobby", () => {
 
   it("tells only the controller in the lobby which difficulties have questions", () => {
     const sim = new Sim(["Jano", "Zuzka"]);
-    expect(viewFor(sim.s, "h", PACKS).playable).toEqual({ mix: [1, 2], classic: [1] });
+    expect(viewFor(sim.s, "h", PACKS).playable).toEqual({ pick: [1], number: [2], order: [2], chain: [2], choice: [1], map: [], country: [] });
     expect(viewFor(sim.s, "p1", PACKS).playable).toBeNull();
     expect(viewFor(sim.s, "h").playable).toBeNull();
     sim.act("h", { type: "start" });
@@ -309,7 +309,7 @@ describe("room lobby", () => {
 
 describe("room questions", () => {
   it("everyone answers the same card at once, then the card is revealed", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     expect(card.type).toBe("pick");
@@ -321,7 +321,7 @@ describe("room questions", () => {
   });
 
   it("press your luck in parallel: bust, bank and complete are independent", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     const right = card.options.map((o, i) => (o.correct ? i : -1)).filter((i) => i >= 0);
@@ -350,7 +350,7 @@ describe("room questions", () => {
   });
 
   it("ignores repeated picks, picks after finishing, banking with nothing and out-of-range options", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     const right = card.options.findIndex((o) => o.correct);
@@ -370,7 +370,7 @@ describe("room questions", () => {
   });
 
   it("wipe rule firstFree keeps points after a wrong pick", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", wipe: "firstFree" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), wipe: "firstFree" });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     const right = card.options.findIndex((o) => o.correct);
@@ -383,7 +383,7 @@ describe("room questions", () => {
   });
 
   it("closes on the deadline, banking unfinished pick turns; late answers are refused", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic", pace: "fast" });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick"), pace: "fast" });
     sim.act("h", { type: "start" });
     expect(sim.s.deadline).toBe(sim.now + ANSWER_SECONDS.fast.pick * 1000);
     const card = sim.s.card as PickCard;
@@ -406,7 +406,7 @@ describe("room questions", () => {
   });
 
   it("refuses answers after the deadline even before the tick arrives", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", pace: "fast" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), pace: "fast" });
     sim.act("h", { type: "start" });
     sim.now += ANSWER_SECONDS.fast.pick * 1000 + GRACE_MS + 1;
     const before = sim.s;
@@ -415,7 +415,7 @@ describe("room questions", () => {
   });
 
   it("with a pace the answers stay up for a while, then the room moves on", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", pace: "fast" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), pace: "fast" });
     sim.act("h", { type: "start" });
     sim.answerAll("best");
     expect(sim.s.phase).toBe("reveal");
@@ -429,7 +429,7 @@ describe("room questions", () => {
   });
 
   it("the host can pause the answers on show; the room waits until they resume", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", pace: "fast", rounds: 3 });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), pace: "fast", rounds: 3 });
     sim.act("h", { type: "start" });
     sim.answerAll("best");
     const left = REVEAL_SECONDS.fast.pick * 1000;
@@ -455,7 +455,7 @@ describe("room questions", () => {
   });
 
   it("the view carries the full length of the countdown, also after a pause and resume", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", pace: "fast", rounds: 3 });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), pace: "fast", rounds: 3 });
     sim.act("h", { type: "start" });
     expect(viewFor(sim.s, "p1").span).toBe(ANSWER_SECONDS.fast.pick * 1000);
     sim.answerAll("best");
@@ -470,7 +470,7 @@ describe("room questions", () => {
   });
 
   it("a tie-break is only announced when the packs hold a number question", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", rounds: 1, lastPicks: false });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), rounds: 1, lastPicks: false });
     sim.act("h", { type: "start" });
     expect(viewFor(sim.s, "h", PACKS).canTiebreak).toBe(true);
     expect(viewFor(sim.s, "h").canTiebreak).toBe(true);
@@ -479,7 +479,7 @@ describe("room questions", () => {
   });
 
   it("after a pause the clock gets back what was left, at least a few seconds", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", pace: "fast", rounds: 3 });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), pace: "fast", rounds: 3 });
     sim.act("h", { type: "start" });
     sim.answerAll("best");
     sim.now = sim.s.deadline! - 1000;
@@ -496,7 +496,7 @@ describe("room questions", () => {
   });
 
   it("without a time limit the question waits; the controller can close it", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", pace: "none" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), pace: "none" });
     sim.act("h", { type: "start" });
     expect(sim.s.deadline).toBeNull();
     sim.advance(10 * 60 * 1000);
@@ -512,7 +512,7 @@ describe("room questions", () => {
   });
 
   it("does not wait for players who dropped out, and keeps their seat", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     sim.raw({ type: "connect", id: "p2", connected: false });
     sim.answerAll("best");
@@ -527,7 +527,7 @@ describe("room questions", () => {
   });
 
   it("a player who joins mid-question can still answer it", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     sim.raw({ type: "join", id: "late", name: "Peťa" });
     expect(viewFor(sim.s, "late").card).not.toBeNull();
@@ -536,7 +536,7 @@ describe("room questions", () => {
   });
 
   it("kicking the last player who has not answered closes the question", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     const card = sim.s.card!;
     answerOne(sim, "h", card, "best");
@@ -547,7 +547,7 @@ describe("room questions", () => {
   });
 
   it("strangers cannot answer", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     const before = sim.s;
     sim.act("nobody", { type: "pick", option: 0 });
@@ -571,7 +571,7 @@ describe("room card formats", () => {
     }
     throw new Error("card kind never came up");
   }
-  const mix = () => new Sim(["Jano", "Zuzka", "Miro"], { mode: "mix", rounds: 20 });
+  const mix = () => new Sim(["Jano", "Zuzka", "Miro"], { rounds: 20 });
 
   it("order: points per right position, invalid arrangements refused", () => {
     const sim = mix();
@@ -683,14 +683,14 @@ describe("room card formats", () => {
     expect(last.find((r) => r.playerId === "h")).toMatchObject({ late: true });
     // p2 sent nothing and had no draft: a late miss.
     expect(last.find((r) => r.playerId === "p2")).toMatchObject({ late: true, hit: false });
-    const noTimer = new Sim(["Jano", "Zuzka"], { mode: "classic", pace: "none", rounds: 2 });
+    const noTimer = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), pace: "none", rounds: 2 });
     noTimer.act("h", { type: "start" });
     noTimer.answerAll("best");
     expect(noTimer.s.history[0].results.every((r) => r.late === undefined)).toBe(true);
   });
 
   it("a pick turn closed by the timer is banked and late; a silent player counts as banked with nothing", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic", pace: "fast", rounds: 3 });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick"), pace: "fast", rounds: 3 });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     sim.act("h", { type: "pick", option: card.options.findIndex((o) => o.correct) });
@@ -739,7 +739,7 @@ describe("room card formats", () => {
   });
 
   it("timers depend on the card kind", () => {
-    const sim = new Sim(["Jano"], { mode: "mix", pace: "calm", rounds: 20 });
+    const sim = new Sim(["Jano"], { pace: "calm", rounds: 20 });
     sim.act("h", { type: "start" });
     for (let i = 0; i < 9 && sim.s.phase === "question"; i++) {
       const c = sim.s.card!;
@@ -752,7 +752,7 @@ describe("room card formats", () => {
 
 describe("room rounds and game end", () => {
   it("waits for everyone to be ready, then deals the next card", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic", rounds: 3 });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick"), rounds: 3 });
     sim.act("h", { type: "start" });
     sim.answerAll();
     const first = sim.s.card!.key;
@@ -768,7 +768,7 @@ describe("room rounds and game end", () => {
   });
 
   it("disconnected players are not waited for on the reveal", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     sim.answerAll();
     sim.raw({ type: "connect", id: "p1", connected: false });
@@ -777,7 +777,7 @@ describe("room rounds and game end", () => {
   });
 
   it("plays the set number of rounds, never repeating a card, and ends", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "mix", rounds: 5 });
+    const sim = new Sim(["Jano", "Zuzka"], { rounds: 5 });
     sim.act("h", { type: "start" });
     const keys: string[] = [];
     while (sim.s.phase !== "over") {
@@ -796,7 +796,7 @@ describe("room rounds and game end", () => {
   });
 
   it("ends when the deck runs out before the set rounds", () => {
-    const sim = new Sim(["Jano"], { mode: "classic", rounds: 20 });
+    const sim = new Sim(["Jano"], { offFormats: allBut("pick"), rounds: 20 });
     sim.act("h", { type: "start" });
     expect(viewFor(sim.s, "h").totalRounds).toBe(6);
     let n = 0;
@@ -809,7 +809,7 @@ describe("room rounds and game end", () => {
   });
 
   it("target score: plays until someone reaches it", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", target: 20, rounds: 10 });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), target: 20, rounds: 10 });
     sim.act("h", { type: "start" });
     expect(viewFor(sim.s, "h").totalRounds).toBeNull();
     while (sim.s.phase !== "over") {
@@ -820,7 +820,7 @@ describe("room rounds and game end", () => {
   });
 
   it("again: back to the lobby with scores reset and fresh cards", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", rounds: 3 });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), rounds: 3 });
     sim.act("h", { type: "start" });
     while (sim.s.phase !== "over") {
       sim.answerAll("best");
@@ -845,7 +845,7 @@ describe("room rounds and game end", () => {
   });
 
   it("tie-break reveal: only the closer leader wins and is named, nobody is called exact", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", rounds: 1, lastPicks: false });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), rounds: 1, lastPicks: false });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     answerOne(sim, "h", card, "best");
@@ -865,7 +865,7 @@ describe("room rounds and game end", () => {
   });
 
   it("a player dropping out closes the question when everyone else has answered", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic", rounds: 3, pace: "none", lastPicks: false });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick"), rounds: 3, pace: "none", lastPicks: false });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     answerOne(sim, "h", card, "best");
@@ -876,7 +876,7 @@ describe("room rounds and game end", () => {
   });
 
   it("kicking a tied leader during the tie-break ends the game on the standings", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic", rounds: 1, lastPicks: false });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick"), rounds: 1, lastPicks: false });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     answerOne(sim, "h", card, "best");
@@ -890,7 +890,7 @@ describe("room rounds and game end", () => {
   });
 
   it("a tie for first goes to a tie-break that only the tied leaders answer", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic", rounds: 1, lastPicks: false });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick"), rounds: 1, lastPicks: false });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     answerOne(sim, "h", card, "best");
@@ -924,7 +924,7 @@ describe("room rounds and game end", () => {
 
   it("is deterministic for a seed", () => {
     const play = () => {
-      const sim = new Sim(["Jano", "Zuzka"], { mode: "mix", rounds: 5 });
+      const sim = new Sim(["Jano", "Zuzka"], { rounds: 5 });
       sim.act("h", { type: "start", seed: 99 });
       const out: string[] = [];
       while (sim.s.phase !== "over") {
@@ -938,7 +938,7 @@ describe("room rounds and game end", () => {
   });
 
   it("deals the same cards as the one-phone game for the same seed", () => {
-    const sim = new Sim(["Jano"], { mode: "mix", rounds: 5 });
+    const sim = new Sim(["Jano"], { rounds: 5 });
     sim.act("h", { type: "start", seed: 5 });
     const g = newGame({ players: ["Jano"], settings: { ...DEFAULT_SETTINGS, packIds: [PACK.id] }, packs: PACKS, seen: new Set(), seed: 5 })!;
     expect(sim.s.card).toEqual(g.card);
@@ -949,7 +949,7 @@ describe("room views", () => {
   const SECRET_KEYS = ["correct", "why", "answer", "solution", "value", "label", "source", "note", "tolerance", "scale"];
 
   it("never reveals answers while the question is open, on any card kind", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "mix", rounds: 20 });
+    const sim = new Sim(["Jano", "Zuzka"], { rounds: 20 });
     sim.act("h", { type: "start" });
     const kinds = new Set<string>();
     while (sim.s.phase !== "over") {
@@ -968,7 +968,7 @@ describe("room views", () => {
   });
 
   it("shows your own picks with their verdict, but not other players' picks", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     const card = sim.s.card as PickCard;
     const right = card.options.findIndex((o) => o.correct);
@@ -986,16 +986,16 @@ describe("room views", () => {
   });
 
   it("shows the correct count only with the setting", () => {
-    const off = new Sim(["Jano"], { mode: "classic" });
+    const off = new Sim(["Jano"], { offFormats: allBut("pick") });
     off.act("h", { type: "start" });
     expect(viewFor(off.s, "h").card).not.toHaveProperty("correctCount");
-    const on = new Sim(["Jano"], { mode: "classic", showCorrectCount: true });
+    const on = new Sim(["Jano"], { offFormats: allBut("pick"), showCorrectCount: true });
     on.act("h", { type: "start" });
     expect(viewFor(on.s, "h").card).toHaveProperty("correctCount", (on.s.card as PickCard).correctCount);
   });
 
   it("the reveal shows the full card and everyone's answers", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     sim.answerAll();
     const v = viewFor(sim.s, null);
@@ -1006,7 +1006,7 @@ describe("room views", () => {
   });
 
   it("the finished game lists the played cards, and only then", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", rounds: 3, lastPicks: false });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), rounds: 3, lastPicks: false });
     sim.act("h", { type: "start" });
     const keys: string[] = [];
     while (sim.s.phase !== "over") {
@@ -1026,7 +1026,7 @@ describe("room views", () => {
   });
 
   it("allAnswered ignores disconnected players but needs someone", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic" });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick") });
     sim.act("h", { type: "start" });
     sim.raw({ type: "connect", id: "h", connected: false });
     sim.raw({ type: "connect", id: "p1", connected: false });
@@ -1040,7 +1040,7 @@ describe("room fuzz", () => {
       let r = seed;
       const rand = () => ((r = (r * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff);
       const names = Array.from({ length: 2 + (seed % 7) }, (_, i) => `Hráč ${i}`);
-      const sim = new Sim(names, { mode: seed % 2 ? "mix" : "classic", rounds: 5 + (seed % 4), pace: seed % 3 ? "fast" : "none", wipe: seed % 5 ? "always" : "firstFree" });
+      const sim = new Sim(names, { offFormats: seed % 2 ? [] : allBut("pick"), rounds: 5 + (seed % 4), pace: seed % 3 ? "fast" : "none", wipe: seed % 5 ? "always" : "firstFree" });
       sim.act("h", { type: "start", seed });
       for (let step = 0; step < 3000 && sim.s.phase !== "over"; step++) {
         const id = sim.ids[Math.floor(rand() * sim.ids.length)];
@@ -1084,7 +1084,7 @@ describe("room fuzz", () => {
 describe("room with several packs", () => {
   it("deals from every enabled pack only", () => {
     const packs = [makePack("a"), makePack("b"), makePack("c")];
-    const sim = new Sim(["Jano"], { packIds: ["a", "b"], mode: "classic", rounds: 12 }, packs);
+    const sim = new Sim(["Jano"], { packIds: ["a", "b"], offFormats: allBut("pick"), rounds: 12 }, packs);
     sim.act("h", { type: "start" });
     const used = new Set<string>();
     while (sim.s.phase !== "over") {
@@ -1098,10 +1098,10 @@ describe("room with several packs", () => {
 
 describe("comeback rules in rooms", () => {
   const TWO = [makePack("t"), makePack("u")];
-  const sim3 = (patch: Partial<RoomSettings> = {}) => new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic", rounds: 6, packIds: ["t", "u"], pace: "calm", ...patch }, TWO);
+  const sim3 = (patch: Partial<RoomSettings> = {}) => new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick"), rounds: 6, packIds: ["t", "u"], pace: "calm", ...patch }, TWO);
 
   it("the last round counts like any other, for scores and the pick preview", () => {
-    const sim = new Sim(["Jano", "Zuzka"], { mode: "classic", rounds: 2, lastPicks: false });
+    const sim = new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), rounds: 2, lastPicks: false });
     sim.act("h", { type: "start" });
     const first = pickPoints((sim.s.card as PickCard).correctCount);
     sim.answerAll("best");
@@ -1181,7 +1181,7 @@ describe("comeback rules in rooms", () => {
   });
 
   it("no pack pick when switched off, with one pack, or alone", () => {
-    for (const sim of [sim3({ lastPicks: false }), new Sim(["Jano", "Zuzka"], { mode: "classic", rounds: 6 }), new Sim(["Jano"], { mode: "classic", rounds: 6, packIds: ["t", "u"] }, TWO)]) {
+    for (const sim of [sim3({ lastPicks: false }), new Sim(["Jano", "Zuzka"], { offFormats: allBut("pick"), rounds: 6 }), new Sim(["Jano"], { offFormats: allBut("pick"), rounds: 6, packIds: ["t", "u"] }, TWO)]) {
       sim.act("h", { type: "start" });
       for (let r = 0; r < 4 && sim.s.phase !== "over"; r++) {
         expect(sim.s.phase).toBe("question");
@@ -1192,7 +1192,7 @@ describe("comeback rules in rooms", () => {
   });
 
   it("social lines at the reveal and titles at the end", () => {
-    const sim = new Sim(["Jano", "Zuzka", "Miro"], { mode: "classic", rounds: 2, lastPicks: false });
+    const sim = new Sim(["Jano", "Zuzka", "Miro"], { offFormats: allBut("pick"), rounds: 2, lastPicks: false });
     sim.act("h", { type: "start" });
     for (let r = 0; r < 2; r++) {
       answerOne(sim, "h", sim.s.card!, "best");

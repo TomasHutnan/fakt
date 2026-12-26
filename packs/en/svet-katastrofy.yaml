@@ -7,7 +7,6 @@ license: CC0-1.0
 adult: false
 version: 2
 omitted:
-  katastrofy-slovensko: "asks which disasters struck the territory of today's Slovakia; a local viewpoint, and the place names give the answers away"
   katastrofy-a1: "detailed questions about a 1977 accident at a Slovak nuclear plant; too local to be fair to players elsewhere"
   katastrofy-svinka: "detailed questions about a 1998 flood in eastern Slovakia; too local to be fair to players elsewhere"
   katastrofy-tatry-kalamita: "area of forest damaged by a 2004 windstorm in Slovakia's Tatra mountains; too local for a fair guess"

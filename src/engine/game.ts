@@ -24,14 +24,14 @@ import {
 // The whole game as a pure reducer: (state, action, packs) -> state.
 // State is plain JSON so it can be saved to localStorage and resumed.
 
-export type Mode = "classic" | "mix";
-
 /** Kinds of cards as players see them: question types plus "higher or lower", which is dealt from order questions. */
-export const FORMATS = ["pick", "order", "chain", "number", "choice", "map", "country"] as const;
+export const FORMATS = ["pick", "number", "order", "chain", "choice", "map", "country"] as const;
 export type Format = (typeof FORMATS)[number];
 
+/** The list to switch off so that only these kinds of cards are dealt. */
+export const allBut = (...on: Format[]): Format[] => FORMATS.filter((f) => !on.includes(f));
+
 export interface Settings {
-  mode: Mode;
   /** Number of rounds; ignored when target is set. */
   rounds: number;
   /** Play until someone reaches this score (round is always finished). */
@@ -52,12 +52,11 @@ export interface Settings {
   pace: "none" | "calm" | "fast";
   /** Every third round the player in last place picks the pack. */
   lastPicks: boolean;
-  /** Mix: kinds of cards switched off (stored this way round, so kinds added later start on). */
+  /** Kinds of cards switched off (stored this way round, so kinds added later start on). */
   offFormats?: Format[];
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-  mode: "mix",
   rounds: 10,
   target: null,
   wipe: "always",
@@ -150,8 +149,8 @@ export type Action =
   | { type: "nextRound" } // reveal -> next round or over
   | { type: "choosePack"; packId: string }; // choosePack -> handover
 
-export function typesFor(mode: Mode, off: Format[] = []): QuestionType[] {
-  if (mode === "classic") return ["pick"];
+/** Question types to draw from when these kinds of cards are off. */
+export function typesFor(off: Format[] = []): QuestionType[] {
   const types: QuestionType[] = ["pick", "order", "number", "choice", "map", "country"];
   // Order questions stay in while either of their two forms is on.
   return types.filter((t) => !off.includes(t) || (t === "order" && !off.includes("chain")));
@@ -170,7 +169,7 @@ export function newGame({ players, settings, packs, seen, seed }: NewGameInput):
   const rng = createRng(seed);
   const deck = buildDeck(
     packs,
-    { packIds: settings.packIds, difficulties: settings.difficulties, types: typesFor(settings.mode, settings.offFormats), seen },
+    { packIds: settings.packIds, difficulties: settings.difficulties, types: typesFor(settings.offFormats), seen },
     rng,
   ).map((e) => `${e.pack.id}/${e.question.id}`);
   if (deck.length === 0 || players.length === 0) return null;
@@ -201,7 +200,7 @@ export function cardFor(key: string, packs: Pack[], seed: number, pos: number, o
   if (!pack || !q) return null;
   // Per-card RNG so a resumed game draws the same options.
   const rng = createRng(seed + pos * 7919);
-  // Some order questions are played as "higher or lower" (only in mix mode, the only mode with order cards).
+  // Some order questions are played as "higher or lower" (all or none of them when one of the two kinds is off).
   if (q.type === "order" && !off.includes("chain")) {
     if (off.includes("order") || createRng((seed ^ 0x5bd1e995) + pos)() < CHAIN_SHARE) return makeChainCard(pack, q, rng);
   }

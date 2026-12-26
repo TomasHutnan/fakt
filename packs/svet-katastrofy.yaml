@@ -112,25 +112,6 @@ questions:
       - { text: "Vrak objavili v 50. rokoch 20. storočia", why: "Vrak bol objavený až v roku 1985." }
       - { text: "Preživších zachránila loď Californian", why: "Preživších vzala na palubu Carpathia." }
 
-  - id: katastrofy-slovensko
-    type: pick
-    prompt: "Ktoré z týchto katastrof zasiahli územie dnešného Slovenska?"
-    difficulty: 1
-    tags: [slovensko, katastrofy]
-    source: "https://www-pub.iaea.org/iaeameetings/IEM4/29Jan/Bozik.pdf; https://www.teraz.sk/regiony/pred-20-rokmi-zasiahla-jarovnice-tragick/337919-clanok.html; https://sita.sk/pred-siedmimi-rokmi-tatry-zasiahla-najnicivejsia-kalamita/; https://sk.wikipedia.org/wiki/Hav%C3%A1ria_jadrovej_elektr%C3%A1rne_A1; https://en.wikipedia.org/wiki/Ajka_alumina_plant_accident"
-    correct:
-      - { text: "Havária v jadrovej elektrárni A1 v Jaslovských Bohuniciach (1977)", why: "Ide o nehodu stupňa 4 na stupnici INES." }
-      - { text: "Veterná kalamita vo Vysokých Tatrách (2004)", why: "Víchrica z 19. novembra 2004 poškodila les na ploche približne 12 600 hektárov." }
-      - { text: "Povodeň na východnom Slovensku (1998)", why: "Prívalová búrka 20. júla 1998 zasiahla 82 obcí, najviac Jarovnice." }
-    wrong:
-      - { text: "Havária vo Fukušime (2011)", why: "Stala sa v Japonsku." }
-      - { text: "Únik červeného kalu v Ajke (2010)", why: "Stalo sa to v Maďarsku, v hlinikárni pri meste Ajka." }
-      - { text: "Lisabonské zemetrasenie (1755)", why: "Stalo sa v Portugalsku." }
-      - { text: "Výbuch v bejrútskom prístave (2020)", why: "Stal sa v Libanone." }
-      - { text: "Výbuch v prístave Halifax (1917)", why: "Stal sa v kanadskom Novom Škótsku." }
-      - { text: "Únik ropy z plošiny Deepwater Horizon (2010)", why: "Stal sa v Mexickom zálive." }
-      - { text: "Vysychanie Aralského mora", why: "Aralské more leží v Kazachstane a Uzbekistane." }
-
   - id: katastrofy-a1
     type: pick
     prompt: "Ktoré tvrdenia o jadrovej elektrárni A1 v Jaslovských Bohuniciach a jej havárii z roku 1977 sú pravdivé?"

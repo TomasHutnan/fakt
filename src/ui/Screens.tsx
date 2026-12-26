@@ -1,6 +1,6 @@
 import { useEffect, useState } from "preact/hooks";
 import type { Pack } from "../content/types.ts";
-import { DEFAULT_SETTINGS, FORMATS, type Format, type Mode, type Settings } from "../engine/game.ts";
+import { DEFAULT_SETTINGS, FORMATS, type Format, type Settings } from "../engine/game.ts";
 import type { WipeRule } from "../engine/scoring.ts";
 import { DESIGNS } from "../designs/index.ts";
 import { parsePackFile } from "./packs.ts";
@@ -148,29 +148,37 @@ export function Segmented<T extends string | number>(props: {
   );
 }
 
-/** Which kinds of cards a Mix game deals; folded away, with a count that shows when some are off. */
-function Formats({ off, onChange }: { off: Format[]; onChange: (off: Format[]) => void }) {
-  const on = FORMATS.filter((f) => !off.includes(f));
+/** Which kinds of cards the game deals. At least one stays on; `usable` can rule out more (no questions left). */
+export function Formats({ id, off, usable, onChange }: { id: string; off: Format[]; usable?: (off: Format[]) => boolean; onChange: (off: Format[]) => void }) {
+  const on = FORMATS.length - off.length;
   return (
-    <details class="field lobby-settings" id="formats">
-      <summary class="field__label">
-        {ui.formats}: {on.length === FORMATS.length ? ui.formatsAll : ui.formatsSome(on.length, FORMATS.length)}
-      </summary>
-      <div class="segmented" role="group" aria-label={ui.formats}>
-        {FORMATS.map((f) => (
-          <button
-            type="button"
-            class="segmented__opt"
-            aria-pressed={on.includes(f)}
-            // The last one stays on: a game needs some cards.
-            disabled={on.length === 1 && on[0] === f}
-            onClick={() => onChange(on.includes(f) ? [...off, f] : off.filter((x) => x !== f))}
-          >
-            {ui.formatNames[f]}
-          </button>
-        ))}
+    <fieldset class="field" id={id}>
+      <legend class="field__label">{ui.formats}</legend>
+      <div class="segmented" role="group" aria-describedby={off.length ? `${id}-count` : undefined}>
+        {FORMATS.map((f) => {
+          const next = off.includes(f) ? off.filter((x) => x !== f) : [...off, f];
+          return (
+            <button
+              type="button"
+              class="segmented__opt"
+              aria-pressed={!off.includes(f)}
+              disabled={next.length === FORMATS.length || usable?.(next) === false}
+              onClick={() => onChange(next)}
+            >
+              {ui.formatNames[f]}
+            </button>
+          );
+        })}
       </div>
-    </details>
+      {off.length > 0 && (
+        <div class="row row--between">
+          <span class="field__hint" id={`${id}-count`}>{on === 1 ? ui.formatsLast : ui.formatsOn(on, FORMATS.length)}</span>
+          <button type="button" class="btn btn--ghost btn--small" onClick={() => onChange([])}>
+            {ui.formatsAll}
+          </button>
+        </div>
+      )}
+    </fieldset>
   );
 }
 
@@ -270,17 +278,7 @@ export function Setup(props: {
         </fieldset>
         )}
 
-        <Segmented<Mode>
-          id="mode"
-          label={ui.mode}
-          value={settings.mode}
-          options={[
-            { value: "mix", label: ui.modeMix },
-            { value: "classic", label: ui.modeClassic },
-          ]}
-          onChange={(mode) => set({ mode })}
-        />
-        <p class="field__hint">{settings.mode === "classic" ? ui.modeClassicHint : ui.modeMixHint}</p>
+        <Formats id="formats" off={settings.offFormats ?? []} onChange={(offFormats) => set({ offFormats })} />
 
         <Segmented<string>
           id="length"
@@ -338,8 +336,6 @@ export function Setup(props: {
             })}
           </div>
         </fieldset>
-
-        {settings.mode === "mix" && <Formats off={settings.offFormats ?? []} onChange={(offFormats) => set({ offFormats })} />}
 
         <fieldset class="field">
           <legend class="field__label">{ui.packs}</legend>

@@ -9,8 +9,8 @@ import { CONNECT_TIMEOUT_MS, type ClientState, type RoomClient } from "../net/cl
 import { CardAnswer, CardHead, CardNote, CardSource, NumberInput, OrderInput, resultDetail } from "./Game.tsx";
 import { BetTiles, type Bettor } from "./Bets.tsx";
 import { QuickSettings } from "./QuickSettings.tsx";
-import { Segmented } from "./Screens.tsx";
-import type { Mode } from "../engine/game.ts";
+import { Formats, Segmented } from "./Screens.tsx";
+import { FORMATS, type Format } from "../engine/game.ts";
 import type { WipeRule } from "../engine/scoring.ts";
 import { useScrollTop } from "./scroll.ts";
 import { ChainBoard, ChainStart } from "./Chain.tsx";
@@ -179,7 +179,9 @@ function summary(v: RoomView): string {
   const s = v.settings;
   const length = s.target != null ? ui.target(s.target) : ui.rounds(s.rounds);
   const pace = s.pace === "none" ? ui.paceNone : s.pace === "calm" ? ui.paceCalm : ui.paceFast;
-  return ui.roomSummary(s.mode === "mix" ? ui.modeMix : ui.modeClassic, length, pace, s.packCount);
+  const on = FORMATS.filter((f) => !s.offFormats?.includes(f));
+  const types = on.length === FORMATS.length ? ui.allFormats : on.length === 1 ? ui.formatNames[on[0]] : ui.someFormats(on.length, FORMATS.length);
+  return ui.roomSummary(types, length, pace, s.packCount);
 }
 
 export function Avatar({ player, dim }: { player: Pick<PlayerView, "name" | "color">; dim?: boolean }) {
@@ -336,24 +338,31 @@ function LobbySettings({ view, send, playable }: { view: RoomView; send: (a: Cli
     { value: "on", label: ui.on },
     { value: "off", label: ui.off },
   ];
-  /** Keeps the chosen difficulties that the new mode has questions for (all of its own if none). */
-  const setMode = (mode: Mode) => {
-    const keep = s.difficulties.filter((d) => playable[mode].includes(d));
-    set({ mode, difficulties: keep.length ? keep : playable[mode] });
-  };
+  const off = s.offFormats ?? [];
+  // Taps in quick succession must not undo each other while the room's answer is on its way.
+  const [draft, setDraft] = useState<Format[] | null>(null);
+  const shown = draft ?? off;
+  useEffect(() => {
+    if (!draft) return;
+    if (draft.length === off.length && draft.every((f) => off.includes(f))) return setDraft(null);
+    const t = setTimeout(() => setDraft(null), 2000);
+    return () => clearTimeout(t);
+  }, [draft, off.join()]);
+  /** Never offer a choice that would leave no questions. */
+  const usable = (offFormats: Format[], difficulties: number[]) =>
+    FORMATS.some((f) => !offFormats.includes(f) && playable[f].some((d) => difficulties.includes(d)));
   return (
     <details class="field lobby-settings">
       <summary class="field__label">{ui.lobbySettings}</summary>
       <div class="stack">
-        <Segmented<Mode>
-          id="lobby-mode"
-          label={ui.mode}
-          value={s.mode}
-          options={[
-            { value: "mix", label: ui.modeMix, disabled: playable.mix.length === 0 },
-            { value: "classic", label: ui.modeClassic, disabled: playable.classic.length === 0 },
-          ]}
-          onChange={setMode}
+        <Formats
+          id="lobby-formats"
+          off={shown}
+          usable={(next) => usable(next, s.difficulties)}
+          onChange={(offFormats) => {
+            setDraft(offFormats);
+            set({ offFormats });
+          }}
         />
         <Segmented<string>
           id="lobby-length"
@@ -384,10 +393,8 @@ function LobbySettings({ view, send, playable }: { view: RoomView; send: (a: Cli
             {[1, 2, 3].map((d) => {
               const on = s.difficulties.includes(d);
               const next = on ? s.difficulties.filter((x) => x !== d) : [...s.difficulties, d].sort();
-              // Never offer a choice that would leave no questions.
-              const usable = next.some((x) => playable[s.mode].includes(x));
               return (
-                <button type="button" class="segmented__opt" aria-pressed={on} disabled={!usable} onClick={() => set({ difficulties: next })}>
+                <button type="button" class="segmented__opt" aria-pressed={on} disabled={!usable(shown, next)} onClick={() => set({ difficulties: next })}>
                   {ui.difficultyNames[d]}
                 </button>
               );

@@ -1,6 +1,6 @@
 import type { Pack } from "../content/types.ts";
 import { buildDeck, chainFound, chainUp, isStepped, numberDecimals, type Card, type ChainWords } from "./cards.ts";
-import { cardFor, FORMATS, scoreCard, typesFor, type Answer, type Format, type Mode, type TurnResult, type TurnStatus } from "./game.ts";
+import { cardFor, FORMATS, scoreCard, typesFor, type Answer, type Format, type TurnResult, type TurnStatus } from "./game.ts";
 import { betPoints, betTiles, isBetCard, type BetTile } from "./bets.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
 import { canTap, type CountryMapId } from "./countries.ts";
@@ -45,7 +45,6 @@ export const MAX_PLAYERS = 12;
 export const MAX_NAME = 24;
 
 export interface RoomSettings {
-  mode: Mode;
   rounds: number;
   target: number | null;
   wipe: WipeRule;
@@ -54,14 +53,13 @@ export interface RoomSettings {
   packIds: string[];
   pace: Pace;
   lastPicks: boolean;
-  /** Mix: kinds of cards switched off when the room was created; left out when all are on. */
+  /** Kinds of cards switched off; left out when all are on. */
   offFormats?: Format[];
 }
 
 export const PACES: Pace[] = ["none", "calm", "fast"];
 
 export const DEFAULT_ROOM_SETTINGS: RoomSettings = {
-  mode: "mix",
   rounds: 10,
   target: null,
   wipe: "always",
@@ -222,7 +220,7 @@ export function createRoom(input: CreateRoomInput): RoomState | null {
 function dealDeck(packs: Pack[], settings: RoomSettings, seen: string[], seed: number): string[] {
   return buildDeck(
     packs,
-    { packIds: settings.packIds, difficulties: settings.difficulties, types: typesFor(settings.mode, settings.offFormats), seen: new Set(seen) },
+    { packIds: settings.packIds, difficulties: settings.difficulties, types: typesFor(settings.offFormats), seen: new Set(seen) },
     createRng(seed),
   ).map((e) => `${e.pack.id}/${e.question.id}`);
 }
@@ -232,7 +230,6 @@ export function cleanSettings(raw: unknown): RoomSettings | null {
   if (!raw || typeof raw !== "object") return null;
   const s = raw as Record<string, unknown>;
   const int = (v: unknown, lo: number, hi: number) => Number.isInteger(v) && (v as number) >= lo && (v as number) <= hi;
-  if (s.mode !== "mix" && s.mode !== "classic") return null;
   if (!int(s.rounds, 1, 100)) return null;
   if (s.target !== null && !int(s.target, 1, 1000)) return null;
   if (s.wipe !== "always" && s.wipe !== "firstFree") return null;
@@ -243,13 +240,12 @@ export function cleanSettings(raw: unknown): RoomSettings | null {
   if (s.lastPicks !== undefined && typeof s.lastPicks !== "boolean") return null;
   const diffs = s.difficulties;
   if (!Array.isArray(diffs) || diffs.length === 0 || !diffs.every((d) => d === 1 || d === 2 || d === 3)) return null;
-  // Added in 1.5: older clients leave it out. Kinds this server does not know are ignored.
-  if (s.offFormats !== undefined && !Array.isArray(s.offFormats)) return null;
+  // Left out when all kinds are on. Kinds this server does not know are ignored.
+  if (s.offFormats !== undefined && (!Array.isArray(s.offFormats) || s.offFormats.length > 50)) return null;
   const off = FORMATS.filter((f) => ((s.offFormats as unknown[] | undefined) ?? []).includes(f));
   const ids = s.packIds;
   if (!Array.isArray(ids) || ids.length === 0 || ids.length > 200 || !ids.every((id) => typeof id === "string" && id.length <= 100)) return null;
   return {
-    mode: s.mode,
     rounds: s.rounds as number,
     target: s.target as number | null,
     wipe: s.wipe,
@@ -263,7 +259,7 @@ export function cleanSettings(raw: unknown): RoomSettings | null {
 }
 
 /** Settings the controller may change in the lobby (not the packs: they were uploaded with the room). */
-const LOBBY_SETTINGS = ["mode", "rounds", "target", "wipe", "showCorrectCount", "difficulties", "pace", "lastPicks"] as const;
+const LOBBY_SETTINGS = ["offFormats", "rounds", "target", "wipe", "showCorrectCount", "difficulties", "pace", "lastPicks"] as const;
 
 /** The room's settings with a lobby change applied, or null when the change is invalid or leaves no questions. */
 export function changedSettings(s: RoomState, patch: unknown, packs: Pack[]): RoomSettings | null {
@@ -275,19 +271,20 @@ export function changedSettings(s: RoomState, patch: unknown, packs: Pack[]): Ro
   return next;
 }
 
-/** Difficulties that have questions with the room's packs, by mode (for the lobby settings). */
-function playable(s: RoomState, packs: Pack[]): Record<Mode, number[]> {
+/** Difficulties that have questions in the room's packs, by kind of card (for the lobby settings). */
+export type Playable = Record<Format, number[]>;
+
+function playable(s: RoomState, packs: Pack[]): Playable {
   // One pass over the packs (sent with every lobby view): the same filter as
   // buildDeck, which keeps seen questions at the end, so they count too.
-  const found = { mix: new Set<number>(), classic: new Set<number>() };
-  const types = { mix: typesFor("mix", s.settings.offFormats), classic: typesFor("classic") };
+  const found = new Map<string, Set<number>>();
   for (const pack of packs) {
     if (!s.settings.packIds.includes(pack.id)) continue;
-    for (const q of pack.questions)
-      for (const mode of ["mix", "classic"] as const) if (types[mode].includes(q.type)) found[mode].add(q.difficulty);
+    for (const q of pack.questions) found.set(q.type, (found.get(q.type) ?? new Set()).add(q.difficulty));
   }
-  const sorted = (set: Set<number>) => [1, 2, 3].filter((d) => set.has(d));
-  return { mix: sorted(found.mix), classic: sorted(found.classic) };
+  const levels = (type: string) => [1, 2, 3].filter((d) => found.get(type)?.has(d));
+  // "Higher or lower" is dealt from order questions.
+  return Object.fromEntries(FORMATS.map((f) => [f, levels(f === "chain" ? "order" : f)])) as Playable;
 }
 
 export function cleanName(raw: string): string | null {
@@ -902,8 +899,8 @@ export interface RoomView {
   played: string[];
   /** Big screens watching the room (filled in by the server). */
   screens?: number;
-  /** Lobby, for the controller: difficulties with questions in each mode; null otherwise or without the packs. */
-  playable: Record<Mode, number[]> | null;
+  /** Lobby, for the controller: difficulties with questions for each kind of card; null otherwise or without the packs. */
+  playable: Playable | null;
 }
 
 export function viewFor(s: RoomState, you: string | null, packs?: Pack[]): RoomView {

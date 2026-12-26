@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { onByDefault, type Pack } from "../content/types.ts";
 import { validatePack } from "../content/validate.ts";
 import { chainEase, chainUp, makeCard, makeChainCard, numberDecimals, type NumberCard, type PickCard } from "./cards.ts";
-import { currentPlayer, headsToTiebreak, DEFAULT_SETTINGS, newGame, reduce, scoreCard, standings, type GameState, type Settings } from "./game.ts";
+import { allBut, currentPlayer, headsToTiebreak, DEFAULT_SETTINGS, newGame, reduce, scoreCard, standings, type GameState, type Settings } from "./game.ts";
 import { createRng } from "./rng.ts";
 import { packOptions } from "./comeback.ts";
 import { tiebreakKey, tiebreakPoints, tiedLeaders } from "./tiebreak.ts";
@@ -125,7 +125,7 @@ describe("higher or lower", () => {
   const many = { ...order, items: Array.from({ length: 8 }, (_, i) => ({ text: `i${i}`, value: i * 10 })) };
   const chainOnly: Pack = { ...pack, questions: [order] };
   const start = (seed: number, extra: Partial<Settings> = {}, players = ["A", "B"]) =>
-    newGame({ players, settings: { ...DEFAULT_SETTINGS, mode: "mix", packIds: ["test"], ...extra }, packs: [chainOnly], seen: new Set(), seed })!;
+    newGame({ players, settings: { ...DEFAULT_SETTINGS, packIds: ["test"], ...extra }, packs: [chainOnly], seen: new Set(), seed })!;
   /** A game whose first card is a chain, past the hand-over. */
   const chain = (extra: Partial<Settings> = {}) => {
     for (let seed = 0; ; seed++) if (start(seed).card.type === "chain") return reduce(start(seed, extra), { type: "continue" }, [chainOnly]);
@@ -185,7 +185,7 @@ describe("higher or lower", () => {
     expect(banked).toMatchObject({ phase: "turnEnd", answer: { status: "banked" } });
     expect(scoreCard(banked.card, banked.results, "always", 2)).toEqual([1]);
   });
-  it("replaces about half of the order cards in mix mode, the same way on resume", () => {
+  it("replaces about half of the order cards, the same way on resume", () => {
     let chains = 0;
     for (let seed = 0; seed < 60; seed++) {
       const s = start(seed);
@@ -233,7 +233,7 @@ describe("number precision", () => {
 function play(seed = 42, players = ["Ana", "Bo"], settings = {}) {
   const s = newGame({
     players,
-    settings: { ...DEFAULT_SETTINGS, mode: "classic" as const, packIds: ["test"], ...settings },
+    settings: { ...DEFAULT_SETTINGS, offFormats: allBut("pick"), packIds: ["test"], ...settings },
     packs: [pack],
     seen: new Set(),
     seed,
@@ -308,9 +308,9 @@ describe("game flow", () => {
     expect(reduce(s, { type: "pick", option: right }, [pack])).toBe(s);
   });
 
-  it("mix mode includes all formats and the same seed gives the same deck", () => {
-    const a = play(11, ["A"], { mode: "mix" });
-    const b = play(11, ["A"], { mode: "mix" });
+  it("includes all formats and the same seed gives the same deck", () => {
+    const a = play(11, ["A"], { offFormats: [] });
+    const b = play(11, ["A"], { offFormats: [] });
     expect(a.deck).toEqual(b.deck);
     expect(a.deck).toHaveLength(5);
   });
@@ -329,7 +329,7 @@ describe("game flow", () => {
     const choiceOnly: Pack = { ...pack, questions: pack.questions.filter((q) => q.type === "choice") };
     let s = newGame({
       players: ["A", "B"],
-      settings: { ...DEFAULT_SETTINGS, mode: "mix", packIds: ["test"], revealEach: true },
+      settings: { ...DEFAULT_SETTINGS, packIds: ["test"], revealEach: true },
       packs: [choiceOnly],
       seen: new Set(),
       seed: 1,
@@ -345,7 +345,7 @@ describe("game flow", () => {
     const choiceOnly: Pack = { ...pack, questions: pack.questions.filter((q) => q.type === "choice") };
     let s = newGame({
       players: ["A", "B"],
-      settings: { ...DEFAULT_SETTINGS, mode: "mix", packIds: ["test"], revealEach: false },
+      settings: { ...DEFAULT_SETTINGS, packIds: ["test"], revealEach: false },
       packs: [choiceOnly],
       seen: new Set(),
       seed: 1,
@@ -472,7 +472,7 @@ describe("comeback rules on one phone", () => {
   const other: Pack = { ...pack, id: "other", title: "Other" };
   const both = [pack, other];
   const start = (players: string[], settings: Partial<Settings>, packs = both) =>
-    newGame({ players, settings: { ...DEFAULT_SETTINGS, mode: "classic", packIds: packs.map((p) => p.id), ...settings }, packs, seen: new Set(), seed: 5 })!;
+    newGame({ players, settings: { ...DEFAULT_SETTINGS, offFormats: allBut("pick"), packIds: packs.map((p) => p.id), ...settings }, packs, seen: new Set(), seed: 5 })!;
   /** Plays one round: player `best` finds one right option and banks, the others bust. */
   const round = (s: GameState, best: number, packs = both): GameState => {
     for (let t = 0; t < s.players.length; t++) {
@@ -547,7 +547,7 @@ describe("comeback rules on one phone", () => {
 describe("tie-break", () => {
   const numberCard = { answer: 100, scale: "linear" as const, tolerance: 10 };
   const classic = (players: string[], packs: Pack[]) =>
-    newGame({ players, settings: { ...DEFAULT_SETTINGS, mode: "classic", rounds: 1, lastPicks: false, packIds: packs.map((p) => p.id) }, packs, seen: new Set(), seed: 3 })!;
+    newGame({ players, settings: { ...DEFAULT_SETTINGS, offFormats: allBut("pick"), rounds: 1, lastPicks: false, packIds: packs.map((p) => p.id) }, packs, seen: new Set(), seed: 3 })!;
   /** Everyone busts on the current pick card. */
   const bustAll = (s: GameState, packs: Pack[]) => {
     for (let t = 0; t < s.order.length; t++) {

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
 import { type Pack } from "../content/types.ts";
 import { applyDesign, DEFAULT_DESIGN } from "../designs/index.ts";
-import { DEFAULT_SETTINGS, newGame, reduce, type Action, type GameState, type Settings } from "../engine/game.ts";
+import { allBut, DEFAULT_SETTINGS, FORMATS, newGame, reduce, type Action, type GameState, type Settings } from "../engine/game.ts";
 import { randomSeed } from "../engine/rng.ts";
 import { DEMO_PACK, demoState, type DemoScreen } from "./demo.ts";
 import { Designs } from "./Designs.tsx";
@@ -221,7 +221,6 @@ export function App() {
   const createRoom = (name: string, s: Settings) => {
     if (!name) return setSetupError(ui.roomErrors.badName);
     const rs: RoomSettings = {
-      mode: s.mode,
       rounds: s.rounds,
       target: s.target,
       wipe: s.wipe,
@@ -460,18 +459,15 @@ export function App() {
 }
 
 /** Imported packs are re-validated on load: storage may hold data from an older build. */
-/** Saved settings always held a mode (every start saves them), so players from
- *  before Mix became the default are moved to it once; choosing Klasika later sticks. */
+/** Settings saved before question types could be chosen held a mode: Classic (pick cards
+ *  only) becomes "only Pick". Those from before Mix became the default start with all types. */
 function loadSettings(): Settings {
-  const saved = load<Partial<Settings> | null>(KEYS.settings, null) ?? {};
-  if (!demo && !load(KEYS.mixDefault, false)) {
-    if (saved.mode === "classic") {
-      saved.mode = "mix";
-      save(KEYS.settings, saved);
-    }
-    save(KEYS.mixDefault, true);
-  }
-  return { ...DEFAULT_SETTINGS, ...saved };
+  const { mode, ...saved } = load<(Partial<Settings> & { mode?: string }) | null>(KEYS.settings, null) ?? {};
+  const chosen = load(KEYS.mixDefault, false);
+  if (!demo && !chosen) save(KEYS.mixDefault, true);
+  if (mode === "classic" && chosen) saved.offFormats = allBut("pick");
+  const off: unknown = saved.offFormats;
+  return { ...DEFAULT_SETTINGS, ...saved, offFormats: Array.isArray(off) ? FORMATS.filter((f) => off.includes(f)) : [] };
 }
 
 function loadImported(): Pack[] {
