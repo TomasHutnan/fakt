@@ -34,6 +34,8 @@ export function clearAll(): void {
 }
 
 export const KEYS = {
+  /** UI language: "sk" | "en". Pack choices are kept per language, see langKey. */
+  lang: "lang",
   game: "game",
   settings: "settings",
   players: "players",

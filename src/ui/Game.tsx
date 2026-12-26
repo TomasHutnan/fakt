@@ -23,7 +23,7 @@ import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { cardRef, ratingFields, type CardRef } from "./links.ts";
 import { DEMO, ReportPanel, send } from "./Report.tsx";
 import { KEYS, load, save } from "./storage.ts";
-import { sk } from "./sk.ts";
+import { lang, ui } from "./i18n.ts";
 import { tie } from "./typo.ts";
 
 interface Props {
@@ -61,13 +61,13 @@ function GameInner({ state, dispatch, onQuit, onPlayAgain, packs }: Props) {
     return (
       <div class="screen screen--game">
         <header class="topbar">
-          <span class="topbar__title">{s.tiebreak ? sk.tiebreakRound : sk.round(s.round, totalRounds)}</span>
+          <span class="topbar__title">{s.tiebreak ? ui.tiebreakRound : ui.round(s.round, totalRounds)}</span>
           <ScoreStrip state={s} />
           <QuickSettings />
         </header>
         <PackPicker
           options={s.packChoice.options.map((id) => ({ id, title: packs.find((p) => p.id === id)?.title ?? id }))}
-          lead={sk.packPickWait(chooser)}
+          lead={ui.packPickWait(chooser)}
           canChoose
           onChoose={(packId) => dispatch({ type: "choosePack", packId })}
         />
@@ -79,11 +79,11 @@ function GameInner({ state, dispatch, onQuit, onPlayAgain, packs }: Props) {
     const name = s.players[currentPlayer(s)].name;
     return (
       <button type="button" class="handover" onClick={() => dispatch({ type: "continue" })}>
-        <span class="handover__round">{s.tiebreak ? sk.tiebreakRound : sk.round(s.round, totalRounds)}</span>
-        {s.tiebreak && <span class="handover__hint">{sk.tiebreakHint}</span>}
-        <span class="handover__label">{sk.passTo}</span>
+        <span class="handover__round">{s.tiebreak ? ui.tiebreakRound : ui.round(s.round, totalRounds)}</span>
+        {s.tiebreak && <span class="handover__hint">{ui.tiebreakHint}</span>}
+        <span class="handover__label">{ui.passTo}</span>
         <span class="handover__name">{name}</span>
-        <span class="handover__hint">{sk.tapToContinue}</span>
+        <span class="handover__hint">{ui.tapToContinue}</span>
       </button>
     );
   }
@@ -91,22 +91,22 @@ function GameInner({ state, dispatch, onQuit, onPlayAgain, packs }: Props) {
   return (
     <div class="screen screen--game">
       <header class="topbar">
-        <span class="topbar__title">{s.tiebreak ? sk.tiebreakRound : sk.round(s.round, totalRounds)}</span>
+        <span class="topbar__title">{s.tiebreak ? ui.tiebreakRound : ui.round(s.round, totalRounds)}</span>
         <ScoreStrip state={s} />
         <QuickSettings />
         <button type="button" class="btn btn--ghost btn--small topbar__quit" onClick={() => setConfirmQuit(true)}>
-          {sk.quit}
+          {ui.quit}
         </button>
       </header>
       {confirmQuit && (
-        <div class="confirm" role="alertdialog" aria-label={sk.quitConfirm}>
-          <p>{sk.quitConfirm}</p>
+        <div class="confirm" role="alertdialog" aria-label={ui.quitConfirm}>
+          <p>{ui.quitConfirm}</p>
           <div class="row">
             <button type="button" class="btn btn--danger" onClick={onQuit}>
-              {sk.yes}
+              {ui.yes}
             </button>
             <button type="button" class="btn" onClick={() => setConfirmQuit(false)}>
-              {sk.no}
+              {ui.no}
             </button>
           </div>
         </div>
@@ -117,10 +117,10 @@ function GameInner({ state, dispatch, onQuit, onPlayAgain, packs }: Props) {
 }
 
 function ScoreStrip({ state }: { state: GameState }) {
-  if (state.players.length < 2) return <span class="topbar__meta">{sk.pointsNow(state.players[0].score)}</span>;
+  if (state.players.length < 2) return <span class="topbar__meta">{ui.pointsNow(state.players[0].score)}</span>;
   const active = state.phase === "reveal" ? -1 : currentPlayer(state);
   return (
-    <ol class="scorestrip" aria-label={sk.scores}>
+    <ol class="scorestrip" aria-label={ui.scores}>
       {state.players.map((p, i) => (
         <li class={`scorestrip__item${i === active ? " scorestrip__item--active" : ""}`}>
           <span class="scorestrip__name">{p.name}</span>
@@ -140,9 +140,9 @@ export function CardHead({
   return (
     <div class="q__meta">
       <span class="q__pack">{card.packTitle}</span>
-      {card.type === "choice" && card.compare && <span class="q__kind">{sk.compareLabel(card.compare)}</span>}
-      <span class={`q__difficulty q__difficulty--${card.difficulty}`}>{sk.difficultyNames[card.difficulty]}</span>
-      {card.asOf && <span class="q__asof">{sk.asOf(card.asOf)}</span>}
+      {card.type === "choice" && card.compare && <span class="q__kind">{ui.compareLabel(card.compare)}</span>}
+      <span class={`q__difficulty q__difficulty--${card.difficulty}`}>{ui.difficultyNames[card.difficulty]}</span>
+      {card.asOf && <span class="q__asof">{ui.asOf(card.asOf)}</span>}
     </div>
   );
 }
@@ -156,8 +156,8 @@ function Turn({ state, dispatch }: { state: GameState; dispatch: (a: Action) => 
       class={`q q--${s.card.type}${s.answer?.type === "pick" && s.answer.status !== "playing" ? ` q--${s.answer.status}` : ""}`}
     >
       <CardHead card={s.card} />
-      {s.pickedBy != null && s.players[s.pickedBy] && <p class="q__picked">{sk.pickedBy(s.players[s.pickedBy].name)}</p>}
-      {s.tiebreak && <p class="q__tiebreak">{sk.tiebreakNote(sk.names(s.tiebreak.players.map((i) => s.players[i]?.name ?? "?")))}</p>}
+      {s.pickedBy != null && s.players[s.pickedBy] && <p class="q__picked">{ui.pickedBy(s.players[s.pickedBy].name)}</p>}
+      {s.tiebreak && <p class="q__tiebreak">{ui.tiebreakNote(ui.names(s.tiebreak.players.map((i) => s.players[i]?.name ?? "?")))}</p>}
       {!solo && <p class="q__player">{player.name}</p>}
       <h1 class="q__prompt">{tie(s.card.prompt)}</h1>
       {s.card.type === "pick" && s.answer?.type === "pick" && (
@@ -191,12 +191,12 @@ function PickTurn({
     <>
       <div class="turnbar">
         <span class="turnbar__points">
-          <span class="turnbar__num">{points}</span> <span class="turnbar__unit">{sk.pointsUnit(points)}</span>
+          <span class="turnbar__num">{points}</span> <span class="turnbar__unit">{ui.pointsUnit(points)}</span>
         </span>
-        {!over && <span class="turnbar__next">{sk.nextPickWorth(nextPickWorth(found))}</span>}
-        {state.settings.showCorrectCount && <span class="turnbar__count">{sk.correctCount(card.correctCount)}</span>}
+        {!over && <span class="turnbar__next">{ui.nextPickWorth(nextPickWorth(found))}</span>}
+        {state.settings.showCorrectCount && <span class="turnbar__count">{ui.correctCount(card.correctCount)}</span>}
       </div>
-      {!over && answer.picks.length === 0 && <p class="q__hint">{sk.pickHint}</p>}
+      {!over && answer.picks.length === 0 && <p class="q__hint">{ui.pickHint}</p>}
       <ul class={`options${reveal ? " options--answered" : ""}`}>
         {card.options.map((o, i) => {
           const picked = answer.picks.includes(i);
@@ -224,15 +224,15 @@ function PickTurn({
           <p class={`verdict verdict--${answer.status}`}>
             <strong class="verdict__title">
               {answer.status === "busted"
-                ? sk.busted
+                ? ui.busted
                 : answer.status === "complete"
-                  ? sk.complete
-                  : sk.banked(points)}
+                  ? ui.complete
+                  : ui.banked(points)}
             </strong>
             {answer.status === "busted" && (
-              <span class="verdict__detail">{state.settings.wipe === "always" ? sk.bustedLose : sk.bustedKeep}</span>
+              <span class="verdict__detail">{state.settings.wipe === "always" ? ui.bustedLose : ui.bustedKeep}</span>
             )}
-            {answer.status === "complete" && <span class="verdict__detail">{sk.pointsNow(points)}</span>}
+            {answer.status === "complete" && <span class="verdict__detail">{ui.pointsNow(points)}</span>}
           </p>
           {state.settings.revealEach && <CardFoot card={card} />}
         </TurnEnd>
@@ -244,7 +244,7 @@ function PickTurn({
             disabled={found === 0}
             onClick={() => dispatch({ type: "bank" })}
           >
-            {sk.bank(points)}
+            {ui.bank(points)}
           </button>
         </div>
       )}
@@ -256,12 +256,12 @@ function TurnEnd({ state, children }: { state: GameState; children?: ComponentCh
   const dispatch = useContext(Dispatch);
   // Alone with per-turn answers the round summary is skipped (see advance() in game.ts).
   const label = !isLastTurn(state)
-    ? sk.next
+    ? ui.next
     : state.players.length === 1 && state.settings.revealEach
       ? isFinalRound(state)
-        ? sk.finalResults
-        : sk.nextRound
-      : sk.showResults;
+        ? ui.finalResults
+        : ui.nextRound
+      : ui.showResults;
   return (
     <div class="turnend">
       {children}
@@ -356,7 +356,7 @@ export function OrderInput({
   return (
     <>
       <p class="q__hint">
-        {sk.orderHint(direction)} {sk.dragHint}
+        {ui.orderHint(direction)} {ui.dragHint}
       </p>
       <ol class={`order-list${drag ? " order-list--dragging" : ""}`} ref={list}>
         {arr.map((item, pos) => {
@@ -373,13 +373,13 @@ export function OrderInput({
               <span class="order-item__rank">{pos + 1}</span>
               <span class="order-item__text">{tie(cardItems[item].text)}</span>
               <span class="order-item__controls">
-                <button type="button" class="btn btn--icon" aria-label={`${sk.moveUp}: ${cardItems[item].text}`} disabled={pos === 0} onClick={() => move(pos, -1)}>
+                <button type="button" class="btn btn--icon" aria-label={`${ui.moveUp}: ${cardItems[item].text}`} disabled={pos === 0} onClick={() => move(pos, -1)}>
                   ↑
                 </button>
                 <button
                   type="button"
                   class="btn btn--icon"
-                  aria-label={`${sk.moveDown}: ${cardItems[item].text}`}
+                  aria-label={`${ui.moveDown}: ${cardItems[item].text}`}
                   disabled={pos === arr.length - 1}
                   onClick={() => move(pos, 1)}
                 >
@@ -392,7 +392,7 @@ export function OrderInput({
       </ol>
       <div class="actions">
         <button type="button" class="btn btn--primary btn--block" onClick={() => onSubmit(arr)}>
-          {sk.submit}
+          {ui.submit}
         </button>
       </div>
     </>
@@ -421,37 +421,37 @@ export function NumberInput({
   const [error, setError] = useState(false);
   const submit = (e: Event) => {
     e.preventDefault();
-    const v = parseNumber(raw, decimals);
+    const v = parseNumber(raw, decimals, lang === "en");
     if (!Number.isFinite(v)) return setError(true);
     onSubmit(v);
   };
   return (
     <form class="number-input" onSubmit={submit}>
-      <p class="q__hint" id="number-hint">{sk.numberPrecision(decimals)}</p>
+      <p class="q__hint" id="number-hint">{ui.numberPrecision(decimals)}</p>
       <label class="number-input__row">
         <input
           id="number-guess"
           class="input number-input__field"
           inputMode="decimal"
           autoComplete="off"
-          placeholder={sk.numberPlaceholder}
-          aria-label={unit ? `${sk.numberPlaceholder} (${unit})` : sk.numberPlaceholder}
+          placeholder={ui.numberPlaceholder}
+          aria-label={unit ? `${ui.numberPlaceholder} (${unit})` : ui.numberPlaceholder}
           aria-describedby="number-hint"
           value={raw}
           onInput={(e) => {
             const text = (e.target as HTMLInputElement).value;
             setRaw(text);
             setError(false);
-            const v = parseNumber(text, decimals);
+            const v = parseNumber(text, decimals, lang === "en");
             if (Number.isFinite(v)) onDraft?.(v);
           }}
         />
         {unit && <span class="number-input__unit">{unit}</span>}
       </label>
-      {error && <p class="error">{sk.numberInvalid}</p>}
+      {error && <p class="error">{ui.numberInvalid}</p>}
       <div class="actions">
         <button type="submit" class="btn btn--primary btn--block">
-          {sk.submit}
+          {ui.submit}
         </button>
       </div>
     </form>
@@ -462,7 +462,7 @@ function ChoiceTurn({ card, state, dispatch }: { card: ChoiceCard; state: GameSt
   if (state.phase === "turnEnd") return <TurnReveal state={state} />;
   return (
     <>
-    {card.compare && <p class="q__hint">{sk.compareHint(card.compare)}</p>}
+    {card.compare && <p class="q__hint">{ui.compareHint(card.compare)}</p>}
     <ul class={`options options--choice${card.compare ? " options--compare" : ""}`}>
       {card.options.map((o, i) => (
         <li>
@@ -488,12 +488,12 @@ function TurnReveal({ state }: { state: GameState }) {
   const title =
     s.card.type === "choice"
       ? points
-        ? sk.correctTitle
-        : sk.busted
+        ? ui.correctTitle
+        : ui.busted
       : s.card.type === "order"
         ? describe(s.card, r)
         : s.card.type === "number"
-          ? sk.yourGuess(describe(s.card, r))
+          ? ui.yourGuess(describe(s.card, r))
           : "";
   return (
     <>
@@ -501,7 +501,7 @@ function TurnReveal({ state }: { state: GameState }) {
       <TurnEnd state={s}>
         <p class={`verdict verdict--${points ? "complete" : points === 0 ? "busted" : "saved"}`}>
           <strong class="verdict__title">{title}</strong>
-          <span class="verdict__detail">{points == null ? sk.pointsAfterRound : `+${sk.pointsNow(points)}`}</span>
+          <span class="verdict__detail">{points == null ? ui.pointsAfterRound : `+${ui.pointsNow(points)}`}</span>
         </p>
         <CardFoot card={s.card} />
       </TurnEnd>
@@ -511,9 +511,9 @@ function TurnReveal({ state }: { state: GameState }) {
 
 /** How an option looks once answered: picked right/wrong, missed right, or a wrong one left alone. */
 export function optionMark(correct: boolean, picked: boolean, reveal: boolean): { cls: string; label: string | null } {
-  if (picked) return correct ? { cls: " opt--correct", label: sk.correctMark } : { cls: " opt--wrong", label: sk.wrongMark };
+  if (picked) return correct ? { cls: " opt--correct", label: ui.correctMark } : { cls: " opt--wrong", label: ui.wrongMark };
   if (!reveal) return { cls: "", label: null };
-  return correct ? { cls: " opt--correct opt--missed", label: sk.missedMark } : { cls: " opt--rest", label: sk.restMark };
+  return correct ? { cls: " opt--correct opt--missed", label: ui.missedMark } : { cls: " opt--rest", label: ui.restMark };
 }
 
 /** One player's answer drawn on the layout they answered in (same grid, same order). */
@@ -554,12 +554,12 @@ function InPlaceAnswer({ card, result }: { card: Card; result: TurnResult }) {
                 <span class="order-item__text">
                   <span class="order-item__mark" aria-hidden="true">{right ? "✓ " : "✗ "}</span>
                   {tie(card.items[item].text)}
-                  <span class="visually-hidden">{` — ${right ? sk.correctMark : sk.shouldBe(should)}`}</span>
+                  <span class="visually-hidden">{` — ${right ? ui.correctMark : ui.shouldBe(should)}`}</span>
                 </span>
                 <span class="order-item__value">{card.items[item].label}</span>
                 {!right && (
                   <span class="order-item__should" aria-hidden="true">
-                    {sk.shouldBe(should)}
+                    {ui.shouldBe(should)}
                   </span>
                 )}
                 {card.items[item].why && <span class="order-item__why">{tie(card.items[item].why!)}</span>}
@@ -577,8 +577,8 @@ function InPlaceAnswer({ card, result }: { card: Card; result: TurnResult }) {
               <input
                 class="input number-input__field"
                 readOnly
-                aria-label={card.unit ? `${sk.numberPlaceholder} (${card.unit})` : sk.numberPlaceholder}
-                value={a.type === "number" && a.value != null ? formatNumber(a.value) : ""}
+                aria-label={card.unit ? `${ui.numberPlaceholder} (${card.unit})` : ui.numberPlaceholder}
+                value={a.type === "number" && a.value != null ? formatNumber(a.value, lang) : ""}
               />
               {card.unit && <span class="number-input__unit">{card.unit}</span>}
             </div>
@@ -604,7 +604,7 @@ export function CardAnswer({ card, results, names }: { card: Card; results: Turn
             return (
               <li class={`opt opt--static ${o.correct ? "opt--correct" : "opt--wrong"}`}>
                 <span class="opt__text">{tie(o.text)}</span>
-                <span class="visually-hidden">{` — ${o.correct ? sk.correctMark : sk.wrongMark}`}</span>
+                <span class="visually-hidden">{` — ${o.correct ? ui.correctMark : ui.wrongMark}`}</span>
                 <span class="opt__why">{tie(o.why)}</span>
                 {w.length > 0 && <span class="opt__who">{w.join(", ")}</span>}
               </li>
@@ -632,9 +632,9 @@ export function CardAnswer({ card, results, names }: { card: Card; results: Turn
     case "number":
       return (
         <div class="number-reveal">
-          <span class="number-reveal__label">{sk.correctAnswer}</span>
+          <span class="number-reveal__label">{ui.correctAnswer}</span>
           <strong class="number-reveal__value">
-            {formatNumber(card.answer)}
+            {formatNumber(card.answer, lang)}
             {card.unit ? ` ${card.unit}` : ""}
           </strong>
           <span class="number-reveal__why">{tie(card.why)}</span>
@@ -649,7 +649,7 @@ export function CardFoot({ card }: { card: Card }) {
     <>
       {card.note && <p class="q__note">{tie(card.note)}</p>}
       <p class="q__source">
-        {sk.source}:{" "}
+        {ui.source}:{" "}
         {/^https?:\/\//.test(card.source) ? (
           <a href={card.source} target="_blank" rel="noopener noreferrer">
             {prettySource(card.source)}
@@ -659,7 +659,7 @@ export function CardFoot({ card }: { card: Card }) {
         )}
         {" · "}
         <button type="button" class="link-btn" aria-expanded={reporting} onClick={() => setReporting(!reporting)}>
-          {sk.reportCard}
+          {ui.reportCard}
         </button>
       </p>
       {reporting && <ReportPanel key={card.key} card={cardRef(card)} onClose={() => setReporting(false)} />}
@@ -688,7 +688,7 @@ function Reveal({ state, dispatch, packs }: { state: GameState; dispatch: (a: Ac
         />
       )}
 
-      {!full && <h2 class="q__results-title">{sk.results}</h2>}
+      {!full && <h2 class="q__results-title">{ui.results}</h2>}
       <ul class="results">
         {s.results.map((r) => (
           <li class={`result${r.points > 0 ? " result--scored" : ""}`}>
@@ -705,7 +705,7 @@ function Reveal({ state, dispatch, packs }: { state: GameState; dispatch: (a: Ac
 
       <div class="actions">
         <button type="button" class="btn btn--primary btn--block" onClick={() => dispatch({ type: "nextRound" })}>
-          {over ? (headsToTiebreak(s, packs) ? sk.toTiebreak : sk.finalResults) : sk.nextRound}
+          {over ? (headsToTiebreak(s, packs) ? ui.toTiebreak : ui.finalResults) : ui.nextRound}
         </button>
       </div>
     </section>
@@ -727,14 +727,14 @@ export function describe(card: Card, r: TurnResult): string {
   const a = r.answer;
   if (card.type === "pick" && a.type === "pick") {
     const good = a.picks.filter((i) => card.options[i].correct).length;
-    if (a.status === "busted") return `${sk.busted} (${good} ✓)`;
+    if (a.status === "busted") return `${ui.busted} (${good} ✓)`;
     return `${good} ✓`;
   }
   if (card.type === "order" && a.type === "order") {
-    return sk.positions(orderPoints(card, a.arrangement).correctPositions, card.solution.length);
+    return ui.positions(orderPoints(card, a.arrangement).correctPositions, card.solution.length);
   }
-  if (card.type === "number" && a.type === "number") return sk.numberGuess(a.value == null ? "–" : formatNumber(a.value));
-  if (card.type === "choice" && a.type === "choice") return card.options[a.option]?.text ?? sk.noAnswer;
+  if (card.type === "number" && a.type === "number") return ui.numberGuess(a.value == null ? "–" : formatNumber(a.value, lang));
+  if (card.type === "choice" && a.type === "choice") return card.options[a.option]?.text ?? ui.noAnswer;
   return "";
 }
 
@@ -754,9 +754,9 @@ interface StoredRating {
   version?: number;
 }
 const RATINGS: { value: Rating; icon: string; label: string }[] = [
-  { value: "up", icon: "👍", label: sk.reviewUp },
-  { value: "meh", icon: "😐", label: sk.reviewMeh },
-  { value: "down", icon: "👎", label: sk.reviewDown },
+  { value: "up", icon: "👍", label: ui.reviewUp },
+  { value: "meh", icon: "😐", label: ui.reviewMeh },
+  { value: "down", icon: "👎", label: ui.reviewDown },
 ];
 /** A rating is sent once it has stayed the same this long (quick changes send only the last one). */
 const RATING_DELAY_MS = 1500;
@@ -823,7 +823,7 @@ function Review({ state, packs }: { state: GameState; packs: Pack[] }) {
   return (
     <section class="review" aria-labelledby="review-title">
       <h2 class="review__title" id="review-title">
-        {sk.reviewTitle}
+        {ui.reviewTitle}
       </h2>
       <ol class="review__list">
         {cards.map((c) => (
@@ -846,8 +846,8 @@ function Review({ state, packs }: { state: GameState; packs: Pack[] }) {
                 type="button"
                 class="btn btn--icon review__btn review__btn--report"
                 aria-expanded={reporting === c.key}
-                aria-label={sk.reportCard}
-                title={sk.reportCard}
+                aria-label={ui.reportCard}
+                title={ui.reportCard}
                 onClick={() => setReporting(reporting === c.key ? null : c.key)}
               >
                 ⚠️
@@ -857,7 +857,7 @@ function Review({ state, packs }: { state: GameState; packs: Pack[] }) {
           </li>
         ))}
       </ol>
-      <p class="field__hint">{sk.reviewHint}</p>
+      <p class="field__hint">{ui.reviewHint}</p>
     </section>
   );
 }
@@ -878,15 +878,15 @@ function GameOver({
   return (
     <div class="screen screen--over">
       <header class="over__head">
-        <span class="over__label">{sk.gameOver}</span>
+        <span class="over__label">{ui.gameOver}</span>
         <h1 class="over__title">
           {state.players.length === 1
-            ? sk.pointsNow(state.players[0].score)
+            ? ui.pointsNow(state.players[0].score)
             : winners.length > 1
-              ? sk.tie
-              : sk.winner(winners[0].player.name)}
+              ? ui.tie
+              : ui.winner(winners[0].player.name)}
         </h1>
-        {state.tiebreak && <p class="over__note">{winners.length > 1 ? sk.tiebreakStillTied : sk.tiebreakDecided}</p>}
+        {state.tiebreak && <p class="over__note">{winners.length > 1 ? ui.tiebreakStillTied : ui.tiebreakDecided}</p>}
       </header>
       {state.players.length > 1 && (
         <ol class="scoreboard">
@@ -907,10 +907,10 @@ function GameOver({
       <Review state={state} packs={packs} />
       <div class="actions">
         <button type="button" class="btn btn--primary btn--block" onClick={onPlayAgain}>
-          {sk.playAgain}
+          {ui.playAgain}
         </button>
         <button type="button" class="btn btn--block" onClick={onHome}>
-          {sk.home}
+          {ui.home}
         </button>
       </div>
     </div>

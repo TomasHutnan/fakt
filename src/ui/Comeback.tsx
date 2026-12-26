@@ -1,5 +1,5 @@
 import type { SocialLine, Title } from "../engine/social.ts";
-import { sk } from "./sk.ts";
+import { ui } from "./i18n.ts";
 
 // Pieces shared by one-phone games and rooms: the pack pick, remarks after a
 // card and titles at the end.
@@ -20,7 +20,7 @@ export function PackPicker({
   return (
     <section class="q q--packpick">
       <div class="q__meta">
-        <span class="q__pack">{sk.packPickLabel}</span>
+        <span class="q__pack">{ui.packPickLabel}</span>
       </div>
       <h1 class="q__prompt">{lead}</h1>
       <ul class="options options--choice">
@@ -38,32 +38,32 @@ export function PackPicker({
 }
 
 export function socialText(line: SocialLine, name: (player: number) => string): string {
-  const who = (ps: number[]) => sk.names(ps.map(name));
+  const who = (ps: number[]) => ui.names(ps.map(name));
   switch (line.kind) {
     case "allRight":
-      return sk.social.allRight();
+      return ui.social.allRight();
     case "nobodyRight":
-      return sk.social.nobodyRight();
+      return ui.social.nobodyRight();
     case "onlyRight":
-      return sk.social.onlyRight(who(line.players), line.players.length);
+      return ui.social.onlyRight(who(line.players), line.players.length);
     case "lonelyWrong":
-      return sk.social.lonelyWrong(name(line.player), line.option);
+      return ui.social.lonelyWrong(name(line.player), line.option);
     case "trap":
-      return sk.social.trap(who(line.players), line.option);
+      return ui.social.trap(who(line.players), line.option);
     case "complete":
-      return sk.social.complete(who(line.players));
+      return ui.social.complete(who(line.players));
     case "bigBust":
-      return sk.social.bigBust(name(line.player), line.lost);
+      return ui.social.bigBust(name(line.player), line.lost);
     case "untouched":
-      return sk.social.untouched(line.option);
+      return ui.social.untouched(line.option);
     case "exact":
-      return sk.social.exact(who(line.players));
+      return ui.social.exact(who(line.players));
     case "near":
-      return sk.social.near(who(line.players));
+      return ui.social.near(who(line.players));
     case "closest":
-      return sk.social.closest(name(line.player));
+      return ui.social.closest(name(line.player));
     case "perfectOrder":
-      return sk.social.perfectOrder(who(line.players));
+      return ui.social.perfectOrder(who(line.players));
   }
 }
 
@@ -81,11 +81,11 @@ export function SocialList({ lines, name }: { lines: SocialLine[]; name: (player
 export function TitleList({ titles, name }: { titles: Title[]; name: (player: number) => string }) {
   if (!titles.length) return null;
   return (
-    <section class="titles" aria-label={sk.titlesHeading}>
-      <h2 class="field__label">{sk.titlesHeading}</h2>
+    <section class="titles" aria-label={ui.titlesHeading}>
+      <h2 class="field__label">{ui.titlesHeading}</h2>
       <ul class="titles__list">
         {titles.map((t) => {
-          const def = sk.titles[t.id];
+          const def = ui.titles[t.id];
           return (
             <li class="title-row">
               <span class="title-row__name">{def.name}</span>

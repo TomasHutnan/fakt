@@ -13,7 +13,7 @@ import type { Mode } from "../engine/game.ts";
 import type { WipeRule } from "../engine/scoring.ts";
 import { useScrollTop } from "./scroll.ts";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
-import { sk } from "./sk.ts";
+import { lang, ui } from "./i18n.ts";
 import { tie } from "./typo.ts";
 
 // Screens of a room: everyone on their own phone, plus an optional big screen.
@@ -79,11 +79,11 @@ export function RoomScreen({
       return (
         <div class="screen screen--room">
           <p class="error" role="alert">
-            {sk.roomErrors[state.error] ?? sk.roomErrors.invalid}
+            {ui.roomErrors[state.error] ?? ui.roomErrors.invalid}
           </p>
           <div class="actions">
             <button type="button" class="btn btn--primary btn--block" onClick={onBack}>
-              {sk.back}
+              {ui.back}
             </button>
           </div>
         </div>
@@ -93,14 +93,14 @@ export function RoomScreen({
       return (
         <div class="screen screen--room">
           <p class="error" role="alert">
-            {sk.connectTimeout}
+            {ui.connectTimeout}
           </p>
           <div class="actions">
             <button type="button" class="btn btn--primary btn--block" onClick={() => (setStuck(false), client.reconnect())}>
-              {sk.tryAgain}
+              {ui.tryAgain}
             </button>
             <button type="button" class="btn btn--block" onClick={onBack}>
-              {sk.back}
+              {ui.back}
             </button>
           </div>
         </div>
@@ -108,7 +108,7 @@ export function RoomScreen({
     }
     return (
       <div class="screen screen--loading">
-        <p class="loading">{sk.connecting}</p>
+        <p class="loading">{ui.connecting}</p>
       </div>
     );
   }
@@ -117,11 +117,11 @@ export function RoomScreen({
       {state.error && LOST_SEAT.includes(state.error) ? (
         <div class="screen screen--room">
           <p class="error" role="alert">
-            {state.error === "needName" ? sk.seatLost : sk.roomErrors[state.error]}
+            {state.error === "needName" ? ui.seatLost : ui.roomErrors[state.error]}
           </p>
           <div class="actions">
             <button type="button" class="btn btn--primary btn--block" onClick={onLeave}>
-              {sk.home}
+              {ui.home}
             </button>
           </div>
         </div>
@@ -139,7 +139,7 @@ export function RoomBody(props: RoomBodyProps) {
   const { view } = props;
   // A new phase or card starts at the top of the page, so the prompt is in view (the big screen fits the window).
   useScrollTop(props.screen ? "tv" : `${view.phase}-${view.round}-${view.card?.key ?? view.full?.key ?? ""}`);
-  const banner = props.status !== "open" && <p class="notice room-banner" role="status">{sk.reconnecting}</p>;
+  const banner = props.status !== "open" && <p class="notice room-banner" role="status">{ui.reconnecting}</p>;
   if (props.screen) return <TvBody {...props} banner={banner} />;
   switch (view.phase) {
     case "lobby":
@@ -171,9 +171,9 @@ function tvUrl(code: string): string {
 
 function summary(v: RoomView): string {
   const s = v.settings;
-  const length = s.target != null ? sk.target(s.target) : sk.rounds(s.rounds);
-  const pace = s.pace === "none" ? sk.paceNone : s.pace === "calm" ? sk.paceCalm : sk.paceFast;
-  return sk.roomSummary(s.mode === "mix" ? sk.modeMix : sk.modeClassic, length, pace, s.packCount);
+  const length = s.target != null ? ui.target(s.target) : ui.rounds(s.rounds);
+  const pace = s.pace === "none" ? ui.paceNone : s.pace === "calm" ? ui.paceCalm : ui.paceFast;
+  return ui.roomSummary(s.mode === "mix" ? ui.modeMix : ui.modeClassic, length, pace, s.packCount);
 }
 
 export function Avatar({ player, dim }: { player: Pick<PlayerView, "name" | "color">; dim?: boolean }) {
@@ -185,7 +185,7 @@ export function Avatar({ player, dim }: { player: Pick<PlayerView, "name" | "col
 }
 
 function initial(name: string): string {
-  return [...name.trim()][0]?.toLocaleUpperCase("sk") ?? "?";
+  return [...name.trim()][0]?.toLocaleUpperCase(lang) ?? "?";
 }
 
 /** QR code of a link as inline SVG (dark modules on white, so phones can always scan it). */
@@ -212,17 +212,17 @@ function Leave({ onLeave }: { onLeave: () => void }) {
   return (
     <>
       <button type="button" class="btn btn--ghost btn--small topbar__quit" onClick={() => setAsk(true)}>
-        {sk.leaveRoom}
+        {ui.leaveRoom}
       </button>
       {ask && (
-        <div class="confirm" role="alertdialog" aria-label={sk.leaveConfirm}>
-          <p>{sk.leaveConfirm}</p>
+        <div class="confirm" role="alertdialog" aria-label={ui.leaveConfirm}>
+          <p>{ui.leaveConfirm}</p>
           <div class="row">
             <button type="button" class="btn btn--danger" onClick={onLeave}>
-              {sk.leaveYes}
+              {ui.leaveYes}
             </button>
             <button type="button" class="btn" onClick={() => setAsk(false)}>
-              {sk.no}
+              {ui.no}
             </button>
           </div>
         </div>
@@ -239,7 +239,7 @@ function Lobby({ view, send, onLeave, banner }: Inner) {
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(url);
-      setHint(sk.linkCopied);
+      setHint(ui.linkCopied);
     } catch {
       // No clipboard (e.g. not a secure page): show the link to copy by hand.
       setHint(url);
@@ -248,27 +248,27 @@ function Lobby({ view, send, onLeave, banner }: Inner) {
   return (
     <div class="screen screen--room screen--lobby">
       <header class="topbar">
-        <span class="topbar__title">{sk.roomCode}</span>
+        <span class="topbar__title">{ui.roomCode}</span>
         <QuickSettings />
         <Leave onLeave={onLeave} />
       </header>
       {banner}
-      <div class="room-code" aria-label={`${sk.roomCode} ${view.code.split("").join(" ")}`}>
+      <div class="room-code" aria-label={`${ui.roomCode} ${view.code.split("").join(" ")}`}>
         {view.code}
       </div>
-      <Qr text={url} label={sk.roomScan(location.host)} />
-      <p class="field__hint room-center">{sk.roomScan(location.host)}</p>
+      <Qr text={url} label={ui.roomScan(location.host)} />
+      <p class="field__hint room-center">{ui.roomScan(location.host)}</p>
       <div class="room-row">
         <button type="button" class="btn btn--small" onClick={copy}>
-          {sk.shareLink}
+          {ui.shareLink}
         </button>
         <button type="button" class="btn btn--small" aria-expanded={hint === "tv"} onClick={() => setHint(hint === "tv" ? null : "tv")}>
-          {sk.bigScreen}
+          {ui.bigScreen}
         </button>
       </div>
-      {hint && <p class="notice">{hint === "tv" ? sk.bigScreenHint(tvUrl(view.code)) : hint}</p>}
+      {hint && <p class="notice">{hint === "tv" ? ui.bigScreenHint(tvUrl(view.code)) : hint}</p>}
       <fieldset class="field">
-        <legend class="field__label">{sk.inRoom(view.players.length)}</legend>
+        <legend class="field__label">{ui.inRoom(view.players.length)}</legend>
         <PlayerList view={view} kick={ctrl ? (id) => send({ type: "kick", id }) : undefined} rename={(name) => send({ type: "rename", name })} />
       </fieldset>
       <p class="field__hint">{summary(view)}</p>
@@ -276,10 +276,10 @@ function Lobby({ view, send, onLeave, banner }: Inner) {
       <div class="actions">
         {ctrl ? (
           <button type="button" class="btn btn--primary btn--block" onClick={() => send({ type: "start" })}>
-            {sk.start}
+            {ui.start}
           </button>
         ) : (
-          <p class="notice room-center">{sk.waitForHost(controller?.name ?? "")}</p>
+          <p class="notice room-center">{ui.waitForHost(controller?.name ?? "")}</p>
         )}
       </div>
     </div>
@@ -301,15 +301,15 @@ function PlayerList({ view, kick, rename }: { view: RoomView; kick?: (id: string
           <Avatar player={p} />
           <span class="room-player__name">{p.name}</span>
           <span class="room-player__tag">
-            {[p.id === view.you && sk.youTag, p.id === view.hostId && sk.hostTag, !p.connected && sk.offlineTag].filter(Boolean).join(" · ")}
+            {[p.id === view.you && ui.youTag, p.id === view.hostId && ui.hostTag, !p.connected && ui.offlineTag].filter(Boolean).join(" · ")}
           </span>
           {rename && p.id === view.you && (
             <button type="button" class="btn btn--ghost btn--small" onClick={() => setEditing(true)}>
-              {sk.rename}
+              {ui.rename}
             </button>
           )}
           {kick && p.id !== view.you && (
-            <button type="button" class="btn btn--icon" aria-label={sk.kick(p.name)} onClick={() => kick(p.id)}>
+            <button type="button" class="btn btn--icon" aria-label={ui.kick(p.name)} onClick={() => kick(p.id)}>
               ×
             </button>
           )}
@@ -327,8 +327,8 @@ function LobbySettings({ view, send, playable }: { view: RoomView; send: (a: Cli
   const s = view.settings;
   const set = (settings: Patch) => send({ type: "settings", settings });
   const onOff = [
-    { value: "on", label: sk.on },
-    { value: "off", label: sk.off },
+    { value: "on", label: ui.on },
+    { value: "off", label: ui.off },
   ];
   /** Keeps the chosen difficulties that the new mode has questions for (all of its own if none). */
   const setMode = (mode: Mode) => {
@@ -337,43 +337,43 @@ function LobbySettings({ view, send, playable }: { view: RoomView; send: (a: Cli
   };
   return (
     <details class="field lobby-settings">
-      <summary class="field__label">{sk.lobbySettings}</summary>
+      <summary class="field__label">{ui.lobbySettings}</summary>
       <div class="stack">
         <Segmented<Mode>
           id="lobby-mode"
-          label={sk.mode}
+          label={ui.mode}
           value={s.mode}
           options={[
-            { value: "mix", label: sk.modeMix, disabled: playable.mix.length === 0 },
-            { value: "classic", label: sk.modeClassic, disabled: playable.classic.length === 0 },
+            { value: "mix", label: ui.modeMix, disabled: playable.mix.length === 0 },
+            { value: "classic", label: ui.modeClassic, disabled: playable.classic.length === 0 },
           ]}
           onChange={setMode}
         />
         <Segmented<string>
           id="lobby-length"
-          label={sk.length}
+          label={ui.length}
           value={s.target != null ? `t${s.target}` : `r${s.rounds}`}
           options={[
-            { value: "r5", label: sk.rounds(5) },
-            { value: "r10", label: sk.rounds(10) },
-            { value: "r20", label: sk.rounds(20) },
-            { value: "t50", label: sk.target(50) },
+            { value: "r5", label: ui.rounds(5) },
+            { value: "r10", label: ui.rounds(10) },
+            { value: "r20", label: ui.rounds(20) },
+            { value: "t50", label: ui.target(50) },
           ]}
           onChange={(v) => (v.startsWith("t") ? set({ target: Number(v.slice(1)) }) : set({ target: null, rounds: Number(v.slice(1)) }))}
         />
         <Segmented<RoomView["settings"]["pace"]>
           id="lobby-pace"
-          label={sk.pace}
+          label={ui.pace}
           value={s.pace}
           options={[
-            { value: "none", label: sk.paceNone },
-            { value: "calm", label: sk.paceCalm },
-            { value: "fast", label: sk.paceFast },
+            { value: "none", label: ui.paceNone },
+            { value: "calm", label: ui.paceCalm },
+            { value: "fast", label: ui.paceFast },
           ]}
           onChange={(pace) => set({ pace })}
         />
         <fieldset class="field">
-          <legend class="field__label">{sk.difficulty}</legend>
+          <legend class="field__label">{ui.difficulty}</legend>
           <div class="segmented" role="group">
             {[1, 2, 3].map((d) => {
               const on = s.difficulties.includes(d);
@@ -382,7 +382,7 @@ function LobbySettings({ view, send, playable }: { view: RoomView; send: (a: Cli
               const usable = next.some((x) => playable[s.mode].includes(x));
               return (
                 <button type="button" class="segmented__opt" aria-pressed={on} disabled={!usable} onClick={() => set({ difficulties: next })}>
-                  {sk.difficultyNames[d]}
+                  {ui.difficultyNames[d]}
                 </button>
               );
             })}
@@ -390,17 +390,17 @@ function LobbySettings({ view, send, playable }: { view: RoomView; send: (a: Cli
         </fieldset>
         <Segmented<WipeRule>
           id="lobby-wipe"
-          label={sk.wipeRule}
+          label={ui.wipeRule}
           value={s.wipe}
           options={[
-            { value: "always", label: sk.wipeAlways },
-            { value: "firstFree", label: sk.wipeFirstFree },
+            { value: "always", label: ui.wipeAlways },
+            { value: "firstFree", label: ui.wipeFirstFree },
           ]}
           onChange={(wipe) => set({ wipe })}
         />
-        <Segmented<string> id="lobby-count" label={sk.showCorrectCount} value={s.showCorrectCount ? "on" : "off"} options={onOff} onChange={(v) => set({ showCorrectCount: v === "on" })} />
-        <Segmented<string> id="lobby-last" label={sk.lastPicks} value={s.lastPicks ? "on" : "off"} options={onOff} onChange={(v) => set({ lastPicks: v === "on" })} />
-        <p class="field__hint">{sk.lobbySettingsHint}</p>
+        <Segmented<string> id="lobby-count" label={ui.showCorrectCount} value={s.showCorrectCount ? "on" : "off"} options={onOff} onChange={(v) => set({ showCorrectCount: v === "on" })} />
+        <Segmented<string> id="lobby-last" label={ui.lastPicks} value={s.lastPicks ? "on" : "off"} options={onOff} onChange={(v) => set({ lastPicks: v === "on" })} />
+        <p class="field__hint">{ui.lobbySettingsHint}</p>
       </div>
     </details>
   );
@@ -418,7 +418,7 @@ function RenameForm({ view, current, rename, onDone }: { view: RoomView; current
       onSubmit={(e) => {
         e.preventDefault();
         const err = renameError(view.players, view.you ?? "", name);
-        if (err) return setError(sk.roomErrors[err]);
+        if (err) return setError(ui.roomErrors[err]);
         rename(name);
         onDone();
       }}
@@ -426,7 +426,7 @@ function RenameForm({ view, current, rename, onDone }: { view: RoomView; current
       <input
         ref={ref}
         class="input"
-        aria-label={sk.renameLabel}
+        aria-label={ui.renameLabel}
         value={name}
         maxLength={MAX_NAME}
         autoComplete="nickname"
@@ -434,10 +434,10 @@ function RenameForm({ view, current, rename, onDone }: { view: RoomView; current
       />
       <div class="row">
         <button type="submit" class="btn btn--primary btn--small">
-          {sk.renameSave}
+          {ui.renameSave}
         </button>
         <button type="button" class="btn btn--small" onClick={onDone}>
-          {sk.cancel}
+          {ui.cancel}
         </button>
       </div>
       {error && (
@@ -469,14 +469,14 @@ function Timer({ view, now }: { view: RoomView; now: () => number }) {
     key.current = view.deadline;
     total.current = left;
   }
-  if (left == null) return <span class="topbar__meta">{sk.noLimit}</span>;
+  if (left == null) return <span class="topbar__meta">{ui.noLimit}</span>;
   const share = timerShare(view.deadline!, view.span, now(), total.current);
   return (
-    <span class={`timer${left <= 5 ? " timer--low" : ""}`} role="timer" aria-label={sk.timeLeft(left)}>
+    <span class={`timer${left <= 5 ? " timer--low" : ""}`} role="timer" aria-label={ui.timeLeft(left)}>
       <span class="timer__bar" aria-hidden="true">
         <span class="timer__fill" style={{ width: `${Math.round(share * 100)}%` }} />
       </span>
-      <span class="timer__text">{sk.timeLeft(left)}</span>
+      <span class="timer__text">{ui.timeLeft(left)}</span>
     </span>
   );
 }
@@ -486,7 +486,7 @@ function playerName(view: RoomView, id: string | null): string {
 }
 
 function roundLabel(view: RoomView): string {
-  return view.tiebreak ? sk.tiebreakRound : sk.round(view.round, view.totalRounds);
+  return view.tiebreak ? ui.tiebreakRound : ui.round(view.round, view.totalRounds);
 }
 
 /** Players who answer the current card: everyone, or the tied leaders in a tie-break. */
@@ -498,8 +498,8 @@ function answering(view: RoomView, id: string | null): boolean {
 function CardNotes({ view }: { view: RoomView }) {
   return (
     <>
-      {view.pickedBy && <p class="q__picked">{sk.pickedBy(playerName(view, view.pickedBy))}</p>}
-      {view.tiebreak && <p class="q__tiebreak">{sk.tiebreakNote(sk.names(view.tiebreak.map((id) => playerName(view, id))))}</p>}
+      {view.pickedBy && <p class="q__picked">{ui.pickedBy(playerName(view, view.pickedBy))}</p>}
+      {view.tiebreak && <p class="q__tiebreak">{ui.tiebreakNote(ui.names(view.tiebreak.map((id) => playerName(view, id))))}</p>}
     </>
   );
 }
@@ -521,10 +521,10 @@ function RoomPackPick({ view, send, now, onLeave, banner }: Inner) {
       {banner}
       <PackPicker
         options={choice.options}
-        lead={mine ? sk.packPickYou : sk.packPickWait(name)}
+        lead={mine ? ui.packPickYou : ui.packPickWait(name)}
         canChoose={mine || stand}
         onChoose={(packId) => send({ type: "choosePack", packId })}
-        hint={stand ? sk.packPickAway(name) : view.deadline != null ? sk.packPickTimeout : undefined}
+        hint={stand ? ui.packPickAway(name) : view.deadline != null ? ui.packPickTimeout : undefined}
       />
     </div>
   );
@@ -560,7 +560,7 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
         <CardNotes view={view} />
         <h1 class="q__prompt">{tie(card.prompt)}</h1>
         {!answering(view, view.you) ? (
-          <p class="notice" role="status">{sk.tiebreakWatch}</p>
+          <p class="notice" role="status">{ui.tiebreakWatch}</p>
         ) : (
           <>
             {card.type === "pick" && <PickInput card={card} mine={mine?.type === "pick" ? mine : null} send={send} />}
@@ -575,7 +575,7 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
       <Progress view={view} />
       {isController(view) && (
         <button type="button" class="btn btn--ghost btn--small" onClick={() => send({ type: "close" })}>
-          {sk.closeRound}
+          {ui.closeRound}
         </button>
       )}
     </div>
@@ -585,7 +585,7 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
 function Sent() {
   return (
     <p class="notice" role="status">
-      {sk.answerSent} {sk.waitingOthers}
+      {ui.answerSent} {ui.waitingOthers}
     </p>
   );
 }
@@ -607,12 +607,12 @@ function PickInput({
     <>
       <div class="turnbar">
         <span class="turnbar__points">
-          <span class="turnbar__num">{points}</span> <span class="turnbar__unit">{sk.pointsUnit(points)}</span>
+          <span class="turnbar__num">{points}</span> <span class="turnbar__unit">{ui.pointsUnit(points)}</span>
         </span>
-        {!over && <span class="turnbar__next">{sk.nextPickWorth(nextPickWorth(found))}</span>}
-        {card.correctCount != null && <span class="turnbar__count">{sk.correctCount(card.correctCount)}</span>}
+        {!over && <span class="turnbar__next">{ui.nextPickWorth(nextPickWorth(found))}</span>}
+        {card.correctCount != null && <span class="turnbar__count">{ui.correctCount(card.correctCount)}</span>}
       </div>
-      {!over && picks.length === 0 && <p class="q__hint">{sk.pickHint}</p>}
+      {!over && picks.length === 0 && <p class="q__hint">{ui.pickHint}</p>}
       <ul class="options">
         {card.options.map((o, i) => {
           const p = picks.find((x) => x.option === i);
@@ -621,7 +621,7 @@ function PickInput({
             <li>
               <button type="button" class={`opt${cls}`} disabled={over || !!p} aria-pressed={!!p} onClick={() => send({ type: "pick", option: i })}>
                 <span class="opt__text">{tie(o.text)}</span>
-                {p && <span class="visually-hidden">{` — ${p.correct ? sk.correctMark : sk.wrongMark}`}</span>}
+                {p && <span class="visually-hidden">{` — ${p.correct ? ui.correctMark : ui.wrongMark}`}</span>}
                 {p?.why && <span class="opt__why">{tie(p.why)}</span>}
               </button>
             </li>
@@ -632,15 +632,15 @@ function PickInput({
         <div class="turnend">
           <p class={`verdict verdict--${mine!.status}`}>
             <strong class="verdict__title">
-              {mine!.status === "busted" ? sk.busted : mine!.status === "complete" ? sk.complete : sk.banked(points)}
+              {mine!.status === "busted" ? ui.busted : mine!.status === "complete" ? ui.complete : ui.banked(points)}
             </strong>
-            <span class="verdict__detail">{sk.waitingOthers}</span>
+            <span class="verdict__detail">{ui.waitingOthers}</span>
           </p>
         </div>
       ) : (
         <div class="actions">
           <button type="button" class="btn btn--primary btn--block" disabled={found === 0} onClick={() => send({ type: "bank" })}>
-            {sk.bank(points)}
+            {ui.bank(points)}
           </button>
         </div>
       )}
@@ -652,7 +652,7 @@ function ChoiceInput({ card, mine, send }: { card: Extract<HiddenCard, { type: "
   const chosen = mine?.type === "choice" ? mine.option : -1;
   return (
     <>
-      {card.compare && <p class="q__hint">{sk.compareHint(card.compare)}</p>}
+      {card.compare && <p class="q__hint">{ui.compareHint(card.compare)}</p>}
       <ul class={`options options--choice${card.compare ? " options--compare" : ""}`}>
         {card.options.map((o, i) => (
           <li>
@@ -680,8 +680,8 @@ function Progress({ view }: { view: RoomView }) {
         ))}
       </span>
       <span class="room-progress__text">
-        {view.phase === "question" ? sk.answered(done, live.length) : sk.readyCount(done, live.length)}
-        {news.length > 0 && ` · ${news.map((p) => `${p.name} ${sk.pickStatus[p.pick!.status]}`).join(" · ")}`}
+        {view.phase === "question" ? ui.answered(done, live.length) : ui.readyCount(done, live.length)}
+        {news.length > 0 && ` · ${news.map((p) => `${p.name} ${ui.pickStatus[p.pick!.status]}`).join(" · ")}`}
       </span>
     </div>
   );
@@ -701,13 +701,13 @@ function RoomReveal({ view, send, now, onLeave, banner }: Inner) {
     <div class="screen screen--game screen--room">
       <header class="topbar topbar--sticky">
         <span class="topbar__title">{roundLabel(view)}</span>
-        {view.paused ? <span class="topbar__meta paused">{sk.paused}</span> : view.deadline != null && <Timer view={view} now={now} />}
+        {view.paused ? <span class="topbar__meta paused">{ui.paused}</span> : view.deadline != null && <Timer view={view} now={now} />}
         {isController(view) && <PauseButton view={view} send={send} />}
         <QuickSettings />
         <Leave onLeave={onLeave} />
       </header>
       {banner}
-      {view.paused && !isController(view) && <p class="notice" role="status">{sk.pausedBy(playerName(view, view.controller))}</p>}
+      {view.paused && !isController(view) && <p class="notice" role="status">{ui.pausedBy(playerName(view, view.controller))}</p>}
       <section class={`q q--reveal q--${card.type}`}>
         <CardHead card={card} />
         <CardNotes view={view} />
@@ -716,21 +716,21 @@ function RoomReveal({ view, send, now, onLeave, banner }: Inner) {
         <RoundResults view={view} card={card} turns={turns} />
         <SocialList lines={view.social} name={(i) => view.players[i]?.name ?? "?"} />
         {!view.screens && view.players.length > 1 && (
-          <section class="standings-now" aria-label={sk.standingsNow}>
-            <h2 class="field__label">{sk.standingsNow}</h2>
+          <section class="standings-now" aria-label={ui.standingsNow}>
+            <h2 class="field__label">{ui.standingsNow}</h2>
             <Standings view={view} gains />
           </section>
         )}
-        {view.screens ? me && view.players.length > 1 && <p class="standings-line" role="status">{sk.yourPlace(rankOf(view, me), me.score)}</p> : null}
+        {view.screens ? me && view.players.length > 1 && <p class="standings-line" role="status">{ui.yourPlace(rankOf(view, me), me.score)}</p> : null}
         <CardFoot card={card} />
         <div class="actions">
           <button type="button" class="btn btn--primary btn--block" disabled={ready} onClick={() => send({ type: "ready" })}>
-            {ready ? (view.paused ? sk.paused : sk.waitingOthers) : view.lastRound ? (toTiebreak(view) && view.canTiebreak ? sk.toTiebreak : sk.finalResults) : sk.nextRound}
+            {ready ? (view.paused ? ui.paused : ui.waitingOthers) : view.lastRound ? (toTiebreak(view) && view.canTiebreak ? ui.toTiebreak : ui.finalResults) : ui.nextRound}
           </button>
           <Progress view={view} />
           {isController(view) && ready && (
             <button type="button" class="btn btn--ghost btn--small" onClick={() => send({ type: "next" })}>
-              {sk.nextForAll}
+              {ui.nextForAll}
             </button>
           )}
         </div>
@@ -741,7 +741,7 @@ function RoomReveal({ view, send, now, onLeave, banner }: Inner) {
 
 /** The host holds the answers on show (no countdown, nobody moves on) to talk them through. */
 function PauseButton({ view, send }: { view: RoomView; send: (a: ClientAction) => void }) {
-  const label = view.paused ? sk.unpause : sk.pause;
+  const label = view.paused ? ui.unpause : ui.pause;
   return (
     <button type="button" class="btn btn--ghost btn--small topbar__pause" aria-pressed={view.paused} aria-label={label} title={label} onClick={() => send({ type: view.paused ? "resume" : "pause" })}>
       {view.paused ? "\u25B6\uFE0E" : "\u23F8\uFE0E"}
@@ -762,7 +762,7 @@ function RoundResults({ view, card, turns }: { view: RoomView; card: Card; turns
             <span class="result__name">
               <Avatar player={p} /> {p.name}
             </span>
-            <span class="result__detail">{t ? describe(card, t) : sk.noAnswer}</span>
+            <span class="result__detail">{t ? describe(card, t) : ui.noAnswer}</span>
             <span class="result__points">+{t?.points ?? 0}</span>
           </li>
         );
@@ -810,15 +810,15 @@ function toTiebreak(view: RoomView): boolean {
 function winnerTitle(view: RoomView): string {
   const top = Math.max(...view.players.map((p) => p.score));
   const winners = view.players.filter((p) => p.score === top);
-  if (view.players.length === 1) return sk.pointsNow(top);
-  return winners.length > 1 ? sk.tie : sk.winner(winners[0].name);
+  if (view.players.length === 1) return ui.pointsNow(top);
+  return winners.length > 1 ? ui.tie : ui.winner(winners[0].name);
 }
 
 function TiebreakNote({ view }: { view: RoomView }) {
   if (!view.tiebreak) return null;
   const top = Math.max(...view.players.map((p) => p.score));
   const still = view.players.filter((p) => p.score === top).length > 1;
-  return <p class="over__note">{still ? sk.tiebreakStillTied : sk.tiebreakDecided}</p>;
+  return <p class="over__note">{still ? ui.tiebreakStillTied : ui.tiebreakDecided}</p>;
 }
 
 function RoomOver({ view, send, onLeave, banner }: Inner) {
@@ -826,7 +826,7 @@ function RoomOver({ view, send, onLeave, banner }: Inner) {
     <div class="screen screen--over screen--room">
       {banner}
       <header class="over__head">
-        <span class="over__label">{sk.gameOver}</span>
+        <span class="over__label">{ui.gameOver}</span>
         <h1 class="over__title">{winnerTitle(view)}</h1>
         <TiebreakNote view={view} />
       </header>
@@ -835,11 +835,11 @@ function RoomOver({ view, send, onLeave, banner }: Inner) {
       <div class="actions">
         {isController(view) && (
           <button type="button" class="btn btn--primary btn--block" onClick={() => send({ type: "again" })}>
-            {sk.again}
+            {ui.again}
           </button>
         )}
         <button type="button" class="btn btn--block" onClick={onLeave}>
-          {sk.home}
+          {ui.home}
         </button>
       </div>
     </div>
@@ -936,7 +936,7 @@ function TvTools({ onLeave }: { onLeave: () => void }) {
     <div class="tv-tools">
       {document.fullscreenEnabled && (
         <button type="button" class="btn btn--ghost btn--small" onClick={toggle}>
-          {full ? sk.fullscreenOff : sk.fullscreenOn}
+          {full ? ui.fullscreenOff : ui.fullscreenOn}
         </button>
       )}
       <button
@@ -947,7 +947,7 @@ function TvTools({ onLeave }: { onLeave: () => void }) {
           onLeave();
         }}
       >
-        {sk.tvClose}
+        {ui.tvClose}
       </button>
     </div>
   );
@@ -956,18 +956,18 @@ function TvTools({ onLeave }: { onLeave: () => void }) {
 function TvBody({ view, now, onLeave, banner }: Inner) {
   const { zoom, height } = useTvFit();
   const host = view.players.find((p) => p.id === view.controller);
-  const clock = view.paused ? <span class="topbar__meta paused">{sk.paused}</span> : view.deadline != null && <Timer view={view} now={now} />;
+  const clock = view.paused ? <span class="topbar__meta paused">{ui.paused}</span> : view.deadline != null && <Timer view={view} now={now} />;
   let body;
   if (view.phase === "lobby") {
     body = (
       <div class="tv-lobby">
-        <Qr text={joinUrl(view.code)} label={sk.tvJoinAt(location.host)} />
+        <Qr text={joinUrl(view.code)} label={ui.tvJoinAt(location.host)} />
         <AutoScroll class="tv-lobby__side">
           <div class="stack">
-            <span class="field__label">{sk.tvJoinAt(location.host)}</span>
+            <span class="field__label">{ui.tvJoinAt(location.host)}</span>
             <div class="room-code">{view.code}</div>
-            {view.players.length ? <PlayerList view={view} /> : <p class="field__hint">{sk.tvWaiting}</p>}
-            <p class="field__hint">{sk.tvStartedBy(host?.name ?? "")}</p>
+            {view.players.length ? <PlayerList view={view} /> : <p class="field__hint">{ui.tvWaiting}</p>}
+            <p class="field__hint">{ui.tvStartedBy(host?.name ?? "")}</p>
           </div>
         </AutoScroll>
       </div>
@@ -981,7 +981,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
           {clock}
         </header>
         <AutoScroll class="tv-fill">
-          <PackPicker options={choice.options} lead={sk.packPickWait(playerName(view, choice.chooser))} canChoose={false} onChoose={() => {}} />
+          <PackPicker options={choice.options} lead={ui.packPickWait(playerName(view, choice.chooser))} canChoose={false} onChoose={() => {}} />
         </AutoScroll>
       </>
     );
@@ -1007,8 +1007,8 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
                 ))}
               </ul>
             )}
-            {card.type === "choice" && card.compare && <p class="q__hint">{sk.compareHint(card.compare)}</p>}
-            {card.type === "order" && <p class="q__hint">{sk.orderHint(card.direction)}</p>}
+            {card.type === "choice" && card.compare && <p class="q__hint">{ui.compareHint(card.compare)}</p>}
+            {card.type === "order" && <p class="q__hint">{ui.orderHint(card.direction)}</p>}
             {card.type === "order" && (
               <ul class="order-list">
                 {card.items.map((it) => (
@@ -1045,8 +1045,8 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
               <div class="stack">
                 <RoundResults view={view} card={card} turns={turns} />
                 {view.players.length > 1 && (
-                  <section class="standings-now" aria-label={sk.standingsNow}>
-                    <h2 class="field__label">{sk.standingsNow}</h2>
+                  <section class="standings-now" aria-label={ui.standingsNow}>
+                    <h2 class="field__label">{ui.standingsNow}</h2>
                     <Standings view={view} gains />
                   </section>
                 )}
@@ -1061,7 +1061,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
     body = (
       <>
         <header class="over__head">
-          <span class="over__label">{sk.gameOver}</span>
+          <span class="over__label">{ui.gameOver}</span>
           <h1 class="over__title">{winnerTitle(view)}</h1>
           <TiebreakNote view={view} />
         </header>
@@ -1136,7 +1136,7 @@ export function JoinScreen({
   const cleanCode = () => code.toUpperCase().replace(/[^A-Z]/g, "");
   const watch = () => {
     const c = cleanCode();
-    if (c.length !== 4) return setError(sk.roomErrors.noRoom);
+    if (c.length !== 4) return setError(ui.roomErrors.noRoom);
     client.current?.close();
     client.current = null;
     onWatch(c);
@@ -1145,8 +1145,8 @@ export function JoinScreen({
     e.preventDefault();
     if (busy) return;
     const c = cleanCode();
-    if (c.length !== 4) return setError(sk.roomErrors.noRoom);
-    if (!name.trim()) return setError(sk.roomErrors.badName);
+    if (c.length !== 4) return setError(ui.roomErrors.noRoom);
+    if (!name.trim()) return setError(ui.roomErrors.badName);
     client.current?.close();
     setBusy(true);
     setError(null);
@@ -1159,7 +1159,7 @@ export function JoinScreen({
       rc.close();
       if (client.current === rc) client.current = null;
       setBusy(false);
-      setError(sk.connectTimeout);
+      setError(ui.connectTimeout);
       setTimedOut(true);
     }, CONNECT_TIMEOUT_MS);
     const off = rc.subscribe((st) => {
@@ -1173,7 +1173,7 @@ export function JoinScreen({
         rc.close();
         client.current = null;
         setBusy(false);
-        setError(sk.roomErrors[st.error] ?? sk.roomErrors.invalid);
+        setError(ui.roomErrors[st.error] ?? ui.roomErrors.invalid);
       }
     });
   };
@@ -1182,13 +1182,13 @@ export function JoinScreen({
     <div class="screen screen--setup screen--join">
       <header class="topbar topbar--sticky">
         <button type="button" class="btn btn--ghost btn--small topbar__back" onClick={onBack}>
-          ← {sk.back}
+          ← {ui.back}
         </button>
-        <h1 class="topbar__title">{sk.joinTitle}</h1>
+        <h1 class="topbar__title">{ui.joinTitle}</h1>
       </header>
       <form class="stack" onSubmit={submit}>
         <label class="field">
-          <span class="field__label">{sk.roomCode}</span>
+          <span class="field__label">{ui.roomCode}</span>
           <input
             id="join-code"
             class="input room-code-input"
@@ -1197,19 +1197,19 @@ export function JoinScreen({
             autoCapitalize="characters"
             autoComplete="off"
             spellcheck={false}
-            placeholder={sk.codePlaceholder}
+            placeholder={ui.codePlaceholder}
             onInput={(e) => setCode((e.target as HTMLInputElement).value.toUpperCase())}
           />
         </label>
         <label class="field">
-          <span class="field__label">{sk.yourName}</span>
+          <span class="field__label">{ui.yourName}</span>
           <input
             id="join-name"
             class="input"
             value={name}
             maxLength={24}
             autoComplete="nickname"
-            placeholder={sk.yourNamePlaceholder}
+            placeholder={ui.yourNamePlaceholder}
             onInput={(e) => setName((e.target as HTMLInputElement).value)}
           />
         </label>
@@ -1218,17 +1218,17 @@ export function JoinScreen({
             {error}
           </p>
         )}
-        <p class="field__hint">{sk.privacy}</p>
+        <p class="field__hint">{ui.privacy}</p>
         <div class="actions">
           <button type="submit" class="btn btn--primary btn--block" disabled={busy}>
-            {busy ? sk.connecting : timedOut ? sk.tryAgain : sk.enter}
+            {busy ? ui.connecting : timedOut ? ui.tryAgain : ui.enter}
           </button>
         </div>
         <div class="stack join-watch">
           <button type="button" class="btn btn--block" disabled={busy} onClick={watch}>
-            {sk.watchHere}
+            {ui.watchHere}
           </button>
-          <p class="field__hint">{sk.watchHereHint}</p>
+          <p class="field__hint">{ui.watchHereHint}</p>
         </div>
       </form>
     </div>

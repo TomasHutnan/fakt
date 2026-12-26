@@ -1,6 +1,7 @@
 // Sections of the pack list and the pack search. Pure, so it can be tested without the UI.
 import { CATEGORIES, type Pack } from "../content/types.ts";
-import { sk } from "./sk.ts";
+import { lang as uiLang, ui, type Lang } from "./i18n.ts";
+import { isForeign } from "./packLang.ts";
 
 export interface PackGroup {
   id: string;
@@ -8,21 +9,24 @@ export interface PackGroup {
   packs: Pack[];
 }
 
-const collator = new Intl.Collator("sk");
+const collator = new Intl.Collator(uiLang);
 
-/** Imported packs first, then topic sections in CATEGORIES order, packs without one, and 18+ last. */
-export function groupPacks(packs: Pack[], importedIds: string[]): PackGroup[] {
+/** Imported packs first, then topic sections in CATEGORIES order, packs without one, 18+, and
+ *  last the packs that exist only in the other language. */
+export function groupPacks(packs: Pack[], importedIds: string[], lang: Lang = uiLang): PackGroup[] {
   const sectionOf = (p: Pack): string =>
-    importedIds.includes(p.id) ? "imported" : p.adult ? "adult" : (p.category ?? "other");
-  const order = ["imported", ...CATEGORIES, "other", "adult"];
+    importedIds.includes(p.id) ? "imported" : isForeign(p, lang) ? "foreign" : p.adult ? "adult" : (p.category ?? "other");
+  const order = ["imported", ...CATEGORIES, "other", "adult", "foreign"];
   const label = (id: string): string =>
     id === "imported"
-      ? sk.groupImported
+      ? ui.groupImported
+      : id === "foreign"
+        ? ui.groupForeign
       : id === "adult"
-        ? sk.groupAdult
+        ? ui.groupAdult
         : id === "other"
-          ? sk.groupOther
-          : sk.categories[id as keyof typeof sk.categories];
+          ? ui.groupOther
+          : ui.categories[id as keyof typeof ui.categories];
   return order
     .map((id) => ({
       id,
