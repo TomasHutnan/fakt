@@ -28,7 +28,7 @@ Required: light and dark (`@media (prefers-color-scheme: dark)`) unless the desi
 | Pick turn | `.turnbar`, `.turnbar__points`, `.turnbar__next`, `.turnbar__count` |
 | Options | `.options`, `.options--choice`, `.options--reveal`, `.opt` (button or li), `.opt--correct`, `.opt--wrong`, `.opt--static`, `.opt__text`, `.opt__why`, `.opt__who` |
 | Turn end | `.turnend`, `.verdict` + `--busted/banked/complete/saved`, `.verdict__title`, `.verdict__detail` |
-| Order | `.order-list`, `.order-list--reveal`, `.order-item`, `.order-item__rank`, `.order-item__text`, `.order-item__value`, `.order-item__why`, `.order-item__controls` |
+| Order | `.order-list`, `.order-list--reveal`, `.order-item`, `.order-item__rank`, `.order-item__text`, `.order-item__value`, `.order-item__why`, `.order-item__grip`, `.order-item--draggable` |
 | Number | `.number-input`, `.number-input__row`, `.number-input__field`, `.number-input__unit`, `.number-reveal`, `.number-reveal__label`, `.number-reveal__value`, `.number-reveal__why` |
 | Results | `.results`, `.result`, `.result--scored`, `.result__name`, `.result__detail`, `.result__points` |
 | Game over | `.over__head`, `.over__label`, `.over__title`, `.scoreboard`, `.score-row`, `.score-row--leader`, `.score-row__rank`, `.score-row__name`, `.score-row__score` |

@@ -300,8 +300,6 @@
 }
 [data-design="kartoteka"] .order-item__rank { font: 600 16px/1 var(--mono); color: var(--accent); }
 [data-design="kartoteka"] .order-item__text { font: 600 17px/1.25 var(--serif); }
-[data-design="kartoteka"] .order-item__controls { gap: 4px; }
-[data-design="kartoteka"] .order-item__controls .btn { background: var(--paper-2); }
 [data-design="kartoteka"] .order-list--reveal { gap: 0; border-top: 1px solid var(--rule); }
 [data-design="kartoteka"] .order-list--reveal .order-item {
   background: transparent; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0;

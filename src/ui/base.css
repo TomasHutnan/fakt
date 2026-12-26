@@ -102,7 +102,14 @@
 :where(.order-item) {
   display: grid; grid-template-columns: 2em 1fr auto; align-items: center; gap: 4px 10px; padding: 8px 10px;
 }
-:where(.order-item__controls) { display: flex; gap: 6px; }
+:where(.order-item__grip) { padding-inline: 4px; font: 24px/1 system-ui, sans-serif; opacity: 0.55; }
+/* It slides over the next row, so it needs a background of its own while it moves. */
+.order-item--nudge { position: relative; z-index: 1; animation: nudge 0.9s ease-in-out 0.7s 2; }
+@keyframes nudge {
+  1%, 99% { background: var(--paper, var(--plate, var(--panel, var(--surface, var(--bg, Canvas))))); }
+  30% { transform: translateY(16px); }
+  60% { transform: translateY(-3px); }
+}
 :where(.order-item__why, .order-item .opt__who) { grid-column: 2 / -1; }
 /* Text-only item (big screen): the text takes the whole row. Higher specificity than the designs' grid columns. */
 .screen .order-item.order-item--static { grid-template-columns: minmax(0, 1fr); }
@@ -110,7 +117,7 @@
 :where(.score-row__gain) { font-size: 0.8em; font-weight: 600; opacity: 0.75; }
 :where(.standings-line) { margin: 4px 0 0; font-weight: 600; text-align: center; }
 /* Drag to reorder: the row follows the pointer (transform set from Game.tsx). */
-.order-item--draggable { cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.order-item--draggable { min-height: 56px; box-sizing: border-box; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
 .order-list .order-item.order-item--drag {
   position: relative; z-index: 2; cursor: grabbing;
   background: var(--paper, var(--plate, var(--panel, var(--surface, var(--bg, Canvas)))));

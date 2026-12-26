@@ -51,6 +51,8 @@ export const KEYS = {
   knownQuestions: "knownQuestions",
   /** Set once saved settings were moved to Mix when it became the default (2026-11). */
   mixDefault: "mixDefault",
+  /** Someone on this device has dragged a row of an ordering card. */
+  dragged: "dragged",
   /** Pack list sections the player has opened. */
   openGroups: "openGroups",
   /** The room this device is seated in: { code, token, role }. */

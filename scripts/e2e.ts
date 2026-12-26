@@ -118,7 +118,7 @@ async function playGame(page: Page, mode: "classic" | "mix", players: string[], 
       continue;
     }
     if (await page.locator(".q--order:not(.q--reveal) .order-item--draggable").count()) {
-      if (Math.random() < 0.5) await page.locator(".order-item .btn--icon:not([disabled])").first().click();
+      if (Math.random() < 0.5) await arrowSecondUp(page);
       else await dragFirstToLast(page);
       await page.locator(".q--order .actions .btn--primary").click();
       continue;
@@ -139,6 +139,14 @@ async function playGame(page: Page, mode: "classic" | "mix", players: string[], 
 }
 
 // Drags the first row below the last one and checks it moved.
+/** Moves the second row up with the keyboard and checks that it is first now. */
+async function arrowSecondUp(page: Page) {
+  const texts = page.locator(".order-item--draggable .order-item__text");
+  const second = (await texts.nth(1).textContent()) ?? "";
+  await page.locator(".order-item--draggable").nth(1).press("ArrowUp");
+  const first = (await texts.first().textContent()) ?? "";
+  if (first !== second) errors.push(`arrow key did not move "${second}" up (first is "${first}")`);
+}
 async function dragFirstToLast(page: Page) {
   const items = page.locator(".order-item--draggable");
   const first = (await items.first().locator(".order-item__text").textContent()) ?? "";

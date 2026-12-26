@@ -93,7 +93,7 @@ async function step(p: Page): Promise<boolean> {
     return true;
   }
   if (await p.locator(".q--order .order-item--draggable").count()) {
-    await p.locator(".order-item .btn--icon:not([disabled])").first().click();
+    await p.locator(".order-item--draggable").nth(1).press("ArrowUp");
     await p.locator(".q--order .actions .btn--primary").click();
     return true;
   }

@@ -244,8 +244,6 @@
 [data-design="tlac"] .order-item__text { font-size: 17px; font-weight: 600; line-height: 1.2; }
 [data-design="tlac"] .order-item__value { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 15px; text-align: right; }
 [data-design="tlac"] .order-item__why { font-size: 13.5px; color: var(--muted); line-height: 1.3; }
-[data-design="tlac"] .order-item__controls { gap: 0; }
-[data-design="tlac"] .order-item__controls .btn + .btn { margin-left: -1px; }
 [data-design="tlac"] .order-list--reveal .order-item { padding: 11px 0; }
 
 /* ── Number ───────────────────────────────────────────── */

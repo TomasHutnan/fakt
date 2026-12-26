@@ -321,7 +321,29 @@ export function OrderInput({
     const next = arr.slice();
     [next[pos], next[to]] = [next[to], next[pos]];
     setArr(next);
+    setNudge(false);
   };
+  const onKey = (e: KeyboardEvent, pos: number) => {
+    const d = e.key === "ArrowUp" ? -1 : e.key === "ArrowDown" ? 1 : 0;
+    if (!d || e.target !== e.currentTarget || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    if (arr[pos + d] === undefined) return;
+    const row = e.currentTarget as HTMLElement;
+    move(pos, d);
+    // Moving the row in the page drops its focus.
+    requestAnimationFrame(() => row.focus());
+  };
+
+  // Until someone on this device has dragged a row, the first one shows that it moves.
+  const [nudge, setNudge] = useState(() => !load(KEYS.dragged, false));
+  // Without this the browser takes a quick flick for a scroll and swallows the next tap (on Confirm).
+  // Preact cannot attach non-passive listeners; pointer events still arrive.
+  useEffect(() => {
+    const el = list.current!;
+    const own = (e: TouchEvent) => e.cancelable && !(e.target as Element).closest("button") && e.preventDefault();
+    el.addEventListener("touchstart", own, { passive: false });
+    return () => el.removeEventListener("touchstart", own);
+  }, []);
 
   // Pointer drag (mouse and touch). The dragged row follows the finger;
   // the others reorder as its centre crosses their midpoints.
@@ -332,6 +354,7 @@ export function OrderInput({
     grab.current = e.clientY - top - el.offsetTop;
     el.setPointerCapture(e.pointerId);
     setDrag({ item, y: el.offsetTop });
+    setNudge(false);
   };
   const onMove = (e: PointerEvent) => {
     if (!drag || !e.isPrimary || !list.current) return;
@@ -350,6 +373,7 @@ export function OrderInput({
       next.splice(to, 0, drag.item);
       live.current = next;
       setArr(next);
+      if (!DEMO) save(KEYS.dragged, true);
     }
     setDrag({ item: drag.item, y });
   };
@@ -367,8 +391,10 @@ export function OrderInput({
           const dragging = drag?.item === item;
           return (
             <li
-              class={`order-item order-item--draggable${dragging ? " order-item--drag" : ""}`}
+              class={`order-item order-item--draggable${dragging ? " order-item--drag" : ""}${nudge && pos === 0 ? " order-item--nudge" : ""}`}
               key={item}
+              tabIndex={0}
+              onKeyDown={(e) => onKey(e, pos)}
               onPointerDown={(e) => onDown(e, item)}
               onPointerMove={onMove}
               onPointerUp={onUp}
@@ -376,19 +402,11 @@ export function OrderInput({
             >
               <span class="order-item__rank">{pos + 1}</span>
               <span class="order-item__text">{tie(cardItems[item].text)}</span>
-              <span class="order-item__controls">
-                <button type="button" class="btn btn--icon" aria-label={`${ui.moveUp}: ${cardItems[item].text}`} disabled={pos === 0} onClick={() => move(pos, -1)}>
-                  ↑
-                </button>
-                <button
-                  type="button"
-                  class="btn btn--icon"
-                  aria-label={`${ui.moveDown}: ${cardItems[item].text}`}
-                  disabled={pos === arr.length - 1}
-                  onClick={() => move(pos, 1)}
-                >
-                  ↓
-                </button>
+              <span class="order-item__grip" aria-hidden="true">⠿</span>
+              {/* For screen readers, which cannot drag. Keyboards move the row itself with the arrow keys. */}
+              <span class="visually-hidden">
+                <button type="button" tabIndex={-1} aria-label={`${ui.moveUp}: ${cardItems[item].text}`} disabled={pos === 0} onClick={() => move(pos, -1)} />
+                <button type="button" tabIndex={-1} aria-label={`${ui.moveDown}: ${cardItems[item].text}`} disabled={pos === arr.length - 1} onClick={() => move(pos, 1)} />
               </span>
             </li>
           );
