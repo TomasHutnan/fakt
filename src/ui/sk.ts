@@ -145,6 +145,7 @@ export const sk = {
   countryFar: (name: string, km: string) => `${name}: vyše ${km} km vedľa`,
   mapHint: "Ťukni na mapu a špendlík potiahni na presné miesto.",
   mapLabel: "Mapa: špendlík posúvaš aj šípkami",
+  mapAnswerLabel: "Mapa s odpoveďou. Plus a mínus ju priblížia a oddialia, šípky posunú.",
   mapZoomIn: "Priblížiť",
   mapZoomOut: "Oddialiť",
   mapOff: (km: string) => `${km} km vedľa`,

@@ -10,6 +10,7 @@ import { tie } from "./typo.ts";
 
 // Map cards: put a pin on a blank map, or tap a whole country. While the finger is down, a
 // magnifier above it shows the spot it covers; the zoom button enlarges the map around it.
+// Once the answer is shown, the map can be zoomed and moved freely.
 
 interface Shapes {
   land: string;
@@ -130,27 +131,132 @@ function Marker({ map, view, at, name, color, shift = 0, ring = true }: { map: M
 
 const ratio = (map: MapId) => ({ aspectRatio: `${MAPS[map].w} / ${MAPS[map].h}`, "--map-ratio": MAPS[map].w / MAPS[map].h });
 
-/** The map alone or with pins; `target` is the right spot, joined to each pin by a line. */
-export function MapView({ map, pins = [], target }: { map: MapId; pins?: MapPin[]; target?: LatLon & { name: string } }) {
-  const { w, h, project } = MAPS[map];
+/** How far the answer can be enlarged; beyond this the outlines are too coarse. */
+const MAX_ZOOM: Record<MapId, number> = { slovakia: 6, europe: 8, world: 12 };
+const viewBox = (map: MapId, v: Window) => `${v.x} ${v.y} ${MAPS[map].w / v.zoom} ${MAPS[map].h / v.zoom}`;
+
+/** The window at another zoom, with the spot at (fx, fy) (shares of the frame) moved to (tx, ty). */
+export function zoomAt(map: MapId, v: Window, zoom: number, fx = 0.5, fy = 0.5, tx = fx, ty = fy): Window {
+  const { w, h } = MAPS[map];
+  const z = clamp(zoom, 1, MAX_ZOOM[map]);
+  const [x, y] = [v.x + (fx * w) / v.zoom, v.y + (fy * h) / v.zoom];
+  return { x: clamp(x - (tx * w) / z, 0, w - w / z), y: clamp(y - (ty * h) / z, 0, h - h / z), zoom: z };
+}
+
+/** A map to look at: pinch, double tap, + and − or the keyboard zoom it, a finger moves it once it was zoomed.
+ *  `start` is the first window, `focus` the spot + goes for on the whole map. */
+function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: Window; focus?: [number, number]; children: (view: Window) => ComponentChildren }) {
+  const { w, h } = MAPS[map];
+  /** Null until the player zooms: until then a swipe over the map scrolls the page. */
+  const [own, setOwn] = useState<Window | null>(null);
+  const view = own ?? start;
+  const moves = own != null && own.zoom > 1;
+  // Fingers move faster than renders.
+  const now = useRef({ view, moves });
+  now.current = { view, moves };
+  const frame = useRef<HTMLDivElement>(null);
+  const fingers = useRef(new Map<number, [number, number]>());
+  const set = (next: Window) => {
+    now.current = { view: next, moves: next.zoom > 1 };
+    setOwn(next);
+  };
+
+  const share = (e: MouseEvent): [number, number] => {
+    const r = frame.current!.getBoundingClientRect();
+    return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height];
+  };
+  // Preact cannot attach non-passive listeners; without them the browser scrolls or zooms the whole page.
+  useEffect(() => {
+    const el = frame.current!;
+    const touch = (e: TouchEvent) => (e.touches.length > 1 || now.current.moves) && !(e.target as Element).closest("button") && e.cancelable && e.preventDefault();
+    // A pinch on a trackpad arrives as a wheel with Ctrl.
+    const wheel = (e: WheelEvent) => {
+      if (!e.ctrlKey) return;
+      e.preventDefault();
+      const v = now.current.view;
+      set(zoomAt(map, v, v.zoom * Math.exp(-clamp(e.deltaY, -50, 50) / 100), ...share(e)));
+    };
+    el.addEventListener("touchmove", touch, { passive: false });
+    el.addEventListener("wheel", wheel, { passive: false });
+    return () => {
+      el.removeEventListener("touchmove", touch);
+      el.removeEventListener("wheel", wheel);
+    };
+  }, [map]);
+
+  const onDown = (e: PointerEvent) => {
+    if (e.button !== 0 || (e.target as HTMLElement).closest("button")) return;
+    if (fingers.current.size >= 2) return;
+    fingers.current.set(e.pointerId, share(e));
+    if (now.current.moves || fingers.current.size === 2) for (const id of fingers.current.keys()) frame.current!.setPointerCapture(id);
+  };
+  const onMove = (e: PointerEvent) => {
+    const all = fingers.current;
+    const from = all.get(e.pointerId);
+    if (!from) return;
+    const to = share(e);
+    const v = now.current.view;
+    const other = [...all].find(([id]) => id !== e.pointerId)?.[1];
+    if (other) {
+      // In pixels: the frame is wider than it is high.
+      const apart = (a: [number, number]) => Math.hypot((a[0] - other[0]) * w, (a[1] - other[1]) * h);
+      const middle = (a: [number, number]) => [(a[0] + other[0]) / 2, (a[1] + other[1]) / 2] as [number, number];
+      set(zoomAt(map, v, (v.zoom * apart(to)) / Math.max(1, apart(from)), ...middle(from), ...middle(to)));
+    } else if (now.current.moves) set(zoomAt(map, v, v.zoom, ...from, ...to));
+    all.set(e.pointerId, to);
+  };
+  const onUp = (e: PointerEvent) => void fingers.current.delete(e.pointerId);
+  const onDouble = (e: MouseEvent) => !(e.target as HTMLElement).closest("button") && set(zoomAt(map, view, view.zoom * 2, ...share(e)));
+
+  const bigger = () => set(view.zoom === 1 && focus ? around(map, focus, 2) : zoomAt(map, view, view.zoom * 2));
+  const smaller = () => set(zoomAt(map, view, view.zoom / 2));
+  const onKey = (e: KeyboardEvent) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const d = moves ? { ArrowLeft: [0.6, 0.5], ArrowRight: [0.4, 0.5], ArrowUp: [0.5, 0.6], ArrowDown: [0.5, 0.4] }[e.key] : undefined;
+    if (d) set(zoomAt(map, view, view.zoom, 0.5, 0.5, d[0], d[1]));
+    else if (e.key === "+" || e.key === "=") bigger();
+    else if (e.key === "-") smaller();
+    else return;
+    e.preventDefault();
+  };
+  return (
+    <div
+      class={`map__frame map__frame--answer${moves ? " map__frame--moves" : ""}`}
+      style={ratio(map)}
+      ref={frame}
+      tabIndex={0}
+      role="group"
+      aria-label={ui.mapAnswerLabel}
+      onPointerDown={onDown}
+      onPointerMove={onMove}
+      onPointerUp={onUp}
+      onPointerCancel={onUp}
+      onLostPointerCapture={onUp}
+      onDblClick={onDouble}
+      onKeyDown={onKey}
+    >
+      {children(view)}
+      <span class="map__buttons">
+        {view.zoom > 1 && (
+          <button type="button" class="map__zoom" aria-label={ui.mapZoomOut} onClick={smaller}>
+            −
+          </button>
+        )}
+        <button type="button" class="map__zoom" aria-label={ui.mapZoomIn} disabled={view.zoom >= MAX_ZOOM[map]} onClick={bigger}>
+          +
+        </button>
+      </span>
+    </div>
+  );
+}
+
+/** The blank map, for the question on the big screen. */
+export function MapView({ map }: { map: MapId }) {
   return (
     <div class="map__frame" style={ratio(map)}>
       <div class="map__window">
-        <Drawing map={map} view={`0 0 ${w} ${h}`} />
+        <Drawing map={map} view={viewBox(map, ALL)} />
       </div>
-      {target && (
-        <svg class="map__svg" style={{ position: "absolute", inset: 0 }} viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none" aria-hidden="true">
-          {pins.flatMap((p) =>
-            linesBetween(map, p.at, target).map((line) => (
-              <polyline class="map__line" points={line.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ")} stroke={PLAYER_COLORS[p.color % PLAYER_COLORS.length]} />
-            )),
-          )}
-        </svg>
-      )}
-      {pins.map((p) => (
-        <Marker map={map} view={ALL} at={project(p.at)} color={p.color} name={p.name} />
-      ))}
-      {target && <Marker map={map} view={ALL} at={project(target)} name={target.name} />}
     </div>
   );
 }
@@ -343,11 +449,32 @@ export function CountryInput({ map, color, onSubmit, onDraft }: { map: CountryMa
   );
 }
 
-/** The right spot, the pins and the reason. */
+/** The right spot, joined to each pin by a line, and the reason. */
 export function MapAnswer({ card, pins }: { card: MapCard; pins: MapPin[] }) {
+  const { project } = MAPS[card.map];
+  const target = project(card);
   return (
     <div class="map">
-      <MapView map={card.map} pins={pins} target={{ lat: card.lat, lon: card.lon, name: card.place }} />
+      <Zoomable key={card.key} map={card.map} focus={target}>
+        {(view) => (
+          <>
+            <div class="map__window">
+              <Drawing map={card.map} view={viewBox(card.map, view)} />
+              <svg class="map__svg map__lines" viewBox={viewBox(card.map, view)} preserveAspectRatio="none" aria-hidden="true">
+                {pins.flatMap((p) =>
+                  linesBetween(card.map, p.at, card).map((line) => (
+                    <polyline class="map__line" points={line.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ")} stroke={colorOf(p.color)} />
+                  )),
+                )}
+              </svg>
+            </div>
+            {pins.map((p) => (
+              <Marker map={card.map} view={view} at={project(p.at)} color={p.color} name={p.name} />
+            ))}
+            <Marker map={card.map} view={view} at={target} name={card.place} />
+          </>
+        )}
+      </Zoomable>
       <div class="number-reveal">
         <span class="number-reveal__why">{tie(card.why)}</span>
       </div>
@@ -392,28 +519,32 @@ function closeUp(map: MapId, boxes: [number, number, number, number][]): Window 
 
 /** The right country, everyone's choices and the reason. */
 export function CountryAnswer({ card, picks }: { card: CountryCard; picks: CountryPick[] }) {
-  const { w, h } = MAPS[card.map];
+  const { h } = MAPS[card.map];
   const shapes = useLoaded(`${card.map}-countries`, LOAD_COUNTRIES[card.map]);
   const right = shapes?.[card.country];
   const chosen = [...new Set(picks.map((p) => p.country))];
-  const view = closeUp(card.map, shapes ? [card.country, ...chosen].flatMap((c) => (shapes[c] ? [shapes[c].box] : [])) : []);
+  const start = closeUp(card.map, shapes ? [card.country, ...chosen].flatMap((c) => (shapes[c] ? [shapes[c].box] : [])) : []);
   return (
     <div class="map">
-      <div class="map__frame" style={ratio(card.map)}>
-        <div class="map__window">
-          <Drawing map={card.map} view={`${view.x} ${view.y} ${w / view.zoom} ${h / view.zoom}`}>
-            {shapes && chosen.filter((c) => c !== card.country).map((c) => <Striped key={c} d={shapes[c]?.d} color={colorOf(picks.find((p) => p.country === c)!.color)} step={16 / view.zoom} />)}
-            {right && <path class="map__right" d={right.d} />}
-          </Drawing>
-        </div>
-        {/* Several players on one country stand side by side. */}
-        {picks.map((p, i) => {
-          const same = (list: CountryPick[]) => list.filter((q) => q.country === p.country).length;
-          const at = shapes?.[p.country]?.at;
-          return at && <Marker map={card.map} view={view} at={at} color={p.color} name={p.name} shift={(same(picks.slice(0, i)) - (same(picks) - 1) / 2) * 20} />;
-        })}
-        {right && <Marker map={card.map} view={view} at={[right.at[0], Math.min(right.box[3], h)]} name={countryName(card.country)} ring={false} />}
-      </div>
+      <Zoomable key={card.key} map={card.map} start={start} focus={right?.at}>
+        {(view) => (
+          <>
+            <div class="map__window">
+              <Drawing map={card.map} view={viewBox(card.map, view)}>
+                {shapes && chosen.filter((c) => c !== card.country).map((c) => <Striped key={c} d={shapes[c]?.d} color={colorOf(picks.find((p) => p.country === c)!.color)} step={16 / view.zoom} />)}
+                {right && <path class="map__right" d={right.d} />}
+              </Drawing>
+            </div>
+            {/* Several players on one country stand side by side. */}
+            {picks.map((p, i) => {
+              const same = (list: CountryPick[]) => list.filter((q) => q.country === p.country).length;
+              const at = shapes?.[p.country]?.at;
+              return at && <Marker map={card.map} view={view} at={at} color={p.color} name={p.name} shift={(same(picks.slice(0, i)) - (same(picks) - 1) / 2) * 20} />;
+            })}
+            {right && <Marker map={card.map} view={view} at={[right.at[0], Math.min(right.box[3], h)]} name={countryName(card.country)} ring={false} />}
+          </>
+        )}
+      </Zoomable>
       <div class="number-reveal">
         <span class="number-reveal__why">{tie(card.why)}</span>
       </div>
