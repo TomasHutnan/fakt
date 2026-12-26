@@ -145,6 +145,14 @@ export function MapInput({ map, color, onSubmit, onDraft }: { map: MapId; color:
   const [down, setDown] = useState(false);
   const frame = useRef<HTMLDivElement>(null);
   const at = pin && unproject(...pin);
+  // Without this the browser takes a quick flick for a scroll and swallows the next tap (on Confirm).
+  // Preact cannot attach non-passive listeners; pointer events still arrive.
+  useEffect(() => {
+    const el = frame.current!;
+    const own = (e: TouchEvent) => !(e.target as Element).closest("button") && e.preventDefault();
+    el.addEventListener("touchstart", own, { passive: false });
+    return () => el.removeEventListener("touchstart", own);
+  }, []);
 
   const put = (x: number, y: number) => {
     const next: [number, number] = [clamp(x, 0, w), clamp(y, 0, h)];
