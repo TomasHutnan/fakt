@@ -143,6 +143,12 @@ export function zoomAt(map: MapId, v: Window, zoom: number, fx = 0.5, fy = 0.5, 
   return { x: clamp(x - (tx * w) / z, 0, w - w / z), y: clamp(y - (ty * h) / z, 0, h - h / z), zoom: z };
 }
 
+/** The event started on a button (or its label, a text node on iOS). */
+const onButton = (e: Event) => {
+  const el = e.target instanceof Element ? e.target : (e.target as Node | null)?.parentElement;
+  return !!el?.closest("button");
+};
+
 /** A map to look at: pinch, double tap, + and − or the keyboard zoom it, a finger moves it once it was zoomed.
  *  `start` is the first window, `focus` the spot + goes for on the whole map. */
 function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: Window; focus?: [number, number]; children: (view: Window) => ComponentChildren }) {
@@ -168,7 +174,7 @@ function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: W
   // Preact cannot attach non-passive listeners; without them the browser scrolls or zooms the whole page.
   useEffect(() => {
     const el = frame.current!;
-    const touch = (e: TouchEvent) => (e.touches.length > 1 || now.current.moves) && !(e.target as Element).closest("button") && e.cancelable && e.preventDefault();
+    const touch = (e: TouchEvent) => (e.touches.length > 1 || now.current.moves) && !onButton(e) && e.cancelable && e.preventDefault();
     // A pinch on a trackpad arrives as a wheel with Ctrl.
     const wheel = (e: WheelEvent) => {
       if (!e.ctrlKey) return;
@@ -184,16 +190,20 @@ function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: W
     };
   }, [map]);
 
+  /** The last tap and the one under way, for the double tap (iOS sends no dblclick for touches). */
+  const tap = useRef({ at: 0, x: 0, y: 0, down: 0, startX: 0, startY: 0, zoomed: 0 });
   const onDown = (e: PointerEvent) => {
-    if (e.button !== 0 || (e.target as HTMLElement).closest("button")) return;
-    if (fingers.current.size >= 2) return;
+    if (e.button !== 0 || onButton(e) || fingers.current.size >= 2) return;
     fingers.current.set(e.pointerId, share(e));
-    if (now.current.moves || fingers.current.size === 2) for (const id of fingers.current.keys()) frame.current!.setPointerCapture(id);
+    Object.assign(tap.current, { down: fingers.current.size === 1 ? e.timeStamp : 0, startX: e.clientX, startY: e.clientY });
+    // A mouse may let go outside the frame; touches always come back to where they started.
+    if (e.pointerType !== "touch") frame.current!.setPointerCapture(e.pointerId);
   };
   const onMove = (e: PointerEvent) => {
     const all = fingers.current;
     const from = all.get(e.pointerId);
     if (!from) return;
+    if (e.pointerType === "mouse" && !e.buttons) return void all.delete(e.pointerId);
     const to = share(e);
     const v = now.current.view;
     const other = [...all].find(([id]) => id !== e.pointerId)?.[1];
@@ -205,15 +215,36 @@ function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: W
     } else if (now.current.moves) set(zoomAt(map, v, v.zoom, ...from, ...to));
     all.set(e.pointerId, to);
   };
-  const onUp = (e: PointerEvent) => void fingers.current.delete(e.pointerId);
-  const onDouble = (e: MouseEvent) => !(e.target as HTMLElement).closest("button") && set(zoomAt(map, view, view.zoom * 2, ...share(e)));
+  const forget = (e: PointerEvent) => void fingers.current.delete(e.pointerId);
+  const twice = (e: MouseEvent) => set(zoomAt(map, now.current.view, now.current.view.zoom * 2, ...share(e)));
+  const onUp = (e: PointerEvent) => {
+    if (!fingers.current.delete(e.pointerId) || e.pointerType !== "touch") return;
+    const l = tap.current;
+    const short = l.down > 0 && e.timeStamp - l.down < 300 && Math.hypot(e.clientX - l.startX, e.clientY - l.startY) < 12;
+    if (!short) l.at = 0;
+    else if (l.at && e.timeStamp - l.at < 350 && Math.hypot(e.clientX - l.x, e.clientY - l.y) < 40) {
+      Object.assign(l, { at: 0, zoomed: e.timeStamp });
+      twice(e);
+    } else Object.assign(l, { at: e.timeStamp, x: e.clientX, y: e.clientY });
+  };
+  // Android sends one for touches as well: those were handled above.
+  const onDouble = (e: MouseEvent) => !onButton(e) && (!tap.current.zoomed || e.timeStamp - tap.current.zoomed > 600) && twice(e);
 
-  const bigger = () => set(view.zoom === 1 && focus ? around(map, focus, 2) : zoomAt(map, view, view.zoom * 2));
-  const smaller = () => set(zoomAt(map, view, view.zoom / 2));
+  const bigger = () => {
+    const v = now.current.view;
+    set(v.zoom === 1 && focus ? around(map, focus, 2) : zoomAt(map, v, v.zoom * 2));
+  };
+  const smaller = () => {
+    const next = zoomAt(map, now.current.view, now.current.view.zoom / 2);
+    // The − button goes away: keep the keyboard focus on the map.
+    if (next.zoom === 1) frame.current!.focus({ preventScroll: true });
+    set(next);
+  };
   const onKey = (e: KeyboardEvent) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
-    const d = moves ? { ArrowLeft: [0.6, 0.5], ArrowRight: [0.4, 0.5], ArrowUp: [0.5, 0.6], ArrowDown: [0.5, 0.4] }[e.key] : undefined;
-    if (d) set(zoomAt(map, view, view.zoom, 0.5, 0.5, d[0], d[1]));
+    const v = now.current.view;
+    const d = v.zoom > 1 ? { ArrowLeft: [0.6, 0.5], ArrowRight: [0.4, 0.5], ArrowUp: [0.5, 0.6], ArrowDown: [0.5, 0.4] }[e.key] : undefined;
+    if (d) set(zoomAt(map, v, v.zoom, 0.5, 0.5, d[0], d[1]));
     else if (e.key === "+" || e.key === "=") bigger();
     else if (e.key === "-") smaller();
     else return;
@@ -230,8 +261,8 @@ function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: W
       onPointerDown={onDown}
       onPointerMove={onMove}
       onPointerUp={onUp}
-      onPointerCancel={onUp}
-      onLostPointerCapture={onUp}
+      onPointerCancel={forget}
+      onLostPointerCapture={forget}
       onDblClick={onDouble}
       onKeyDown={onKey}
     >
@@ -242,7 +273,7 @@ function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: W
             −
           </button>
         )}
-        <button type="button" class="map__zoom" aria-label={ui.mapZoomIn} disabled={view.zoom >= MAX_ZOOM[map]} onClick={bigger}>
+        <button type="button" class="map__zoom" aria-label={ui.mapZoomIn} aria-disabled={view.zoom >= MAX_ZOOM[map]} onClick={bigger}>
           +
         </button>
       </span>

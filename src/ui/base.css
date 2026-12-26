@@ -259,7 +259,7 @@
 .map__lines { position: absolute; inset: 0; }
 .map__buttons { position: absolute; right: 6px; bottom: 6px; z-index: 3; display: flex; gap: 6px; }
 .map__buttons .map__zoom { position: static; opacity: 0.92; }
-.map__buttons .map__zoom:disabled { opacity: 0.5; }
+.map__buttons .map__zoom[aria-disabled="true"] { opacity: 0.5; }
 /* On the big screen nobody taps the map; with a mouse the buttons come up over it. */
 .screen--tv .map__frame--answer:not(:hover, :focus-within) .map__buttons { visibility: hidden; }
 .map__loupe { position: absolute; z-index: 4; width: 128px; height: 128px; margin: -64px 0 0 -64px; border-radius: 50%; overflow: hidden; border: 3px solid #fff; box-shadow: 0 2px 10px rgb(0 0 0 / 0.5); pointer-events: none; background: var(--paper, var(--panel, var(--surface, var(--bg, Canvas)))); }
