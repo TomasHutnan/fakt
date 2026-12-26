@@ -1,0 +1,882 @@
+id: veda-vesmir
+title: "Science and space"
+description: "Space, the human body, chemistry, physics and famous scientists."
+category: veda
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+omitted:
+  ivan-bella-rok: "the year the first Slovak cosmonaut flew; a player from elsewhere has no way of knowing it"
+  slovenski-vynalezci: "about inventors born in what is now Slovakia, mostly unknown abroad"
+  prvy-cechoslovak: "about the first Czechoslovak cosmonaut, of local interest only"
+questions:
+  - id: vesmir-mesiace
+    basis: "c2e056a2"
+    type: pick
+    prompt: "Which of these are moons of planets in the Solar System?"
+    difficulty: 2
+    source: "https://science.nasa.gov/saturn/moons/titan/; https://science.nasa.gov/jupiter/jupiter-moons/ganymede/; https://science.nasa.gov/jupiter/moons/europa/; https://science.nasa.gov/jupiter/moons/io/; https://science.nasa.gov/mars/moons/phobos/; https://science.nasa.gov/neptune/moons/triton/; https://science.nasa.gov/dwarf-planets/pluto/moons/; https://science.nasa.gov/dwarf-planets/eris/; https://science.nasa.gov/dwarf-planets/haumea/; https://science.nasa.gov/dwarf-planets/ceres/; https://en.wikipedia.org/wiki/List_of_natural_satellites"
+    correct:
+      - text: "Titan"
+        why: "Saturn's largest moon and the only moon in the Solar System with a substantial atmosphere."
+      - text: "Europa"
+        why: "One of Jupiter's largest moons, the sixth closest to the planet."
+      - text: "Phobos"
+        why: "The larger of the two moons of Mars; it circles the planet three times a day."
+      - text: "Ganymede"
+        why: "The largest moon in the Solar System, bigger than the planet Mercury."
+      - text: "Triton"
+        why: "The only large moon in the Solar System that orbits in the opposite direction to its planet's spin."
+      - text: "Io"
+        why: "The most volcanically active world in the Solar System, with hundreds of volcanoes."
+    wrong:
+      - text: "Pluto"
+        why: "A dwarf planet that has five moons of its own, including Charon."
+      - text: "Ceres"
+        why: "A dwarf planet with no known moon."
+      - text: "Eris"
+        why: "A dwarf planet with a moon called Dysnomia."
+      - text: "Haumea"
+        why: "A dwarf planet with the moons Hiʻiaka and Namaka."
+      - text: "Sedna"
+        why: "A distant object on its own, not the moon of a planet."
+
+  - id: astronauti-na-mesiaci
+    basis: "5822a99a"
+    adapted: "Ivan Bella and Vladimír Remek, little known abroad, swapped for Richard Gordon and Fred Haise, Apollo astronauts who did not walk on the Moon."
+    type: pick
+    prompt: "Which of these astronauts and cosmonauts really walked on the Moon?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://science.nasa.gov/moon/moon-walkers; https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_14a_Summary.htm; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059A; https://en.wikipedia.org/wiki/List_of_Apollo_astronauts; https://www.nasa.gov/mission/apollo-12/; https://www.nasa.gov/mission/apollo-13/"
+    correct:
+      - text: "Neil Armstrong"
+        why: "Commander of Apollo 11, one of the twelve people who have walked on the Moon."
+      - text: "Buzz Aldrin"
+        why: "Landed on the Moon with Apollo 11."
+      - text: "Pete Conrad"
+        why: "Landed on the Moon with Apollo 12."
+      - text: "Alan Bean"
+        why: "Landed on the Moon with Apollo 12."
+      - text: "Alan Shepard"
+        why: "Commander of Apollo 14 and, at 47, the oldest person to walk on the Moon."
+      - text: "John Young"
+        why: "Landed on the Moon with Apollo 16; he had earlier flown to the Moon on Apollo 10."
+      - text: "Eugene Cernan"
+        why: "Landed on the Moon with Apollo 17."
+    wrong:
+      - text: "Michael Collins"
+        why: "Command module pilot of Apollo 11; he stayed in orbit around the Moon."
+      - text: "Jim Lovell"
+        why: "Flew on Apollo 8 and Apollo 13, but the Apollo 13 landing was called off."
+      - text: "Yuri Gagarin"
+        why: "Not one of the twelve people who walked on the Moon."
+      - text: "John Glenn"
+        why: "Not one of the twelve people who walked on the Moon."
+      - text: "Valentina Tereshkova"
+        why: "Not one of the twelve people who walked on the Moon."
+      - text: "Richard Gordon"
+        why: "Command module pilot of Apollo 12; he stayed in orbit around the Moon."
+      - text: "Fred Haise"
+        why: "Lunar module pilot of Apollo 13, whose landing was called off."
+
+  - id: vesmirne-misie-posadka
+    basis: "c7a0a088"
+    type: pick
+    prompt: "Which of these space missions had people on board?"
+    difficulty: 3
+    source: "https://www.nasa.gov/image-article/april-1961-first-human-entered-space/; https://www.britannica.com/event/Voskhod-2; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1965-043A; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059A; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1970-029A; https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1973-032A; https://www.teraz.sk/magazin/prvy-slovensky-kozmonaut-ivan-bella-pr/379347-clanok.html; https://en.wikipedia.org/wiki/List_of_human_spaceflights"
+    correct:
+      - text: "Vostok 1"
+        why: "The craft in which Yuri Gagarin became the first person to orbit the Earth, in 1961."
+      - text: "Voskhod 2"
+        why: "In 1965 Alexei Leonov climbed out of it and made the first ever spacewalk."
+      - text: "Gemini 4"
+        why: "It carried James McDivitt and Edward White, who did a spacewalk."
+      - text: "Apollo 11"
+        why: "Crewed by Armstrong, Aldrin and Collins; two of them landed on the Moon."
+      - text: "Apollo 13"
+        why: "Crewed by Lovell, Swigert and Haise; they had to bring the damaged craft home without landing."
+      - text: "Skylab 2"
+        why: "The first three-man crew sent to the American space station Skylab, in 1973."
+      - text: "Soyuz TM-29"
+        why: "It set off for the Mir station on 20 February 1999, with the first Slovak cosmonaut among its crew."
+    wrong:
+      - text: "Sputnik 1"
+        why: "The first artificial satellite of the Earth, launched in 1957 with nobody on board."
+      - text: "Luna 2"
+        why: "An uncrewed Soviet probe that hit the Moon in 1959."
+      - text: "Voyager 1"
+        why: "An uncrewed probe launched in 1977."
+      - text: "Viking 1"
+        why: "An uncrewed mission to Mars with a lander."
+      - text: "Cassini"
+        why: "An uncrewed probe to Saturn."
+      - text: "Rosetta"
+        why: "An uncrewed European Space Agency probe to a comet."
+      - text: "New Horizons"
+        why: "An uncrewed probe launched in 2006, heading for the outer reaches of the Solar System."
+
+  - id: suhvezdia-oblohy
+    basis: "2b065e4c"
+    type: pick
+    prompt: "Which of these are among the 88 official constellations of the night sky?"
+    difficulty: 2
+    source: "https://noirlab.edu/public/education/constellations/; https://noirlab.edu/public/education/constellations/ursa-major/; https://science.nasa.gov/solar-system/what-are-asterisms/; https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/; https://en.wikipedia.org/wiki/IAU_designated_constellations"
+    correct:
+      - text: "Orion"
+        why: "It is on the list of 88 constellations."
+      - text: "Cassiopeia"
+        why: "It is on the list of 88 constellations."
+      - text: "Ursa Major (Great Bear)"
+        why: "It is one of the 88 constellations and was already among the 48 on Ptolemy's list."
+      - text: "Scorpius"
+        why: "It is on the list of 88 constellations."
+      - text: "Cygnus (Swan)"
+        why: "It is on the list of 88 constellations."
+      - text: "Lyra"
+        why: "It is on the list of 88 constellations."
+      - text: "Perseus"
+        why: "It is on the list of 88 constellations."
+      - text: "Draco (Dragon)"
+        why: "It is on the list of 88 constellations."
+    wrong:
+      - text: "The Plough (Big Dipper)"
+        why: "Not a constellation but an asterism: a pattern of stars within Ursa Major."
+      - text: "Polaris"
+        why: "The brightest star in the constellation Ursa Minor."
+      - text: "Sirius"
+        why: "The brightest star in the constellation Canis Major."
+      - text: "Pleiades"
+        why: "A star cluster; it is not on the list of 88 constellations."
+      - text: "Milky Way"
+        why: "It is not on the list of 88 constellations."
+      - text: "Betelgeuse"
+        why: "A star, not a constellation; it is not on the list of 88."
+
+  - id: telo-kosti
+    basis: "68d13051"
+    type: pick
+    prompt: "Which of these parts of the human body are actual bones?"
+    difficulty: 2
+    source: "https://my.clevelandclinic.org/health/body/25176-bones; https://my.clevelandclinic.org/health/body/ossicles; https://my.clevelandclinic.org/health/body/22344-axial-skeleton; https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton"
+    correct:
+      - text: "Stirrup"
+        why: "The smallest bone in the human body, about 3.5 mm long; also called the stapes."
+      - text: "Hammer"
+        why: "A tiny bone of the middle ear, called the malleus in Latin."
+      - text: "Anvil"
+        why: "A tiny bone of the middle ear, called the incus in Latin."
+      - text: "Kneecap"
+        why: "The patella is a bone set into a tendon."
+      - text: "Shoulder blade"
+        why: "The scapula is a bone of the shoulder girdle."
+      - text: "Lower jaw"
+        why: "The mandible, one of the 14 bones of the face."
+      - text: "Rib"
+        why: "Most people have 12 pairs of ribs, so 24."
+    wrong:
+      - text: "Meniscus"
+        why: "A piece of cartilage in the knee, not a bone."
+      - text: "Achilles tendon"
+        why: "A tendon, not a bone."
+      - text: "Diaphragm"
+        why: "A breathing muscle under the lungs, not a bone."
+      - text: "Eardrum"
+        why: "A thin membrane that vibrates with sound; the bones are behind it."
+      - text: "Spleen"
+        why: "A soft organ of the lymphatic system, not a bone."
+      - text: "Windpipe"
+        why: "A breathing tube reinforced with cartilage, not bone."
+
+  - id: telo-travenie
+    basis: "70d20d9c"
+    type: pick
+    prompt: "Which of these organs belong to the human digestive system?"
+    difficulty: 1
+    source: "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works; https://my.clevelandclinic.org/health/body/7041-digestive-system; https://en.wikipedia.org/wiki/Human_digestive_system"
+    correct:
+      - text: "Stomach"
+        why: "Part of the digestive tract."
+      - text: "Oesophagus"
+        why: "Part of the digestive tract."
+      - text: "Small intestine"
+        why: "Part of the digestive tract."
+      - text: "Large intestine"
+        why: "Part of the digestive tract."
+      - text: "Liver"
+        why: "An accessory organ of digestion; it makes bile."
+      - text: "Gallbladder"
+        why: "An accessory organ of digestion; it stores bile."
+      - text: "Pancreas"
+        why: "An accessory organ of digestion; it makes digestive juices."
+    wrong:
+      - text: "Spleen"
+        why: "Part of the lymphatic system; it is not on the NIDDK list of digestive organs."
+      - text: "Lungs"
+        why: "Part of the respiratory system."
+      - text: "Windpipe"
+        why: "The epiglottis keeps food out of it when you swallow; it is not a digestive organ."
+      - text: "Kidney"
+        why: "Part of the urinary system."
+      - text: "Thyroid"
+        why: "A hormone-producing gland in the neck; it does not digest food."
+
+  - id: chemia-znacky-pismeno
+    basis: "4bed9648"
+    adapted: "The question is about English names. Carbon, hydrogen, oxygen and nitrogen would be true in English, so they are swapped for sodium, potassium, tin and silver (symbols from the PubChem table already cited)."
+    type: pick
+    prompt: "Which of these elements have a chemical symbol that starts with the same letter as their English name?"
+    difficulty: 1
+    source: "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON (symbols: B, F, He, Li, Ne, S, Zn, Na, K, Sn, Ag, Fe, Au, Hg); https://en.wikipedia.org/wiki/List_of_chemical_elements"
+    correct:
+      - text: "Boron"
+        why: "Its symbol is B."
+      - text: "Fluorine"
+        why: "Its symbol is F."
+      - text: "Helium"
+        why: "Its symbol is He."
+      - text: "Lithium"
+        why: "Its symbol is Li."
+      - text: "Neon"
+        why: "Its symbol is Ne."
+      - text: "Sulfur"
+        why: "Its symbol is S."
+      - text: "Zinc"
+        why: "Its symbol is Zn."
+    wrong:
+      - text: "Sodium"
+        why: "Its symbol is Na."
+      - text: "Potassium"
+        why: "Its symbol is K."
+      - text: "Tin"
+        why: "Its symbol is Sn."
+      - text: "Silver"
+        why: "Its symbol is Ag."
+      - text: "Iron"
+        why: "Its symbol is Fe."
+      - text: "Gold"
+        why: "Its symbol is Au."
+      - text: "Mercury"
+        why: "Its symbol is Hg."
+
+  - id: chemia-plyny
+    basis: "f9a39d0a"
+    type: pick
+    prompt: "Which of these chemical elements are gases at room temperature (20 °C) and normal pressure?"
+    difficulty: 2
+    source: "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON (boiling and melting points in kelvins, converted to degrees Celsius); https://en.wikipedia.org/wiki/Boiling_points_of_the_elements_(data_page)"
+    correct:
+      - text: "Hydrogen"
+        why: "It boils at about −253 °C, so at 20 °C it is a gas."
+      - text: "Helium"
+        why: "It boils at about −269 °C, so at 20 °C it is a gas."
+      - text: "Nitrogen"
+        why: "It boils at about −196 °C, so at 20 °C it is a gas."
+      - text: "Oxygen"
+        why: "It boils at about −183 °C, so at 20 °C it is a gas."
+      - text: "Fluorine"
+        why: "It boils at about −188 °C, so at 20 °C it is a gas."
+      - text: "Neon"
+        why: "It boils at about −246 °C, so at 20 °C it is a gas."
+      - text: "Argon"
+        why: "It boils at about −186 °C, so at 20 °C it is a gas."
+    wrong:
+      - text: "Bromine"
+        why: "It melts at −7 °C and boils at 59 °C, so at 20 °C it is a liquid."
+      - text: "Mercury"
+        why: "It melts at −39 °C and boils at 357 °C, so at 20 °C it is a liquid."
+      - text: "Iodine"
+        why: "It only melts at about 114 °C, so at 20 °C it is a solid."
+      - text: "Gallium"
+        why: "It melts at about 30 °C, so at 20 °C it is solid."
+      - text: "Sulfur"
+        why: "It melts at about 115 °C, so at 20 °C it is a solid."
+      - text: "Phosphorus"
+        why: "White phosphorus melts at about 44 °C, so at 20 °C it is solid."
+      - text: "Carbon"
+        why: "A solid at 20 °C, and it stays one beyond 3,500 °C."
+
+  - id: fyzika-jednotky-vedci
+    basis: "1cf1bfc1"
+    type: pick
+    prompt: "Which of these units of measurement are named after a real person?"
+    difficulty: 2
+    source: "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf (section 5.2: unit symbols are capitalised when derived from a proper name); https://en.wikipedia.org/wiki/List_of_scientific_units_named_after_people"
+    correct:
+      - text: "Watt"
+        why: "Named after James Watt."
+      - text: "Newton"
+        why: "Named after Isaac Newton."
+      - text: "Joule"
+        why: "Named after James Prescott Joule."
+      - text: "Volt"
+        why: "Named after Alessandro Volta."
+      - text: "Ampere"
+        why: "Named after André-Marie Ampère."
+      - text: "Hertz"
+        why: "Named after Heinrich Rudolf Hertz."
+      - text: "Pascal"
+        why: "Named after Blaise Pascal."
+      - text: "Tesla"
+        why: "Named after Nikola Tesla."
+    wrong:
+      - text: "Candela"
+        why: "Its symbol cd is written in lower case, so it does not come from a proper name."
+      - text: "Mole"
+        why: "Its symbol mol is written in lower case, so it does not come from a proper name."
+      - text: "Lumen"
+        why: "Its symbol lm is written in lower case, so it does not come from a proper name."
+      - text: "Lux"
+        why: "Its symbol lx is written in lower case, so it does not come from a proper name."
+      - text: "Bar"
+        why: "Its symbol bar is written in lower case; the name does not come from a person."
+      - text: "Dioptre"
+        why: "The name does not come from a person."
+
+  - id: vedci-nobelova-cena
+    basis: "0805cf09"
+    adapted: "Jaroslav Heyrovský, little known abroad, swapped for Ernest Rutherford."
+    type: pick
+    prompt: "Which of these famous scientists and inventors won a Nobel Prize?"
+    difficulty: 2
+    source: "https://www.nobelprize.org/prizes/physics/1921/summary/; https://www.nobelprize.org/prizes/physics/1903/summary/; https://www.nobelprize.org/prizes/chemistry/1911/summary/; https://www.nobelprize.org/prizes/medicine/1945/summary/; https://www.nobelprize.org/prizes/physics/1922/summary/; https://www.nobelprize.org/prizes/physics/1918/summary/; https://www.nobelprize.org/prizes/physics/1901/summary/; https://www.nobelprize.org/prizes/chemistry/1959/summary/; https://www.nobelprize.org/prizes/physics/1915/summary/; https://www.nobelprize.org/prizes/chemistry/1906/summary/; https://www.nobelprize.org/nomination/archive/show.php?id=2037; https://api.nobelprize.org/2.1/laureates?name=Tesla (no laureate of that name; same for Edison and Mendeleev); https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics; https://www.nobelprize.org/prizes/chemistry/1908/summary/"
+    correct:
+      - text: "Albert Einstein"
+        why: "The 1921 Physics Prize (awarded in 1922) for the law of the photoelectric effect."
+      - text: "Marie Curie"
+        why: "The Physics Prize (1903), shared with Pierre Curie and Henri Becquerel, and the Chemistry Prize (1911) on her own."
+      - text: "Alexander Fleming"
+        why: "The Medicine Prize (1945), shared with Howard Florey and Ernst Chain, for the discovery of penicillin."
+      - text: "Niels Bohr"
+        why: "The Physics Prize (1922) for research on the structure of atoms and the radiation they give off."
+      - text: "Max Planck"
+        why: "The 1918 Physics Prize (awarded in 1919) for the discovery of energy quanta."
+      - text: "Wilhelm Röntgen"
+        why: "The Physics Prize (1901) for the discovery of X-rays."
+      - text: "Ernest Rutherford"
+        why: "The Chemistry Prize (1908) for his research on the disintegration of elements and the chemistry of radioactive substances."
+    wrong:
+      - text: "Dmitri Mendeleev"
+        why: "He never won; he was nominated for the 1906 Chemistry Prize, but it went to Henri Moissan."
+      - text: "Nikola Tesla"
+        why: "He never won; the 1915 Physics Prize went to William Henry and William Lawrence Bragg."
+      - text: "Thomas Edison"
+        why: "He never won; he was nominated for the 1915 Physics Prize, but it went to William Henry and William Lawrence Bragg."
+
+  - id: kovy-teplota-topenia
+    basis: "7f2563c7"
+    type: order
+    prompt: "Put these metals in order of melting point, highest first."
+    direction: desc
+    unit: "°C"
+    difficulty: 3
+    source: "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON (melting points in kelvins, converted to degrees Celsius); https://en.wikipedia.org/wiki/Melting_points_of_the_elements_(data_page)"
+    items:
+      - text: "Tungsten"
+        value: 3422
+        why: "Melts at 3,422 °C."
+      - text: "Iron"
+        value: 1538
+        why: "Melts at 1,538 °C."
+      - text: "Gold"
+        value: 1064
+        why: "Melts at 1,064 °C, which is lower than copper (1,085 °C)."
+      - text: "Aluminium"
+        value: 660
+        why: "Melts at 660 °C."
+      - text: "Lead"
+        value: 327
+        why: "Melts at 327 °C."
+      - text: "Mercury"
+        value: -39
+        why: "Melts at −39 °C, which is why it is liquid at everyday temperatures."
+
+  - id: kosti-dospely-clovek
+    basis: "5d337640"
+    type: number
+    prompt: "How many bones does an adult human body normally have?"
+    answer: 206
+    unit: "bones"
+    scale: linear
+    tolerance: 5
+    why: "An adult normally has 206 bones; according to Cleveland Clinic it can be anywhere from 206 to 213."
+    difficulty: 1
+    source: "https://my.clevelandclinic.org/health/body/25176-bones; https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton"
+
+  - id: prvky-tabulka-pocet
+    basis: "df7ce7e2"
+    type: number
+    prompt: "How many chemical elements on the periodic table have been officially identified and named?"
+    answer: 118
+    unit: "elements"
+    scale: linear
+    tolerance: 2
+    why: "IUPAC officially named the last four (113, 115, 117 and 118) in 2016, making 118 in total."
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://iupac.org/wp-content/uploads/2016/11/Press-Release_Names-Four-New-Elements_30November2016.pdf; https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON (118 elements); https://en.wikipedia.org/wiki/List_of_chemical_elements"
+
+  - id: planety-priemer
+    basis: "57207962"
+    type: order
+    prompt: "Put the planets of the Solar System in order of diameter, largest first."
+    direction: desc
+    unit: "km"
+    difficulty: 2
+    source: "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    items:
+      - text: "Jupiter"
+        value: 142984
+        why: "Diameter 142,984 km."
+      - text: "Saturn"
+        value: 120536
+        why: "Diameter 120,536 km."
+      - text: "Uranus"
+        value: 51118
+        why: "Diameter 51,118 km."
+      - text: "Neptune"
+        value: 49528
+        why: "Diameter 49,528 km."
+      - text: "Earth"
+        value: 12756
+        why: "Diameter 12,756 km."
+      - text: "Venus"
+        value: 12104
+        why: "Diameter 12,104 km."
+      - text: "Mars"
+        value: 6792
+        why: "Diameter 6,792 km."
+      - text: "Mercury"
+        value: 4879
+        why: "Diameter 4,879 km."
+
+  - id: mars-pristatia
+    basis: "2150ce66"
+    adapted: "Mars Reconnaissance Orbiter swapped for Mars Odyssey: the word \"Orbiter\" in the name gave the answer away."
+    type: pick
+    prompt: "Which of these spacecraft landed successfully on the surface of Mars?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://science.nasa.gov/mission/viking/viking-50-years-on-mars/; https://science.nasa.gov/mission/odyssey/"
+    correct:
+      - text: "Viking 1"
+        why: "Touched down on 20 July 1976, the first successful American lander on Mars."
+      - text: "Pathfinder"
+        why: "Landed on 4 July 1997 and put down a small rover called Sojourner."
+      - text: "Spirit"
+        why: "A rover that landed in January 2004."
+      - text: "Opportunity"
+        why: "A rover that landed in January 2004 and worked on Mars for about 15 years."
+      - text: "Phoenix"
+        why: "Landed in 2008 near the north pole of Mars and dug into the ice."
+      - text: "Curiosity"
+        why: "A rover that landed in Gale Crater in August 2012."
+      - text: "Perseverance"
+        why: "A rover that landed in Jezero Crater in February 2021."
+    wrong:
+      - text: "Mariner 4"
+        why: "It flew past Mars in 1965 and photographed it."
+      - text: "Mars Odyssey"
+        why: "A NASA craft that went into orbit around Mars in 2001; it never landed."
+      - text: "MAVEN"
+        why: "An orbiter that studies the atmosphere of Mars from above."
+      - text: "Mars Polar Lander"
+        why: "It was lost while landing in 1999, so it did not land successfully."
+      - text: "Cassini"
+        why: "It was headed for Saturn, not Mars."
+      - text: "Voyager 2"
+        why: "It flew past the outer planets and never headed for Mars."
+
+  - id: ludia-vo-vesmire
+    basis: "77a5e479"
+    adapted: "Vladimír Remek and Ivan Bella, little known abroad, swapped for Yang Liwei and Helen Sharman."
+    type: pick
+    prompt: "Which of these people have really been to space?"
+    difficulty: 2
+    source: "https://www.nasa.gov/image-article/april-1961-first-human-entered-space/ (Gagarin) ; https://www.space.com/21571-valentina-tereshkova.html ; https://www.nasa.gov/apollo-11/ (Armstrong) ; https://english.radio.cz/soyuz-28-and-cosmic-brothers-8554278 (Remek) ; http://www.astronautix.com/b/bella.html ; https://www.space.com/william-shatner-blue-origin-crew-launch-success; http://www.astronautix.com/y/yangliwei.html; https://www.sciencemuseum.org.uk/objects-and-stories/helen-sharman"
+    correct:
+      - text: "Yuri Gagarin"
+        why: "The first person in space, in 1961."
+      - text: "Valentina Tereshkova"
+        why: "The first woman in space, in 1963."
+      - text: "Neil Armstrong"
+        why: "Commander of Apollo 11 and the first person on the Moon."
+      - text: "Yang Liwei"
+        why: "China's first citizen in space, aboard Shenzhou 5 in 2003."
+      - text: "Helen Sharman"
+        why: "The first British astronaut; she flew to the Mir station in 1991."
+      - text: "William Shatner"
+        why: "Captain Kirk from Star Trek flew with Blue Origin in 2021, at the age of 90."
+    wrong:
+      - text: "Wernher von Braun"
+        why: "Designer of the Saturn V rockets; he never flew to space himself."
+      - text: "Sergei Korolev"
+        why: "Chief designer of the Soviet space programme; he never went to space."
+      - text: "Carl Sagan"
+        why: "An astronomer who brought science to the masses; he never went to space."
+      - text: "Neil deGrasse Tyson"
+        why: "An astrophysicist and science communicator; he has not been to space."
+      - text: "Walt Disney"
+        why: "Never went to space."
+      - text: "Jules Verne"
+        why: "Only went to space in novels."
+
+  - id: prvky-podla-miest
+    basis: "1c1f8c93"
+    type: pick
+    prompt: "Which of these elements are named after a country, a continent or another place on Earth?"
+    difficulty: 1
+    source: "https://sciencenotes.org/elements-named-after-places/"
+    correct:
+      - text: "Polonium"
+        why: "Named after Poland, where Marie Curie was born."
+      - text: "Francium"
+        why: "Named after France."
+      - text: "Germanium"
+        why: "Named after Germany (Germania in Latin)."
+      - text: "Americium"
+        why: "Named after America."
+      - text: "Europium"
+        why: "Named after Europe."
+      - text: "Berkelium"
+        why: "Named after the University of California in Berkeley."
+      - text: "Ytterbium"
+        why: "Named after the Swedish village of Ytterby."
+    wrong:
+      - text: "Platinum"
+        why: "The name comes from the Spanish platina, \"little silver\", not from a place."
+      - text: "Cobalt"
+        why: "The name comes from the kobold, a goblin of German folklore, not from a place."
+      - text: "Uranium"
+        why: "Named after the planet Uranus, not after a place on Earth."
+      - text: "Titanium"
+        why: "Named after the Titans of Greek myth, not after a place."
+      - text: "Argon"
+        why: "From the Greek argos, \"idle\", not from a place."
+      - text: "Einsteinium"
+        why: "Named after a person, Albert Einstein."
+
+  - id: zakladne-jednotky-si
+    basis: "0d981f11"
+    type: pick
+    prompt: "Which of these are among the seven base units of the SI system?"
+    difficulty: 2
+    source: "https://www.nist.gov/pml/owm/metric-si/si-units"
+    correct:
+      - text: "Metre"
+        why: "The base unit of length."
+      - text: "Kilogram"
+        why: "The base unit of mass."
+      - text: "Second"
+        why: "The base unit of time."
+      - text: "Ampere"
+        why: "The base unit of electric current."
+      - text: "Kelvin"
+        why: "The base unit of temperature."
+      - text: "Mole"
+        why: "The base unit of amount of substance."
+      - text: "Candela"
+        why: "The base unit of luminous intensity."
+    wrong:
+      - text: "Newton"
+        why: "A derived unit of force."
+      - text: "Joule"
+        why: "A derived unit of energy."
+      - text: "Watt"
+        why: "A derived unit of power."
+      - text: "Degree Celsius"
+        why: "A derived unit of temperature; the base unit is the kelvin."
+      - text: "Litre"
+        why: "Not an SI unit, though it is accepted for use with the SI."
+      - text: "Hertz"
+        why: "A derived unit of frequency."
+
+  - id: prvky-nie-zluceniny
+    basis: "7721de7d"
+    type: pick
+    prompt: "Which of these substances are pure chemical elements, not compounds or alloys?"
+    difficulty: 1
+    source: "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON (periodic table of elements: Au, Fe, Cu, He, S, Sn)"
+    correct:
+      - text: "Gold"
+        why: "The element Au."
+      - text: "Iron"
+        why: "The element Fe."
+      - text: "Copper"
+        why: "The element Cu."
+      - text: "Helium"
+        why: "The element He, a noble gas."
+      - text: "Sulfur"
+        why: "The element S."
+      - text: "Tin"
+        why: "The element Sn."
+    wrong:
+      - text: "Water"
+        why: "A compound of hydrogen and oxygen, H2O."
+      - text: "Table salt"
+        why: "A compound of sodium and chlorine, NaCl."
+      - text: "Brass"
+        why: "An alloy of copper and zinc."
+      - text: "Steel"
+        why: "An alloy of iron and carbon."
+      - text: "Bronze"
+        why: "An alloy of copper and tin."
+      - text: "Carbon dioxide"
+        why: "A compound of carbon and oxygen, CO2."
+
+  - id: skleniove-plyny
+    basis: "d45ee276"
+    type: pick
+    prompt: "Which of these gases are greenhouse gases?"
+    difficulty: 2
+    source: "https://www.epa.gov/ghgemissions/overview-greenhouse-gases"
+    correct:
+      - text: "Carbon dioxide"
+        why: "The main greenhouse gas people emit, for example by burning fossil fuels."
+      - text: "Methane"
+        why: "Comes, for example, from raising cattle and extracting natural gas."
+      - text: "Nitrous oxide"
+        why: "A greenhouse gas released, for example, when soil is fertilised."
+      - text: "Water vapour"
+        why: "It strengthens the greenhouse effect, and there is more of it in the atmosphere as the planet warms."
+      - text: "Sulfur hexafluoride (SF6)"
+        why: "A fluorinated gas used for example in electrical substations, and a very powerful greenhouse gas."
+    wrong:
+      - text: "Nitrogen"
+        why: "Makes up 78% of the atmosphere, but is not a greenhouse gas."
+      - text: "Oxygen"
+        why: "Makes up 21% of the atmosphere, but is not a greenhouse gas."
+      - text: "Argon"
+        why: "A noble gas, not a greenhouse gas."
+      - text: "Helium"
+        why: "A noble gas, not a greenhouse gas."
+      - text: "Neon"
+        why: "A noble gas, not a greenhouse gas."
+
+  - id: magnet-kovy
+    basis: "db7f03de"
+    type: pick
+    prompt: "Which of these metals are attracted by a magnet?"
+    difficulty: 2
+    source: "http://hyperphysics.phy-astr.gsu.edu/hbase/Solids/ferro.html ; http://hyperphysics.phy-astr.gsu.edu/hbase/Tables/magprop.html"
+    correct:
+      - text: "Iron"
+        why: "A ferromagnetic metal, so a magnet attracts it."
+      - text: "Nickel"
+        why: "A ferromagnetic metal, so a magnet attracts it."
+      - text: "Cobalt"
+        why: "A ferromagnetic metal, so a magnet attracts it."
+    wrong:
+      - text: "Aluminium"
+        why: "Not ferromagnetic; a magnet hardly attracts it at all."
+      - text: "Copper"
+        why: "A magnet does not attract it."
+      - text: "Gold"
+        why: "A magnet does not attract it."
+      - text: "Silver"
+        why: "A magnet does not attract it."
+      - text: "Lead"
+        why: "A magnet does not attract it."
+      - text: "Zinc"
+        why: "A magnet does not attract it."
+      - text: "Tin"
+        why: "A magnet does not attract it."
+
+  - id: trpaslicie-planety
+    basis: "b30790ba"
+    type: pick
+    prompt: "Which of these are dwarf planets according to NASA?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://science.nasa.gov/dwarf-planets/"
+    correct:
+      - text: "Pluto"
+        why: "Until 2006 it was counted as the ninth planet."
+      - text: "Ceres"
+        why: "It lies in the main asteroid belt between Mars and Jupiter."
+      - text: "Eris"
+        why: "It has a moon, Dysnomia, and its discovery led to a rethink of what a planet is."
+      - text: "Haumea"
+        why: "One of NASA's five dwarf planets."
+      - text: "Makemake"
+        why: "One of NASA's five dwarf planets."
+    wrong:
+      - text: "Charon"
+        why: "The largest moon of Pluto."
+      - text: "Titan"
+        why: "A moon of Saturn."
+      - text: "Halley's Comet"
+        why: "A comet, not a dwarf planet."
+      - text: "Sedna"
+        why: "A large distant object, but NASA does not count it among its five dwarf planets."
+      - text: "Vesta"
+        why: "A large asteroid; NASA does not count it among its five dwarf planets."
+
+  - id: planety-vzdialenost
+    basis: "349fc140"
+    type: order
+    prompt: "Put the planets in order of average distance from the Sun, nearest first."
+    direction: asc
+    unit: "million km"
+    difficulty: 1
+    source: "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    items:
+      - text: "Mercury"
+        value: 57.9
+        why: "The nearest to the Sun, 57.9 million km away on average."
+      - text: "Venus"
+        value: 108.2
+        why: "On average 108.2 million km from the Sun."
+      - text: "Earth"
+        value: 149.6
+        why: "On average 149.6 million km, which is 1 astronomical unit."
+      - text: "Mars"
+        value: 228
+        why: "On average 228 million km from the Sun."
+      - text: "Jupiter"
+        value: 778.5
+        why: "On average 778.5 million km from the Sun."
+      - text: "Saturn"
+        value: 1432
+        why: "On average 1,432 million km from the Sun."
+      - text: "Uranus"
+        value: 2867
+        why: "On average 2,867 million km from the Sun."
+      - text: "Neptune"
+        value: 4515
+        why: "The most distant planet, 4,515 million km away on average."
+
+  - id: vedecke-objavy-roky
+    basis: "8d1b1104"
+    type: order
+    prompt: "Put these scientific milestones in order, earliest first."
+    direction: asc
+    difficulty: 2
+    source: "https://royalsociety.org/about-us/who-we-are/history/"
+    items:
+      - text: "Newton publishes the Principia"
+        value: 1687
+        why: "The work came out in 1687 under the patronage of the Royal Society."
+      - text: "Röntgen discovers X-rays"
+        value: 1895
+        why: "The 1895 discovery won him the first Nobel Prize in Physics."
+      - text: "Einstein's special theory of relativity"
+        value: 1905
+        why: "Published in 1905, his miracle year."
+      - text: "Fleming notices what a mould can do (penicillin)"
+        value: 1928
+        why: "In 1928 he noticed that a mould on a culture of staphylococci was killing the bacteria."
+      - text: "Watson and Crick describe the structure of DNA"
+        value: 1953
+        why: "The DNA double helix was described in 1953."
+
+  - id: kozmicke-udalosti-roky
+    basis: "72b5c2f9"
+    adapted: "The flights of the first Czechoslovak and the first Slovak cosmonaut swapped for the first Space Shuttle launch (1981) and the Hubble launch (1990)."
+    type: order
+    prompt: "Put these space events in order, earliest first."
+    direction: asc
+    difficulty: 2
+    source: "https://english.radio.cz/soyuz-28-and-cosmic-brothers-8554278; https://www.nasa.gov/mission/sts-1/; https://science.nasa.gov/mission/hubble/overview/"
+    items:
+      - text: "Gagarin flies into space"
+        value: 1961
+        why: "The first human spaceflight, on 12 April 1961."
+      - text: "Armstrong walks on the Moon"
+        value: 1969
+        why: "Apollo 11, July 1969."
+      - text: "The first Space Shuttle is launched"
+        value: 1981
+        why: "Columbia lifted off on 12 April 1981."
+      - text: "The Hubble Space Telescope goes into orbit"
+        value: 1990
+        why: "Carried up by the shuttle Discovery in 1990."
+
+  - id: rychlost-svetla
+    basis: "638359e5"
+    type: number
+    prompt: "How fast does light travel in a vacuum, in km/s?"
+    answer: 299792
+    unit: "km/s"
+    scale: log
+    tolerance: 0.05
+    why: "The exact value is 299,792,458 metres per second, and it is fixed by the definition of the metre."
+    difficulty: 2
+    source: "https://www.nist.gov/si-redefinition/meet-constants"
+
+  - id: rok-mars
+    basis: "3488546b"
+    type: number
+    prompt: "How many Earth days does Mars take to orbit the Sun once?"
+    answer: 687
+    unit: "days"
+    scale: log
+    tolerance: 0.05
+    why: "A Martian year lasts about 687 Earth days, almost twice as long as ours."
+    difficulty: 2
+    source: "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+
+  - id: iss-rychlost
+    basis: "ce0c85e9"
+    type: number
+    prompt: "How fast, in km/h, does the International Space Station orbit the Earth?"
+    answer: 28000
+    unit: "km/h"
+    scale: log
+    tolerance: 0.05
+    why: "The station travels at about five miles a second, roughly 28,000 km/h, and circles the Earth in about 90 minutes."
+    difficulty: 3
+    source: "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+
+  - id: atmosfera-hlavny-plyn
+    basis: "10ee35ad"
+    type: choice
+    prompt: "Which gas makes up the largest share of the Earth's atmosphere?"
+    difficulty: 1
+    source: "https://www.noaa.gov/jetstream/atmosphere"
+    correct:
+      text: "Nitrogen"
+      why: "It makes up about 78% of dry air."
+    wrong:
+      - text: "Oxygen"
+        why: "It makes up about 21% of dry air."
+      - text: "Carbon dioxide"
+        why: "It makes up only about 0.04% of air."
+      - text: "Argon"
+        why: "The third most common gas, at less than 1%."
+
+  - id: najhorucejsia-planeta
+    basis: "942a14e8"
+    type: choice
+    prompt: "Which planet in the Solar System has the highest average surface temperature?"
+    difficulty: 2
+    source: "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    correct:
+      text: "Venus"
+      why: "An average of 464 °C thanks to its thick carbon dioxide atmosphere, although it is farther from the Sun than Mercury."
+    wrong:
+      - text: "Mercury"
+        why: "It is the closest to the Sun, but averages only 167 °C because it has no atmosphere to hold the heat in."
+      - text: "Earth"
+        why: "Its average surface temperature is about 15 °C."
+      - text: "Mars"
+        why: "Its average surface temperature is about −65 °C."
+
+  - id: najblizsia-hviezda
+    basis: "3f2577f6"
+    type: choice
+    prompt: "Apart from the Sun itself, which star is closest to the Sun?"
+    difficulty: 2
+    source: "https://svs.gsfc.nasa.gov/20377"
+    correct:
+      text: "Proxima Centauri"
+      why: "A red dwarf about 4.2 light years away."
+    wrong:
+      - text: "Sirius"
+        why: "The brightest star in the night sky, about 8.6 light years away."
+      - text: "Polaris"
+        why: "Hundreds of light years away."
+      - text: "Betelgeuse"
+        why: "A red supergiant hundreds of light years away."
