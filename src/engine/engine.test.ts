@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { onByDefault, type Pack } from "../content/types.ts";
 import { validatePack } from "../content/validate.ts";
-import { makeCard, numberDecimals, makeCompareCard, type NumberCard, type PickCard } from "./cards.ts";
+import { chainEase, chainUp, makeCard, makeChainCard, numberDecimals, type NumberCard, type PickCard } from "./cards.ts";
 import { currentPlayer, headsToTiebreak, DEFAULT_SETTINGS, newGame, reduce, scoreCard, standings, type GameState, type Settings } from "./game.ts";
 import { createRng } from "./rng.ts";
 import { packOptions } from "./comeback.ts";
@@ -120,37 +120,75 @@ describe("pick cards", () => {
   });
 });
 
-describe("which is more", () => {
+describe("higher or lower", () => {
   const order = pack.questions[2] as Extract<(typeof pack.questions)[number], { type: "order" }>;
-  it("marks the item that comes first in the order as correct", () => {
-    for (let seed = 0; seed < 100; seed++) {
-      const card = makeCompareCard(pack, order, createRng(seed))!;
-      expect(card.type).toBe("choice");
-      expect(card.compare).toBe("desc");
-      expect(card.options).toHaveLength(2);
-      const value = (t: string) => order.items.find((i) => i.text === t)!.value;
-      const [a, b] = card.options;
-      expect(a.correct).toBe(value(a.text) > value(b.text));
-      expect(b.correct).toBe(!a.correct);
+  const many = { ...order, items: Array.from({ length: 8 }, (_, i) => ({ text: `i${i}`, value: i * 10 })) };
+  const chainOnly: Pack = { ...pack, questions: [order] };
+  const start = (seed: number, extra: Partial<Settings> = {}, players = ["A", "B"]) =>
+    newGame({ players, settings: { ...DEFAULT_SETTINGS, mode: "mix", packIds: ["test"], ...extra }, packs: [chainOnly], seen: new Set(), seed })!;
+  /** A game whose first card is a chain, past the hand-over. */
+  const chain = (extra: Partial<Settings> = {}) => {
+    for (let seed = 0; ; seed++) if (start(seed).card.type === "chain") return reduce(start(seed, extra), { type: "continue" }, [chainOnly]);
+  };
+  const guess = (s: GameState, right: boolean) => {
+    if (s.card.type !== "chain" || s.answer?.type !== "chain") throw new Error();
+    const step = s.answer.guesses.length;
+    return reduce(s, { type: "guess", step, up: chainUp(s.card, step) === right }, [chainOnly]);
+  };
+
+  it("uses up to six different items and never makes a step too easy", () => {
+    for (let seed = 0; seed < 200; seed++) {
+      const card = makeChainCard(pack, many, createRng(seed));
+      expect(new Set(card.items.map((i) => i.text)).size).toBe(6);
+      const sorted = card.items.map((i) => i.value).sort((a, b) => a - b);
+      expect(chainEase(card.items.map((i) => sorted.indexOf(i.value)))).toBe(0);
+      const four = makeChainCard(pack, order, createRng(seed)).items.map((i) => i.value - 1);
+      expect(four).toHaveLength(4);
+      expect(chainEase(four)).toBe(0);
     }
+    expect(chainEase([0, 1, 2, 3])).toBe(1); // only ever up
+    expect(chainEase([0, 3, 2, 1])).toBe(1); // first step across the whole list
   });
-  it("is worth fewer points than a four-option choice", () => {
-    const card = makeCompareCard(pack, order, createRng(1))!;
-    const right = card.options.findIndex((o) => o.correct);
-    const r = (option: number) => ({ player: 0, points: 0, answer: { type: "choice" as const, option } });
-    expect(scoreCard(card, [r(right), r(1 - right)], "always", 2)).toEqual([2, 0]);
+  it("calls years earlier and later, amounts more and less", () => {
+    const year = makeChainCard(pack, { ...order, unit: "rok", items: order.items.map((it) => ({ ...it, value: 1990 + it.value })) }, createRng(1));
+    expect(year.items.every((i) => i.label === String(i.value))).toBe(true); // 1996, not "1 996 rok"
+    const words = (q: Partial<typeof order>) => makeChainCard(pack, { ...order, ...q }, createRng(1)).words;
+    expect(words({ unit: "rok", direction: "asc" })).toBe("time");
+    expect(words({ unit: "year of birth", direction: "asc" })).toBe("time");
+    expect(words({ direction: "asc" })).toBe("time");
+    expect(words({ unit: "rokov", direction: "desc" })).toBe("amount");
+    expect(words({ unit: "l/rok", direction: "desc" })).toBe("amount");
+    expect(words({ unit: "m", direction: "asc" })).toBe("amount");
   });
-  it("deals some order questions as compare cards in mix mode, the same way on resume", () => {
-    const orderOnly: Pack = { ...pack, questions: [order] };
-    let compare = 0;
+  it("adds up like picks and ends when the last item is placed", () => {
+    let s = chain();
+    for (let i = 0; i < 3; i++) s = guess(s, true);
+    expect(s.phase).toBe("turnEnd");
+    expect(s.answer).toMatchObject({ status: "complete" });
+    expect(scoreCard(s.card, s.results, "always", 2)).toEqual([6]);
+  });
+  it("a wrong guess wipes the card, or only ends the turn with the other rule", () => {
+    const wiped = guess(guess(chain(), true), false);
+    expect(wiped.answer).toMatchObject({ status: "busted" });
+    expect(scoreCard(wiped.card, wiped.results, "always", 2)).toEqual([0]);
+    expect(scoreCard(wiped.card, wiped.results, "firstFree", 2)).toEqual([1]);
+  });
+  it("can be banked, and a repeated tap on an old step does nothing", () => {
+    const one = guess(chain({ revealEach: false }), true);
+    expect(reduce(one, { type: "guess", step: 0, up: true }, [chainOnly])).toBe(one);
+    const banked = reduce(one, { type: "bank" }, [chainOnly]);
+    expect(banked).toMatchObject({ phase: "turnEnd", answer: { status: "banked" } });
+    expect(scoreCard(banked.card, banked.results, "always", 2)).toEqual([1]);
+  });
+  it("replaces about half of the order cards in mix mode, the same way on resume", () => {
+    let chains = 0;
     for (let seed = 0; seed < 60; seed++) {
-      const s = newGame({ players: ["A"], settings: { ...DEFAULT_SETTINGS, mode: "mix", packIds: ["test"] }, packs: [orderOnly], seen: new Set(), seed })!;
-      const again = newGame({ players: ["A"], settings: { ...DEFAULT_SETTINGS, mode: "mix", packIds: ["test"] }, packs: [orderOnly], seen: new Set(), seed })!;
-      expect(again.card).toEqual(s.card);
-      if (s.card.type === "choice") compare++;
+      const s = start(seed);
+      expect(start(seed).card).toEqual(s.card);
+      if (s.card.type === "chain") chains++;
     }
-    expect(compare).toBeGreaterThan(10);
-    expect(compare).toBeLessThan(50);
+    expect(chains).toBeGreaterThan(15);
+    expect(chains).toBeLessThan(45);
   });
 });
 

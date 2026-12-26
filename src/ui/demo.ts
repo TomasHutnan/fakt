@@ -1,5 +1,5 @@
 import type { Pack } from "../content/types.ts";
-import { makeCompareCard, type Card } from "../engine/cards.ts";
+import { makeChainCard, type Card } from "../engine/cards.ts";
 import { createRoom, DEFAULT_ROOM_SETTINGS, reduceRoom, viewFor, type ClientAction, type RoomState, type RoomView } from "../engine/room.ts";
 import { DEFAULT_SETTINGS, newGame, reduce, type GameState } from "../engine/game.ts";
 import { createRng } from "../engine/rng.ts";
@@ -76,20 +76,32 @@ export const DEMO_PACK: Pack = {
       correct: o("Hornád", "Preteká mestom od juhu na sever."),
       wrong: [o("Hron", "Tečie stredným Slovenskom."), o("Torysa", "Tečie cez Prešov."), o("Ondava", "Tečie cez Stropkov a Michalovce.")],
     },
+    {
+      id: "krivan",
+      type: "map",
+      map: "slovakia",
+      prompt: "Kde na Slovensku leží Kriváň?",
+      difficulty: 2,
+      source: "https://sk.wikipedia.org/wiki/Kriváň_(vrch_v_Tatrách)",
+      place: "Kriváň",
+      lat: 49.1628,
+      lon: 19.9994,
+      why: "Vrch vo Vysokých Tatrách, je aj na slovenských eurominciach.",
+    },
   ],
 };
 
 export type DemoScreen =
   | "home" | "setup" | "rules" | "packs" | "settings"
-  | "handover" | "play" | "order" | "number" | "choice" | "compare" | "answer" | "busted" | "reveal" | "over";
+  | "handover" | "play" | "order" | "number" | "choice" | "chain" | "map" | "mapAnswer" | "answer" | "busted" | "reveal" | "over";
 
 export const DEMO_SCREENS: DemoScreen[] = [
-  "home", "setup", "handover", "play", "busted", "order", "number", "choice", "compare", "answer", "reveal", "over", "packs", "settings", "rules",
+  "home", "setup", "handover", "play", "busted", "order", "number", "choice", "chain", "map", "mapAnswer", "answer", "reveal", "over", "packs", "settings", "rules",
 ];
 
 const players = ["Zuzka", "Maroš", "Ivka"];
 
-function game(type: "pick" | "order" | "number" | "choice"): GameState {
+function game(type: "pick" | "order" | "number" | "choice" | "map"): GameState {
   const pack: Pack = { ...DEMO_PACK, questions: DEMO_PACK.questions.filter((q) => q.type === type) };
   const s = newGame({
     players,
@@ -126,10 +138,21 @@ export function demoState(screen: DemoScreen): GameState | null {
       return reduce(game("number"), { type: "continue" }, packs);
     case "choice":
       return reduce(game("choice"), { type: "continue" }, packs);
-    case "compare": {
+    case "chain": {
       const s = reduce(game("order"), { type: "continue" }, packs);
       const q = DEMO_PACK.questions.find((x) => x.type === "order")!;
-      return { ...s, card: makeCompareCard(DEMO_PACK, q as Extract<typeof q, { type: "order" }>, createRng(2))! };
+      const card = makeChainCard(DEMO_PACK, q as Extract<typeof q, { type: "order" }>, createRng(2));
+      const started: GameState = { ...s, card, answer: { type: "chain", guesses: [], status: "playing" } };
+      return reduce(started, { type: "guess", step: 0, up: card.items[1].value > card.items[0].value }, packs);
+    }
+    case "map":
+      return reduce(game("map"), { type: "continue" }, packs);
+    case "mapAnswer": {
+      let s = game("map");
+      for (const at of [{ lat: 49.05, lon: 20.4 }, { lat: 48.75, lon: 19.1 }, { lat: 49.25, lon: 19.2 }]) {
+        for (const a of [{ type: "continue" }, { type: "submitMap", at }, { type: "endTurn" }] as const) s = reduce(s, a, packs);
+      }
+      return s;
     }
     case "answer": {
       const s = reduce(game("order"), { type: "continue" }, packs);

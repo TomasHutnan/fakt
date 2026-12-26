@@ -1,4 +1,5 @@
 import type { Option, Pack, Question, QuestionType } from "../content/types.ts";
+import { MAPS, type MapId } from "./geo.ts";
 import { int, shuffle, type Rng } from "./rng.ts";
 
 // A Card is one concrete play of a Question: options drawn and shuffled.
@@ -55,14 +56,43 @@ export interface NumberCard extends CardBase {
 export interface ChoiceCard extends CardBase {
   type: "choice";
   options: CardOption[];
-  /** "Which is more": two items of an order question; the one that comes first is correct. */
-  compare?: "asc" | "desc";
 }
 
-export type Card = PickCard | OrderCard | NumberCard | ChoiceCard;
+/** "Higher or lower": the items of an order question one by one, each compared with the one before. */
+export interface ChainCard extends CardBase {
+  type: "chain";
+  /** Whether the values are points in time (earlier/later) or amounts (more/less). */
+  words: ChainWords;
+  /** In play order; the first one is shown with its value. */
+  items: { text: string; value: number; label: string; why?: string }[];
+}
+
+export type ChainWords = "time" | "amount";
+
+export interface MapCard extends CardBase {
+  type: "map";
+  map: MapId;
+  place: string;
+  lat: number;
+  lon: number;
+  /** Kilometres off that still count as spot on. */
+  tolerance: number;
+  why: string;
+}
+
+export type Card = PickCard | OrderCard | NumberCard | ChoiceCard | ChainCard | MapCard;
+
+/** Cards played step by step: right steps add up, a wrong one ends the turn, and the player may stop any time. */
+export function isStepped(type: Card["type"]): boolean {
+  return type === "pick" || type === "chain";
+}
+
+/** Calendar years are written plainly: 1996, not "1 996". */
+export const isYear = (unit?: string) => /^(rok|year)(\s|$)/i.test(unit ?? "");
 
 /** `lang`: the pack's language for labels baked into a card, the UI language elsewhere. */
-export function formatNumber(n: number, lang = "sk"): string {
+export function formatNumber(n: number, lang = "sk", unit?: string): string {
+  if (isYear(unit)) return String(n);
   return n.toLocaleString(lang === "en" ? "en-GB" : "sk-SK", { maximumFractionDigits: 6 });
 }
 
@@ -76,8 +106,8 @@ export function numberDecimals(card: Pick<NumberCard, "answer" | "scale" | "tole
   return Math.min(6, Math.ceil(-Math.log10(abs) - 1e-9));
 }
 
-export function makeCard(pack: Pack, q: Question, rng: Rng): Card {
-  const base: CardBase = {
+function cardBase(pack: Pack, q: Question): CardBase {
+  return {
     key: `${pack.id}/${q.id}`,
     packId: pack.id,
     packTitle: pack.title,
@@ -88,6 +118,21 @@ export function makeCard(pack: Pack, q: Question, rng: Rng): Card {
     ...(q.asOf ? { asOf: q.asOf } : {}),
     ...(q.note ? { note: q.note } : {}),
   };
+}
+
+type OrderQ = Extract<Question, { type: "order" }>;
+
+function labelled(pack: Pack, q: OrderQ, it: OrderQ["items"][number]): OrderCard["items"][number] {
+  return {
+    text: it.text,
+    value: it.value,
+    label: it.label ?? (isYear(q.unit) ? String(it.value) : `${formatNumber(it.value, pack.lang)}${q.unit ? ` ${q.unit}` : ""}`),
+    ...(it.why ? { why: it.why } : {}),
+  };
+}
+
+export function makeCard(pack: Pack, q: Question, rng: Rng): Card {
+  const base = cardBase(pack, q);
   switch (q.type) {
     case "pick": {
       const total = Math.min(PICK_OPTIONS, q.correct.length + q.wrong.length);
@@ -102,12 +147,7 @@ export function makeCard(pack: Pack, q: Question, rng: Rng): Card {
     case "order": {
       const n = Math.min(q.items.length, int(rng, ORDER_MIN, ORDER_MAX));
       const chosen = shuffle(rng, q.items).slice(0, n);
-      const items = chosen.map((it) => ({
-        text: it.text,
-        value: it.value,
-        label: it.label ?? `${formatNumber(it.value, pack.lang)}${q.unit ? ` ${q.unit}` : ""}`,
-        ...(it.why ? { why: it.why } : {}),
-      }));
+      const items = chosen.map((it) => labelled(pack, q, it));
       const dir = q.direction ?? "desc";
       const solution = items
         .map((_, i) => i)
@@ -124,6 +164,8 @@ export function makeCard(pack: Pack, q: Question, rng: Rng): Card {
         why: q.why,
         ...(q.unit ? { unit: q.unit } : {}),
       };
+    case "map":
+      return { ...base, type: "map", map: q.map, place: q.place, lat: q.lat, lon: q.lon, tolerance: q.tolerance ?? MAPS[q.map].tolerance, why: q.why };
     case "choice": {
       const wrong = shuffle(rng, q.wrong).slice(0, 3).map((o) => ({ ...o, correct: false }));
       return { ...base, type: "choice", options: shuffle(rng, [{ ...q.correct, correct: true }, ...wrong]) };
@@ -131,24 +173,49 @@ export function makeCard(pack: Pack, q: Question, rng: Rng): Card {
   }
 }
 
+/** Items in a chain at most (one shown, the rest guessed). */
+export const CHAIN_MAX = 6;
+
 /**
- * "Which is more" card from an order question: two items with different values,
- * the one that would come first in the order is correct.
+ * "Higher or lower" card from an order question. A random order often puts far-apart items
+ * next to each other, which makes the guess too easy, so the best of many shuffles is taken:
+ * no step across more than half of the list, the last one between neighbours.
  */
-export function makeCompareCard(pack: Pack, q: Extract<Question, { type: "order" }>, rng: Rng): ChoiceCard | null {
-  const base = makeCard(pack, q, rng) as OrderCard;
-  const [a, ...rest] = shuffle(rng, base.items);
-  const b = rest.find((x) => x.value !== a.value);
-  if (!b) return null;
-  const dir = base.direction;
-  const first = dir === "desc" ? (a.value > b.value ? a : b) : a.value < b.value ? a : b;
-  const options = shuffle(rng, [a, b]).map((it) => ({
-    text: it.text,
-    why: it.why ? `${it.label}. ${it.why}` : it.label,
-    correct: it === first,
-  }));
-  const { items: _i, solution: _s, direction: _d, unit: _u, ...rest2 } = base;
-  return { ...rest2, type: "choice", options, compare: dir };
+export function makeChainCard(pack: Pack, q: OrderQ, rng: Rng): ChainCard {
+  const pool = shuffle(rng, q.items).slice(0, CHAIN_MAX);
+  const sorted = pool.map((it) => it.value).sort((a, b) => a - b);
+  let items = pool;
+  let ease = Infinity;
+  for (let i = 0; i < 60 && ease > 0; i++) {
+    const next = shuffle(rng, pool);
+    const e = chainEase(next.map((it) => sorted.indexOf(it.value)));
+    if (e < ease) [items, ease] = [next, e];
+  }
+  return { ...cardBase(pack, q), type: "chain", words: chainWords(q), items: items.map((it) => labelled(pack, q, it)) };
+}
+
+/** 0 = no step gives itself away; `ranks` are positions in the sorted list, in play order. */
+export function chainEase(ranks: number[]): number {
+  const far = Math.ceil(ranks.length / 2);
+  const steps = ranks.slice(1).map((r, i) => r - ranks[i]);
+  const excess = steps.reduce((n, d, i) => n + Math.max(0, Math.abs(d) - (i === steps.length - 1 ? 1 : far)), 0);
+  const oneWay = steps.every((d) => d > 0) || steps.every((d) => d < 0);
+  return excess + (oneWay ? 1 : 0);
+}
+
+/** Years, calendar days and film minutes come earlier or later; everything else is more or less. */
+function chainWords(q: OrderQ): ChainWords {
+  return q.unit ? (/^(rok|year|minúta|minute)(\s|$)/i.test(q.unit) ? "time" : "amount") : q.direction === "asc" ? "time" : "amount";
+}
+
+/** Whether item `step + 1` has a higher value (or comes later) than item `step`. */
+export function chainUp(card: ChainCard, step: number): boolean {
+  return card.items[step + 1].value > card.items[step].value;
+}
+
+/** Guesses that were right. */
+export function chainFound(card: ChainCard, guesses: boolean[]): number {
+  return guesses.filter((up, i) => up === chainUp(card, i)).length;
 }
 
 export interface DeckFilter {

@@ -55,6 +55,8 @@ export function cardRef(card: Card): CardRef {
   if (card.type === "pick" || card.type === "choice") {
     lines.push(...card.options.map((o) => `${o.correct ? "✓" : "✗"} ${o.text}`));
   }
+  if (card.type === "chain") lines.push(...card.items.map((it) => `${it.text} (${it.label})`));
+  if (card.type === "map") lines.push(`${card.place} (${card.lat}, ${card.lon})`);
   return { key: card.key, version: card.packVersion, question: lines.join("\n") };
 }
 

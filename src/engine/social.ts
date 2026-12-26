@@ -1,6 +1,6 @@
-import type { Card } from "./cards.ts";
+import { chainFound, isStepped, type Card } from "./cards.ts";
 import type { Answer } from "./game.ts";
-import { numberError, pickPoints } from "./scoring.ts";
+import { mapError, numberError, pickPoints } from "./scoring.ts";
 
 // The jokes the table makes anyway: "only Dano picked Trenčín", end-of-game titles.
 // Pure and structured; the UI turns them into Slovak sentences (sk.ts).
@@ -10,6 +10,12 @@ export interface Scored {
   player: number;
   answer: Answer;
   points: number;
+}
+
+/** How far off a number or map answer is, in tolerance units; Infinity without an answer. */
+function guessError(card: Card, a: Answer): number {
+  if (card.type === "map" && a.type === "map") return mapError(card, a.at);
+  return card.type === "number" && a.type === "number" && a.value != null ? numberError(card, a.value) : Infinity;
 }
 
 export type SocialLine =
@@ -71,9 +77,22 @@ export function socialLines(card: Card, results: Scored[], max = 2, tiebreak = f
       }
       break;
     }
+    case "chain": {
+      const turn = (r: Scored) => (r.answer.type === "chain" ? r.answer : null);
+      const complete = results.filter((r) => turn(r)?.status === "complete");
+      if (complete.length) add({ kind: "complete", players: complete.map((r) => r.player) }, 7);
+      for (const r of results) {
+        const a = turn(r);
+        if (a?.status !== "busted" || r.points > 0) continue;
+        const found = chainFound(card, a.guesses);
+        if (found >= 3) add({ kind: "bigBust", player: r.player, lost: pickPoints(found) }, 6 + found);
+      }
+      break;
+    }
+    case "map":
     case "number": {
       const errs = results
-        .map((r) => ({ r, e: r.answer.type === "number" && r.answer.value != null ? numberError(card, r.answer.value) : Infinity }))
+        .map((r) => ({ r, e: guessError(card, r.answer) }))
         .filter((x) => Number.isFinite(x.e));
       if (tiebreak) {
         // Only the closest guess counts in a tie-break: name just those, and say
@@ -121,10 +140,10 @@ export interface RoundRecord {
   results: {
     player: number;
     points: number;
-    /** Pick cards. */
+    /** Pick and chain cards. */
     status?: "banked" | "busted" | "complete" | "playing";
     found?: number;
-    /** Number cards: within tolerance. Choice: right. Order: perfect. */
+    /** Number and map cards: within tolerance. Choice: right. Order: perfect. */
     hit?: boolean;
     /** Rooms with a timer: the answer was taken at the deadline (draft, auto-banked pick or nothing sent). */
     late?: boolean;
@@ -142,7 +161,9 @@ export function roundRecord(card: Card, results: Scored[], tiebreak = false): Ro
       const base = { player: r.player, points: r.points };
       if (card.type === "pick" && a.type === "pick")
         return { ...base, status: a.status, found: a.picks.filter((i) => card.options[i].correct).length };
+      if (card.type === "chain" && a.type === "chain") return { ...base, status: a.status, found: chainFound(card, a.guesses) };
       if (card.type === "number" && a.type === "number") return { ...base, hit: a.value != null && numberError(card, a.value) <= 1 && (!tiebreak || r.points > 0) };
+      if (card.type === "map" && a.type === "map") return { ...base, hit: guessError(card, a) <= 1 };
       if (card.type === "choice" && a.type === "choice") return { ...base, hit: !!card.options[a.option]?.correct };
       if (card.type === "order" && a.type === "order") return { ...base, hit: a.arrangement.every((item, pos) => card.solution[pos] === item) };
       return base;
@@ -174,7 +195,7 @@ export function titles(history: RoundRecord[], scores: number[]): Title[] {
       p.answered++;
       if (r.late) p.late++;
       if (r.first) p.firsts++;
-      if (round.type === "pick") {
+      if (isStepped(round.type)) {
         if (r.status === "busted") {
           p.busts++;
           p.wrong++;
@@ -185,7 +206,7 @@ export function titles(history: RoundRecord[], scores: number[]): Title[] {
         if (r.status === "banked" && (r.found ?? 0) <= 2) p.banksLow++;
       } else if (r.hit) {
         p.hits++;
-        if (round.type === "number") p.numberHits++;
+        if (round.type === "number" || round.type === "map") p.numberHits++;
         if (round.type === "order") p.orderHits++;
       } else p.wrong++;
     }

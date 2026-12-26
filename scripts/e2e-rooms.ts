@@ -80,6 +80,18 @@ async function step(p: Page): Promise<boolean> {
     else if (await pick.count()) await pick.nth(Math.floor(Math.random() * (await pick.count()))).click();
     return true;
   }
+  if (await p.locator(".q--chain").count()) {
+    if (await p.locator(".q--chain .verdict").count()) return false;
+    const guess = p.locator(".q--chain .options--pair .opt:not([disabled])");
+    if (!(await guess.count())) return false;
+    await guess.nth(Math.random() < 0.5 ? 0 : 1).click();
+    return true;
+  }
+  if (await p.locator(".q--map .map__frame--input").count()) {
+    await p.locator(".q--map .map__frame--input").click({ position: { x: 40 + Math.random() * 200, y: 30 + Math.random() * 90 } });
+    await p.locator(".q--map .actions .btn--primary:not([disabled])").click();
+    return true;
+  }
   if (await p.locator(".q--order .order-item--draggable").count()) {
     await p.locator(".order-item .btn--icon:not([disabled])").first().click();
     await p.locator(".q--order .actions .btn--primary").click();

@@ -371,3 +371,5 @@
 [data-design="zvyraznovac"] .options--answered .opt--missed .opt__text {
   background: linear-gradient(transparent 90%, var(--hl) 90%);
 }
+[data-design="zvyraznovac"] .options--pair { column-gap: 10px; margin-inline: 0; }
+[data-design="zvyraznovac"] .options--pair .opt { border: 1px solid var(--line); border-radius: 4px; }

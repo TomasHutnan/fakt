@@ -1,7 +1,7 @@
 import qrcode from "qrcode-generator";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { Card } from "../engine/cards.ts";
-import type { TurnResult } from "../engine/game.ts";
+import type { TurnResult, TurnStatus } from "../engine/game.ts";
 import { nextPickWorth, pickPoints } from "../engine/scoring.ts";
 import { MAX_NAME, renameError, type ClientAction, type HiddenCard, type MyAnswer, type PlayerView, type RoomView } from "../engine/room.ts";
 import { timerShare } from "./timer.ts";
@@ -12,6 +12,9 @@ import { Segmented } from "./Screens.tsx";
 import type { Mode } from "../engine/game.ts";
 import type { WipeRule } from "../engine/scoring.ts";
 import { useScrollTop } from "./scroll.ts";
+import { ChainBoard, ChainStart } from "./Chain.tsx";
+import { MapInput, MapView } from "./Map.tsx";
+import { PLAYER_COLORS } from "./colors.ts";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { lang, ui } from "./i18n.ts";
 import { tie } from "./typo.ts";
@@ -20,7 +23,6 @@ import { tie } from "./typo.ts";
 // RoomBody is pure (view in, actions out), so the design gallery can show it without a server.
 
 /** Fixed player colours, readable with white text in light and dark designs. */
-export const PLAYER_COLORS = ["#2f6db5", "#c0571c", "#2c8a4b", "#8b47a8", "#b8324f", "#0f8a8a", "#a37a00", "#5a5fc2", "#c2408f", "#4f7a1f", "#7a5230", "#3b6f8f"];
 
 export interface RoomBodyProps {
   view: RoomView;
@@ -147,7 +149,8 @@ export function RoomBody(props: RoomBodyProps) {
     case "choosePack":
       return <RoomPackPick {...props} banner={banner} />;
     case "question":
-      return <Question {...props} banner={banner} />;
+      // A new card starts clean, even when a reconnect skips the answers in between.
+      return <Question key={view.card?.key} {...props} banner={banner} />;
     case "reveal":
       return <RoomReveal {...props} banner={banner} />;
     case "over":
@@ -535,10 +538,15 @@ function useDraft(send: (a: ClientAction) => void): (a: ClientAction) => void {
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const latest = useRef(send);
   latest.current = send;
+  const next = useRef<ClientAction | null>(null);
   useEffect(() => () => void (timer.current && clearTimeout(timer.current)), []);
   return (a) => {
-    if (timer.current) clearTimeout(timer.current);
-    timer.current = setTimeout(() => latest.current(a), 300);
+    // At most one message per 300 ms, also during a long drag: waiting for a pause would lose it at the deadline.
+    next.current = a;
+    timer.current ??= setTimeout(() => {
+      timer.current = null;
+      latest.current(next.current!);
+    }, 300);
   };
 }
 
@@ -555,7 +563,7 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
         <Leave onLeave={onLeave} />
       </header>
       {banner}
-      <section class={`q q--${card.type}${mine?.type === "pick" && mine.status !== "playing" ? ` q--${mine.status}` : ""}`}>
+      <section class={`q q--${card.type}${(mine?.type === "pick" || mine?.type === "chain") && mine.status !== "playing" ? ` q--${mine.status}` : ""}`}>
         <CardHead card={card} />
         <CardNotes view={view} />
         <h1 class="q__prompt">{tie(card.prompt)}</h1>
@@ -564,10 +572,13 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
         ) : (
           <>
             {card.type === "pick" && <PickInput card={card} mine={mine?.type === "pick" ? mine : null} send={send} />}
+            {card.type === "chain" && <ChainInput card={card} mine={mine?.type === "chain" ? mine : null} send={send} />}
             {card.type === "order" &&
               (mine ? <Sent /> : <OrderInput items={card.items} direction={card.direction} onSubmit={(arrangement) => send({ type: "submitOrder", arrangement })} onDraft={(arrangement) => draft({ type: "draft", arrangement })} />)}
             {card.type === "number" &&
               (mine ? <Sent /> : <NumberInput unit={card.unit} decimals={card.decimals} onSubmit={(value) => send({ type: "submitNumber", value })} onDraft={(value) => draft({ type: "draft", value })} />)}
+            {card.type === "map" &&
+              (mine ? <Sent /> : <MapInput map={card.map} color={view.players.find((p) => p.id === view.you)?.color ?? 0} onSubmit={(at) => send({ type: "submitMap", at })} onDraft={(at) => draft({ type: "draft", at })} />)}
             {card.type === "choice" && <ChoiceInput card={card} mine={mine} send={send} />}
           </>
         )}
@@ -629,14 +640,7 @@ function PickInput({
         })}
       </ul>
       {over ? (
-        <div class="turnend">
-          <p class={`verdict verdict--${mine!.status}`}>
-            <strong class="verdict__title">
-              {mine!.status === "busted" ? ui.busted : mine!.status === "complete" ? ui.complete : ui.banked(points)}
-            </strong>
-            <span class="verdict__detail">{ui.waitingOthers}</span>
-          </p>
-        </div>
+        <SteppedDone status={mine!.status} points={points} />
       ) : (
         <div class="actions">
           <button type="button" class="btn btn--primary btn--block" disabled={found === 0} onClick={() => send({ type: "bank" })}>
@@ -648,12 +652,42 @@ function PickInput({
   );
 }
 
+/** This player's pick or chain turn is over; the others still play. */
+function SteppedDone({ status, points }: { status: TurnStatus; points: number }) {
+  return (
+    <div class="turnend">
+      <p class={`verdict verdict--${status}`}>
+        <strong class="verdict__title">{status === "busted" ? ui.busted : status === "complete" ? ui.complete : ui.banked(points)}</strong>
+        <span class="verdict__detail">{ui.waitingOthers}</span>
+      </p>
+    </div>
+  );
+}
+
+function ChainInput({ card, mine, send }: { card: Extract<HiddenCard, { type: "chain" }>; mine: Extract<MyAnswer, { type: "chain" }> | null; send: (a: ClientAction) => void }) {
+  const over = mine != null && mine.status !== "playing";
+  return (
+    <>
+      <ChainBoard
+        words={card.words}
+        items={card.items}
+        labels={[card.first, ...(mine?.labels ?? [])]}
+        right={mine?.right ?? []}
+        points={mine?.points ?? 0}
+        over={over}
+        onGuess={(step, up) => send({ type: "guess", step, up })}
+        onBank={() => send({ type: "bank" })}
+      />
+      {over && <SteppedDone status={mine.status} points={mine.points} />}
+    </>
+  );
+}
+
 function ChoiceInput({ card, mine, send }: { card: Extract<HiddenCard, { type: "choice" }>; mine: MyAnswer | null; send: (a: ClientAction) => void }) {
   const chosen = mine?.type === "choice" ? mine.option : -1;
   return (
     <>
-      {card.compare && <p class="q__hint">{ui.compareHint(card.compare)}</p>}
-      <ul class={`options options--choice${card.compare ? " options--compare" : ""}`}>
+      <ul class="options options--choice">
         {card.options.map((o, i) => (
           <li>
             <button type="button" class="opt" disabled={chosen >= 0} aria-pressed={i === chosen} onClick={() => send({ type: "submitChoice", option: i })}>
@@ -712,7 +746,7 @@ function RoomReveal({ view, send, now, onLeave, banner }: Inner) {
         <CardHead card={card} />
         <CardNotes view={view} />
         <h1 class="q__prompt">{tie(card.prompt)}</h1>
-        <CardAnswer card={card} results={turns} names={names} />
+        <CardAnswer card={card} results={turns} names={names} color={(r) => view.players[r.player]?.color ?? 0} />
         <RoundResults view={view} card={card} turns={turns} />
         <SocialList lines={view.social} name={(i) => view.players[i]?.name ?? "?"} />
         {!view.screens && view.players.length > 1 && (
@@ -1007,7 +1041,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
                 ))}
               </ul>
             )}
-            {card.type === "choice" && card.compare && <p class="q__hint">{ui.compareHint(card.compare)}</p>}
+            {card.type === "chain" && <ChainStart card={card} />}
             {card.type === "order" && <p class="q__hint">{ui.orderHint(card.direction)}</p>}
             {card.type === "order" && (
               <ul class="order-list">
@@ -1018,6 +1052,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
                 ))}
               </ul>
             )}
+            {card.type === "map" && <MapView map={card.map} />}
             {card.type === "number" && card.unit && <p class="q__hint">{card.unit}</p>}
           </AutoScroll>
         </section>
@@ -1039,7 +1074,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
           <h1 class="q__prompt">{tie(card.prompt)}</h1>
           <div class="tv-cols">
             <AutoScroll key={`a-${view.round}`}>
-              <CardAnswer card={card} results={turns} names={names} />
+              <CardAnswer card={card} results={turns} names={names} color={(r) => view.players[r.player]?.color ?? 0} />
             </AutoScroll>
             <AutoScroll key={`r-${view.round}`}>
               <div class="stack">
@@ -1077,7 +1112,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
     );
   }
   return (
-    <div class={`screen screen--tv screen--tv-${view.phase}`} style={{ zoom, height: `${height}px` }}>
+    <div class={`screen screen--tv screen--tv-${view.phase}`} style={{ zoom, height: `${height}px`, "--tv-height": `${height}px` }}>
       <TvTools onLeave={onLeave} />
       {banner}
       {body}

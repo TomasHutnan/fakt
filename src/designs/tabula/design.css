@@ -332,3 +332,4 @@
   [data-design="tabula"] .q__prompt { font-size: 30px; }
   [data-design="tabula"] .opt { font-size: 18px; }
 }
+[data-design="tabula"] .order-item.chain__row { padding-inline: 14px 12px; }

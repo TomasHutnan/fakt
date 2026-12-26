@@ -1,7 +1,8 @@
 import type { Pack } from "../content/types.ts";
-import { buildDeck, numberDecimals, type Card } from "./cards.ts";
-import { cardFor, scoreCard, typesFor, type Answer, type Mode, type TurnResult } from "./game.ts";
+import { buildDeck, chainFound, chainUp, isStepped, numberDecimals, type Card, type ChainWords } from "./cards.ts";
+import { cardFor, scoreCard, typesFor, type Answer, type Mode, type TurnResult, type TurnStatus } from "./game.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
+import { isLatLon, type LatLon, type MapId } from "./geo.ts";
 import { createRng } from "./rng.ts";
 import { pickPoints, type WipeRule } from "./scoring.ts";
 import { tiebreakKey, tiebreakPoints, tiedLeaders } from "./tiebreak.ts";
@@ -13,12 +14,12 @@ import { roundRecord, socialLines, titles, type RoundRecord, type SocialLine, ty
 // Time comes in through actions (`now`), so the reducer stays pure and testable.
 
 export type Pace = "none" | "calm" | "fast";
-export type CardKind = "pick" | "order" | "number" | "choice" | "compare";
+export type CardKind = "pick" | "order" | "number" | "choice" | "chain" | "map";
 
 /** Seconds to answer, by pace and card kind. Starting guesses, to tune at a playtest. */
 export const ANSWER_SECONDS: Record<Exclude<Pace, "none">, Record<CardKind, number>> = {
-  calm: { pick: 60, order: 45, number: 30, choice: 20, compare: 15 },
-  fast: { pick: 35, order: 25, number: 20, choice: 12, compare: 8 },
+  calm: { pick: 60, order: 45, number: 30, choice: 20, chain: 45, map: 30 },
+  fast: { pick: 35, order: 25, number: 20, choice: 12, chain: 25, map: 20 },
 };
 
 /** Seconds the last player has to pick the pack, by pace. */
@@ -26,8 +27,8 @@ export const PACK_PICK_SECONDS: Record<Exclude<Pace, "none">, number> = { calm: 
 
 /** Seconds the answers stay up before the room moves on by itself, by pace and card kind. */
 export const REVEAL_SECONDS: Record<Exclude<Pace, "none">, Record<CardKind, number>> = {
-  calm: { pick: 30, order: 25, number: 20, choice: 20, compare: 15 },
-  fast: { pick: 20, order: 15, number: 12, choice: 12, compare: 10 },
+  calm: { pick: 30, order: 25, number: 20, choice: 20, chain: 25, map: 25 },
+  fast: { pick: 20, order: 15, number: 12, choice: 12, chain: 15, map: 15 },
 };
 
 /** After a pause, the answers stay up at least this long. */
@@ -134,12 +135,14 @@ export interface RoomState {
 export type ClientAction =
   | { type: "start" }
   | { type: "pick"; option: number }
+  | { type: "guess"; step: number; up: boolean }
   | { type: "bank" }
   | { type: "submitOrder"; arrangement: number[] }
   | { type: "submitNumber"; value: number }
   | { type: "submitChoice"; option: number }
-  /** The phone's current unsent answer (one of the three fields, matching the card); scored if time runs out. */
-  | { type: "draft"; arrangement?: number[]; value?: number; option?: number }
+  | { type: "submitMap"; at: LatLon }
+  /** The phone's current unsent answer (one of the fields, matching the card); scored if time runs out. */
+  | { type: "draft"; arrangement?: number[]; value?: number; option?: number; at?: LatLon }
   | { type: "close" }
   | { type: "ready" }
   | { type: "next" }
@@ -299,18 +302,14 @@ export function controllerId(s: RoomState): string {
   return s.players.find((p) => p.connected)?.id ?? host?.id ?? s.players[0]?.id ?? s.hostId;
 }
 
-export function kindOf(card: Card): CardKind {
-  return card.type === "choice" && card.compare ? "compare" : card.type;
-}
-
 export function answerSeconds(card: Card, pace: Pace): number | null {
-  return pace === "none" ? null : ANSWER_SECONDS[pace][kindOf(card)];
+  return pace === "none" ? null : ANSWER_SECONDS[pace][card.type];
 }
 
 /** Whether a player's answer to the current card is final. */
 function isFinal(a: Answer | undefined): boolean {
   if (!a) return false;
-  return a.type === "pick" ? a.status !== "playing" : true;
+  return a.type === "pick" || a.type === "chain" ? a.status !== "playing" : true;
 }
 
 /** Every connected player has a final answer (players who dropped out are not waited for). */
@@ -417,10 +416,23 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       return answer(s, a.by, { type: "pick", picks, status }, a.now, packs);
     }
 
+    case "guess": {
+      if (!accepting(s, a)) return s;
+      const card = s.card;
+      if (card?.type !== "chain" || typeof a.up !== "boolean") return s;
+      const prev = s.answers[a.by];
+      const ans = prev?.type === "chain" ? prev : { type: "chain" as const, guesses: [], status: "playing" as const };
+      if (ans.status !== "playing" || a.step !== ans.guesses.length) return s;
+      const guesses = [...ans.guesses, a.up];
+      const status = a.up !== chainUp(card, a.step) ? "busted" : guesses.length === card.items.length - 1 ? "complete" : "playing";
+      return answer(s, a.by, { type: "chain", guesses, status }, a.now, packs);
+    }
+
     case "bank": {
       if (!accepting(s, a)) return s;
       const prev = s.answers[a.by];
-      if (prev?.type !== "pick" || prev.status !== "playing" || prev.picks.length === 0) return s;
+      if ((prev?.type !== "pick" && prev?.type !== "chain") || prev.status !== "playing") return s;
+      if ((prev.type === "pick" ? prev.picks : prev.guesses).length === 0) return s;
       return answer(s, a.by, { ...prev, status: "banked" }, a.now, packs);
     }
 
@@ -448,6 +460,10 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       if (!accepting(s, a) || s.card?.type !== "choice" || s.answers[a.by]) return s;
       if (!Number.isInteger(a.option) || a.option < 0 || a.option >= s.card.options.length) return s;
       return answer(s, a.by, { type: "choice", option: a.option }, a.now, packs);
+
+    case "submitMap":
+      if (!accepting(s, a) || s.card?.type !== "map" || s.answers[a.by] || !isLatLon(a.at)) return s;
+      return answer(s, a.by, { type: "map", at: { lat: a.at.lat, lon: a.at.lon } }, a.now, packs);
 
     case "close":
       if (s.phase !== "question" || a.by !== controllerId(s)) return s;
@@ -516,13 +532,14 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
 }
 
 /** A draft that would be a valid submitted answer to this card, or null. */
-function validDraft(card: Card, a: { arrangement?: unknown; value?: unknown; option?: unknown }): Answer | null {
+function validDraft(card: Card, a: { arrangement?: unknown; value?: unknown; option?: unknown; at?: unknown }): Answer | null {
   if (card.type === "order") {
     const n = card.items.length;
     const arr = a.arrangement;
     const ok = Array.isArray(arr) && arr.length === n && new Set(arr).size === n && arr.every((i) => Number.isInteger(i) && i >= 0 && i < n);
     return ok ? { type: "order", arrangement: (arr as number[]).slice() } : null;
   }
+  if (card.type === "map") return isLatLon(a.at) ? { type: "map", at: { lat: a.at.lat, lon: a.at.lon } } : null;
   if (card.type === "number") return typeof a.value === "number" && Number.isFinite(a.value) ? { type: "number", value: a.value } : null;
   if (card.type === "choice")
     return typeof a.option === "number" && Number.isInteger(a.option) && a.option >= 0 && a.option < card.options.length ? { type: "choice", option: a.option } : null;
@@ -579,14 +596,14 @@ function beginQuestion(s: RoomState, card: Card, now: number): RoomState {
   };
 }
 
-/** Scores the card: unfinished pick turns are banked; a draft stands in for an answer never sent; the rest score nothing. */
+/** Scores the card: unfinished pick and chain turns are banked; a draft stands in for an answer never sent; the rest score nothing. */
 function closeQuestion(s: RoomState, now: number): RoomState {
   const card = s.card!;
   const results: RoomResult[] = [];
   for (const p of s.players) {
     let a = s.answers[p.id] ?? (answers(s, p.id) ? s.drafts?.[p.id] : undefined);
     if (!a) continue;
-    if (a.type === "pick" && a.status === "playing") a = { ...a, status: "banked" };
+    if ((a.type === "pick" || a.type === "chain") && a.status === "playing") a = { ...a, status: "banked" };
     results.push({ playerId: p.id, answer: a, points: 0 });
   }
   const turns: TurnResult[] = results.map((r, i) => ({ player: i, answer: r.answer, points: 0 }));
@@ -599,7 +616,7 @@ function closeQuestion(s: RoomState, now: number): RoomState {
   // Timer rooms: whoever did not hand in a final answer was taken at the deadline. Speed never scores.
   const timed = s.settings.pace !== "none";
   const sent = s.submitted ?? [];
-  const firstId = card.type !== "pick" && s.players.length >= 2 ? (sent[0] ?? null) : null;
+  const firstId = !isStepped(card.type) && s.players.length >= 2 ? (sent[0] ?? null) : null;
   const recorded = rec.results.map((x) => {
     const id = scored[x.player].playerId;
     return { ...x, playerId: id, ...(timed && !isFinal(s.answers[id]) ? { late: true } : {}), ...(id === firstId ? { first: true } : {}) };
@@ -609,13 +626,13 @@ function closeQuestion(s: RoomState, now: number): RoomState {
     ? []
     : s.players
         .filter((p) => p.connected && answers(s, p.id) && !scored.some((r) => r.playerId === p.id))
-        .map((p) => ({ player: -1, playerId: p.id, points: 0, late: true, ...(card.type === "pick" ? { status: "banked" as const, found: 0 } : { hit: false }) }));
+        .map((p) => ({ player: -1, playerId: p.id, points: 0, late: true, ...(isStepped(card.type) ? { status: "banked" as const, found: 0 } : { hit: false }) }));
   const round: RoomRound = { type: rec.type, results: [...recorded, ...silent] };
   const players = s.players.map((p) => ({
     ...p,
     score: p.score + (scored.find((r) => r.playerId === p.id)?.points ?? 0),
   }));
-  const secs = s.settings.pace === "none" ? null : REVEAL_SECONDS[s.settings.pace][kindOf(card)];
+  const secs = s.settings.pace === "none" ? null : REVEAL_SECONDS[s.settings.pace][card.type];
   return { ...s, drafts: {}, submitted: [], players, results: scored, history: [...(s.history ?? []), round], phase: "reveal", deadline: secs == null ? null : now + secs * 1000, span: secs == null ? null : secs * 1000, ready: [], paused: null };
 }
 
@@ -686,7 +703,10 @@ export type HiddenCard = {
   | { type: "pick"; options: { text: string }[]; correctCount?: number }
   | { type: "order"; direction: "asc" | "desc"; unit?: string; items: { text: string }[] }
   | { type: "number"; unit?: string; decimals: number }
-  | { type: "choice"; options: { text: string }[]; compare?: "asc" | "desc" }
+  | { type: "choice"; options: { text: string }[] }
+  /** The first item comes with its value; the others' values arrive with the player's own steps. */
+  | { type: "chain"; words: ChainWords; items: { text: string }[]; first: string }
+  | { type: "map"; map: MapId }
 );
 
 export function hideCard(card: Card, showCount: boolean): HiddenCard {
@@ -721,8 +741,11 @@ export function hideCard(card: Card, showCount: boolean): HiddenCard {
         ...base,
         type: "choice",
         options: card.options.map((o) => ({ text: o.text })),
-        ...(card.compare ? { compare: card.compare } : {}),
       };
+    case "chain":
+      return { ...base, type: "chain", words: card.words, items: card.items.map((it) => ({ text: it.text })), first: card.items[0].label };
+    case "map":
+      return { ...base, type: "map", map: card.map };
   }
 }
 
@@ -732,10 +755,12 @@ export type MyAnswer =
       type: "pick";
       /** `why` only once the turn is over: a reason may give away other correct options. */
       picks: { option: number; correct: boolean; why?: string }[];
-      status: "playing" | "banked" | "busted" | "complete";
+      status: TurnStatus;
       points: number;
     }
-  | Exclude<Answer, { type: "pick" }>;
+  /** `labels`: values of the items compared so far, without the first one. */
+  | { type: "chain"; labels: string[]; right: boolean[]; status: TurnStatus; points: number }
+  | Exclude<Answer, { type: "pick" | "chain" }>;
 
 export interface PlayerView {
   id: string;
@@ -745,7 +770,7 @@ export interface PlayerView {
   connected: boolean;
   /** Has a final answer (question) or tapped next (reveal). */
   done: boolean;
-  /** Pick card progress, visible to all: busting and banking are part of the fun. */
+  /** Pick and chain card progress, visible to all: busting and banking are part of the fun. */
   pick?: { status: "playing" | "banked" | "busted" | "complete"; found: number };
 }
 
@@ -845,14 +870,21 @@ function playerView(s: RoomState, p: RoomPlayer): PlayerView {
     const card = s.card;
     view.pick = { status: a.status, found: a.picks.filter((i) => card.options[i].correct).length };
   }
+  if (s.phase === "question" && a?.type === "chain" && s.card?.type === "chain") view.pick = { status: a.status, found: chainFound(s.card, a.guesses) };
   return view;
 }
 
 function myAnswer(s: RoomState, id: string): MyAnswer | null {
   const a = s.answers[id];
   if (!a) return null;
-  if (a.type !== "pick") return a;
   const card = s.card;
+  if (a.type === "chain") {
+    if (card?.type !== "chain") return null;
+    const right = a.guesses.map((up, i) => up === chainUp(card, i));
+    const points = right.includes(false) && s.settings.wipe === "always" ? 0 : pickPoints(right.filter(Boolean).length);
+    return { type: "chain", labels: right.map((_, i) => card.items[i + 1].label), right, status: a.status, points };
+  }
+  if (a.type !== "pick") return a;
   if (card?.type !== "pick") return null;
   // The reasons wait for the end of the turn: one could give away other correct options.
   const done = a.status !== "playing";

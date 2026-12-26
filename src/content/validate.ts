@@ -1,4 +1,5 @@
 import { CATEGORIES, CONTENT_WARNINGS, type Category, type ContentWarning, type Difficulty, type Option, type OrderItem, type Pack, type Question } from "./types.ts";
+import { isLatLon, MAP_IDS, onMap, type MapId } from "../engine/geo.ts";
 import { namedOptions } from "./spoilers.ts";
 
 // Validation shared by scripts/build-packs.ts and the in-app importer.
@@ -269,8 +270,24 @@ function validateQuestion(q: unknown, where: string, now: Date, spoilers: boolea
       question = correct ? { ...base, type: "choice", correct, wrong } : null;
       break;
     }
+    case "map": {
+      const map = q.map as MapId;
+      const known = (MAP_IDS as readonly unknown[]).includes(map);
+      if (!known) err(m(`map musí byť jedno z: ${MAP_IDS.join(", ")}`, `map must be one of: ${MAP_IDS.join(", ")}`));
+      const at = { lat: q.lat, lon: q.lon };
+      if (!isLatLon(at)) err(m("lat a lon musia byť súradnice v stupňoch", "lat and lon must be coordinates in degrees"));
+      else if (known && !onMap(map, at)) err(m(`miesto leží mimo mapy ${map}`, `the place is outside the ${map} map`));
+      const place = str(q.place);
+      if (!place) err(m("chýba názov miesta (place)", "the name of the place (place) is missing"));
+      const tolerance = q.tolerance;
+      if (tolerance !== undefined && (typeof tolerance !== "number" || !Number.isFinite(tolerance) || tolerance <= 0)) err(m("tolerance musí byť kladné číslo (km)", "tolerance must be a positive number (km)"));
+      const why = str(q.why);
+      if (!why) err(m("chýba vysvetlenie (why)", "the explanation (why) is missing"));
+      question = { ...base, type: "map", map, place: place ?? "", lat: at.lat as number, lon: at.lon as number, ...(tolerance === undefined ? {} : { tolerance: tolerance as number }), why: why ?? "" };
+      break;
+    }
     default:
-      err(m(`neznámy typ "${typeof q.type === "string" ? q.type : typeof q.type}" (pick, order, number, choice)`, `unknown type "${typeof q.type === "string" ? q.type : typeof q.type}" (pick, order, number, choice)`));
+      err(m(`neznámy typ "${typeof q.type === "string" ? q.type : typeof q.type}" (pick, order, number, choice, map)`, `unknown type "${typeof q.type === "string" ? q.type : typeof q.type}" (pick, order, number, choice, map)`));
   }
 
   return { question: errors.length ? null : question, errors, warnings };
