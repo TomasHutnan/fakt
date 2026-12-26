@@ -187,17 +187,17 @@ questions:
     country: "NL"
     prompt: "Kráľ ktorej krajiny roky nenápadne lietal ako druhý pilot s bežnými cestujúcimi?"
     difficulty: 2
-    why: "Holandsko leží pri Severnom mori. Kráľ Willem-Alexander bol 21 rokov hosťujúcim pilotom a cestujúci ho spoznali len zriedka."
+    why: "Holandsko leží pri Severnom mori. Kráľ Willem-Alexander takto lietal už pred korunováciou a cestujúci ho spoznali len zriedka."
     source: "https://www.cbsnews.com/amp/news/dutch-king-pilot-klm-king-willem-alexander-last-flight-guest-pilot-netherlands; https://www.npr.org/sections/thetwo-way/2017/05/18/528946937/dutch-king-reveals-secret-life-as-part-time-pilot-on-klm-airline"
-  - id: krajina-svajciarsko-morca
+  - id: krajina-svajciarsko-kryty
     type: country
     map: europe
     country: "CH"
-    prompt: "Kde zákon nedovoľuje chovať morské prasiatko samé, lebo by mu bolo smutno?"
+    prompt: "Kde majú v podzemných krytoch viac miest než obyvateľov?"
     difficulty: 2
     asOf: "2026"
-    why: "Švajčiarsko leží v Alpách. Aspoň vo dvojici sa tam musia chovať aj potkany, činčily či papagáje."
-    source: "https://www.swissinfo.ch/eng/culture/loo-flushing--explosives---gold_fact-check--lonely-guinea-pigs-and-other-quirky-swiss-rumours/45067078"
+    why: "Švajčiarsko leží v Alpách. Krytov je okolo 370 000 a z niektorých sú dnes vínne pivnice či miestnosti na párty."
+    source: "https://www.swissinfo.ch/eng/demographics/switzerland-trying-to-keep-nuclear-shelters-up-and-running-with-some-being-turned-into-wine-cellars-or-party-rooms/91560820; https://www.letemps.ch/en/switzerland/some-30-car-parks-to-shelter-40-000-people-thun-tests-ways-to-protect-its-population-against-drone-attacks"
   - id: krajina-spanielsko-colacho
     type: country
     map: europe
@@ -235,7 +235,7 @@ questions:
     type: country
     map: europe
     country: "IE"
-    prompt: "Ktorá krajina má za svoj štátny znak hudobný nástroj?"
+    prompt: "Ktorá európska krajina má v štátnom znaku hudobný nástroj?"
     difficulty: 2
     asOf: "2026"
     why: "Írsko leží na ostrove západne od Británie. Harfu nájdeš aj na tamojších euro minciach a na vlajke prezidenta."
@@ -296,7 +296,7 @@ questions:
     type: country
     map: europe
     country: "HR"
-    prompt: "Vojaci z ktorej dnešnej krajiny naučili Francúzov nosiť kravatu?"
+    prompt: "Po vojakoch z ktorej dnešnej krajiny dostala meno kravata?"
     difficulty: 2
     why: "Chorvátsko leží pri Jadrane. Vojaci nosili červené šatky už v 17. storočí a 18. októbra tam dnes majú Deň kravaty."
     source: "https://www.gpb.org/news/2026/01/21/how-the-word-cravat-came-the-battlefields-of-17th-century-europe; https://www.kpbs.org/news/international/2026/01/21/how-the-word-cravat-came-from-the-battlefields-of-17th-century-europe"
@@ -341,7 +341,7 @@ questions:
     prompt: "Ktorá juhoamerická krajina má ostrov plný jedovatých hadov, kam bežný turista nesmie?"
     difficulty: 2
     asOf: "2026"
-    why: "Brazília je najväčšia krajina Južnej Ameriky. Na povolenú návštevu ostrova Queimada Grande musí ísť aj lekár."
+    why: "Brazília je najväčšia krajina Južnej Ameriky. Na ostrov Queimada Grande smú vedci a raz ročne námorníctvo kvôli majáku."
     source: "https://www.smithsonianmag.com/science-nature/snake-infested-island-deadliest-place-brazil-180951782/; https://www.discoverwildlife.com/animal-facts/snake-island-brazil-facts"
   - id: krajina-australia-emu
     type: country
@@ -365,7 +365,7 @@ questions:
     country: "EC"
     prompt: "Z ktorej krajiny v skutočnosti pochádzajú panamské klobúky?"
     difficulty: 2
-    why: "Ekvádor leží na rovníku na západe Južnej Ameriky. Klobúky dostali meno podľa stavby Panamského prieplavu, kde ich nosili robotníci."
+    why: "Ekvádor leží na rovníku na západe Južnej Ameriky. Do sveta sa klobúky vyvážali cez Panamu a nosili ich aj robotníci na prieplave."
     source: "https://ich.unesco.org/en/RL/traditional-weaving-of-the-ecuadorian-toquilla-straw-hat-00729; https://www.wanderlustmagazine.com/inspiration/the-panama-hat-is-actually-from-ecuador/; https://globalvoices.org/2016/01/27/dont-be-confused-the-panama-hat-is-an-old-ecuadorian-tradition/"
   - id: krajina-korea-vek
     type: country
