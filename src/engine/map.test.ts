@@ -29,16 +29,20 @@ describe("maps", () => {
         }
     }
   });
-  it("draws the line the short way, across the date line on the world map", () => {
+  it("draws the line the short way over the globe, across the date line on the world map", () => {
     const vegas = { lat: 36.17, lon: -115.15 };
-    const pacific = { lat: 45, lon: 179 };
-    const lines = linesBetween("world", pacific, vegas);
-    expect(lines).toHaveLength(2);
-    for (const [x1, , x2] of lines) expect(Math.abs(x2 - x1)).toBeCloseTo((65.85 / 360) * 1000, 3);
-    expect(lines[0]![2]).toBeGreaterThan(1000); // leaves on the right …
-    expect(lines[1]![0]).toBeLessThan(0); // … and comes back on the left
-    expect(linesBetween("world", { lat: 40, lon: 10 }, vegas)).toHaveLength(1);
+    const [out, back] = linesBetween("world", { lat: 40, lon: 145 }, vegas);
+    expect(out!.at(-1)![0]).toBeGreaterThan(1000); // leaves on the right …
+    expect(back![0]![0]).toBeLessThan(0); // … and comes back on the left
+    expect(back!.at(-1)![0]).toBeCloseTo(MAPS.world.project(vegas)[0], 6);
+    const moscow = { lat: 55.75, lon: 37.6 };
+    const one = linesBetween("world", moscow, vegas);
+    expect(one).toHaveLength(1);
+    expect(Math.min(...one[0]!.map((p) => p[1]))).toBeLessThan(MAPS.world.project(moscow)[1]); // bends north of both
+    for (const line of [out!, one[0]!]) for (const [i, p] of line.entries()) if (i) expect(Math.abs(p[0] - line[i - 1]![0])).toBeLessThan(40); // no jumps
     expect(linesBetween("slovakia", BA, KE)).toHaveLength(1);
+    expect(linesBetween("world", BA, BA)[0]!.flat().every(Number.isFinite)).toBe(true);
+    expect(linesBetween("world", { lat: 0, lon: 0 }, { lat: 0, lon: 180 })[0]!.flat().every(Number.isFinite)).toBe(true);
   });
   it("puts places where they belong", () => {
     const [bx, by] = MAPS.slovakia.project(BA);

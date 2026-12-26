@@ -123,8 +123,8 @@ export function MapView({ map, pins = [], target }: { map: MapId; pins?: MapPin[
       {target && (
         <svg class="map__svg" style={{ position: "absolute", inset: 0 }} viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none" aria-hidden="true">
           {pins.flatMap((p) =>
-            linesBetween(map, p.at, target).map(([x1, y1, x2, y2]) => (
-              <line class="map__line" x1={x1} y1={y1} x2={x2} y2={y2} stroke={PLAYER_COLORS[p.color % PLAYER_COLORS.length]} />
+            linesBetween(map, p.at, target).map((line) => (
+              <polyline class="map__line" points={line.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ")} stroke={PLAYER_COLORS[p.color % PLAYER_COLORS.length]} />
             )),
           )}
         </svg>

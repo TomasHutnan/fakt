@@ -96,18 +96,34 @@ export const MAPS: Record<MapId, MapDef> = {
   world: miller(-56, 78, 400),
 };
 
-export type Line = [x1: number, y1: number, x2: number, y2: number];
-
 /**
- * The line between two places in drawing units. On the world map the short way may cross the
- * date line: then it is two lines, each running off one edge (the drawing clips them).
+ * The shortest way over the globe between two places as lines in drawing units. Flat maps bend it
+ * towards the pole; on the world map it may cross the date line: then it is drawn twice, running
+ * off one edge and coming in at the other (the drawing clips both).
  */
-export function linesBetween(id: MapId, a: LatLon, b: LatLon): Line[] {
+export function linesBetween(id: MapId, a: LatLon, b: LatLon): [x: number, y: number][][] {
   const { w, project } = MAPS[id];
-  const [[ax, ay], [bx, by]] = [project(a), project(b)];
-  if (id !== "world" || Math.abs(bx - ax) <= w / 2) return [[ax, ay, bx, by]];
-  const turn = bx > ax ? -w : w;
-  return [[ax, ay, bx + turn, by], [ax - turn, ay, bx, by]];
+  const vec = ({ lat, lon }: LatLon) => [Math.cos(rad(lat)) * Math.cos(rad(lon)), Math.cos(rad(lat)) * Math.sin(rad(lon)), Math.sin(rad(lat))];
+  const [u, v, angle] = [vec(a), vec(b), distanceKm(a, b) / EARTH_KM];
+  // Same spot, or exact opposites (every way is equally short): a straight line will do.
+  const steps = Math.sin(angle) < 1e-6 ? 1 : Math.max(1, Math.ceil(deg(angle) / 2));
+  const line: [number, number][] = [];
+  for (let i = 0; i <= steps; i++) {
+    let p = i ? b : a;
+    if (i && i < steps) {
+      const [f, g] = [Math.sin((1 - i / steps) * angle), Math.sin((i / steps) * angle)];
+      const [x, y, z] = u.map((c, k) => f * c + g * v[k]!) as [number, number, number];
+      p = { lat: deg(Math.atan2(z, Math.hypot(x, y))), lon: deg(Math.atan2(y, x)) };
+    }
+    let [x, y] = project(p);
+    // Keep going past the edge instead of jumping to the other side.
+    const last = line[line.length - 1];
+    if (id === "world" && last) x += Math.round((last[0] - x) / w) * w;
+    line.push([x, y]);
+  }
+  const end = line[line.length - 1]![0];
+  const turn = id !== "world" ? 0 : end > w ? -w : end < 0 ? w : 0;
+  return turn ? [line, line.map(([x, y]) => [x + turn, y])] : [line];
 }
 
 /** The point is inside the map's drawing. */
