@@ -1,0 +1,420 @@
+id: svet-na-mape
+title: Svet na mape
+description: Kde to leží a o ktorej krajine je reč? Odpovedá sa ťuknutím do slepej mapy.
+category: zemepis
+lang: sk
+version: 1
+questions:
+  - id: mapa-reykjavik
+    type: map
+    map: europe
+    prompt: "Kde leží Reykjavík?"
+    place: "Reykjavík"
+    lat: 64.1475
+    lon: -21.935
+    difficulty: 1
+    why: "Na juhozápade Islandu. Je to najsevernejšie hlavné mesto nezávislého štátu na svete."
+    source: "https://www.ebsco.com/research-starters/geography-and-cartography/reykjavik-iceland; https://www.wikidata.org/wiki/Q1764"
+  - id: mapa-santorini
+    type: map
+    map: europe
+    prompt: "Kde leží Santorini?"
+    place: "Santorini"
+    lat: 36.415
+    lon: 25.4325
+    difficulty: 2
+    why: "V Egejskom mori severne od Kréty. Je to zvyšok sopky, ktorú asi pred 3 600 rokmi roztrhal obrovský výbuch."
+    source: "https://science.nasa.gov/earth/earth-observatory/santorini-volcano-greece-8872/; https://science.nasa.gov/earth/earth-observatory/santorini-greece-88926/; https://www.wikidata.org/wiki/Q129296"
+  - id: mapa-loch-ness
+    type: map
+    map: europe
+    prompt: "Kde je jazero Loch Ness?"
+    place: "Loch Ness"
+    lat: 57.3
+    lon: -4.45
+    difficulty: 1
+    why: "V Škótsku. Je v ňom viac vody než vo všetkých jazerách Anglicka a Walesu dokopy, takže príšera má kde plávať."
+    source: "https://www.nature.scot/landscapes-and-habitats/habitat-types/lochs-rivers-and-wetlands/freshwater-lochs; https://www.wikidata.org/wiki/Q49650"
+  - id: mapa-gibraltarsky-prieliv
+    type: map
+    map: europe
+    prompt: "Kde je Gibraltársky prieliv?"
+    place: "Gibraltársky prieliv"
+    lat: 35.9739
+    lon: -5.5161
+    difficulty: 1
+    why: "Spája Atlantik so Stredozemným morom a v najužšom mieste delí Európu od Afriky len 14 km."
+    source: "https://science.nasa.gov/earth/earth-observatory/blooming-gibraltar-90058/; https://www.wikidata.org/wiki/Q36124"
+  - id: mapa-bajkal
+    type: map
+    map: world
+    prompt: "Kde leží jazero Bajkal?"
+    place: "Bajkal"
+    lat: 53.3028
+    lon: 108.0047
+    difficulty: 2
+    why: "Na juhovýchode Sibíri. Najhlbšie jazero sveta drží asi pätinu všetkej nezamrznutej povrchovej sladkej vody na Zemi."
+    source: "https://whc.unesco.org/en/list/754/; https://www.wikidata.org/wiki/Q5513"
+  - id: mapa-atacama
+    type: map
+    map: world
+    prompt: "Kde je púšť Atacama?"
+    place: "Atacama"
+    lat: -24.5
+    lon: -69.25
+    tolerance: 500
+    difficulty: 2
+    why: "Na severe Čile popri Andách. Niekde tam neprší vôbec, no po výdatnom daždi vie púšť rozkvitnúť."
+    source: "https://science.nasa.gov/earth/earth-observatory/atacama-greening-144989/; https://www.wikidata.org/wiki/Q47141"
+  - id: mapa-timbuktu
+    type: map
+    map: world
+    prompt: "Kde leží Timbuktu?"
+    place: "Timbuktu"
+    lat: 16.7733
+    lon: -2.9994
+    difficulty: 3
+    why: "V Mali pri bráne do Sahary. Dnes symbol konca sveta, no v časoch slávy tu bolo 180 koránových škôl."
+    source: "https://whc.unesco.org/en/list/119/; https://www.wikidata.org/wiki/Q9427"
+  - id: mapa-galapagy
+    type: map
+    map: world
+    prompt: "Kde ležia Galapágy?"
+    place: "Galapágy"
+    lat: -0.6667
+    lon: -90.55
+    difficulty: 2
+    why: "V Tichom oceáne asi 1 000 km od pobrežia Ekvádoru, ktorému patria. Tamojšie zvieratá inšpirovali Darwinovu teóriu evolúcie."
+    source: "https://whc.unesco.org/en/list/1/; https://www.wikidata.org/wiki/Q38095"
+  - id: mapa-kilimandzaro
+    type: map
+    map: world
+    prompt: "Kde stojí Kilimandžáro?"
+    place: "Kilimandžáro"
+    lat: -3.0667
+    lon: 37.3592
+    difficulty: 1
+    why: "V Tanzánii. So svojimi 5 895 metrami je to najvyšší bod Afriky."
+    source: "https://whc.unesco.org/en/list/403/; https://www.wikidata.org/wiki/Q7296"
+  - id: mapa-mauricius
+    type: map
+    map: world
+    prompt: "Kde leží Maurícius?"
+    place: "Maurícius"
+    lat: -20.2
+    lon: 57.5
+    difficulty: 3
+    why: "V Indickom oceáne východne od Madagaskaru. Bol to jediný domov vtáka dodo, kým tam neprišli ľudia."
+    source: "https://www.ebsco.com/research-starters/geography-and-cartography/mauritius; https://learningzone.oumnh.ox.ac.uk/dodo; https://www.wikidata.org/wiki/Q1027"
+  - id: krajina-moldavsko
+    type: country
+    map: europe
+    country: "MD"
+    prompt: "Kde leží Moldavsko?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Vo vnútrozemí medzi Rumunskom a Ukrajinou. V pivniciach Mileștii Mici tam leží viac než milión a pol fliaš vína, čo stačilo na Guinnessov rekord."
+    source: "https://www.fao.org/3/ca0329en/CA0329EN.pdf; https://www.nationalgeographic.com/travel/article/worlds-largest-wine-cellar; https://www.guinnessworldrecords.com/world-records/largest-wine-cellar-by-number-of-bottles"
+  - id: krajina-severne-macedonsko
+    type: country
+    map: europe
+    country: "MK"
+    prompt: "Kde leží Severné Macedónsko?"
+    difficulty: 2
+    why: "Na Balkáne, kde susedí s Albánskom a Gréckom. Delí sa o Ohridské jazero, ktoré patrí k najstarším na Zemi."
+    source: "https://science.nasa.gov/earth/earth-observatory/a-pair-of-ancient-lakes-150360; https://www.bbc.com/news/world-europe-17550407"
+  - id: krajina-litva
+    type: country
+    map: europe
+    country: "LT"
+    prompt: "Kde leží Litva?"
+    difficulty: 2
+    why: "Pri Baltskom mori medzi Lotyšskom a Poľskom. Na Hore krížov pri meste Šiauliai je vyše 100 000 krížov a iných náboženských predmetov."
+    source: "https://www.fao.org/3/ca0328en/CA0328EN.pdf; https://www.nationalgeographic.com/travel/article/things-to-do-hill-of-crosses-religious-tourism"
+  - id: krajina-laos
+    type: country
+    map: world
+    country: "LA"
+    prompt: "Kde leží Laos?"
+    difficulty: 2
+    why: "Vo vnútrozemí juhovýchodnej Ázie medzi Thajskom a Vietnamom. Na Planine džbánov tam stoja kamenné nádoby vysoké až takmer tri metre."
+    source: "https://www.fao.org/3/ca0397en/CA0397EN.pdf; https://archaeology.org/issues/online/features/plain-of-jars/"
+  - id: krajina-paraguaj
+    type: country
+    map: world
+    country: "PY"
+    prompt: "Kde leží Paraguaj?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Vo vnútrozemí Južnej Ameriky medzi Brazíliou, Argentínou a Bolíviou. Jeho vlajka má vpredu iný znak než vzadu, takže nakresliť ju znamená nakresliť dve."
+    source: "https://www.fao.org/3/ca0443es/CA0443ES.pdf; https://www.crwflags.com/fotw/flags/py.html"
+  - id: krajina-kirgizsko
+    type: country
+    map: world
+    country: "KG"
+    prompt: "Kde leží Kirgizsko?"
+    difficulty: 3
+    why: "V Strednej Ázii medzi Kazachstanom a Čínou. Slané horské jazero Issyk-Kuľ tu v zime obyčajne nezamrzne a jeho meno znamená „teplé jazero“."
+    source: "https://www.fao.org/3/ca0367en/CA0367EN.pdf; https://www.copernicus.eu/en/media/image-day-gallery/extreme-cold-weather-freezes-issyk-kul-lake"
+  - id: krajina-papua-nova-guinea
+    type: country
+    map: world
+    country: "PG"
+    prompt: "Kde leží Papua-Nová Guinea?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Severne od Austrálie, na východe ostrova Nová Guinea a priľahlých ostrovoch. Má vyše 850 pôvodných jazykov, takže tlmočník sa tu zíde."
+    source: "https://www.worldbank.org/en/country/png/overview; https://www.fao.org/3/ca0404en/CA0404EN.pdf"
+  - id: krajina-nikaragua
+    type: country
+    map: world
+    country: "NI"
+    prompt: "Kde leží Nikaragua?"
+    difficulty: 3
+    why: "V Strednej Amerike medzi Hondurasom a Kostarikou. Do jazera Nikaragua sa z mora po riekach dostávajú žraloky býčie."
+    source: "https://www.fao.org/3/ca0421es/CA0421ES.pdf; https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bull-shark/"
+  - id: krajina-dansko-skorica
+    type: country
+    map: europe
+    country: "DK"
+    prompt: "Kde slobodných na 25. narodeniny zasypú škoricou?"
+    difficulty: 2
+    why: "Dánsko leží na severe Európy. Kto je slobodný aj v tridsiatke, môže rátať s čiernym korením."
+    source: "https://www.visitdenmark.com/denmark/things-do/traditions-lifestyle/danish-traditions"
+  - id: krajina-holandsko-kral-pilot
+    type: country
+    map: europe
+    country: "NL"
+    prompt: "Kráľ ktorej krajiny roky nenápadne lietal ako druhý pilot s bežnými cestujúcimi?"
+    difficulty: 2
+    why: "Holandsko leží pri Severnom mori. Kráľ Willem-Alexander bol 21 rokov hosťujúcim pilotom a cestujúci ho spoznali len zriedka."
+    source: "https://www.cbsnews.com/amp/news/dutch-king-pilot-klm-king-willem-alexander-last-flight-guest-pilot-netherlands; https://www.npr.org/sections/thetwo-way/2017/05/18/528946937/dutch-king-reveals-secret-life-as-part-time-pilot-on-klm-airline"
+  - id: krajina-svajciarsko-morca
+    type: country
+    map: europe
+    country: "CH"
+    prompt: "Kde zákon nedovoľuje chovať morské prasiatko samé, lebo by mu bolo smutno?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Švajčiarsko leží v Alpách. Aspoň vo dvojici sa tam musia chovať aj potkany, činčily či papagáje."
+    source: "https://www.swissinfo.ch/eng/culture/loo-flushing--explosives---gold_fact-check--lonely-guinea-pigs-and-other-quirky-swiss-rumours/45067078"
+  - id: krajina-spanielsko-colacho
+    type: country
+    map: europe
+    country: "ES"
+    prompt: "Kde muži prezlečení za čertov preskakujú bábätká uložené na ulici?"
+    difficulty: 2
+    why: "Španielsko leží na Pyrenejskom polostrove. Sviatok El Colacho v dedine Castrillo de Murcia sa koná už od 17. storočia."
+    source: "https://www.nationalgeographic.com/travel/article/el-colacho-baby-jumping-festival-murcia-spain"
+  - id: krajina-britania-syr
+    type: country
+    map: europe
+    country: "GB"
+    prompt: "Kde sa už od 19. storočia ľudia rútia dolu strmým kopcom za kotúľajúcim sa syrom?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Veľká Británia je ostrovná krajina na západe Európy. Kto dobehne prvý, nechá si asi trojkilový syr Double Gloucester."
+    source: "https://www.pbs.org/newshour/world/contestants-chase-cheese-wheel-down-a-hill-in-chaotic-u-k-race; https://www.nationalgeographic.com/travel/article/why-people-risk-their-lives-chasing-cheese"
+  - id: krajina-polsko-medved
+    type: country
+    map: europe
+    country: "PL"
+    prompt: "Armáda ktorej krajiny mala v druhej svetovej vojne medveďa s hodnosťou desiatnika?"
+    difficulty: 2
+    why: "Poľsko je náš severný sused. Medveď Wojtek nosil delostrelecké granáty a po vojne dožil v zoo v Edinburghu."
+    source: "https://www.discoverwildlife.com/mammals/wojtek-bear; https://blog.historicenvironment.scot/2018/05/wojtek-the-bear-that-went-to-war"
+  - id: krajina-rumunsko-cintorin
+    type: country
+    map: europe
+    country: "RO"
+    prompt: "Kde stojí „Veselý cintorín“ s pestrými krížmi a vtipmi o nebožtíkoch?"
+    difficulty: 2
+    why: "Rumunsko leží pri Čiernom mori. V dedine Săpânța jeden nápis prosí okoloidúcich, aby náhodou nezobudili svokru."
+    source: "https://www.aljazeera.com/gallery/2016/3/23/inside-romanias-happy-cemetery; https://www.euronews.com/culture/2017/09/21/visitors-laugh-in-the-face-of-death-at-romania-cemetery"
+  - id: krajina-irsko-harfa
+    type: country
+    map: europe
+    country: "IE"
+    prompt: "Ktorá krajina má za svoj štátny znak hudobný nástroj?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Írsko leží na ostrove západne od Británie. Harfu nájdeš aj na tamojších euro minciach a na vlajke prezidenta."
+    source: "https://enterprise.gov.ie/en/what-we-do/innovation-research-development/intellectual-property/trade-marks/state-emblems/; https://www.gov.ie/en/department-of-the-taoiseach/publications/the-harp"
+  - id: krajina-island-elfovia
+    type: country
+    map: europe
+    country: "IS"
+    prompt: "V ktorej krajine pomohla obava o domov elfov zastaviť stavbu cesty?"
+    difficulty: 1
+    why: "Island je ostrov v severnom Atlantiku. V telefónnom zozname boli ľudia zoradení podľa krstného mena."
+    source: "https://www.theguardian.com/world/2013/dec/22/elf-lobby-iceland-road-project; https://www.visir.is/g/2006106260065/the-icelandic-phone-book"
+  - id: krajina-francuzsko-svadba
+    type: country
+    map: europe
+    country: "FR"
+    prompt: "V ktorej krajine môže prezident povoliť sobáš so snúbencom, ktorý už zomrel?"
+    difficulty: 3
+    asOf: "2026"
+    why: "Francúzsko leží na západe Európy. O taký sobáš ročne požiada 60 až 100 ľudí a povolia asi polovicu."
+    source: "https://www.connexionfrance.com/article/Practical/Everyday-Life/Why-a-Frenchwoman-has-been-allowed-to-marry-partner-who-died-in-2020; https://www.connexionfrance.com/magazine/did-you-know-marrying-a-dead-person-is-possible-in-france/721409"
+  - id: krajina-svedsko-koza
+    type: country
+    map: europe
+    country: "SE"
+    prompt: "Kde pred Vianocami stavajú obrovského slameného capa, ktorého im občas niekto podpáli?"
+    difficulty: 2
+    why: "Švédsko leží v Škandinávii. Mesto Gävle stavia capa od roku 1966 a hneď ten prvý zhorel na Silvestra."
+    source: "https://www.smithsonianmag.com/smart-news/50-years-swedish-city-has-celebrated-christmas-season-giant-straw-goat-180961259/; https://www.npr.org/sections/thetwo-way/2016/11/30/503881528/swedish-revelers-get-their-goat-again-as-holiday-tradition-meets-annual-arson"
+  - id: krajina-grecko-sukne
+    type: country
+    map: europe
+    country: "GR"
+    prompt: "Kde čestná stráž pochoduje v bielych sukničkách a topánkach s veľkými brmbolcami?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Grécko leží na juhu Balkánu. Na jednu sukňu padne 30 metrov látky poskladanej do 400 záhybov."
+    source: "https://greekreporter.com/2024/12/13/presidential-guard-evzones-greece/; https://www.euronews.com/2018/05/25/the-men-behind-greece-s-presidential-guard-soldiers"
+  - id: krajina-taliansko-syr-banka
+    type: country
+    map: europe
+    country: "IT"
+    prompt: "V ktorej krajine banka berie ako záruku za pôžičku obrovské bochníky syra?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Taliansko je „čižma“ na juhu Európy. Banka Credem takto požičiava od roku 1953 a parmezán jej zatiaľ zreje v trezoroch."
+    source: "https://www.library.hbs.edu/working-knowledge/a-bank-that-takes-parmesan-as-collateral-the-cheese-stands-a-loan; https://blogs.loc.gov/law/2024/10/when-loans-become-cheesy/"
+  - id: krajina-finsko-manzelky
+    type: country
+    map: europe
+    country: "FI"
+    prompt: "Kde sa konajú majstrovstvá sveta v nosení manželiek?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Fínsko leží na severe Európy. Víťazný pár z pretekov v Sonkajärvi dostane toľko piva, koľko váži nesená partnerka."
+    source: "https://eukonkanto.fi/en/; https://www.euronews.com/2025/07/04/everything-you-need-to-know-about-the-wife-carrying-world-championship-in-finland"
+  - id: krajina-chorvatsko-kravata
+    type: country
+    map: europe
+    country: "HR"
+    prompt: "Vojaci z ktorej dnešnej krajiny naučili Francúzov nosiť kravatu?"
+    difficulty: 2
+    why: "Chorvátsko leží pri Jadrane. Vojaci nosili červené šatky už v 17. storočí a 18. októbra tam dnes majú Deň kravaty."
+    source: "https://www.gpb.org/news/2026/01/21/how-the-word-cravat-came-the-battlefields-of-17th-century-europe; https://www.kpbs.org/news/international/2026/01/21/how-the-word-cravat-came-from-the-battlefields-of-17th-century-europe"
+  - id: krajina-bolivia-den-mora
+    type: country
+    map: world
+    country: "BO"
+    prompt: "Kde každý rok oslavujú Deň mora, hoci žiadne more nemajú?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Bolívia leží v strede Južnej Ameriky. O pobrežie prišla v 19. storočí vo vojne s Čile, no námorníctvo má dodnes."
+    source: "https://theworld.org/stories/2019/03/22/dia-del-mar; https://time.com/5413887/bolivia-chile-pacific/"
+  - id: krajina-turkmensko-mesiace
+    type: country
+    map: world
+    country: "TM"
+    prompt: "V ktorej krajine prezident premenoval mesiac apríl po svojej mame?"
+    difficulty: 3
+    why: "Turkménsko leží v Strednej Ázii pri Kaspickom mori. Január dostal prezidentovu prezývku; staré názvy sa vrátili v roku 2008."
+    source: "https://www.aljazeera.com/news/2008/4/24/turkmen-calendar-name-change-axed; https://www.rferl.org/a/1100487.html"
+  - id: krajina-etiopia-13-mesiacov
+    type: country
+    map: world
+    country: "ET"
+    prompt: "Kde má rok 13 mesiacov a kalendár mešká za naším o sedem až osem rokov?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Etiópia leží na východe Afriky. Dvanásť mesiacov má po 30 dní, trinásty len 5 či 6 a Nový rok prichádza v septembri."
+    source: "https://www.africanews.com/2019/09/12/ethiopia-enters-new-year-2012; https://www.sbs.com.au/language/amharic/en/article/unravelling-ethiopias-enigmatic-calendar-the-mystery-of-the-seven-year-age-difference/b7pgy3ml6"
+  - id: krajina-peru-morca
+    type: country
+    map: world
+    country: "PE"
+    prompt: "V ktorej krajine má Ježiš na obraze Poslednej večere v katedrále v Cuzcu na stole morča?"
+    difficulty: 2
+    why: "Peru leží na západe Južnej Ameriky. Obraz namaľoval Marcos Zapata v 18. storočí. Niektorí tvrdia, že je to vlastne činčila."
+    source: "https://www.atlasobscura.com/places/guinea-pig-last-supper; https://www.selectlatinamerica.co.uk/peru/the-last-supper-with-a-guinea-pig/"
+  - id: krajina-brazilia-hadi-ostrov
+    type: country
+    map: world
+    country: "BR"
+    prompt: "Ktorá juhoamerická krajina má ostrov plný jedovatých hadov, kam bežný turista nesmie?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Brazília je najväčšia krajina Južnej Ameriky. Na povolenú návštevu ostrova Queimada Grande musí ísť aj lekár."
+    source: "https://www.smithsonianmag.com/science-nature/snake-infested-island-deadliest-place-brazil-180951782/; https://www.discoverwildlife.com/animal-facts/snake-island-brazil-facts"
+  - id: krajina-australia-emu
+    type: country
+    map: world
+    country: "AU"
+    prompt: "Kde vojaci s guľometmi v roku 1932 prehrali „vojnu“ s vtákmi?"
+    difficulty: 1
+    why: "Austrália je zároveň štát aj svetadiel. Súpermi boli emu, veľké nelietavé vtáky, ktoré farmárom ničili úrodu."
+    source: "https://www.nationalgeographic.com/history/article/australian-emu-war-history; https://www.historyhit.com/the-great-emu-war/"
+  - id: krajina-botswana-slony
+    type: country
+    map: world
+    country: "BW"
+    prompt: "Prezident ktorej krajiny v roku 2024 pohrozil, že pošle Nemecku 20 000 slonov?"
+    difficulty: 3
+    why: "Botswana leží na juhu Afriky. Slonov má okolo 130 000 a hnevalo ju, že Nemecko chcelo obmedziť dovoz loveckých trofejí."
+    source: "https://www.aljazeera.com/news/2024/4/3/botswana-threatens-to-send-20000-elephants-to-germany-in-conservation-row; https://www.cbsnews.com/news/botswana-germany-20000-elephants-trophy-hunting-row/"
+  - id: krajina-ekvador-klobuk
+    type: country
+    map: world
+    country: "EC"
+    prompt: "Z ktorej krajiny v skutočnosti pochádzajú panamské klobúky?"
+    difficulty: 2
+    why: "Ekvádor leží na rovníku na západe Južnej Ameriky. Klobúky dostali meno podľa stavby Panamského prieplavu, kde ich nosili robotníci."
+    source: "https://ich.unesco.org/en/RL/traditional-weaving-of-the-ecuadorian-toquilla-straw-hat-00729; https://www.wanderlustmagazine.com/inspiration/the-panama-hat-is-actually-from-ecuador/; https://globalvoices.org/2016/01/27/dont-be-confused-the-panama-hat-is-an-old-ecuadorian-tradition/"
+  - id: krajina-korea-vek
+    type: country
+    map: world
+    country: "KR"
+    prompt: "Ktorá krajina v roku 2023 zákonom „omladila“ svojich obyvateľov o rok či dva?"
+    difficulty: 2
+    why: "Južná Kórea leží na polostrove vo východnej Ázii. Podľa starého zvyku mal novorodenec hneď rok a ďalší mu pribudol na Nový rok."
+    source: "https://www.irishtimes.com/world/asia-pacific/2022/12/09/south-koreans-to-become-younger-as-traditional-age-system-ditched"
+  - id: krajina-japonsko-kfc
+    type: country
+    map: world
+    country: "JP"
+    prompt: "Kde je na Vianoce zvykom jesť vyprážané kura z KFC, ktoré si ľudia objednávajú vopred?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Japonsko je ostrovná krajina vo východnej Ázii. Zvyk odštartovala reklamná kampaň v roku 1974."
+    source: "https://www.sbs.com.au/news/article/kfc-for-christmas-why-is-this-tradition-big-in-japan-and-how-did-it-start/lailxix0s; https://global.kfc.com/stories/how-kentucky-for-christmas-began-in-japan/"
+  - id: krajina-novy-zeland-carodejnik
+    type: country
+    map: world
+    country: "NZ"
+    prompt: "V ktorej krajine mesto vyše 20 rokov platilo oficiálneho čarodejníka?"
+    difficulty: 3
+    why: "Nový Zéland leží v Tichom oceáne. Mesto Christchurch dávalo čarodejníkovi 16 000 miestnych dolárov ročne až do roku 2021."
+    source: "https://www.irishtimes.com/news/world/asia-pacific/magic-while-it-lasted-official-wizard-of-new-zealand-loses-contract-after-23-year-spell-1.4701330; https://www.nhpr.org/2021-10-15/a-new-zealand-city-is-taking-its-official-wizard-off-the-payroll-after-over-2-decades"
+  - id: krajina-vietnam-macka
+    type: country
+    map: world
+    country: "VN"
+    prompt: "Kde v roku 2023 namiesto Roku zajaca vítali Rok mačky?"
+    difficulty: 2
+    why: "Vietnam leží v juhovýchodnej Ázii. V tamojšom zverokruhu nahrádza vola byvol."
+    source: "https://e.vnexpress.net/news/arts/why-vietnam-is-celebrating-the-year-of-the-cat-not-the-rabbit-4562364.html; https://www.scmp.com/news/asia/southeast-asia/article/3207357/why-vietnam-celebrating-year-cat-not-rabbit"
+  - id: krajina-india-potkany
+    type: country
+    map: world
+    country: "IN"
+    prompt: "Kde stojí chrám, v ktorom tisíce potkanov uctievajú a kŕmia ako posvätné?"
+    difficulty: 1
+    asOf: "2026"
+    why: "India leží v južnej Ázii. V chráme Karni Mata v Rádžasthane prináša šťastie, keď uvidíš vzácneho bieleho potkana."
+    source: "https://www.discoverwildlife.com/people/karni-mata-temple-rats; https://incredibleindia.gov.in/en/rajasthan/bikaner/karni-mata-mandir"
+  - id: krajina-mongolsko-kone
+    type: country
+    map: world
+    country: "MN"
+    prompt: "V ktorej krajine pripadá na tri a pol milióna ľudí asi päť miliónov koní?"
+    difficulty: 1
+    asOf: "2025"
+    why: "Mongolsko leží medzi Ruskom a Čínou. Oviec, kôz, kráv, koní a tiav tam majú spolu vyše 58 miliónov."
+    source: "https://montsame.mn/en/article/livestock-numbers-up-08-percent-herder-households-down-by-16; https://www.aljazeera.com/sponsored/mongolias-love-affair-with-horses; https://www.worldometers.info/world-population/mongolia-population/"

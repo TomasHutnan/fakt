@@ -3,7 +3,7 @@ title: World geography
 description: Capitals, borders, rivers, mountains, flags, money and famous landmarks from around the world.
 category: zemepis
 lang: en
-version: 3
+version: 4
 omitted:
   exonyma-nemecke-mesta: about Slovak names of German cities
 questions:
@@ -45,7 +45,6 @@ questions:
         why: "Kazakhstan's former capital; today the capital is Astana."
       - text: "Dar es Salaam"
         why: "Tanzania's former capital; today the capital is Dodoma."
-
   - id: susedia-nemecka
     basis: "b36815f1"
     type: pick
@@ -84,7 +83,6 @@ questions:
         why: "No shared border: Austria is in the way."
       - text: "Liechtenstein"
         why: "No shared border: Austria and Switzerland lie in between."
-
   - id: susedia-madarska
     basis: "4d26a00c"
     type: pick
@@ -119,7 +117,6 @@ questions:
         why: "No shared border: Romania is in the way."
       - text: "Italy"
         why: "No shared border: Slovenia is in the way."
-
   - id: dunaj-hlavne-mesta
     basis: "b949bab1"
     type: pick
@@ -156,7 +153,6 @@ questions:
         why: "The Danube does not flow through it."
       - text: "Rome"
         why: "The Danube does not flow through it."
-
   - id: vnutrozemske-staty-europy
     basis: "89741e4c"
     type: pick
@@ -195,7 +191,6 @@ questions:
         why: "It has an Adriatic coast."
       - text: "Montenegro"
         why: "It has an Adriatic coast."
-
   - id: ostrovne-staty
     basis: "93eb34b2"
     type: pick
@@ -228,7 +223,6 @@ questions:
         why: "The main part of the country is on the Apennine Peninsula."
       - text: "Greece"
         why: "It has lots of islands, but the main part is on the mainland."
-
   - id: najvacsie-krajiny-prva-sestka
     basis: "e32a4260"
     type: pick
@@ -265,7 +259,6 @@ questions:
         why: "Number thirteen in the world."
       - text: "Indonesia"
         why: "Fourteenth, even though it is spread over thousands of islands."
-
   - id: stredoeuropsky-cas
     basis: "d04e3307"
     type: pick
@@ -305,7 +298,6 @@ questions:
         why: "Eastern European Time, an hour ahead."
       - text: "Iceland"
         why: "It uses Western European Time and has no summer time."
-
   - id: krajiny-s-eurom
     basis: "c5c57390"
     type: pick
@@ -345,7 +337,6 @@ questions:
         why: "It uses the forint."
       - text: "Romania"
         why: "In the EU, but it does not have the euro yet."
-
   - id: seversky-kriz
     basis: "3466e72f"
     adapted: "The prompt no longer says Nordic cross (it gives the answer away) and describes the cross instead; the reason for Greece follows the new wording."
@@ -379,7 +370,6 @@ questions:
         why: "A red, white and red horizontal flag."
       - text: "Poland"
         why: "A white and red horizontal flag."
-
   - id: pamiatky-v-azii
     basis: "c5fa666c"
     type: pick
@@ -412,7 +402,6 @@ questions:
         why: "The famous one is in Athens, Greece."
       - text: "Brandenburg Gate"
         why: "It stands in Berlin, Germany."
-
   - id: rovnik-staty
     basis: "2f7468f2"
     adapted: "Ecuador replaced by DR Congo (on the equator, per the worldatlas source): in English the name Ecuador gives the answer away."
@@ -452,7 +441,6 @@ questions:
         why: "The equator does not cross its land."
       - text: "Madagascar"
         why: "The equator does not cross its land."
-
   - id: poradie-vrcholy
     basis: "9ed8a35a"
     type: order
@@ -467,7 +455,6 @@ questions:
       - { text: "Kilimanjaro", value: 5895 }
       - { text: "Elbrus", value: 5642 }
       - { text: "Mount Vinson", value: 4892 }
-
   - id: poradie-rozloha
     basis: "9c09e418"
     type: order
@@ -482,7 +469,6 @@ questions:
       - { text: "Australia", value: 7741220 }
       - { text: "India", value: 3287263 }
       - { text: "Argentina", value: 2780400 }
-
   - id: poradie-rieky
     basis: "c19af3fb"
     type: order
@@ -496,7 +482,6 @@ questions:
       - { text: "Danube", value: 2850 }
       - { text: "Dnieper", value: 2201 }
       - { text: "Rhine", value: 1233 }
-
   - id: poradie-oceany
     basis: "c0428e09"
     type: order
@@ -511,7 +496,6 @@ questions:
       - { text: "Indian Ocean", value: 70.6 }
       - { text: "Southern Ocean", value: 22.0 }
       - { text: "Arctic Ocean", value: 15.6 }
-
   - id: obyvatelia-japonsko
     basis: "9039907e"
     type: number
@@ -524,7 +508,6 @@ questions:
     why: "According to the World Bank, about 124 million in 2024."
     difficulty: 2
     source: "https://api.worldbank.org/v2/country/JPN;DEU/indicator/SP.POP.TOTL?format=json&date=2023:2024; https://en.wikipedia.org/wiki/List_of_countries_by_population_(United_Nations)"
-
   - id: obyvatelia-nemecko
     basis: "4dd8112a"
     type: number
@@ -537,7 +520,6 @@ questions:
     why: "According to the World Bank, about 83.5 million in 2024, the most in the EU."
     difficulty: 2
     source: "https://api.worldbank.org/v2/country/JPN;DEU/indicator/SP.POP.TOTL?format=json&date=2023:2024; https://en.wikipedia.org/wiki/List_of_countries_by_population_(United_Nations)"
-
   - id: casove-pasma-rusko
     basis: "dd6bf5a5"
     type: number
@@ -550,7 +532,6 @@ questions:
     why: "From Kaliningrad (UTC+2) to Kamchatka (UTC+12), 11 zones in all."
     difficulty: 2
     source: "https://www.timeanddate.com/time/zone/russia; https://en.wikipedia.org/wiki/Time_in_Russia"
-
   - id: clenovia-osn
     basis: "1deb0e38"
     type: number
@@ -563,7 +544,6 @@ questions:
     why: "The UN has 193 member states."
     difficulty: 2
     source: "https://www.un.org/en/about-us; https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations"
-
   - id: vyska-burdz-chalifa
     basis: "0c0a0f1e"
     type: number
@@ -576,7 +556,6 @@ questions:
     why: "Its architectural height is 828 m, or about 829.8 m to the tip of the antenna."
     difficulty: 2
     source: "https://www.skyscrapercenter.com/building/burj-khalifa/3; https://en.wikipedia.org/wiki/Burj_Khalifa"
-
   - id: choice-machu-picchu
     basis: "f4eacf2a"
     type: choice
@@ -588,7 +567,6 @@ questions:
       - { text: "Bolivia", why: "It borders Peru, but Machu Picchu is not there." }
       - { text: "Ecuador", why: "The Incas ruled there too, but Machu Picchu is elsewhere." }
       - { text: "Chile", why: "The Inca Empire reached into it, but Machu Picchu is not in Chile." }
-
   - id: choice-vlajka-taliansko
     basis: "bdcf929c"
     type: choice
@@ -600,7 +578,6 @@ questions:
       - { text: "Hungary", why: "Its flag is red, white and green, but the stripes are horizontal." }
       - { text: "Mexico", why: "The stripes match, but there is a national coat of arms with an eagle in the middle." }
       - { text: "Ireland", why: "Vertical stripes, but green, white and orange." }
-
   - id: vlavo-jazda
     basis: "56d9e2a4"
     type: pick
@@ -639,7 +616,6 @@ questions:
         why: "Mainland China drives on the right, Hong Kong and Macau on the left."
       - text: "Mexico"
         why: "Traffic keeps right."
-
   - id: dagen-h-rok
     basis: "ad996068"
     type: number
@@ -650,7 +626,6 @@ questions:
     why: "It happened on Sunday 3 September 1967, and the operation was called Dagen H."
     difficulty: 3
     source: "https://moneyweek.com/335527/3-september-1967-sweden-switches-to-driving-on-right-hand-side-of-the-road; https://en.wikipedia.org/wiki/Dagen_H"
-
   - id: casove-pasma-francuzsko
     basis: "73d0a72c"
     type: number
@@ -663,7 +638,6 @@ questions:
     why: "It is the islands in the Pacific, the Indian Ocean and the Caribbean that do it; mainland France has just one."
     difficulty: 3
     source: "https://www.timeanddate.com/time/country-with-the-most-time-zones.html; https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
-
   - id: najvyssia-hora-sveta
     basis: "ca0471fd"
     type: number
@@ -676,7 +650,6 @@ questions:
     why: "A joint survey by Nepal and China, announced in 2020, gave 8,848.86 m."
     difficulty: 1
     source: "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres; https://en.wikipedia.org/wiki/Mount_Everest"
-
   - id: staty-afriky
     basis: "b32bcc72"
     type: number
@@ -689,7 +662,6 @@ questions:
     why: "That is almost a third of all UN members."
     difficulty: 2
     source: "https://www.worldatlas.com/articles/how-many-countries-are-in-africa.html; https://en.wikipedia.org/wiki/Africa"
-
   - id: poradie-pustatiny
     basis: "8541218b"
     type: order
@@ -703,7 +675,6 @@ questions:
       - { text: "Arabian Desert", value: 2600000 }
       - { text: "Gobi", value: 1300000 }
       - { text: "Patagonian Desert", value: 670000 }
-
   - id: poradie-najmensie-staty
     basis: "6d78cb06"
     type: order
@@ -719,7 +690,6 @@ questions:
       - { text: "Nauru", value: 21 }
       - { text: "San Marino", value: 61 }
       - { text: "Liechtenstein", value: 160 }
-
   - id: umele-kanaly
     basis: "f606adfa"
     adapted: "The words canal and strait removed from the options (they gave the answer away); English Channel, which cannot lose its word, replaced by the Dardanelles (source added)."
@@ -749,7 +719,6 @@ questions:
         why: "A natural strait between the Malay Peninsula and Sumatra."
       - text: "Magellan"
         why: "A natural strait at the southern tip of South America."
-
   - id: pohoria-azie
     basis: "673bb264"
     type: pick
@@ -780,7 +749,6 @@ questions:
         why: "A range in North Africa."
       - text: "Appalachians"
         why: "A range in eastern North America."
-
   - id: zeme-podla-osob
     basis: "3f763381"
     type: pick
@@ -811,7 +779,6 @@ questions:
         why: "Spanish for rich coast."
       - text: "Iceland"
         why: "The name means just what it says: land of ice."
-
   - id: obklopene-staty
     basis: "1d5933bd"
     type: pick
@@ -840,7 +807,6 @@ questions:
         why: "It borders two countries, South Africa and Mozambique."
       - text: "Malta"
         why: "An island country surrounded by sea."
-
   - id: choice-dvojnasobne-vnutrozemsky
     basis: "062a290c"
     type: choice
@@ -852,7 +818,6 @@ questions:
       - { text: "Luxembourg", why: "It borders Belgium and France, which have coasts." }
       - { text: "Slovakia", why: "It borders Poland and Ukraine, which have access to the sea." }
       - { text: "Hungary", why: "It borders Croatia and Romania, which have coasts." }
-
   - id: choice-tri-hlavne-mesta
     basis: "9ed2876f"
     type: choice
@@ -864,7 +829,6 @@ questions:
       - { text: "Bolivia", why: "It has two: Sucre is the constitutional capital and La Paz the seat of government." }
       - { text: "Netherlands", why: "Amsterdam is the capital, but the government and parliament sit in The Hague." }
       - { text: "Sri Lanka", why: "The official capital is Sri Jayawardenepura Kotte, while Colombo is the commercial centre." }
-
   - id: choice-stara-hlavne-mjanmarsko
     basis: "675f9c40"
     type: choice
@@ -876,7 +840,6 @@ questions:
       - { text: "Mandalay", why: "A royal capital in the 19th century, but not the one just before Naypyidaw." }
       - { text: "Bagan", why: "A medieval city of temples." }
       - { text: "Bangkok", why: "The capital of neighbouring Thailand." }
-
   - id: choice-najvacsi-ostrov
     basis: "a9d9a747"
     type: choice
@@ -890,189 +853,3 @@ questions:
       - { text: "Madagascar", why: "The fourth-largest island in the world." }
 
   # ---------------------------------------------------------------- map
-  - id: mapa-reykjavik
-    basis: "917a7737"
-    type: map
-    map: europe
-    prompt: "Where is Reykjavík?"
-    place: "Reykjavík"
-    lat: 64.1475
-    lon: -21.935
-    difficulty: 1
-    why: "In south-west Iceland. It is the northernmost capital of any sovereign state."
-    source: "https://www.ebsco.com/research-starters/geography-and-cartography/reykjavik-iceland; https://www.wikidata.org/wiki/Q1764"
-  - id: mapa-santorini
-    basis: "e37b3a64"
-    type: map
-    map: europe
-    prompt: "Where is Santorini?"
-    place: "Santorini"
-    lat: 36.415
-    lon: 25.4325
-    difficulty: 2
-    why: "In the Aegean Sea north of Crete. It is what is left of a volcano that blew itself apart some 3,600 years ago."
-    source: "https://science.nasa.gov/earth/earth-observatory/santorini-volcano-greece-8872/; https://science.nasa.gov/earth/earth-observatory/santorini-greece-88926/; https://www.wikidata.org/wiki/Q129296"
-  - id: mapa-loch-ness
-    basis: "9ace2044"
-    type: map
-    map: europe
-    prompt: "Where is Loch Ness?"
-    place: "Loch Ness"
-    lat: 57.3
-    lon: -4.45
-    difficulty: 1
-    why: "In Scotland. It holds more water than all the lakes of England and Wales together, so the monster has room to swim."
-    source: "https://www.nature.scot/landscapes-and-habitats/habitat-types/lochs-rivers-and-wetlands/freshwater-lochs; https://www.wikidata.org/wiki/Q49650"
-  - id: mapa-gibraltarsky-prieliv
-    basis: "02c36ace"
-    type: map
-    map: europe
-    prompt: "Where is the Strait of Gibraltar?"
-    place: "Strait of Gibraltar"
-    lat: 35.9739
-    lon: -5.5161
-    difficulty: 1
-    why: "It links the Atlantic with the Mediterranean, and at its narrowest only 14 km separate Europe from Africa."
-    source: "https://science.nasa.gov/earth/earth-observatory/blooming-gibraltar-90058/; https://www.wikidata.org/wiki/Q36124"
-  - id: mapa-bajkal
-    basis: "50c075bf"
-    type: map
-    map: world
-    prompt: "Where is Lake Baikal?"
-    place: "Lake Baikal"
-    lat: 53.3028
-    lon: 108.0047
-    difficulty: 2
-    why: "In south-east Siberia. The world's deepest lake holds about a fifth of all the unfrozen surface fresh water on Earth."
-    source: "https://whc.unesco.org/en/list/754/; https://www.wikidata.org/wiki/Q5513"
-  - id: mapa-atacama
-    basis: "5a2cba2f"
-    type: map
-    map: world
-    prompt: "Where is the Atacama Desert?"
-    place: "Atacama Desert"
-    lat: -24.5
-    lon: -69.25
-    tolerance: 500
-    difficulty: 2
-    why: "In northern Chile along the Andes. Some places get no rain at all, yet after heavy rain the desert can burst into flower."
-    source: "https://science.nasa.gov/earth/earth-observatory/atacama-greening-144989/; https://www.wikidata.org/wiki/Q47141"
-  - id: mapa-timbuktu
-    basis: "40d77d60"
-    type: map
-    map: world
-    prompt: "Where is Timbuktu?"
-    place: "Timbuktu"
-    lat: 16.7733
-    lon: -2.9994
-    difficulty: 3
-    why: "In Mali, at the gateway to the Sahara. More than a byword for the middle of nowhere, it once had 180 Koranic schools."
-    source: "https://whc.unesco.org/en/list/119/; https://www.wikidata.org/wiki/Q9427"
-  - id: mapa-galapagy
-    basis: "cb840cbf"
-    type: map
-    map: world
-    prompt: "Where are the Galápagos Islands?"
-    place: "Galápagos Islands"
-    lat: -0.6667
-    lon: -90.55
-    difficulty: 2
-    why: "In the Pacific, about 1,000 km off the coast of Ecuador, which owns them. Their animals inspired Darwin's theory of evolution."
-    source: "https://whc.unesco.org/en/list/1/; https://www.wikidata.org/wiki/Q38095"
-  - id: mapa-kilimandzaro
-    basis: "088085fd"
-    type: map
-    map: world
-    prompt: "Where is Kilimanjaro?"
-    place: "Kilimanjaro"
-    lat: -3.0667
-    lon: 37.3592
-    difficulty: 1
-    why: "In Tanzania. At 5,895 m it is the highest point in Africa."
-    source: "https://whc.unesco.org/en/list/403/; https://www.wikidata.org/wiki/Q7296"
-  - id: mapa-mauricius
-    basis: "b253de67"
-    type: map
-    map: world
-    prompt: "Where is Mauritius?"
-    place: "Mauritius"
-    lat: -20.2
-    lon: 57.5
-    difficulty: 3
-    why: "In the Indian Ocean, east of Madagascar. It was the only home of the dodo, until people turned up."
-    source: "https://www.ebsco.com/research-starters/geography-and-cartography/mauritius; https://learningzone.oumnh.ox.ac.uk/dodo; https://www.wikidata.org/wiki/Q1027"
-  - id: krajina-moldavsko
-    basis: "589a4bc7"
-    type: country
-    map: europe
-    country: "MD"
-    prompt: "Where is Moldova?"
-    difficulty: 2
-    asOf: "2026"
-    why: "It is landlocked between Romania and Ukraine. The Mileștii Mici cellars hold over 1.5 million bottles of wine, enough for a Guinness record."
-    source: "https://www.fao.org/3/ca0329en/CA0329EN.pdf; https://www.nationalgeographic.com/travel/article/worlds-largest-wine-cellar; https://www.guinnessworldrecords.com/world-records/largest-wine-cellar-by-number-of-bottles"
-  - id: krajina-severne-macedonsko
-    basis: "80f35990"
-    type: country
-    map: europe
-    country: "MK"
-    prompt: "Where is North Macedonia?"
-    difficulty: 2
-    why: "It is in the Balkans, next to Albania and Greece. It shares Lake Ohrid, one of the oldest lakes on Earth."
-    source: "https://science.nasa.gov/earth/earth-observatory/a-pair-of-ancient-lakes-150360; https://www.bbc.com/news/world-europe-17550407"
-  - id: krajina-litva
-    basis: "e5b54368"
-    type: country
-    map: europe
-    country: "LT"
-    prompt: "Where is Lithuania?"
-    difficulty: 2
-    why: "It is on the Baltic Sea between Latvia and Poland. More than 100,000 crosses and other religious objects cover the Hill of Crosses near Šiauliai."
-    source: "https://www.fao.org/3/ca0328en/CA0328EN.pdf; https://www.nationalgeographic.com/travel/article/things-to-do-hill-of-crosses-religious-tourism"
-  - id: krajina-laos
-    basis: "5f2a181a"
-    type: country
-    map: world
-    country: "LA"
-    prompt: "Where is Laos?"
-    difficulty: 2
-    why: "It is landlocked in Southeast Asia between Thailand and Vietnam. Its Plain of Jars has stone jars up to nearly three metres tall."
-    source: "https://www.fao.org/3/ca0397en/CA0397EN.pdf; https://archaeology.org/issues/online/features/plain-of-jars/"
-  - id: krajina-paraguaj
-    basis: "e01a1642"
-    type: country
-    map: world
-    country: "PY"
-    prompt: "Where is Paraguay?"
-    difficulty: 2
-    asOf: "2026"
-    why: "It is landlocked in South America between Brazil, Argentina and Bolivia. Its flag has a different emblem on each side, so drawing it means drawing two."
-    source: "https://www.fao.org/3/ca0443es/CA0443ES.pdf; https://www.crwflags.com/fotw/flags/py.html"
-  - id: krajina-kirgizsko
-    basis: "dfffb14c"
-    type: country
-    map: world
-    country: "KG"
-    prompt: "Where is Kyrgyzstan?"
-    difficulty: 3
-    why: "It is in Central Asia between Kazakhstan and China. Its salty mountain lake Issyk-Kul usually stays ice-free in winter, and its name means “warm lake”."
-    source: "https://www.fao.org/3/ca0367en/CA0367EN.pdf; https://www.copernicus.eu/en/media/image-day-gallery/extreme-cold-weather-freezes-issyk-kul-lake"
-  - id: krajina-papua-nova-guinea
-    basis: "ebcad519"
-    type: country
-    map: world
-    country: "PG"
-    prompt: "Where is Papua New Guinea?"
-    difficulty: 1
-    asOf: "2026"
-    why: "It lies north of Australia, on the eastern half of New Guinea and nearby islands. It has over 850 indigenous languages, so an interpreter comes in handy."
-    source: "https://www.worldbank.org/en/country/png/overview; https://www.fao.org/3/ca0404en/CA0404EN.pdf"
-  - id: krajina-nikaragua
-    basis: "a7d5680b"
-    type: country
-    map: world
-    country: "NI"
-    prompt: "Where is Nicaragua?"
-    difficulty: 3
-    why: "It is in Central America between Honduras and Costa Rica. Bull sharks can reach Lake Nicaragua from the sea by river."
-    source: "https://www.fao.org/3/ca0421es/CA0421ES.pdf; https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bull-shark/"

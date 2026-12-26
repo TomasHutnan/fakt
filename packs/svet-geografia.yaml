@@ -3,7 +3,7 @@ title: Svet a zemepis
 description: Hlavné mestá, susedia, rieky, vrchy, vlajky, meny a slávne pamiatky z celého sveta.
 category: zemepis
 lang: sk
-version: 5
+version: 6
 questions:
   - id: hlavne-mesta-miesanie
     type: pick
@@ -42,7 +42,6 @@ questions:
         why: Bývalé hlavné mesto Kazachstanu, dnes je ním Astana.
       - text: Dar es Salaam
         why: Bývalé hlavné mesto Tanzánie; dnes je ním Dodoma.
-
   - id: susedia-nemecka
     type: pick
     prompt: S ktorými štátmi má Nemecko spoločnú pozemnú hranicu?
@@ -80,7 +79,6 @@ questions:
         why: Nesusedí, medzi nimi je Rakúsko.
       - text: Lichtenštajnsko
         why: Nemecko s ním nemá spoločnú hranicu, oddeľuje ich Rakúsko a Švajčiarsko.
-
   - id: susedia-madarska
     type: pick
     prompt: S ktorými štátmi susedí Maďarsko?
@@ -114,7 +112,6 @@ questions:
         why: Nesusedí, medzi nimi je Rumunsko.
       - text: Taliansko
         why: Nesusedí, medzi nimi je Slovinsko.
-
   - id: dunaj-hlavne-mesta
     type: pick
     prompt: Ktoré hlavné mestá ležia priamo na Dunaji?
@@ -150,7 +147,6 @@ questions:
         why: Dunaj ním nepreteká.
       - text: Rím
         why: Dunaj ním nepreteká.
-
   - id: vnutrozemske-staty-europy
     type: pick
     prompt: Ktoré európske štáty nemajú prístup k moru?
@@ -188,7 +184,6 @@ questions:
         why: Má pobrežie Jadranu.
       - text: Čierna Hora
         why: Má pobrežie Jadranu.
-
   - id: ostrovne-staty
     type: pick
     prompt: Ktoré z týchto štátov sú ostrovné štáty?
@@ -220,7 +215,6 @@ questions:
         why: Hlavná časť krajiny je na Apeninskom polostrove.
       - text: Grécko
         why: Má množstvo ostrovov, ale hlavná časť je na pevnine.
-
   - id: najvacsie-krajiny-prva-sestka
     type: pick
     prompt: Ktoré štáty patria medzi šesť najrozľahlejších na svete?
@@ -256,7 +250,6 @@ questions:
         why: Trinásty štát na svete.
       - text: Indonézia
         why: Štrnásta, aj keď je rozložená na tisíckach ostrovov.
-
   - id: stredoeuropsky-cas
     type: pick
     prompt: Ktoré krajiny používajú rovnaký čas ako Slovensko, teda stredoeurópsky?
@@ -295,7 +288,6 @@ questions:
       - text: Island
         why: Používa západoeurópsky čas a letný čas nemá.
     asOf: "2026-11"
-
   - id: krajiny-s-eurom
     type: pick
     prompt: Ktoré z týchto štátov používajú ako oficiálnu menu euro?
@@ -334,7 +326,6 @@ questions:
         why: Platí forintom.
       - text: Rumunsko
         why: Je v EÚ, ale euro ešte nemá.
-
   - id: seversky-kriz
     type: pick
     prompt: Ktoré štáty majú na vlajke takzvaný severský kríž, teda posunutý kríž, ktorého rameno je bližšie k žrdi?
@@ -366,7 +357,6 @@ questions:
         why: Červeno-bielo-červená vodorovná vlajka.
       - text: Poľsko
         why: Biela a červená vodorovná vlajka.
-
   - id: pamiatky-v-azii
     type: pick
     prompt: Ktoré z týchto slávnych stavieb stoja v Ázii?
@@ -398,7 +388,6 @@ questions:
         why: Stojí v Aténach, v Grécku.
       - text: Brandenburská brána
         why: Stojí v Berlíne v Nemecku.
-
   - id: exonyma-nemecke-mesta
     type: pick
     prompt: Ktoré z týchto slovenských názvov označujú mestá v Nemecku?
@@ -432,7 +421,6 @@ questions:
         why: Mesto na severe Talianska.
       - text: Míchov
         why: Obec v Česku, v okrese Blansko; od Mníchova ju delí jediné písmeno a jedna krajina.
-
   - id: rovnik-staty
     type: pick
     prompt: Cez ktoré štáty prechádza rovník po súši?
@@ -470,7 +458,6 @@ questions:
         why: Rovník cez túto krajinu po súši neprechádza.
       - text: Madagaskar
         why: Rovník cez túto krajinu po súši neprechádza.
-
   - id: poradie-vrcholy
     type: order
     prompt: Zoraď tieto vrcholy od najvyššieho.
@@ -484,7 +471,6 @@ questions:
       - { text: Kilimandžáro, value: 5895 }
       - { text: Elbrus, value: 5642 }
       - { text: Vinson, value: 4892 }
-
   - id: poradie-rozloha
     type: order
     prompt: Zoraď štáty od najrozľahlejšieho.
@@ -498,7 +484,6 @@ questions:
       - { text: Austrália, value: 7741220 }
       - { text: India, value: 3287263 }
       - { text: Argentína, value: 2780400 }
-
   - id: poradie-rieky
     type: order
     prompt: Zoraď európske rieky od najdlhšej.
@@ -511,7 +496,6 @@ questions:
       - { text: Dunaj, value: 2850 }
       - { text: Dneper, value: 2201 }
       - { text: Rýn, value: 1233 }
-
   - id: poradie-oceany
     type: order
     prompt: Zoraď oceány od najväčšieho.
@@ -525,7 +509,6 @@ questions:
       - { text: Indický oceán, value: 70.6 }
       - { text: Južný oceán, value: 22.0 }
       - { text: Severný ľadový oceán, value: 15.6 }
-
   - id: obyvatelia-japonsko
     type: number
     prompt: Koľko obyvateľov má Japonsko?
@@ -537,7 +520,6 @@ questions:
     why: Podľa Svetovej banky za rok 2024 zhruba 124 miliónov.
     difficulty: 2
     source: "https://api.worldbank.org/v2/country/JPN;DEU/indicator/SP.POP.TOTL?format=json&date=2023:2024; https://en.wikipedia.org/wiki/List_of_countries_by_population_(United_Nations)"
-
   - id: obyvatelia-nemecko
     type: number
     prompt: Koľko obyvateľov má Nemecko?
@@ -549,7 +531,6 @@ questions:
     why: Podľa Svetovej banky za rok 2024 približne 83,5 milióna, čo je najviac v EÚ.
     difficulty: 1
     source: "https://api.worldbank.org/v2/country/JPN;DEU/indicator/SP.POP.TOTL?format=json&date=2023:2024; https://en.wikipedia.org/wiki/List_of_countries_by_population_(United_Nations)"
-
   - id: casove-pasma-rusko
     type: number
     prompt: Koľko časových pásiem má Rusko?
@@ -561,7 +542,6 @@ questions:
     why: Od Kaliningradu (UTC+2) po Kamčatku (UTC+12), dokopy 11 pásiem.
     difficulty: 2
     source: "https://www.timeanddate.com/time/zone/russia; https://en.wikipedia.org/wiki/Time_in_Russia"
-
   - id: clenovia-osn
     type: number
     prompt: Koľko členských štátov má Organizácia Spojených národov?
@@ -573,7 +553,6 @@ questions:
     why: OSN má 193 členských štátov.
     difficulty: 2
     source: "https://www.un.org/en/about-us; https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations"
-
   - id: vyska-burdz-chalifa
     type: number
     prompt: Aká vysoká je Burdž Chalífa v Dubaji, najvyššia budova sveta, v metroch?
@@ -585,7 +564,6 @@ questions:
     why: Architektonická výška je 828 m, po špičku antény asi 829,8 m.
     difficulty: 2
     source: "https://www.skyscrapercenter.com/building/burj-khalifa/3; https://en.wikipedia.org/wiki/Burj_Khalifa"
-
   - id: choice-machu-picchu
     type: choice
     prompt: V ktorej krajine leží inkské mesto Machu Picchu?
@@ -596,7 +574,6 @@ questions:
       - { text: "Bolívia", why: "Susedí s Peru, ale Machu Picchu v nej neleží." }
       - { text: "Ekvádor", why: "Inkovia tu tiež vládli, ale Machu Picchu je inde." }
       - { text: "Čile", why: "Inkská ríša sem zasahovala, no Machu Picchu v Čile nie je." }
-
   - id: choice-vlajka-taliansko
     type: choice
     prompt: Ktorý štát má vlajku zloženú z troch zvislých pruhov, zeleného, bieleho a červeného, bez akéhokoľvek znaku?
@@ -607,7 +584,6 @@ questions:
       - { text: "Maďarsko", why: "Má červeno-bielo-zelenú vlajku, ale pruhy sú vodorovné." }
       - { text: "Mexiko", why: "Pruhy sú rovnaké, no v strede má štátny znak s orlom." }
       - { text: "Írsko", why: "Zvislé pruhy, ale zelená, biela a oranžová." }
-
   - id: vlavo-jazda
     type: pick
     prompt: V ktorých štátoch jazdia autá po ľavej strane cesty?
@@ -645,7 +621,6 @@ questions:
         why: V pevninskej Číne sa jazdí vpravo, v Hongkongu a Macau vľavo.
       - text: Mexiko
         why: Pravostranná premávka.
-
   - id: dagen-h-rok
     type: number
     prompt: V ktorom roku Švédsko zo dňa na deň prešlo z ľavostrannej na pravostrannú premávku?
@@ -656,7 +631,6 @@ questions:
     why: Stalo sa to v nedeľu 3. septembra 1967 a akcia sa volala Dagen H.
     difficulty: 3
     source: "https://moneyweek.com/335527/3-september-1967-sweden-switches-to-driving-on-right-hand-side-of-the-road; https://en.wikipedia.org/wiki/Dagen_H"
-
   - id: casove-pasma-francuzsko
     type: number
     prompt: Koľko časových pásiem má Francúzsko, ak rátame aj zámorské územia?
@@ -668,7 +642,6 @@ questions:
     why: Rozhodujú ostrovy v Tichom a Indickom oceáne a v Karibiku; pevninské Francúzsko má jedno.
     difficulty: 3
     source: "https://www.timeanddate.com/time/country-with-the-most-time-zones.html; https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
-
   - id: najvyssia-hora-sveta
     type: number
     prompt: Aký vysoký je Mount Everest, najvyššia hora sveta, v metroch nad morom?
@@ -680,7 +653,6 @@ questions:
     why: Spoločné meranie Nepálu a Číny z roku 2020 dalo 8 848,86 m.
     difficulty: 1
     source: "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres; https://en.wikipedia.org/wiki/Mount_Everest"
-
   - id: staty-afriky
     type: number
     prompt: Koľko suverénnych štátov leží v Afrike?
@@ -692,7 +664,6 @@ questions:
     why: Je to takmer tretina všetkých členov OSN.
     difficulty: 2
     source: "https://www.worldatlas.com/articles/how-many-countries-are-in-africa.html; https://en.wikipedia.org/wiki/Africa"
-
   - id: poradie-pustatiny
     type: order
     prompt: Zoraď púšte od najrozľahlejšej.
@@ -705,7 +676,6 @@ questions:
       - { text: Arabská púšť, value: 2600000 }
       - { text: Gobi, value: 1300000 }
       - { text: Patagónska púšť, value: 670000 }
-
   - id: poradie-najmensie-staty
     type: order
     prompt: Zoraď štáty od najmenšieho.
@@ -720,7 +690,6 @@ questions:
       - { text: Nauru, value: 21 }
       - { text: San Maríno, value: 61 }
       - { text: Lichtenštajnsko, value: 160 }
-
   - id: umele-kanaly
     type: pick
     prompt: Ktoré z týchto vodných ciest vykopali ľudia ako umelé kanály?
@@ -748,7 +717,6 @@ questions:
         why: Prirodzený prieliv medzi Malajským polostrovom a Sumatrou.
       - text: Magellanov prieliv
         why: Prirodzený prieliv na južnom cípe Južnej Ameriky.
-
   - id: pohoria-azie
     type: pick
     prompt: Ktoré z týchto pohorí ležia v Ázii?
@@ -778,7 +746,6 @@ questions:
         why: Pohorie v severnej Afrike.
       - text: Apalačské pohorie
         why: Pohorie na východe Severnej Ameriky.
-
   - id: zeme-podla-osob
     type: pick
     prompt: Ktoré štáty majú názov odvodený od mena konkrétneho človeka alebo rodu?
@@ -808,7 +775,6 @@ questions:
         why: Po španielsky bohaté pobrežie.
       - text: Island
         why: Názov znamená krajina ľadu.
-
   - id: obklopene-staty
     type: pick
     prompt: Ktoré štáty sú celé obklopené územím jediného iného štátu?
@@ -836,7 +802,6 @@ questions:
         why: Hraničí s dvoma štátmi, Juhoafrickou republikou a Mozambikom.
       - text: Malta
         why: Ostrovný štát obklopený morom.
-
   - id: choice-dvojnasobne-vnutrozemsky
     type: choice
     prompt: Ktorý z týchto štátov je dvojnásobne vnútrozemský, teda obklopený len krajinami bez prístupu k moru?
@@ -847,7 +812,6 @@ questions:
       - { text: "Luxembursko", why: "Susedí aj s Belgickom a Francúzskom, ktoré more majú." }
       - { text: "Slovensko", why: "Susedí s Poľskom a Ukrajinou, ktoré k moru prístup majú." }
       - { text: "Maďarsko", why: "Susedí s Chorvátskom a Rumunskom, ktoré majú more." }
-
   - id: choice-tri-hlavne-mesta
     type: choice
     prompt: Ktorý z týchto štátov má tri hlavné mestá, pre vládu, parlament a súdnictvo?
@@ -858,7 +822,6 @@ questions:
       - { text: "Bolívia", why: "Má dve: ústavným je Sucre a sídlom vlády La Paz." }
       - { text: "Holandsko", why: "Hlavné mesto je Amsterdam, vláda a parlament sídlia v Haagu." }
       - { text: "Srí Lanka", why: "Úradným hlavným mestom je Šrí Džajavardanapura Kotte, Colombo je obchodné centrum." }
-
   - id: choice-stara-hlavne-mjanmarsko
     type: choice
     prompt: Ktoré mesto bolo hlavným mestom Mjanmarska predtým, než vláda postavila Naypyidaw a presunula tam hlavné mesto?
@@ -869,7 +832,6 @@ questions:
       - { text: "Mandalaj", why: "Bolo kráľovským hlavným mestom v 19. storočí, nie však pred Naypyidaw." }
       - { text: "Bagan", why: "Stredoveké chrámové mesto." }
       - { text: "Bangkok", why: "Hlavné mesto susedného Thajska." }
-
   - id: choice-najvacsi-ostrov
     type: choice
     prompt: Ktorý je najväčší ostrov sveta, ak sa Austrália počíta ako kontinent?
@@ -882,171 +844,3 @@ questions:
       - { text: "Madagaskar", why: "Štvrtý najväčší ostrov sveta." }
 
   # ---------------------------------------------------------------- map
-  - id: mapa-reykjavik
-    type: map
-    map: europe
-    prompt: "Kde leží Reykjavík?"
-    place: "Reykjavík"
-    lat: 64.1475
-    lon: -21.935
-    difficulty: 1
-    why: "Na juhozápade Islandu. Je to najsevernejšie hlavné mesto nezávislého štátu na svete."
-    source: "https://www.ebsco.com/research-starters/geography-and-cartography/reykjavik-iceland; https://www.wikidata.org/wiki/Q1764"
-  - id: mapa-santorini
-    type: map
-    map: europe
-    prompt: "Kde leží Santorini?"
-    place: "Santorini"
-    lat: 36.415
-    lon: 25.4325
-    difficulty: 2
-    why: "V Egejskom mori severne od Kréty. Je to zvyšok sopky, ktorú asi pred 3 600 rokmi roztrhal obrovský výbuch."
-    source: "https://science.nasa.gov/earth/earth-observatory/santorini-volcano-greece-8872/; https://science.nasa.gov/earth/earth-observatory/santorini-greece-88926/; https://www.wikidata.org/wiki/Q129296"
-  - id: mapa-loch-ness
-    type: map
-    map: europe
-    prompt: "Kde je jazero Loch Ness?"
-    place: "Loch Ness"
-    lat: 57.3
-    lon: -4.45
-    difficulty: 1
-    why: "V Škótsku. Je v ňom viac vody než vo všetkých jazerách Anglicka a Walesu dokopy, takže príšera má kde plávať."
-    source: "https://www.nature.scot/landscapes-and-habitats/habitat-types/lochs-rivers-and-wetlands/freshwater-lochs; https://www.wikidata.org/wiki/Q49650"
-  - id: mapa-gibraltarsky-prieliv
-    type: map
-    map: europe
-    prompt: "Kde je Gibraltársky prieliv?"
-    place: "Gibraltársky prieliv"
-    lat: 35.9739
-    lon: -5.5161
-    difficulty: 1
-    why: "Spája Atlantik so Stredozemným morom a v najužšom mieste delí Európu od Afriky len 14 km."
-    source: "https://science.nasa.gov/earth/earth-observatory/blooming-gibraltar-90058/; https://www.wikidata.org/wiki/Q36124"
-  - id: mapa-bajkal
-    type: map
-    map: world
-    prompt: "Kde leží jazero Bajkal?"
-    place: "Bajkal"
-    lat: 53.3028
-    lon: 108.0047
-    difficulty: 2
-    why: "Na juhovýchode Sibíri. Najhlbšie jazero sveta drží asi pätinu všetkej nezamrznutej povrchovej sladkej vody na Zemi."
-    source: "https://whc.unesco.org/en/list/754/; https://www.wikidata.org/wiki/Q5513"
-  - id: mapa-atacama
-    type: map
-    map: world
-    prompt: "Kde je púšť Atacama?"
-    place: "Atacama"
-    lat: -24.5
-    lon: -69.25
-    tolerance: 500
-    difficulty: 2
-    why: "Na severe Čile popri Andách. Niekde tam neprší vôbec, no po výdatnom daždi vie púšť rozkvitnúť."
-    source: "https://science.nasa.gov/earth/earth-observatory/atacama-greening-144989/; https://www.wikidata.org/wiki/Q47141"
-  - id: mapa-timbuktu
-    type: map
-    map: world
-    prompt: "Kde leží Timbuktu?"
-    place: "Timbuktu"
-    lat: 16.7733
-    lon: -2.9994
-    difficulty: 3
-    why: "V Mali pri bráne do Sahary. Dnes symbol konca sveta, no v časoch slávy tu bolo 180 koránových škôl."
-    source: "https://whc.unesco.org/en/list/119/; https://www.wikidata.org/wiki/Q9427"
-  - id: mapa-galapagy
-    type: map
-    map: world
-    prompt: "Kde ležia Galapágy?"
-    place: "Galapágy"
-    lat: -0.6667
-    lon: -90.55
-    difficulty: 2
-    why: "V Tichom oceáne asi 1 000 km od pobrežia Ekvádoru, ktorému patria. Tamojšie zvieratá inšpirovali Darwinovu teóriu evolúcie."
-    source: "https://whc.unesco.org/en/list/1/; https://www.wikidata.org/wiki/Q38095"
-  - id: mapa-kilimandzaro
-    type: map
-    map: world
-    prompt: "Kde stojí Kilimandžáro?"
-    place: "Kilimandžáro"
-    lat: -3.0667
-    lon: 37.3592
-    difficulty: 1
-    why: "V Tanzánii. So svojimi 5 895 metrami je to najvyšší bod Afriky."
-    source: "https://whc.unesco.org/en/list/403/; https://www.wikidata.org/wiki/Q7296"
-  - id: mapa-mauricius
-    type: map
-    map: world
-    prompt: "Kde leží Maurícius?"
-    place: "Maurícius"
-    lat: -20.2
-    lon: 57.5
-    difficulty: 3
-    why: "V Indickom oceáne východne od Madagaskaru. Bol to jediný domov vtáka dodo, kým tam neprišli ľudia."
-    source: "https://www.ebsco.com/research-starters/geography-and-cartography/mauritius; https://learningzone.oumnh.ox.ac.uk/dodo; https://www.wikidata.org/wiki/Q1027"
-  - id: krajina-moldavsko
-    type: country
-    map: europe
-    country: "MD"
-    prompt: "Kde leží Moldavsko?"
-    difficulty: 2
-    asOf: "2026"
-    why: "Vo vnútrozemí medzi Rumunskom a Ukrajinou. V pivniciach Mileștii Mici tam leží viac než milión a pol fliaš vína, čo stačilo na Guinnessov rekord."
-    source: "https://www.fao.org/3/ca0329en/CA0329EN.pdf; https://www.nationalgeographic.com/travel/article/worlds-largest-wine-cellar; https://www.guinnessworldrecords.com/world-records/largest-wine-cellar-by-number-of-bottles"
-  - id: krajina-severne-macedonsko
-    type: country
-    map: europe
-    country: "MK"
-    prompt: "Kde leží Severné Macedónsko?"
-    difficulty: 2
-    why: "Na Balkáne, kde susedí s Albánskom a Gréckom. Delí sa o Ohridské jazero, ktoré patrí k najstarším na Zemi."
-    source: "https://science.nasa.gov/earth/earth-observatory/a-pair-of-ancient-lakes-150360; https://www.bbc.com/news/world-europe-17550407"
-  - id: krajina-litva
-    type: country
-    map: europe
-    country: "LT"
-    prompt: "Kde leží Litva?"
-    difficulty: 2
-    why: "Pri Baltskom mori medzi Lotyšskom a Poľskom. Na Hore krížov pri meste Šiauliai je vyše 100 000 krížov a iných náboženských predmetov."
-    source: "https://www.fao.org/3/ca0328en/CA0328EN.pdf; https://www.nationalgeographic.com/travel/article/things-to-do-hill-of-crosses-religious-tourism"
-  - id: krajina-laos
-    type: country
-    map: world
-    country: "LA"
-    prompt: "Kde leží Laos?"
-    difficulty: 2
-    why: "Vo vnútrozemí juhovýchodnej Ázie medzi Thajskom a Vietnamom. Na Planine džbánov tam stoja kamenné nádoby vysoké až takmer tri metre."
-    source: "https://www.fao.org/3/ca0397en/CA0397EN.pdf; https://archaeology.org/issues/online/features/plain-of-jars/"
-  - id: krajina-paraguaj
-    type: country
-    map: world
-    country: "PY"
-    prompt: "Kde leží Paraguaj?"
-    difficulty: 2
-    asOf: "2026"
-    why: "Vo vnútrozemí Južnej Ameriky medzi Brazíliou, Argentínou a Bolíviou. Jeho vlajka má vpredu iný znak než vzadu, takže nakresliť ju znamená nakresliť dve."
-    source: "https://www.fao.org/3/ca0443es/CA0443ES.pdf; https://www.crwflags.com/fotw/flags/py.html"
-  - id: krajina-kirgizsko
-    type: country
-    map: world
-    country: "KG"
-    prompt: "Kde leží Kirgizsko?"
-    difficulty: 3
-    why: "V Strednej Ázii medzi Kazachstanom a Čínou. Slané horské jazero Issyk-Kuľ tu v zime obyčajne nezamrzne a jeho meno znamená „teplé jazero“."
-    source: "https://www.fao.org/3/ca0367en/CA0367EN.pdf; https://www.copernicus.eu/en/media/image-day-gallery/extreme-cold-weather-freezes-issyk-kul-lake"
-  - id: krajina-papua-nova-guinea
-    type: country
-    map: world
-    country: "PG"
-    prompt: "Kde leží Papua-Nová Guinea?"
-    difficulty: 1
-    asOf: "2026"
-    why: "Severne od Austrálie, na východe ostrova Nová Guinea a priľahlých ostrovoch. Má vyše 850 pôvodných jazykov, takže tlmočník sa tu zíde."
-    source: "https://www.worldbank.org/en/country/png/overview; https://www.fao.org/3/ca0404en/CA0404EN.pdf"
-  - id: krajina-nikaragua
-    type: country
-    map: world
-    country: "NI"
-    prompt: "Kde leží Nikaragua?"
-    difficulty: 3
-    why: "V Strednej Amerike medzi Hondurasom a Kostarikou. Do jazera Nikaragua sa z mora po riekach dostávajú žraloky býčie."
-    source: "https://www.fao.org/3/ca0421es/CA0421ES.pdf; https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bull-shark/"
