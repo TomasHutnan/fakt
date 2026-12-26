@@ -99,6 +99,25 @@ At least 4 items with distinct values; the game uses 4–5 of them. About half o
     - { text: Ondava, why: ... }
 ```
 
+### map — put a pin on a blank map
+
+Maps: `slovakia`, `europe`, `world` (no names, only borders). Closest pin wins, like a number guess.
+
+```yaml
+- id: kde-je-krivan
+  type: map
+  map: slovakia         # use the smallest map that fits; on a phone one pixel of the world map is about 100 km
+  prompt: Kde leží Kriváň?
+  place: Kriváň         # shown at the right spot afterwards
+  lat: 49.1628
+  lon: 19.9994
+  tolerance: 15         # optional, km that still count as spot on; default 15 / 120 / 400 by map,
+                        # more for large things (a desert, a country)
+  why: Vrch vo Vysokých Tatrách.
+```
+
+Ask about things people know of but cannot place. Coordinates from Wikidata; check that the pin lands where the source says.
+
 ## Writing guide
 
 - **Slovak, natural and correct.** Diacritics always. Sentence case. No full stop after options.

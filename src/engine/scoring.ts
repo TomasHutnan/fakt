@@ -1,4 +1,5 @@
-import { chainFound, type ChainCard, type NumberCard, type OrderCard, type PickCard } from "./cards.ts";
+import { chainFound, type ChainCard, type MapCard, type NumberCard, type OrderCard, type PickCard } from "./cards.ts";
+import { distanceKm, type LatLon } from "./geo.ts";
 
 // All point values live here so they can be tuned after playtests.
 
@@ -8,7 +9,7 @@ export const POINTS = {
   orderPerfectBonus: 0,
   choice: 4,
   numberSoloMax: 6,
-  /** Ranked points for number guesses with 2+ players: 1st, 2nd, 3rd. */
+  /** Ranked points for number and map guesses with 2+ players: 1st, 2nd, 3rd. */
   numberRanked: [5, 3, 1],
   numberWithinToleranceBonus: 2,
 } as const;
@@ -64,12 +65,24 @@ export function numberError(card: Pick<NumberCard, "answer" | "scale" | "toleran
   return Math.abs(guess - card.answer) / card.tolerance;
 }
 
-/** Solo: full points within tolerance, falling to 0 at ten times the tolerance. */
+/** Map pins: distance in tolerance units, so they score like number guesses. */
+export function mapError(card: Pick<MapCard, "lat" | "lon" | "tolerance">, at: LatLon | null): number {
+  return at ? distanceKm(card, at) / card.tolerance : Infinity;
+}
+
 export function numberSoloPoints(card: NumberCard, guess: number): number {
-  const e = numberError(card, guess);
+  return soloPoints(numberError(card, guess));
+}
+
+/** Solo: full points within tolerance, falling to 0 at ten times the tolerance. */
+export function soloPoints(e: number): number {
   if (e <= 1) return POINTS.numberSoloMax;
   if (e >= 10) return 0;
   return Math.round(POINTS.numberSoloMax * (1 - Math.log10(e)));
+}
+
+export function numberRankedPoints(card: NumberCard, guesses: number[]): number[] {
+  return rankedPoints(guesses.map((g) => numberError(card, g)));
 }
 
 /**
@@ -77,8 +90,7 @@ export function numberSoloPoints(card: NumberCard, guess: number): number {
  * scores, however far off; other guesses ten or more times the tolerance away score
  * nothing. Within tolerance earns a bonus.
  */
-export function numberRankedPoints(card: NumberCard, guesses: number[]): number[] {
-  const errors = guesses.map((g) => numberError(card, g));
+export function rankedPoints(errors: number[]): number[] {
   return errors.map((e) => {
     if (!Number.isFinite(e)) return 0;
     const rank = errors.filter((other) => other < e).length;
