@@ -1,0 +1,537 @@
+id: co-je-v-tom
+title: "What's in it?"
+description: "What well-known dishes from Slovakia, Czechia and the rest of the world are made of, and where they come from."
+category: jedlo
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+questions:
+  - id: bryndzove-halusky-suroviny
+    basis: "5e9d119f"
+    adapted: "The prompt describes the dish for foreign players and uses the name halušky alone, because the full name contains one of the answers."
+    type: pick
+    prompt: "What goes into the classic version of Slovakia's national dish, halušky (small boiled dumplings), toppings included?"
+    difficulty: 2
+    source: "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-slovakia; https://foodperestroika.com/2016/07/06/bryndzove-halusky-slovakias-national-dish/; https://sk.wikipedia.org/wiki/Bryndzové_halušky"
+    correct:
+      - { text: "raw potatoes", why: "Finely grated, they are the base of the dough." }
+      - { text: "flour", why: "It holds the dough together." }
+      - { text: "salt", why: "It goes into the dough and into the cooking water." }
+      - { text: "bryndza (soft sheep's cheese)", why: "Without it they would be just plain dumplings; it is mixed in while they are hot." }
+      - { text: "bacon", why: "Fried and put on top, together with its fat." }
+    wrong:
+      - { text: "sauerkraut", why: "Halušky with sauerkraut are called strapačky, a different dish." }
+      - { text: "quark (curd cheese)", why: "Quark usually goes into sweet dumplings, not this dish." }
+      - { text: "oštiepok (smoked cheese)", why: "This smoked cheese is not used; the dish calls for bryndza." }
+      - { text: "ham", why: "Bacon goes on top, not ham." }
+      - { text: "poppy seeds", why: "Poppy seeds go on sweet dumplings, not on these." }
+      - { text: "Parmesan", why: "An Italian cheese for pasta, not part of the Slovak classic." }
+      - { text: "semolina", why: "The dough is made of flour and potatoes; semolina goes into porridge or other dumplings." }
+
+  - id: segedinsky-gulas-suroviny
+    basis: "bba0a25e"
+    type: pick
+    prompt: "What goes into a classic Szeged goulash (segedínský guláš), a stew much loved in Czechia and Slovakia?"
+    difficulty: 3
+    source: "https://sita.sk/byvaniehrou/zabudnite-na-polotovary-pravy-segedinsky-gulas-ako-od-babicky/; https://sk.wikipedia.org/wiki/Segedínsky_guláš"
+    note: "Also https://cs.wikipedia.org/wiki/Segedínský_guláš"
+    correct:
+      - { text: "pork", why: "It is made mostly with pork, from the shoulder or belly." }
+      - { text: "sauerkraut", why: "The main ingredient; without it, it is not this dish." }
+      - { text: "onion", why: "It is softened at the start of cooking." }
+      - { text: "ground sweet paprika", why: "It gives colour and flavour, as in other goulashes." }
+      - { text: "caraway seeds", why: "A pinch of them belongs in the classic recipe." }
+      - { text: "cooking cream", why: "Added at the end, it makes the sauce creamy." }
+    wrong:
+      - { text: "dried mushrooms", why: "Those belong in kapustnica, the Slovak Christmas sauerkraut soup, not in this stew." }
+      - { text: "prunes", why: "Typical of kapustnica, the Christmas soup, but not used here." }
+      - { text: "rice", why: "It is served with dumplings or bread; there is no rice in it." }
+      - { text: "beans", why: "Beans belong in bean soup; this stew is all about cabbage." }
+      - { text: "green peas", why: "They do not appear in the recipe." }
+      - { text: "sweetcorn", why: "It has no place in this stew." }
+
+  - id: svieckova-suroviny
+    basis: "b174af91"
+    adapted: "The prompt describes the dish for foreign players without naming its meat or sauce ingredients; the garnish reason no longer mentions cream, which is one of the answers."
+    type: pick
+    prompt: "What goes into Czech svíčková, a festive classic of meat in a thick sauce, or is served with it on the plate?"
+    difficulty: 3
+    source: "https://www.ceskatelevize.cz/porady/10084897100-kluci-v-akci/1137-recepty/683-hovezi-svickova-na-smetane/; https://cs.wikipedia.org/wiki/Svíčková_na_smetaně"
+    note: "Also https://sk.wikipedia.org/wiki/Sviečkovica_na_smotane"
+    correct:
+      - { text: "beef", why: "A cut from the hindquarter is used, often larded with fatback." }
+      - { text: "carrot", why: "A main part of the vegetable base that becomes the sauce." }
+      - { text: "celeriac", why: "Stewed with other root vegetables and blended into the sauce." }
+      - { text: "parsley root", why: "It gives the sauce its typical aroma." }
+      - { text: "cream", why: "The dish's full Czech name says it is made with it." }
+      - { text: "lingonberries or cranberries", why: "Served on a slice of lemon as the finishing touch." }
+      - { text: "bread dumplings", why: "The classic side dish." }
+    wrong:
+      - { text: "sauerkraut", why: "That goes with Szeged goulash or into Christmas sauerkraut soup, not with this." }
+      - { text: "tomato purée", why: "Sweet tomato sauce is another Czech classic; this one is made of vegetables and cream." }
+      - { text: "dill", why: "Dill makes dill sauce, a different dish." }
+      - { text: "dried mushrooms", why: "Mushroom sauce is another dish; they do not go into this one." }
+      - { text: "ground hot paprika", why: "Paprika belongs in goulash; this sauce has none." }
+      - { text: "rice", why: "It comes with dumplings, not rice." }
+
+  - id: carbonara-suroviny
+    basis: "a0ec6303"
+    type: pick
+    prompt: "What goes into carbonara according to the classic recipe given by the Italian Academy of Cuisine (Accademia Italiana della Cucina)?"
+    difficulty: 2
+    source: "https://tg24.sky.it/salute-e-benessere/approfondimenti/carbonara-ricetta-originale.html; https://en.wikipedia.org/wiki/Carbonara"
+    correct:
+      - { text: "eggs or egg yolks", why: "With the hot pasta they form a creamy sauce." }
+      - { text: "pecorino", why: "A sheep's cheese grated into the sauce." }
+      - { text: "guanciale", why: "Cured pork cheek, the traditional meat of carbonara." }
+      - { text: "black pepper", why: "Part of the recipe; it gives the sauce its bite." }
+      - { text: "spaghetti", why: "The classic name is \"spaghetti alla carbonara\"." }
+    wrong:
+      - { text: "cream", why: "Italians avoid it in carbonara because it masks the original flavour." }
+      - { text: "green peas", why: "Not in the classic recipe, which has only a few ingredients." }
+      - { text: "mushrooms", why: "Not in the classic recipe, which has only a few ingredients." }
+      - { text: "ham", why: "The tradition is pork cheek, not ham." }
+      - { text: "broccoli", why: "There are no vegetables in a classic carbonara." }
+      - { text: "leek", why: "There are no vegetables in a classic carbonara." }
+
+  - id: paella-valenciana-suroviny
+    basis: "097836d0"
+    type: pick
+    prompt: "What goes into a traditional paella valenciana, the one Valencians consider the only real paella?"
+    difficulty: 2
+    source: "https://www.spain.info/es/receta/paella/; https://www.visitvalencia.com/que-hacer-valencia/gastronomia/que-comer-valencia/receta-paella-valenciana; https://en.wikipedia.org/wiki/Paella"
+    correct:
+      - { text: "rice", why: "The base of the whole dish." }
+      - { text: "rabbit", why: "A main meat of Valencian paella." }
+      - { text: "chicken", why: "A classic in Valencian paella." }
+      - { text: "saffron", why: "It traditionally gives the dish its yellow colour." }
+      - { text: "green beans", why: "Flat green beans (ferradura) belong in the Valencian version." }
+      - { text: "olive oil", why: "The base of the dish is browned in it in the pan." }
+      - { text: "tomatoes", why: "Grated and fried into the base." }
+    wrong:
+      - { text: "prawns", why: "Seafood belongs in seafood paella, not in the Valencian one." }
+      - { text: "mussels", why: "They belong in seafood paella, not in the Valencian one." }
+      - { text: "squid", why: "Seafood does not go into Valencian paella." }
+      - { text: "salmon", why: "Fish does not belong in Valencian paella." }
+      - { text: "cheese", why: "No cheese belongs in paella." }
+
+  - id: tiramisu-suroviny
+    basis: "9e51f763"
+    type: pick
+    prompt: "What is a classic tiramisu made of?"
+    difficulty: 1
+    source: "https://www.dissapore.com/ricette/tiramisu-veneto/; https://en.wikipedia.org/wiki/Tiramisu"
+    correct:
+      - { text: "ladyfingers (savoiardi)", why: "The long sponge biscuits form the layers of the dessert." }
+      - { text: "coffee", why: "The layers are soaked in it; \"tirami su\" means \"pick me up\"." }
+      - { text: "mascarpone", why: "This Italian soft cheese is the base of the cream." }
+      - { text: "egg yolks", why: "They are whisked into the cream." }
+      - { text: "sugar", why: "It sweetens the cream." }
+      - { text: "cocoa", why: "Dusted on top." }
+    wrong:
+      - { text: "quark (curd cheese)", why: "A quark cream is a home-made substitute; the classic uses mascarpone." }
+      - { text: "ricotta", why: "An Italian cheese, but tiramisu takes mascarpone." }
+      - { text: "strawberries", why: "Fruit versions are variations; the classic is made with coffee." }
+      - { text: "gelatine", why: "The cream is made without gelatine." }
+      - { text: "bananas", why: "There is no fruit in the classic recipe." }
+      - { text: "custard", why: "A custard-based filling is a cheap imitation." }
+
+  - id: musaka-suroviny
+    basis: "1c174b90"
+    adapted: "The prompt no longer says \"with béchamel\", because béchamel is one of the answers."
+    type: pick
+    prompt: "What goes into a classic Greek moussaka?"
+    difficulty: 2
+    source: "https://secretgreek.com/moussaka-a-multi-layered-origin-story/; https://en.wikipedia.org/wiki/Moussaka"
+    correct:
+      - { text: "aubergine", why: "Fried slices form the bottom layer." }
+      - { text: "minced meat (lamb or beef)", why: "The middle layer, most often lamb or beef." }
+      - { text: "tomatoes", why: "Simmered into the sauce." }
+      - { text: "onion", why: "Softened at the start." }
+      - { text: "béchamel", why: "The top layer, baked until golden." }
+      - { text: "cinnamon", why: "A pinch of it, or of nutmeg, gives the filling its typical flavour." }
+    wrong:
+      - { text: "pasta", why: "Baked pasta with meat and béchamel is pastitsio, another Greek dish." }
+      - { text: "sauerkraut", why: "It has no place in moussaka." }
+      - { text: "rice", why: "Moussaka is layers of aubergine and meat, with no rice." }
+      - { text: "mozzarella", why: "The top is béchamel, not mozzarella." }
+      - { text: "sweetcorn", why: "It has no place in moussaka." }
+
+  - id: pho-suroviny
+    basis: "3be98b4c"
+    type: pick
+    prompt: "What goes into Vietnamese phở soup (the beef version) or its broth?"
+    difficulty: 3
+    source: "https://thewoksoflife.com/pho-vietnamese-noodle-soup/; https://en.wikipedia.org/wiki/Pho"
+    correct:
+      - { text: "rice noodles", why: "Flat bánh phở noodles are cooked separately and covered with broth." }
+      - { text: "beef bones", why: "Boiled for hours to make a fragrant broth." }
+      - { text: "star anise", why: "A typical spice of the broth." }
+      - { text: "cinnamon", why: "A stick is toasted with other spices and simmered in the broth." }
+      - { text: "charred ginger", why: "Charred over a flame, then added to the broth." }
+      - { text: "charred onion", why: "First blackened, then boiled in the broth." }
+      - { text: "cloves", why: "One of the toasted spices in the broth." }
+    wrong:
+      - { text: "coconut milk", why: "Phở broth is clear; coconut milk is more at home in Thai curries." }
+      - { text: "wheat egg noodles", why: "Phở has rice noodles, not wheat ones." }
+      - { text: "peanut butter", why: "It does not belong in phở." }
+      - { text: "cream", why: "The broth is clear, with no dairy." }
+      - { text: "curry paste", why: "Phở is not a curry; its aroma comes from toasted spices and ginger." }
+
+  - id: sushi-druhy
+    basis: "89082dc7"
+    type: pick
+    prompt: "Which of these Japanese foods are kinds of sushi?"
+    difficulty: 2
+    source: "https://www.japan.travel/en/guide/sushi-in-japan/; https://www.japan-guide.com/e/e2038.html; https://en.wikipedia.org/wiki/Sushi"
+    correct:
+      - { text: "nigiri", why: "A ball of rice topped with a slice of fish, the best-known kind of sushi." }
+      - { text: "maki", why: "Tightly rolled sushi made on a bamboo mat." }
+      - { text: "temaki", why: "A cone of nori eaten with your hands." }
+      - { text: "chirashi", why: "A bowl of sushi rice with fish on top, no rolling needed." }
+      - { text: "inari", why: "A pouch of deep-fried tofu filled with sushi rice." }
+      - { text: "oshizushi", why: "Pressed sushi: rice and fish are squeezed in a box." }
+    wrong:
+      - { text: "sashimi", why: "Just raw seafood without sushi rice; often confused with sushi." }
+      - { text: "tempura", why: "Vegetables or prawns fried in batter." }
+      - { text: "gyoza", why: "Filled dumplings that came to Japan from China." }
+      - { text: "yakitori", why: "Grilled chicken skewers." }
+      - { text: "udon", why: "Thick wheat noodles." }
+      - { text: "mochi", why: "Sticky rice cakes, often sweet." }
+
+  - id: jedlo-hlavna-surovina
+    basis: "669ebcb5"
+    type: pick
+    prompt: "Which of these pairs give the dish and its main ingredient correctly?"
+    difficulty: 2
+    source: "https://nahuatl.wired-humanities.org/content/ahuacamolli; https://www.japan-guide.com/e/e2045.html; https://www.spain.info/en/top/most-famous-spanish-food-recipes/; https://ich.unesco.org/en/RL/culture-of-ukrainian-borscht-cooking-01852; https://www.healthline.com/nutrition/is-hummus-healthy"
+    note: "Also en.wikipedia Guacamole, Borscht, Tofu, Gazpacho, Hummus"
+    correct:
+      - { text: "guacamole – avocado", why: "A Mexican dip; the name comes from Nahuatl and means \"avocado sauce\"." }
+      - { text: "borscht – beetroot", why: "Ukrainian borscht is made with stock and beetroot (or other beets, or fermented beet juice)." }
+      - { text: "tofu – soya beans", why: "Soya bean curd pressed into blocks, much like cheese." }
+      - { text: "gazpacho – tomatoes", why: "A cold Andalusian soup of blended raw vegetables, mainly tomatoes." }
+      - { text: "hummus – chickpeas", why: "A dip of blended chickpeas with sesame paste." }
+    wrong:
+      - { text: "hummus – lentils", why: "Hummus is made from chickpeas, not lentils." }
+      - { text: "tofu – rice", why: "Tofu is made from soya; it is just often served with rice." }
+      - { text: "tofu – chickpeas", why: "Tofu is made from soya beans, not chickpeas." }
+      - { text: "guacamole – green peas", why: "Real guacamole is made from avocado; peas do not belong in it." }
+      - { text: "gazpacho – pumpkin", why: "Gazpacho is tomato-based; pumpkin does not go into it." }
+      - { text: "gazpacho – potatoes", why: "Its base is raw vegetables, mainly tomatoes, not potatoes." }
+
+  - id: hummus-suroviny
+    basis: "6c4d2afe"
+    type: pick
+    prompt: "What is classic hummus made of?"
+    difficulty: 1
+    source: "https://www.healthline.com/nutrition/is-hummus-healthy; https://en.wikipedia.org/wiki/Hummus"
+    correct:
+      - { text: "chickpeas", why: "The main ingredient, cooked and blended into a smooth dip." }
+      - { text: "tahini", why: "This ground sesame paste gives the dip its smoothness and nutty taste." }
+      - { text: "lemon juice", why: "It gives hummus a fresh tang." }
+      - { text: "garlic", why: "One of the basic ingredients." }
+      - { text: "olive oil", why: "Blended into the dip and often poured over the top." }
+    wrong:
+      - { text: "peanut butter", why: "Not part of classic hummus and no substitute for sesame paste." }
+      - { text: "yoghurt", why: "Hummus is dairy-free; its creaminess comes from sesame paste." }
+      - { text: "avocado", why: "That is guacamole." }
+      - { text: "lentils", why: "Hummus is made from chickpeas, not lentils." }
+      - { text: "sour cream", why: "Hummus is dairy-free." }
+      - { text: "aubergine", why: "The aubergine dip is baba ghanoush." }
+
+  - id: caesar-povodny
+    basis: "b83775ed"
+    type: pick
+    prompt: "What was in the first Caesar salad, created by Caesar Cardini in 1924?"
+    difficulty: 3
+    source: "https://www.ripleys.com/stories/caesar-salad; https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad; https://en.wikipedia.org/wiki/Caesar_salad"
+    correct:
+      - { text: "romaine lettuce", why: "The whole leaves were originally eaten by hand." }
+      - { text: "croutons", why: "Toasted garlic croutons are added to the leaves." }
+      - { text: "Parmesan", why: "The grated cheese is part of the original version too." }
+      - { text: "egg", why: "A briefly cooked (coddled) egg made the dressing creamy." }
+      - { text: "olive oil", why: "The base of the dressing." }
+      - { text: "Worcestershire sauce", why: "It was there to give the dressing a salty, fishy taste." }
+    wrong:
+      - { text: "anchovies", why: "Common today, but by many accounts it was Cardini's brother Alex who added them; Caesar did not care for them." }
+      - { text: "grilled chicken", why: "Chicken is a later variation; the original had no meat." }
+      - { text: "bacon", why: "Meat only got into the salad in later variations." }
+      - { text: "mayonnaise", why: "Modern dressings are often based on it, but the original had none." }
+
+  - id: pizza-margherita-eu
+    basis: "a2505cb9"
+    type: pick
+    prompt: "Under the EU rules for protected Pizza Napoletana, what goes on a Margherita pizza or into its dough?"
+    difficulty: 2
+    source: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32010R0097"
+    correct:
+      - { text: "peeled tomatoes", why: "Spread over the dough in a spiral motion." }
+      - { text: "mozzarella", why: "Mozzarella di Bufala Campana or Mozzarella TSG, 80 to 100 g per pizza." }
+      - { text: "fresh basil", why: "A few fresh leaves on top add the green of the Italian flag's colours." }
+      - { text: "extra virgin olive oil", why: "4 to 5 g is drizzled on from the centre outwards." }
+      - { text: "salt", why: "It goes into the dough and on top of the pizza." }
+      - { text: "yeast", why: "Brewer's yeast goes into the dough with flour and water." }
+    wrong:
+      - { text: "oregano", why: "Oregano and garlic belong on the Neapolitan Marinara, not the Margherita." }
+      - { text: "garlic", why: "It belongs on a Marinara, not a Margherita." }
+      - { text: "ham", why: "A Margherita has no meat." }
+      - { text: "Edam", why: "The cheese is mozzarella, not Edam." }
+      - { text: "mushrooms", why: "They do not belong on a Margherita." }
+      - { text: "sweetcorn", why: "It does not belong on a classic Neapolitan pizza." }
+      - { text: "olives", why: "They are not in the rules for the Margherita." }
+
+  - id: grecky-salat-suroviny
+    basis: "679fdf93"
+    type: pick
+    prompt: "What goes into a classic Greek salad (horiatiki) as it is made in Greece?"
+    difficulty: 2
+    source: "https://www.getgreece.com/recipes/horiatiki; https://en.wikipedia.org/wiki/Greek_salad"
+    correct:
+      - { text: "tomatoes", why: "Cut into irregular wedges." }
+      - { text: "cucumber", why: "Cut into thick half-moons." }
+      - { text: "onion", why: "Cut into thin rings." }
+      - { text: "feta", why: "A thick slab of white cheese on top, not crumbled." }
+      - { text: "olives", why: "Typically Kalamata." }
+      - { text: "oregano", why: "Dried Greek oregano gives the salad its typical aroma." }
+      - { text: "olive oil", why: "The vegetable juices mixed with it are mopped up with bread." }
+    wrong:
+      - { text: "lettuce", why: "A real horiatiki has no lettuce, even though it is called a salad." }
+      - { text: "mozzarella", why: "The cheese is feta." }
+      - { text: "sweetcorn", why: "It has no place in horiatiki." }
+      - { text: "croutons", why: "Those belong in a Caesar salad." }
+      - { text: "boiled egg", why: "It does not belong in a Greek salad." }
+      - { text: "tuna", why: "There is no fish in a classic horiatiki." }
+
+  - id: pesto-genovese-suroviny
+    basis: "89dcad60"
+    type: pick
+    prompt: "What goes into a traditional pesto alla genovese?"
+    difficulty: 2
+    source: "https://www.italia.it/it/liguria/cosa-fare/pesto-alla-genovese; https://en.wikipedia.org/wiki/Pesto"
+    correct:
+      - { text: "basil", why: "Genoese basil with protected designation of origin (PDO) is the main ingredient." }
+      - { text: "pine nuts", why: "The traditional nut, crushed in a mortar." }
+      - { text: "garlic", why: "Crushed in a mortar together with salt." }
+      - { text: "extra virgin olive oil", why: "It binds everything into a paste." }
+      - { text: "Parmesan", why: "A hard grated cheese made from cow's milk." }
+      - { text: "pecorino", why: "A sharper cheese made from sheep's milk." }
+    wrong:
+      - { text: "almonds", why: "Almonds and tomatoes go into Sicilian pesto alla trapanese." }
+      - { text: "sun-dried tomatoes", why: "Red pestos are other variations; the Genoese one is green." }
+      - { text: "spinach", why: "Traditional pesto owes its green colour to basil alone." }
+      - { text: "cream", why: "It does not belong in traditional pesto." }
+      - { text: "rocket", why: "Rocket pesto is a modern variation." }
+      - { text: "cashew nuts", why: "A substitute for pine nuts outside Italy." }
+
+  - id: japonske-jedla
+    basis: "579b18de"
+    type: pick
+    prompt: "Which of these dishes belong to Japanese cuisine?"
+    difficulty: 2
+    source: "https://www.japan-guide.com/e/e2035.html; https://www.japan-guide.com/e/e2316.html; https://en.wikipedia.org/wiki/List_of_Japanese_dishes"
+    correct:
+      - { text: "tempura", why: "The Portuguese brought deep-frying in batter to Japan in the 16th century." }
+      - { text: "okonomiyaki", why: "A savoury pancake cooked on a griddle with seafood, vegetables or meat." }
+      - { text: "takoyaki", why: "Balls of batter with pieces of octopus, a street food." }
+      - { text: "sukiyaki", why: "Thin slices of meat and vegetables in a sweet soy sauce, cooked at the table and dipped in raw egg." }
+      - { text: "miso soup", why: "Miso paste dissolved in dashi stock, often with tofu and seaweed." }
+      - { text: "onigiri", why: "A rice ball, usually wrapped in nori and filled." }
+      - { text: "tonkatsu", why: "A breaded pork cutlet served with shredded cabbage." }
+    wrong:
+      - { text: "kimchi", why: "Fermented vegetables, a symbol of Korean cuisine." }
+      - { text: "bibimbap", why: "Korean rice with vegetables, meat and egg." }
+      - { text: "pad thai", why: "Stir-fried rice noodles, a national dish of Thailand." }
+      - { text: "phở", why: "A Vietnamese soup with rice noodles." }
+      - { text: "bánh mì", why: "A Vietnamese baguette, a legacy of French colonial rule." }
+      - { text: "Peking duck", why: "A Chinese speciality from Beijing." }
+      - { text: "tom yum", why: "A hot and sour Thai soup." }
+
+  - id: francuzske-jedla
+    basis: "48f38075"
+    type: pick
+    prompt: "Which of these dishes come from France?"
+    difficulty: 1
+    source: "https://www.france.fr/en/article/cassoulet-french-food-for-the-soul/; https://www.france.fr/en/article/discover-cuisine-french-riviera/; https://www.tastefrance.com/us/recipes/french-classics/beef-bourguignon-boeuf-bourguignon; https://www.nationalgeographic.com/travel/article/deconstructing-tarte-tatin-classic-french-dessert; https://en.wikipedia.org/wiki/French_cuisine"
+    note: "More sources: https://www.tastefrance.com/us/recipes/french-classics/coq-au-vin, en.wikipedia Ratatouille, Bouillabaisse, Cassoulet, Tarte Tatin"
+    correct:
+      - { text: "ratatouille", why: "Stewed vegetables (courgette, aubergine, tomatoes, onion) from Provence and Nice, also known from the cartoon about a rat." }
+      - { text: "bouillabaisse", why: "A fish soup made by Marseille fishermen, with its own charter since 1980." }
+      - { text: "cassoulet", why: "A bean casserole from south-western France; Castelnaudary calls itself its home." }
+      - { text: "tarte Tatin", why: "An upside-down apple tart with caramel, named after the Tatin sisters." }
+      - { text: "coq au vin", why: "Originally a cockerel braised in wine, a classic of Burgundy cooking." }
+      - { text: "bœuf bourguignon", why: "Beef braised in red wine, a Burgundy classic." }
+    wrong:
+      - { text: "tiramisu", why: "An Italian dessert from the north-east of Italy." }
+      - { text: "gazpacho", why: "A cold soup from the south of the Iberian Peninsula." }
+      - { text: "moussaka", why: "Known mainly from Greece and the Balkans, with layers of aubergine and meat." }
+      - { text: "risotto", why: "Creamy Italian rice." }
+      - { text: "pierogi", why: "Polish filled dumplings." }
+      - { text: "couscous", why: "A North African dish; popular in France, but it came from the Maghreb." }
+
+  - id: spanielske-jedla
+    basis: "1e6d1d82"
+    type: pick
+    prompt: "Which of these dishes come from Spain (not from Mexico or Latin America)?"
+    difficulty: 2
+    source: "https://www.spain.info/en/top/most-famous-spanish-food-recipes/; https://www.spain.info/en/discover-spain/dishes-traditional-cuisine-spain/; https://en.wikipedia.org/wiki/Spanish_cuisine"
+    note: "More sources: en.wikipedia Gazpacho, Patatas bravas, Crema catalana"
+    correct:
+      - { text: "paella", why: "A rice dish originally from Valencia." }
+      - { text: "gazpacho", why: "A cold soup, best known in its Andalusian version with tomatoes, peppers and garlic." }
+      - { text: "tortilla de patatas", why: "The Spanish tortilla is a thick omelette of eggs and potatoes, not a flatbread." }
+      - { text: "patatas bravas", why: "Fried potatoes with a spicy sauce, a classic tapa." }
+      - { text: "crema catalana", why: "A traditional Spanish dessert, a Catalan custard with a caramel crust." }
+    wrong:
+      - { text: "tacos", why: "Mexican maize flatbreads with a filling." }
+      - { text: "quesadilla", why: "A Mexican tortilla with cheese." }
+      - { text: "enchiladas", why: "Mexican filled tortillas baked with sauce." }
+      - { text: "nachos", why: "Invented in the Mexican town of Piedras Negras, on the border with Texas." }
+      - { text: "ceviche", why: "Raw fish marinated in lime, a national dish of Peru." }
+      - { text: "feijoada", why: "Beans with pork, a national dish of Brazil." }
+
+  - id: scoville-papricky
+    basis: "fc773c9d"
+    type: order
+    prompt: "Order these peppers from hottest to mildest (by their quoted values on the Scoville scale)."
+    direction: desc
+    unit: SHU
+    difficulty: 2
+    source: "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/peppers-by-scoville-units/; https://en.wikipedia.org/wiki/Scoville_scale"
+    asOf: "2026-12"
+    note: "Carolina Reaper: average 1.64 million SHU (Guinness). The others from UF/IFAS: bhut jolokia 1,041,427, habanero 100,000 to 350,000, cayenne 25,000 to 50,000, jalapeño 2,000 to 8,000, sweet pepper 0 (upper limits)."
+    items:
+      - { text: "Carolina Reaper", value: 1640000, why: "About 1.64 million SHU on average." }
+      - { text: "bhut jolokia (ghost pepper)", value: 1041427, why: "About 1 million SHU." }
+      - { text: "habanero", value: 350000, why: "100,000 to 350,000 SHU." }
+      - { text: "cayenne pepper", value: 50000, why: "25,000 to 50,000 SHU." }
+      - { text: "jalapeño", value: 8000, why: "2,000 to 8,000 SHU." }
+      - { text: "sweet pepper", value: 0, why: "No capsaicin, 0 SHU." }
+
+  - id: jedla-rok-vzniku
+    basis: "c06763c4"
+    type: order
+    prompt: "Order these from earliest to latest by when the dish was created or first recorded."
+    direction: asc
+    difficulty: 3
+    source: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32010R0097; https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/speisen/wiener_schnitzel.html; https://www.ricettestoriche.it/2019/04/07/carbonara-history-origins-and-anecdotes-of-a-legendary-recipe/; https://www.dissapore.com/ricette/tiramisu-veneto/"
+    note: "More sources: en.wikipedia Carbonara, Wiener schnitzel, Tiramisu. Tiramisu: its origin is disputed; 1972 is the year the dessert appeared on the menu of Le Beccherie in Treviso."
+    items:
+      - { text: "pizza Marinara", value: 1734, why: "According to the EU regulation on Pizza Napoletana, it was created in 1734." }
+      - { text: "Wiener Schnitzel (the name in a cookbook)", value: 1831, why: "The name \"Wiener Schnitzel\" first appeared in a cookbook from 1831." }
+      - { text: "carbonara (first known recipe)", value: 1952, why: "The first known recipe was published in 1952 in a guide to Chicago restaurants." }
+      - { text: "tiramisu (on the menu of Le Beccherie)", value: 1972, why: "It reached the menu of this Treviso restaurant in 1972; its origin is still disputed." }
+
+  - id: kalorie-suroviny
+    basis: "4c1d165c"
+    type: order
+    prompt: "Order these foods by energy content per 100 g, highest first."
+    direction: desc
+    unit: kcal per 100 g
+    difficulty: 1
+    source: "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients; https://en.wikipedia.org/wiki/Olive_oil"
+    note: "USDA FoodData Central (SR Legacy): olive oil 171413 = 884, butter 173410 = 717, almonds 170567 = 579, avocados 171705 = 160, cucumber 168409 = 15 kcal per 100 g"
+    items:
+      - { text: "olive oil", value: 884, why: "Pure fat, about 884 kcal." }
+      - { text: "butter", value: 717, why: "About four fifths of it is fat: 717 kcal." }
+      - { text: "almonds", value: 579, why: "Nuts are full of fat: 579 kcal." }
+      - { text: "avocado", value: 160, why: "A lot of fat for a fruit, but still only 160 kcal." }
+      - { text: "cucumber", value: 15, why: "Almost pure water: 15 kcal." }
+
+  - id: pizza-napoletana-teplota
+    basis: "8d9de4be"
+    type: number
+    prompt: "Under the EU rules for protected Pizza Napoletana, at what temperature is the pizza baked on the floor of the wood-fired oven?"
+    answer: 485
+    unit: °C
+    scale: log
+    tolerance: 0.05
+    why: "About 485 °C on the oven floor and about 430 °C under the dome; baking takes 60 to 90 seconds."
+    difficulty: 3
+    source: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32010R0097"
+
+  - id: pizza-napoletana-priemer
+    basis: "963f02ae"
+    type: number
+    prompt: "What is the largest diameter a genuine Pizza Napoletana may have under EU rules?"
+    answer: 35
+    unit: cm
+    scale: linear
+    tolerance: 2
+    why: "The diameter may vary but is at most 35 cm; the centre is 0.4 cm thick and the rim 1 to 2 cm."
+    difficulty: 2
+    source: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32010R0097"
+
+  - id: pepper-x-shu
+    basis: "a38d9fe4"
+    type: number
+    prompt: "What is the average rating, in Scoville heat units (SHU), of Pepper X, named the world's hottest chilli by Guinness in 2023?"
+    answer: 2693000
+    unit: SHU
+    scale: log
+    tolerance: 0.15
+    asOf: "2026-11"
+    why: "An average of 2,693,000 SHU; it was bred by Ed Currie, who also created the previous record holder, Carolina Reaper."
+    difficulty: 3
+    source: "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706; https://en.wikipedia.org/wiki/Pepper_X"
+
+  - id: wiener-schnitzel-hrubka
+    basis: "c91fb66d"
+    type: number
+    prompt: "According to the Vienna Tourist Board's recipe, to what thickness in millimetres is the meat for Wiener Schnitzel pounded? (The recipe gives a range; the correct answer is its midpoint.)"
+    answer: 3
+    unit: mm
+    scale: linear
+    tolerance: 1
+    why: "The Vienna Tourist Board's recipe says 2 to 4 mm, so the meat really is pounded thin."
+    difficulty: 3
+    source: "https://www.wien.info/de/essen-trinken/wiener-kueche/rezepte/fleisch-fisch/schnitzel-357486; https://en.wikipedia.org/wiki/Wiener_schnitzel"
+
+  - id: wiener-schnitzel-maso
+    basis: "678d9e43"
+    type: choice
+    prompt: "Under Austrian rules, what meat must a Wiener Schnitzel be made from?"
+    difficulty: 1
+    source: "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/speisen/wiener_schnitzel.html; https://en.wikipedia.org/wiki/Wiener_schnitzel"
+    correct: { text: "veal", why: "Under the Austrian food code, a pork one is called \"Wiener Schnitzel vom Schwein\" or \"Schnitzel Wiener Art\"." }
+    wrong:
+      - { text: "pork", why: "Cheaper and common, but it may only be called \"Wiener Schnitzel vom Schwein\" or \"Schnitzel Wiener Art\"." }
+      - { text: "chicken", why: "Chicken schnitzel is popular in Israel, for example, but it is not the Viennese one." }
+      - { text: "beef", why: "A Wiener Schnitzel comes from a calf, not from grown cattle." }
+
+  - id: caesar-mesto
+    basis: "d241b8fd"
+    type: choice
+    prompt: "In which city was the Caesar salad invented?"
+    difficulty: 2
+    source: "https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad; https://en.wikipedia.org/wiki/Caesar_salad"
+    correct: { text: "Tijuana", why: "In 1924, at Cardini's restaurant in this Mexican border city." }
+    wrong:
+      - { text: "Rome", why: "The salad has nothing to do with Julius Caesar; that is a myth." }
+      - { text: "Las Vegas", why: "The salad was invented in Mexico, not in Nevada." }
+      - { text: "San Diego", why: "Cardini lived in San Diego, but invented the salad at his restaurant in Tijuana." }
+
+  - id: pizza-bez-syra
+    basis: "533f4887"
+    type: choice
+    prompt: "Which of these classic pizzas is made without cheese?"
+    difficulty: 2
+    source: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32010R0097"
+    correct: { text: "Marinara", why: "Under EU rules: tomatoes, salt, oregano, garlic and olive oil, with no mozzarella." }
+    wrong:
+      - { text: "Margherita", why: "It has mozzarella, tomatoes and basil." }
+      - { text: "Quattro formaggi", why: "Four cheeses, so the exact opposite." }
+      - { text: "Capricciosa", why: "It has mozzarella, plus ham, mushrooms or artichokes." }
+
+  - id: tahini-zaklad
+    basis: "c8cffcd1"
+    type: choice
+    prompt: "What is tahini, the paste used in hummus, made from?"
+    difficulty: 1
+    source: "https://www.healthline.com/nutrition/is-hummus-healthy; https://en.wikipedia.org/wiki/Tahini"
+    correct: { text: "sesame seeds", why: "A paste of ground sesame seeds." }
+    wrong:
+      - { text: "peanuts", why: "Those make peanut butter." }
+      - { text: "chickpeas", why: "Chickpeas are the other main ingredient of hummus, but not of tahini." }
+      - { text: "sunflower seeds", why: "Tahini is a sesame paste." }

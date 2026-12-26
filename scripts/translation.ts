@@ -38,7 +38,7 @@ export function numbersIn(raw: string, lang: "sk" | "en"): string[] {
   const text = raw.replace(/\b(k?m)[23]\b/g, "$1"); // "km2" is a unit, not a 2
   const t =
     lang === "sk"
-      ? text.replace(/(\d)[\s\u00a0\u202f](?=\d{3}(?!\d))/g, "$1").replace(/(\d),(?=\d)/g, "$1.")
+      ? text.replace(/(?<!\d)\d{1,3}(?:[\s\u00a0\u202f]\d{3})+(?!\d)/g, (n) => n.replace(/\s/g, "")).replace(/(\d),(?=\d)/g, "$1.")
       : text.replace(/(\d),(?=\d{3}(?!\d))/g, "$1");
   // A minus counts only before a number that starts a word: "10-20" and "1990 – 1999" are ranges.
   return (t.match(/(?:(?<![^\s(])[-−–])?\d+(?:\.\d+)?/g) ?? []).map((n) => n.replace(/^[−–]/, "-")).sort();
