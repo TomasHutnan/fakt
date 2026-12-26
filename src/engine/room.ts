@@ -1,6 +1,7 @@
 import type { Pack } from "../content/types.ts";
 import { buildDeck, chainFound, chainUp, isStepped, numberDecimals, type Card, type ChainWords } from "./cards.ts";
 import { cardFor, scoreCard, typesFor, type Answer, type Mode, type TurnResult, type TurnStatus } from "./game.ts";
+import { betPoints, betTiles, isBetCard, type BetTile } from "./bets.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
 import { canTap, type CountryMapId } from "./countries.ts";
 import { isLatLon, type LatLon, type MapId } from "./geo.ts";
@@ -22,6 +23,9 @@ export const ANSWER_SECONDS: Record<Exclude<Pace, "none">, Record<CardKind, numb
   calm: { pick: 60, order: 45, number: 30, choice: 20, chain: 45, map: 30, country: 30 },
   fast: { pick: 35, order: 25, number: 20, choice: 12, chain: 25, map: 20, country: 20 },
 };
+
+/** Guess and bet: seconds to bet once the guesses are on show, by pace. */
+export const BET_SECONDS: Record<Exclude<Pace, "none">, number> = { calm: 25, fast: 15 };
 
 /** Seconds the last player has to pick the pack, by pace. */
 export const PACK_PICK_SECONDS: Record<Exclude<Pace, "none">, number> = { calm: 20, fast: 12 };
@@ -75,7 +79,8 @@ export interface RoomPlayer {
   connected: boolean;
 }
 
-export type RoomPhase = "lobby" | "choosePack" | "question" | "reveal" | "over";
+/** bet: the guesses of a number card are on show, everyone bets on the closest. */
+export type RoomPhase = "lobby" | "choosePack" | "question" | "bet" | "reveal" | "over";
 
 /** A finished card for the titles, by player id (players may leave). */
 export type RoomRound = Omit<RoundRecord, "results"> & { results: (RoundRecord["results"][number] & { playerId: string })[] };
@@ -83,7 +88,10 @@ export type RoomRound = Omit<RoundRecord, "results"> & { results: (RoundRecord["
 export interface RoomResult {
   playerId: string;
   answer: Answer;
+  /** All points of the card, a won bet included. */
   points: number;
+  /** Guess and bet: id of the player whose guess this one bet on. */
+  bet?: string;
 }
 
 export interface RoomState {
@@ -108,6 +116,8 @@ export interface RoomState {
    * Missing in snapshots saved before drafts existed.
    */
   drafts?: Record<string, Answer>;
+  /** Guess and bet: whose guess each player bet on, by player id. Missing in older snapshots. */
+  bets?: Record<string, string>;
   /** Ids in the order they handed in a final answer to the current card. Missing in older snapshots. */
   submitted?: string[];
   /** Server time (ms) when the question closes; null without a time limit. */
@@ -145,6 +155,8 @@ export type ClientAction =
   | { type: "submitCountry"; country: string }
   /** The phone's current unsent answer (one of the fields, matching the card); scored if time runs out. */
   | { type: "draft"; arrangement?: number[]; value?: number; option?: number; at?: LatLon; country?: string }
+  /** Guess and bet: bet on the guess of this player; final, like a choice. */
+  | { type: "bet"; on: string }
   | { type: "close" }
   | { type: "ready" }
   | { type: "next" }
@@ -355,7 +367,7 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
 
     case "tick":
       if (s.deadline == null || a.now <= s.deadline + GRACE_MS) return s;
-      if (s.phase === "question") return closeQuestion(s, a.now);
+      if (s.phase === "question" || s.phase === "bet") return closeAnswers(s, a.now);
       // The answers were up long enough: everyone moves on.
       if (s.phase === "reveal") return nextCard(s, a.now, packs);
       // Nobody picked in time: the first offered pack.
@@ -366,8 +378,10 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       if (typeof a.id !== "string" || a.by !== controllerId(s) || a.id === a.by || !s.players.some((p) => p.id === a.id)) return s;
       const { [a.id]: _gone, ...answers } = s.answers;
       const { [a.id]: _draft, ...drafts } = s.drafts ?? {};
+      const bets = Object.fromEntries(Object.entries(s.bets ?? {}).filter(([by, on]) => by !== a.id && on !== a.id));
       const next: RoomState = {
         ...s,
+        bets,
         players: s.players.filter((p) => p.id !== a.id),
         answers,
         drafts,
@@ -470,9 +484,16 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       if (!accepting(s, a) || s.card?.type !== "map" || s.answers[a.by] || !isLatLon(a.at)) return s;
       return answer(s, a.by, { type: "map", at: { lat: a.at.lat, lon: a.at.lon } }, a.now, packs);
 
+    case "bet": {
+      if (s.phase !== "bet" || !isPlayer(s, a.by) || s.bets?.[a.by] != null || typeof a.on !== "string") return s;
+      if (s.deadline != null && a.now > s.deadline + GRACE_MS) return s;
+      if (!roomTiles(s).some((t) => t.players.includes(a.on))) return s;
+      return afterChange({ ...s, bets: { ...s.bets, [a.by]: a.on } }, a.now, packs);
+    }
+
     case "close":
-      if (s.phase !== "question" || a.by !== controllerId(s)) return s;
-      return closeQuestion(s, a.now);
+      if ((s.phase !== "question" && s.phase !== "bet") || a.by !== controllerId(s)) return s;
+      return closeAnswers(s, a.now);
 
     case "ready": {
       if (s.phase !== "reveal" || !isPlayer(s, a.by) || s.ready.includes(a.by)) return s;
@@ -569,7 +590,8 @@ function answer(s: RoomState, id: string, ans: Answer, now: number, packs: Pack[
 
 /** Closes the question once everyone answered, or moves on once everyone is ready. */
 function afterChange(s: RoomState, now: number, packs: Pack[]): RoomState {
-  if (s.phase === "question" && allAnswered(s)) return closeQuestion(s, now);
+  if (s.phase === "question" && allAnswered(s)) return closeAnswers(s, now);
+  if (s.phase === "bet" && allBet(s)) return closeQuestion(s, now);
   if (s.phase === "reveal" && s.paused == null) {
     const live = s.players.filter((p) => p.connected);
     if (live.length > 0 && live.every((p) => s.ready.includes(p.id))) return nextCard(s, now, packs);
@@ -594,6 +616,7 @@ function beginQuestion(s: RoomState, card: Card, now: number): RoomState {
     phase: "question",
     answers: {},
     drafts: {},
+    bets: {},
     submitted: [],
     results: [],
     ready: [],
@@ -602,22 +625,66 @@ function beginQuestion(s: RoomState, card: Card, now: number): RoomState {
   };
 }
 
+/** Whether the current card is guess and bet: enough people are here to bet. */
+function betsFollow(s: RoomState): boolean {
+  return isBetCard(s.card, s.players.filter((p) => p.connected).length, s.tiebreak != null);
+}
+
+/** What this player's answer to the card counts as: the one sent, or else the draft. */
+function counted(s: RoomState, id: string): Answer | undefined {
+  return s.answers[id] ?? (answers(s, id) ? s.drafts?.[id] : undefined);
+}
+
+/** The guesses on the table, by player id. */
+function roomTiles(s: RoomState): BetTile<string>[] {
+  return betTiles(
+    s.players.map((p) => {
+      const a = counted(s, p.id);
+      return { player: p.id, value: a?.type === "number" ? a.value : null };
+    }),
+  );
+}
+
+/** Everyone who is connected has bet, or a kick left nothing to choose from. */
+function allBet(s: RoomState): boolean {
+  const live = s.players.filter((p) => p.connected);
+  return roomTiles(s).length < 2 || (live.length > 0 && live.every((p) => s.bets?.[p.id] != null));
+}
+
+/** No more answers: a guess-and-bet card goes on to the bets, any other is scored. */
+function closeAnswers(s: RoomState, now: number): RoomState {
+  if (s.phase !== "question" || !betsFollow(s) || roomTiles(s).length < 2) return closeQuestion(s, now);
+  const secs = s.settings.pace === "none" ? null : BET_SECONDS[s.settings.pace];
+  // Answers and drafts stay as they are: the scoring still tells who handed in on time.
+  return { ...s, phase: "bet", bets: {}, deadline: secs == null ? null : now + secs * 1000, span: secs == null ? null : secs * 1000 };
+}
+
 /** Scores the card: unfinished pick and chain turns are banked; a draft stands in for an answer never sent; the rest score nothing. */
 function closeQuestion(s: RoomState, now: number): RoomState {
   const card = s.card!;
   const results: RoomResult[] = [];
   for (const p of s.players) {
-    let a = s.answers[p.id] ?? (answers(s, p.id) ? s.drafts?.[p.id] : undefined);
+    const bet = s.bets?.[p.id];
+    // Someone without a guess can still bet.
+    let a = counted(s, p.id) ?? (bet != null ? ({ type: "number", value: null } as const) : undefined);
     if (!a) continue;
     if ((a.type === "pick" || a.type === "chain") && a.status === "playing") a = { ...a, status: "banked" };
-    results.push({ playerId: p.id, answer: a, points: 0 });
+    results.push({ playerId: p.id, answer: a, points: 0, ...(bet != null ? { bet } : {}) });
   }
   const turns: TurnResult[] = results.map((r, i) => ({ player: i, answer: r.answer, points: 0 }));
   const points =
     s.tiebreak && card.type === "number"
       ? tiebreakPoints(card, results.map((r) => (r.answer.type === "number" ? (r.answer.value ?? NaN) : NaN)))
       : scoreCard(card, turns, s.settings.wipe, s.players.length);
-  const scored = results.map((r, i) => ({ ...r, points: points[i] ?? 0 }));
+  const won =
+    card.type === "number"
+      ? betPoints(
+          card,
+          results.map((r) => (r.answer.type === "number" ? r.answer.value : null)),
+          results.map((r) => (r.bet == null ? null : results.findIndex((x) => x.playerId === r.bet))),
+        )
+      : [];
+  const scored = results.map((r, i) => ({ ...r, points: (points[i] ?? 0) + (won[i] ?? 0) }));
   const rec = roundRecord(card, scored.map((r, i) => ({ player: i, answer: r.answer, points: r.points })), s.tiebreak != null);
   // Timer rooms: whoever did not hand in a final answer was taken at the deadline. Speed never scores.
   const timed = s.settings.pace !== "none";
@@ -639,7 +706,7 @@ function closeQuestion(s: RoomState, now: number): RoomState {
     score: p.score + (scored.find((r) => r.playerId === p.id)?.points ?? 0),
   }));
   const secs = s.settings.pace === "none" ? null : REVEAL_SECONDS[s.settings.pace][card.type];
-  return { ...s, drafts: {}, submitted: [], players, results: scored, history: [...(s.history ?? []), round], phase: "reveal", deadline: secs == null ? null : now + secs * 1000, span: secs == null ? null : secs * 1000, ready: [], paused: null };
+  return { ...s, drafts: {}, bets: {}, submitted: [], players, results: scored, history: [...(s.history ?? []), round], phase: "reveal", deadline: secs == null ? null : now + secs * 1000, span: secs == null ? null : secs * 1000, ready: [], paused: null };
 }
 
 function nextCard(s: RoomState, now: number, packs: Pack[]): RoomState {
@@ -803,6 +870,12 @@ export interface RoomView {
   span: number | null;
   mine: MyAnswer | null;
   results: RoomResult[];
+  /** The card is guess and bet: bets follow the guesses. */
+  betting: boolean;
+  /** Bet phase: the guesses to bet on, lowest first, by player id. */
+  tiles: BetTile<string>[];
+  /** Bet phase: whose guess the viewer bet on. */
+  myBet: string | null;
   packChoice: RoomState["packChoice"];
   pickedBy: string | null;
   /** Reveal: remarks about this card; player numbers are indices into `players`. */
@@ -824,7 +897,8 @@ export interface RoomView {
 }
 
 export function viewFor(s: RoomState, you: string | null, packs?: Pack[]): RoomView {
-  const question = s.phase === "question" && s.card != null;
+  const bet = s.phase === "bet" && s.card != null;
+  const question = (s.phase === "question" || bet) && s.card != null;
   const reveal = s.phase === "reveal" && s.card != null;
   const { packIds, ...settings } = s.settings;
   return {
@@ -832,7 +906,7 @@ export function viewFor(s: RoomState, you: string | null, packs?: Pack[]): RoomV
     phase: s.phase,
     round: s.round,
     totalRounds: totalRounds(s),
-    lastRound: s.phase === "question" || s.phase === "reveal" ? isLastRound(s) : false,
+    lastRound: question || reveal ? isLastRound(s) : false,
     settings: { ...settings, packCount: packIds.length },
     you: you && isPlayer(s, you) ? you : null,
     hostId: s.hostId,
@@ -844,6 +918,9 @@ export function viewFor(s: RoomState, you: string | null, packs?: Pack[]): RoomV
     span: s.span ?? null,
     mine: question && you ? myAnswer(s, you) : null,
     results: reveal ? s.results : [],
+    betting: bet || (question && betsFollow(s)),
+    tiles: bet ? roomTiles(s) : [],
+    myBet: bet && you ? (s.bets?.[you] ?? null) : null,
     packChoice: s.phase === "choosePack" ? s.packChoice : null,
     pickedBy: question || reveal ? s.pickedBy : null,
     social: reveal ? roomSocial(s) : [],
@@ -858,7 +935,7 @@ export function viewFor(s: RoomState, you: string | null, packs?: Pack[]): RoomV
 
 function roomSocial(s: RoomState): SocialLine[] {
   const index = new Map(s.players.map((p, i) => [p.id, i]));
-  const scored = s.results.filter((r) => index.has(r.playerId)).map((r) => ({ player: index.get(r.playerId)!, answer: r.answer, points: r.points }));
+  const scored = s.results.filter((r) => index.has(r.playerId)).map((r) => ({ player: index.get(r.playerId)!, answer: r.answer, points: r.points, ...(r.bet != null && index.has(r.bet) ? { bet: index.get(r.bet)! } : {}) }));
   return socialLines(s.card!, scored, 2, s.tiebreak != null);
 }
 
@@ -873,7 +950,7 @@ function roomTitles(s: RoomState): Title[] {
 
 function playerView(s: RoomState, p: RoomPlayer): PlayerView {
   const a = s.answers[p.id];
-  const done = s.phase === "question" ? isFinal(a) : s.phase === "reveal" ? s.ready.includes(p.id) : false;
+  const done = s.phase === "question" ? isFinal(a) : s.phase === "bet" ? s.bets?.[p.id] != null : s.phase === "reveal" ? s.ready.includes(p.id) : false;
   const view: PlayerView = { id: p.id, name: p.name, score: p.score, color: p.color, connected: p.connected, done };
   if (s.phase === "question" && a?.type === "pick" && s.card?.type === "pick") {
     const card = s.card;

@@ -269,6 +269,16 @@
 
 :where(.q__kind) { font-weight: 700; }
 
+/* Guess and bet: one row per guess, the bets as chips on it */
+:where(.bets) { grid-template-columns: 1fr; }
+.screen .bets .bets__tile { display: grid; grid-template-columns: auto 1fr; align-items: center; justify-content: stretch; gap: 2px 14px; min-height: 60px; text-align: left; }
+.screen .bets .bets__value { grid-column: 1; font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.screen .bets .bets__by { grid-column: 1; margin: 0; }
+.bets__chips { grid-column: 2; grid-row: 1 / span 2; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
+.chip { display: inline-block; max-width: 9em; padding: 4px 9px; border-radius: 999px; border: 1.5px solid #fff; color: #fff; font: 600 13px/1.2 system-ui, sans-serif; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+:where(.bets__lead) { font-size: 1.15rem; font-weight: 700; }
+.bets__tile--mine { outline: 3px solid currentColor; outline-offset: -3px; }
+
 /* Game over: rate the cards just played */
 :where(.link-btn) { background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; }
 :where(.report) { display: flex; flex-direction: column; gap: 10px; padding: 10px 0; flex: 1 1 100%; }

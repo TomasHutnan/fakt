@@ -374,3 +374,9 @@
 
 /* Answered choice cards keep the play layout; filled cells need inner padding. */
 [data-design="tlac"] .options--answered.options--choice .opt { padding-inline: 10px; }
+
+/* Guess and bet: the ✓/✕ stands before the number, not above it. */
+[data-design="tlac"] .bets.options--reveal .bets__tile { grid-template-columns: 1.4em auto 1fr; column-gap: 4px; }
+[data-design="tlac"] .bets.options--reveal .bets__tile::before { grid-column: 1; grid-row: 1; }
+[data-design="tlac"] .bets.options--reveal :is(.bets__value, .bets__by) { grid-column: 2; }
+[data-design="tlac"] .bets.options--reveal .bets__chips { grid-column: 3; }

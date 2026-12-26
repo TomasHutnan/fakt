@@ -440,7 +440,7 @@ export class Hub {
     if (room.timer) clearTimeout(room.timer);
     room.timer = null;
     const { phase, deadline } = room.state;
-    if ((phase !== "question" && phase !== "choosePack" && phase !== "reveal") || deadline == null) return;
+    if ((phase !== "question" && phase !== "bet" && phase !== "choosePack" && phase !== "reveal") || deadline == null) return;
     const wait = Math.max(0, deadline + GRACE_MS + 5 - Date.now());
     room.timer = setTimeout(() => {
       room.timer = null;
@@ -532,7 +532,7 @@ export class Hub {
       settings: { ...r.state.settings, lastPicks: r.state.settings?.lastPicks ?? false },
       players: r.state.players.map((p) => ({ ...p, connected: false })),
     };
-    if ((state.phase === "question" || state.phase === "choosePack" || state.phase === "reveal") && state.deadline != null) state = { ...state, deadline: Math.max(state.deadline, now + 15_000) };
+    if ((state.phase === "question" || state.phase === "bet" || state.phase === "choosePack" || state.phase === "reveal") && state.deadline != null) state = { ...state, deadline: Math.max(state.deadline, now + 15_000) };
     const interned = this.intern(packs as Pack[]);
     if (!interned) return;
     const room: Room = {
@@ -570,7 +570,7 @@ function emptyRoom(): RoomState {
 
 // A record, so adding a ClientAction type without listing it here fails the type check.
 const CLIENT_ACTION_TYPES: Record<ClientAction["type"], true> = {
-  start: true, pick: true, guess: true, bank: true, submitOrder: true, submitNumber: true, submitChoice: true, submitMap: true, submitCountry: true, draft: true, close: true,
+  start: true, pick: true, guess: true, bank: true, submitOrder: true, submitNumber: true, submitChoice: true, submitMap: true, submitCountry: true, draft: true, bet: true, close: true,
   ready: true, next: true, pause: true, resume: true, kick: true, rename: true, settings: true, again: true, choosePack: true,
 };
 const CLIENT_ACTIONS = new Set<string>(Object.keys(CLIENT_ACTION_TYPES));

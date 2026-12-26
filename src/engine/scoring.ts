@@ -13,6 +13,8 @@ export const POINTS = {
   /** Ranked points for number and map guesses with 2+ players: 1st, 2nd, 3rd. */
   numberRanked: [5, 3, 1],
   numberWithinToleranceBonus: 2,
+  /** Guess and bet: a bet on the closest guess. */
+  bet: 3,
 } as const;
 
 export type WipeRule = "always" | "firstFree";

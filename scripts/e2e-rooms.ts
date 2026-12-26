@@ -53,6 +53,7 @@ async function joinByLink(p: Page, code: string, name: string) {
 /** One step for one phone on whatever its screen shows; returns false when nothing to do. */
 let packPicks = 0;
 let socialLines = 0;
+let bets = 0;
 
 async function step(p: Page): Promise<boolean> {
   if (await p.locator(".screen--over").count()) return false;
@@ -70,6 +71,14 @@ async function step(p: Page): Promise<boolean> {
     return true;
   }
   if (await p.locator(".q--reveal").count()) return false;
+  if (await p.locator(".q--bet").count()) {
+    const tile = p.locator(".q--bet button.bets__tile");
+    if (!(await tile.count())) return false;
+    bets++;
+    await tile.nth(Math.floor(Math.random() * (await tile.count()))).click();
+    await p.locator(".q--bet .notice, .q--reveal").first().waitFor({ timeout: 5000 });
+    return true;
+  }
   const pick = p.locator(".q--pick .options button.opt:not([disabled])");
   if (await p.locator(".q--pick").count()) {
     if (await p.locator(".q--pick .verdict").count()) return false;
@@ -280,7 +289,7 @@ async function playRoom(mode: "Mix" | "Klasika", pace: string) {
 await playRoom("Mix", "Bez limitu");
 await playRoom("Klasika", "Rýchlo");
 await browser.close();
-log(`pack picks: ${packPicks}, social lines: ${socialLines}`);
+log(`pack picks: ${packPicks}, social lines: ${socialLines}, bets: ${bets}`);
 if (!packPicks) errors.push("no pack pick seen");
 if (!socialLines) errors.push("no social line seen");
 if (errors.length) {

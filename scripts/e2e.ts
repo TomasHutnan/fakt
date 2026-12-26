@@ -10,6 +10,7 @@ const browser = await chromium.launch();
 const only = process.argv[3];
 const errors: string[] = [];
 let chainCards = 0;
+let betRounds = 0;
 let mapPins = 0;
 let countries = 0;
 let reportLinks = 0;
@@ -96,6 +97,21 @@ async function playGame(page: Page, mode: "classic" | "mix", players: string[], 
     if (await page.locator(".q--reveal").count()) {
       socialLines += await page.locator(".social__line").count();
       await page.locator(".q--reveal .actions .btn--primary").click();
+      continue;
+    }
+    // Guess and bet: everyone bets in turn, then the answer can be shown.
+    if (await page.locator(".q--bet").count()) {
+      betRounds++;
+      const show = page.locator(".q--bet .actions .btn--primary");
+      if (await show.isEnabled()) errors.push("the answer can be shown before anyone has bet");
+      const tiles = page.locator(".q--bet button.bets__tile");
+      for (let i = 0; i < players.length; i++) {
+        await tiles.nth(Math.floor(Math.random() * (await tiles.count()))).click();
+        await page.waitForTimeout(360); // the guard against double taps
+      }
+      if ((await page.locator(".q--bet .chip").count()) !== players.length) errors.push("not every bet is on the table");
+      await show.click();
+      if ((await page.locator(".q--reveal .bets .chip").count()) !== players.length) errors.push("the bets are not shown with the answer");
       continue;
     }
     const pick = page.locator(".q--pick .options button.opt:not([disabled])");
@@ -274,14 +290,14 @@ await Promise.all(
     }
   }),
 );
-// Cards are drawn at random and about one run in five meets no higher-or-lower card: play short games until one comes.
-for (let batch = 0; !only && !chainCards && !errors.length && batch < 4; batch++) {
+// Cards are drawn at random and some runs meet no higher-or-lower card or no bets: play short games until both come.
+for (let batch = 0; !only && !(chainCards && betRounds) && !errors.length && batch < 4; batch++) {
   await Promise.all(
     Array.from({ length: 4 }, async () => {
       const page = await newPage();
       page.on("pageerror", (e) => errors.push(`extra mix: ${e.message}`));
       try {
-        await playGame(page, "mix", ["Sólo"], true);
+        await playGame(page, "mix", ["Ana", "Bo", "Cyril"], true);
       } catch (e) {
         errors.push(`extra mix: ${(e as Error).message.split("\n").slice(0, 3).join(" ")}`);
       }
@@ -290,8 +306,9 @@ for (let batch = 0; !only && !chainCards && !errors.length && batch < 4; batch++
   );
 }
 await browser.close();
-console.log(`chain cards seen: ${chainCards}, map pins: ${mapPins}, countries: ${countries}, reports sent: ${reportLinks}, pack picks: ${packPicks}, social lines: ${socialLines}`);
+console.log(`chain cards seen: ${chainCards}, bet rounds: ${betRounds}, map pins: ${mapPins}, countries: ${countries}, reports sent: ${reportLinks}, pack picks: ${packPicks}, social lines: ${socialLines}`);
 if (!only && !chainCards) errors.push("no higher-or-lower card seen");
+if (!only && !betRounds) errors.push("no guess-and-bet round seen");
 if (!only && !packPicks) errors.push("no pack pick seen");
 if (!only && !socialLines) errors.push("no social line seen");
 if (!only && !reportLinks) errors.push("no report sent");

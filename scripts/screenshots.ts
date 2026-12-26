@@ -5,7 +5,7 @@ import { mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { chromium } from "playwright";
 
-const SCREENS = ["home", "setup", "handover", "play", "busted", "order", "number", "choice", "chain", "map", "mapAnswer", "country", "countryAnswer", "answer", "reveal", "over", "packs", "settings", "rules", "room-lobby", "room-packpick", "room-pick", "room-number", "room-reveal", "room-over", "tv-lobby", "tv-question", "tv-reveal"];
+const SCREENS = ["home", "setup", "handover", "play", "busted", "order", "number", "bet", "betAnswer", "choice", "chain", "map", "mapAnswer", "country", "countryAnswer", "answer", "reveal", "over", "packs", "settings", "rules", "room-lobby", "room-packpick", "room-pick", "room-number", "room-bet", "room-bet-reveal", "room-reveal", "room-over", "tv-lobby", "tv-question", "tv-reveal", "tv-bet", "tv-bet-reveal"];
 const [outDir = "screenshots", ...only] = process.argv.slice(2);
 const base = process.env.BASE_URL ?? "http://localhost:4173/";
 mkdirSync(outDir, { recursive: true });

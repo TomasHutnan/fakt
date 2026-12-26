@@ -64,6 +64,10 @@ export function socialText(line: SocialLine, name: (player: number) => string): 
       return ui.social.closest(name(line.player));
     case "perfectOrder":
       return ui.social.perfectOrder(who(line.players));
+    case "outsider":
+      return ui.social.outsider(name(line.player));
+    case "badFavourite":
+      return ui.social.badFavourite(who(line.players), line.bets);
   }
 }
 

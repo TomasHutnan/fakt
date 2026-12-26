@@ -1,3 +1,4 @@
+import { closestGuesses } from "./bets.ts";
 import { chainFound, isStepped, type Card } from "./cards.ts";
 import type { Answer } from "./game.ts";
 import { countryError, mapError, numberError, pickPoints } from "./scoring.ts";
@@ -10,6 +11,8 @@ export interface Scored {
   player: number;
   answer: Answer;
   points: number;
+  /** Guess and bet: whose guess this player bet on. */
+  bet?: number;
 }
 
 /** How far off a number, map or country answer is, in tolerance units; Infinity without an answer. */
@@ -31,7 +34,11 @@ export type SocialLine =
   | { kind: "exact"; players: number[] }
   | { kind: "near"; players: number[] }
   | { kind: "closest"; player: number }
-  | { kind: "perfectOrder"; players: number[] };
+  | { kind: "perfectOrder"; players: number[] }
+  /** Guess and bet: nobody else bet on the closest guess. */
+  | { kind: "outsider"; player: number }
+  /** Guess and bet: most bets went to a guess that lost. */
+  | { kind: "badFavourite"; players: number[]; bets: number };
 
 /** Up to `max` lines about one card, most remarkable first. Needs at least two answers. */
 export function socialLines(card: Card, results: Scored[], max = 2, tiebreak = false): SocialLine[] {
@@ -106,6 +113,7 @@ export function socialLines(card: Card, results: Scored[], max = 2, tiebreak = f
         else if (top.length === 1 && errs.length >= 2) add({ kind: best <= 1 ? "near" : "closest", ...(best <= 1 ? { players: top } : { player: top[0] }) } as SocialLine, 8);
         break;
       }
+      if (card.type === "number") betLines(card, results, add);
       const exact = errs.filter((x) => x.e === 0);
       const near = errs.filter((x) => x.e > 0 && x.e <= 1);
       if (exact.length) add({ kind: "exact", players: exact.map((x) => x.r.player) }, 8);
@@ -131,6 +139,22 @@ export function socialLines(card: Card, results: Scored[], max = 2, tiebreak = f
     .filter((x) => !seen.has(x.line.kind) && (seen.add(x.line.kind), true))
     .slice(0, max)
     .map((x) => x.line);
+}
+
+function betLines(card: Extract<Card, { type: "number" }>, results: Scored[], add: (line: SocialLine, weight: number) => void): void {
+  const bets = results.filter((r) => r.bet != null);
+  if (bets.length < 2) return;
+  const value = (r: Scored | undefined) => (r?.answer.type === "number" ? r.answer.value : null);
+  const closest = closestGuesses(card, results.map(value));
+  const winners = results.filter((_, i) => closest[i]);
+  const on = (v: number | null) => bets.filter((b) => value(results.find((r) => r.player === b.bet)) === v);
+  // Betting on your own guess is no surprise to anyone.
+  if (winners.length === 1 && !on(value(winners[0])).some((b) => b.player !== winners[0].player)) add({ kind: "outsider", player: winners[0].player }, 10);
+  const values = new Set(results.filter((r, i) => !closest[i] && value(r) != null).map(value));
+  for (const v of values) {
+    const n = on(v).length;
+    if (n >= 2 && n * 2 > bets.length) add({ kind: "badFavourite", players: results.filter((r) => value(r) === v).map((r) => r.player), bets: n }, 9);
+  }
 }
 
 // ---------------------------------------------------------------------------

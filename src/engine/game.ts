@@ -1,5 +1,6 @@
 import type { Pack, QuestionType } from "../content/types.ts";
 import { buildDeck, chainUp, isStepped, makeCard, makeChainCard, type Card } from "./cards.ts";
+import { betPoints, betTiles, isBetCard } from "./bets.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
 import { canTap } from "./countries.ts";
 import { isLatLon, type LatLon } from "./geo.ts";
@@ -85,10 +86,14 @@ export type Answer =
 export interface TurnResult {
   player: number;
   answer: Answer;
+  /** All points of the card, a won bet included. */
   points: number;
+  /** Guess and bet: the player whose guess this one bet on. */
+  bet?: number;
 }
 
-export type Phase = "choosePack" | "handover" | "play" | "turnEnd" | "reveal" | "over";
+/** bet: every guess of a number card is on show and the players bet, the phone lies in the middle. */
+export type Phase = "choosePack" | "handover" | "play" | "turnEnd" | "bet" | "reveal" | "over";
 
 export interface GameState {
   seed: number;
@@ -107,6 +112,8 @@ export interface GameState {
   answer: Answer | null;
   /** Answers of players who already played this card. Points filled at reveal. */
   results: TurnResult[];
+  /** Guess and bet: whose guess each player bet on (by player index), null until they do. */
+  bets?: (number | null)[] | null;
   /** Keys of cards played in this game. */
   played: string[];
   /** Finished cards, for the end-of-game titles (missing in games saved before titles). */
@@ -130,6 +137,9 @@ export type Action =
   | { type: "submitChoice"; option: number }
   | { type: "submitMap"; at: LatLon }
   | { type: "submitCountry"; country: string }
+  /** Guess and bet: `player` bets on the guess of player `on`; it can be changed until the answer is shown. */
+  | { type: "bet"; player: number; on: number }
+  | { type: "closeBets" } // bet -> reveal, once everyone has bet
   | { type: "endTurn" } // turnEnd -> next handover or reveal
   | { type: "nextRound" } // reveal -> next round or over
   | { type: "choosePack"; packId: string }; // choosePack -> handover
@@ -273,6 +283,15 @@ export function reduce(s: GameState, a: Action, packs: Pack[]): GameState {
       if (s.phase !== "play" || s.card.type !== "map" || !isLatLon(a.at)) return s;
       return finishTurn({ ...s, answer: { type: "map", at: { lat: a.at.lat, lon: a.at.lon } } }, packs);
 
+    case "bet": {
+      if (s.phase !== "bet" || !s.bets || s.bets[a.player] === undefined) return s;
+      if (!tilesOf(s).some((t) => t.players.includes(a.on))) return s;
+      return { ...s, bets: s.bets.map((b, i) => (i === a.player ? a.on : b)) };
+    }
+
+    case "closeBets":
+      return s.phase === "bet" && s.bets?.every((b) => b != null) ? reveal(s) : s;
+
     case "endTurn":
       return s.phase === "turnEnd" ? advance(s, packs) : s;
 
@@ -298,9 +317,21 @@ export function reduce(s: GameState, a: Action, packs: Pack[]): GameState {
   }
 }
 
+/** Whether the current card is played as guess and bet: nobody may see the answer before the bets. */
+export function hasBets(s: Pick<GameState, "card" | "players" | "tiebreak">): boolean {
+  return isBetCard(s.card, s.players.length, !!s.tiebreak);
+}
+
+/** The guesses on the table. */
+export function tilesOf(s: Pick<GameState, "results">) {
+  return betTiles(s.results.map((r) => ({ player: r.player, value: r.answer.type === "number" ? r.answer.value : null })));
+}
+
 /** After a turn: hand over to the next player, or close the round. */
 function advance(s: GameState, packs: Pack[]): GameState {
   if (!isLastTurn(s)) return { ...s, turn: s.turn + 1, phase: "handover", answer: initialAnswer(s.card) };
+  // Nothing to bet on when everyone guessed the same.
+  if (hasBets(s) && tilesOf(s).length > 1) return { ...s, phase: "bet", bets: s.players.map(() => null) };
   const r = reveal(s);
   // Alone and already shown the answer: the round summary adds nothing, go straight on.
   return s.settings.revealEach && s.players.length === 1 ? nextRound(r, packs) : r;
@@ -329,6 +360,7 @@ function nextRound(s: GameState, packs: Pack[]): GameState {
     phase: s.players.length > 1 ? "handover" : "play",
     answer: initialAnswer(card),
     results: [],
+    bets: null,
     packChoice: null,
     pickedBy: null,
   };
@@ -379,7 +411,8 @@ function finishTurn(s: GameState, packs: Pack[]): GameState {
   const result: TurnResult = { player: currentPlayer(s), answer: s.answer!, points: 0 };
   const next: GameState = { ...s, phase: "turnEnd", results: [...s.results, result] };
   // Pick and chain turns always end on their own screen (the steps were already shown).
-  // Other formats skip it unless the answer is shown to each player.
+  // Other formats skip it unless the answer is shown to each player; before bets it stays secret.
+  if (hasBets(s)) return advance(next, packs);
   return isStepped(s.card.type) || s.settings.revealEach ? next : advance(next, packs);
 }
 
@@ -388,13 +421,21 @@ function reveal(s: GameState): GameState {
     s.tiebreak && s.card.type === "number"
       ? tiebreakPoints(s.card, s.results.map((r) => (r.answer.type === "number" ? (r.answer.value ?? NaN) : NaN)))
       : scoreCard(s.card, s.results, s.settings.wipe, s.players.length);
-  const results = s.results.map((r, i) => ({ ...r, points: points[i] }));
+  const won = betsWon(s);
+  const results = s.results.map((r, i) => ({ ...r, points: points[i] + won[i], ...(s.bets?.[r.player] != null ? { bet: s.bets[r.player]! } : {}) }));
   const players = s.players.map((p, i) => ({
     ...p,
     score: p.score + results.filter((r) => r.player === i).reduce((n, r) => n + r.points, 0),
   }));
   const history = [...(s.history ?? []), roundRecord(s.card, results, !!s.tiebreak)];
-  return { ...s, results, players, history, phase: "reveal" };
+  return { ...s, results, players, history, bets: null, phase: "reveal" };
+}
+
+/** Points from bets, one per result. */
+function betsWon(s: GameState): number[] {
+  if (s.card.type !== "number" || !s.bets) return s.results.map(() => 0);
+  const at = (player: number | null | undefined) => (player == null ? null : s.results.findIndex((r) => r.player === player));
+  return betPoints(s.card, s.results.map((r) => (r.answer.type === "number" ? r.answer.value : null)), s.results.map((r) => at(s.bets![r.player])));
 }
 
 export function scoreCard(card: Card, results: TurnResult[], wipe: WipeRule, playerCount: number): number[] {

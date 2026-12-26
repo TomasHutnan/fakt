@@ -1,7 +1,7 @@
 import type { Pack } from "../content/types.ts";
 import { makeChainCard, type Card } from "../engine/cards.ts";
 import { createRoom, DEFAULT_ROOM_SETTINGS, reduceRoom, viewFor, type ClientAction, type RoomState, type RoomView } from "../engine/room.ts";
-import { DEFAULT_SETTINGS, newGame, reduce, type GameState } from "../engine/game.ts";
+import { DEFAULT_SETTINGS, newGame, reduce, type Action, type GameState } from "../engine/game.ts";
 import { createRng } from "../engine/rng.ts";
 
 // Fixed demo states for the design gallery (?demo=<screen>). Uses its own
@@ -103,10 +103,10 @@ export const DEMO_PACK: Pack = {
 
 export type DemoScreen =
   | "home" | "setup" | "rules" | "packs" | "settings"
-  | "handover" | "play" | "order" | "number" | "choice" | "chain" | "map" | "mapAnswer" | "country" | "countryAnswer" | "answer" | "busted" | "reveal" | "over";
+  | "handover" | "play" | "order" | "number" | "bet" | "betAnswer" | "choice" | "chain" | "map" | "mapAnswer" | "country" | "countryAnswer" | "answer" | "busted" | "reveal" | "over";
 
 export const DEMO_SCREENS: DemoScreen[] = [
-  "home", "setup", "handover", "play", "busted", "order", "number", "choice", "chain", "map", "mapAnswer", "country", "countryAnswer", "answer", "reveal", "over", "packs", "settings", "rules",
+  "home", "setup", "handover", "play", "busted", "order", "number", "bet", "betAnswer", "choice", "chain", "map", "mapAnswer", "country", "countryAnswer", "answer", "reveal", "over", "packs", "settings", "rules",
 ];
 
 const players = ["Zuzka", "Maroš", "Ivka"];
@@ -146,6 +146,19 @@ export function demoState(screen: DemoScreen): GameState | null {
       return reduce(game("order"), { type: "continue" }, packs);
     case "number":
       return reduce(game("number"), { type: "continue" }, packs);
+    case "bet":
+    case "betAnswer": {
+      let s = game("number");
+      if (s.card.type !== "number") return s;
+      const { answer } = s.card;
+      // Off by a third, close and double, so the row shows a loser on both sides.
+      for (const share of [0.66, 1.04, 2]) {
+        for (const a of [{ type: "continue" }, { type: "submitNumber", value: Number((answer * share).toPrecision(2)) }] as const) s = reduce(s, a, packs);
+      }
+      const bets: Action[] = [{ type: "bet", player: s.order[0], on: s.order[0] }, { type: "bet", player: s.order[1], on: s.order[0] }];
+      if (screen === "betAnswer") bets.push({ type: "bet", player: s.order[2], on: s.order[1] }, { type: "closeBets" });
+      return bets.reduce((x, a) => reduce(x, a, packs), s);
+    }
     case "choice":
       return reduce(game("choice"), { type: "continue" }, packs);
     case "chain": {
@@ -202,8 +215,8 @@ export function demoState(screen: DemoScreen): GameState | null {
 
 // Room demo states (?demo=room-…, ?demo=tv-…): views as a device would get them.
 
-export type RoomDemo = "room-choice" | "room-order" | "room-tiebreak" | "room-tiebreak-reveal" | "tv-over" | "tv-tiebreak" | "room-lobby" | "room-packpick" | "room-pick" | "room-number" | "room-reveal" | "room-over" | "tv-lobby" | "tv-question" | "tv-reveal";
-export const ROOM_DEMOS: RoomDemo[] = ["room-choice", "room-order", "room-tiebreak", "room-tiebreak-reveal", "tv-over", "tv-tiebreak", "room-lobby", "room-packpick", "room-pick", "room-number", "room-reveal", "room-over", "tv-lobby", "tv-question", "tv-reveal"];
+export type RoomDemo = "room-choice" | "room-order" | "room-tiebreak" | "room-tiebreak-reveal" | "tv-over" | "tv-tiebreak" | "room-lobby" | "room-packpick" | "room-pick" | "room-number" | "room-bet" | "room-bet-reveal" | "tv-bet" | "tv-bet-reveal" | "room-reveal" | "room-over" | "tv-lobby" | "tv-question" | "tv-reveal";
+export const ROOM_DEMOS: RoomDemo[] = ["room-choice", "room-order", "room-tiebreak", "room-tiebreak-reveal", "tv-over", "tv-tiebreak", "room-lobby", "room-packpick", "room-pick", "room-number", "room-bet", "room-bet-reveal", "tv-bet", "tv-bet-reveal", "room-reveal", "room-over", "tv-lobby", "tv-question", "tv-reveal"];
 
 const T0 = 1_800_000_000_000;
 
@@ -228,7 +241,7 @@ export function demoRoom(screen: string): { view: RoomView; now: number; screen:
   const tv = screen.startsWith("tv-");
   const you = tv ? null : "zuzka";
   const kind: "pick" | "number" | "choice" | "order" =
-    screen === "room-number" || screen.includes("tiebreak") ? "number" : screen === "room-choice" ? "choice" : screen === "room-order" ? "order" : "pick";
+    screen === "room-number" || screen.includes("-bet") || screen.includes("tiebreak") ? "number" : screen === "room-choice" ? "choice" : screen === "room-order" ? "order" : "pick";
   let { s, packs } = roomWith(kind);
   const act = (by: string, a: ClientAction) => (s = reduceRoom(s, { ...a, by, now: T0 } as never, packs));
   if (screen === "room-packpick") {
@@ -266,6 +279,10 @@ export function demoRoom(screen: string): { view: RoomView; now: number; screen:
       s = { ...s, tiebreak: ["jano", "zuzka"], players: s.players.map((p) => ({ ...p, score: p.id === "jano" || p.id === "zuzka" ? 14 : 8 })) };
       act("jano", { type: "submitNumber", value: 215000 });
       if (screen === "room-tiebreak-reveal") act("zuzka", { type: "submitNumber", value: 260000 });
+    } else if (screen.includes("-bet")) {
+      for (const [by, value] of [["jano", 200000], ["zuzka", 350000], ["miro", 260000], ["peta", 200000]] as const) act(by, { type: "submitNumber", value });
+      for (const [by, on] of [["jano", "miro"], ["miro", "miro"], ["peta", "jano"]]) act(by, { type: "bet", on });
+      if (screen.endsWith("reveal")) act("zuzka", { type: "bet", on: "miro" });
     } else {
       act("jano", { type: "submitNumber", value: 200000 });
     }

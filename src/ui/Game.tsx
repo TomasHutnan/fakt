@@ -6,6 +6,7 @@ import { chainFound, formatValue, numberDecimals } from "../engine/cards.ts";
 import { parseNumber } from "./number.ts";
 import {
   currentPlayer,
+  hasBets,
   headsToTiebreak,
   isLastTurn,
   scoreCard,
@@ -20,6 +21,7 @@ import { nextPickWorth, orderPoints, pickPoints } from "../engine/scoring.ts";
 import { socialLines, titles } from "../engine/social.ts";
 import { QuickSettings } from "./QuickSettings.tsx";
 import { useScrollTop } from "./scroll.ts";
+import { BetAnswer, betDetail, BetTable } from "./Bets.tsx";
 import { ChainAnswer, ChainTurn } from "./Chain.tsx";
 import { CountryAnswer, CountryInput, countryText, distanceText, MapAnswer, MapInput, PinDot, type CountryPick, type MapPin } from "./Map.tsx";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
@@ -114,14 +116,14 @@ function GameInner({ state, dispatch, onQuit, onPlayAgain, packs }: Props) {
           </div>
         </div>
       )}
-      {s.phase === "reveal" ? <Reveal state={s} dispatch={dispatch} packs={packs} /> : <Turn key={`${s.round}-${s.turn}`} state={s} dispatch={dispatch} />}
+      {s.phase === "reveal" ? <Reveal state={s} dispatch={dispatch} packs={packs} /> : s.phase === "bet" ? <BetRound state={s} dispatch={dispatch} /> : <Turn key={`${s.round}-${s.turn}`} state={s} dispatch={dispatch} />}
     </div>
   );
 }
 
 function ScoreStrip({ state }: { state: GameState }) {
   if (state.players.length < 2) return <span class="topbar__meta">{ui.pointsNow(state.players[0].score)}</span>;
-  const active = state.phase === "reveal" ? -1 : currentPlayer(state);
+  const active = state.phase === "reveal" || state.phase === "bet" ? -1 : currentPlayer(state);
   return (
     <ol class="scorestrip" aria-label={ui.scores}>
       {state.players.map((p, i) => (
@@ -137,16 +139,31 @@ function ScoreStrip({ state }: { state: GameState }) {
 /** Pack, kind, difficulty and date of a card; also used for room cards whose answers are hidden. */
 export function CardHead({
   card,
+  betting,
 }: {
+  /** The card is guess and bet. */
+  betting?: boolean;
   card: { type: string; packTitle: string; difficulty: number; asOf?: string; words?: ChainWords };
 }) {
   return (
     <div class="q__meta">
       <span class="q__pack">{card.packTitle}</span>
       {card.type === "chain" && card.words && <span class="q__kind">{ui.chain[card.words].label}</span>}
+      {betting && <span class="q__kind">{ui.bet.label}</span>}
       <span class={`q__difficulty q__difficulty--${card.difficulty}`}>{ui.difficultyNames[card.difficulty]}</span>
       {card.asOf && <span class="q__asof">{ui.asOf(card.asOf)}</span>}
     </div>
+  );
+}
+
+/** Guess and bet: everyone has guessed, now they bet. */
+function BetRound({ state, dispatch }: { state: GameState; dispatch: (a: Action) => void }) {
+  return (
+    <section class="q q--bet">
+      <CardHead card={state.card} betting />
+      <h1 class="q__prompt">{tie(state.card.prompt)}</h1>
+      <BetTable state={state} dispatch={dispatch} />
+    </section>
   );
 }
 
@@ -158,7 +175,7 @@ function Turn({ state, dispatch }: { state: GameState; dispatch: (a: Action) => 
     <section
       class={`q q--${s.card.type}${(s.answer?.type === "pick" || s.answer?.type === "chain") && s.answer.status !== "playing" ? ` q--${s.answer.status}` : ""}`}
     >
-      <CardHead card={s.card} />
+      <CardHead card={s.card} betting={hasBets(s)} />
       {s.pickedBy != null && s.players[s.pickedBy] && <p class="q__picked">{ui.pickedBy(s.players[s.pickedBy].name)}</p>}
       {s.tiebreak && <p class="q__tiebreak">{ui.tiebreakNote(ui.names(s.tiebreak.players.map((i) => s.players[i]?.name ?? "?")))}</p>}
       {!solo && <p class="q__player">{player.name}</p>}
@@ -426,18 +443,21 @@ export function OrderInput({
 
 function NumberTurn({ card, state, dispatch }: { card: NumberCard; state: GameState; dispatch: (a: Action) => void }) {
   if (state.phase === "turnEnd") return <TurnReveal state={state} />;
-  return <NumberInput unit={card.unit} decimals={numberDecimals(card)} onSubmit={(value) => dispatch({ type: "submitNumber", value })} />;
+  return <NumberInput unit={card.unit} decimals={numberDecimals(card)} betting={hasBets(state)} onSubmit={(value) => dispatch({ type: "submitNumber", value })} />;
 }
 
 /** Number guess field; `decimals` is the precision asked for. */
 export function NumberInput({
   unit,
   decimals,
+  betting,
   onSubmit,
   onDraft,
 }: {
   unit?: string;
   decimals: number;
+  /** Bets follow: say so before the guess. */
+  betting?: boolean;
   onSubmit: (value: number) => void;
   /** Called with the typed number whenever it is a valid one. */
   onDraft?: (value: number) => void;
@@ -474,6 +494,7 @@ export function NumberInput({
         {unit && <span class="number-input__unit">{unit}</span>}
       </label>
       {error && <p class="error">{ui.numberInvalid}</p>}
+      {betting && <p class="q__hint">{ui.bet.soon}</p>}
       <div class="actions">
         <button type="submit" class="btn btn--primary btn--block">
           {ui.submit}
@@ -691,14 +712,17 @@ export function CardAnswer({
       );
     case "number":
       return (
-        <div class="number-reveal">
-          <span class="number-reveal__label">{ui.correctAnswer}</span>
-          <strong class="number-reveal__value">
-            {formatValue(card.answer, lang, card.unit)}
-            {card.unit ? ` ${card.unit}` : ""}
-          </strong>
-          <span class="number-reveal__why">{tie(card.why)}</span>
-        </div>
+        <>
+          <div class="number-reveal">
+            <span class="number-reveal__label">{ui.correctAnswer}</span>
+            <strong class="number-reveal__value">
+              {formatValue(card.answer, lang, card.unit)}
+              {card.unit ? ` ${card.unit}` : ""}
+            </strong>
+            <span class="number-reveal__why">{tie(card.why)}</span>
+          </div>
+          {results.some((r) => r.bet != null) && <BetAnswer card={card} results={results} names={names} color={color} />}
+        </>
       );
   }
 }
@@ -744,12 +768,13 @@ function Reveal({ state, dispatch, packs }: { state: GameState; dispatch: (a: Ac
   const multi = s.players.length > 1;
   // Each player already saw the answer on their turn: the round ends with scores only.
   // Except on a map: everyone's pins together are the best part.
-  const full = !s.settings.revealEach;
+  // And bets come before the answer, so a card with bets is always shown here.
+  const full = !s.settings.revealEach || hasBets(s);
   const showAnswer = full || ((card.type === "map" || card.type === "country") && multi);
 
   return (
     <section class={`q q--reveal q--${card.type}`}>
-      <CardHead card={card} />
+      <CardHead card={card} betting={hasBets(s)} />
       <h1 class="q__prompt">{tie(card.prompt)}</h1>
 
       {showAnswer && (
@@ -768,7 +793,7 @@ function Reveal({ state, dispatch, packs }: { state: GameState; dispatch: (a: Ac
               {(card.type === "map" || card.type === "country") && <PinDot color={r.player} />}
               {s.players[r.player].name}
             </span>
-            <span class="result__detail">{describe(card, r)}</span>
+            <span class="result__detail">{resultDetail(card, s.results, r, (x) => s.players[x.player].name)}</span>
             <span class="result__points">+{r.points}</span>
           </li>
         ))}
@@ -819,6 +844,12 @@ export function describe(card: Card, r: TurnResult): string {
   if (card.type === "number" && a.type === "number") return ui.numberGuess(a.value == null ? "–" : formatValue(a.value, lang, card.unit));
   if (card.type === "choice" && a.type === "choice") return card.options[a.option]?.text ?? ui.noAnswer;
   return "";
+}
+
+/** A result line: the answer and, on a card with bets, the bet. */
+export function resultDetail(card: Card, results: TurnResult[], r: TurnResult, names: (r: TurnResult) => string): string {
+  const bet = card.type === "number" ? betDetail(card, results, r, names) : null;
+  return bet ? `${describe(card, r)} · ${bet}` : describe(card, r);
 }
 
 function prettySource(url: string): string {

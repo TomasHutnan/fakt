@@ -5,8 +5,8 @@ import type { ClientAction, RoomSettings, RoomView } from "../engine/room.ts";
 // Bump PROTOCOL on any incompatible change; the server refuses other versions,
 // and an offline PWA may still run old code for a while.
 
-/** 2: higher-or-lower and map cards (1.1.0). 3: country cards (1.3.0). */
-export const PROTOCOL = 3;
+/** 2: higher-or-lower and map cards (1.1.0). 3: country cards (1.3.0). 4: bets on number cards. */
+export const PROTOCOL = 4;
 export const WS_PATH = "/ws";
 
 /** Room codes: 4 consonants, no vowels (no accidental words), no look-alikes. */

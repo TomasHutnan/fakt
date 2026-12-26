@@ -601,6 +601,8 @@ describe("room card formats", () => {
     sim.act("p2", { type: "submitNumber", value: Number.NaN });
     expect(sim.s.phase).toBe("question"); // NaN refused
     sim.act("p2", { type: "submitNumber", value: card.answer * 1000 });
+    expect(sim.s.phase).toBe("bet");
+    sim.act("h", { type: "close" }); // nobody bets
     expect(sim.s.phase).toBe("reveal");
     expect(sim.s.results.map((r) => r.points)).toEqual([POINTS.numberRanked[0] + POINTS.numberWithinToleranceBonus, POINTS.numberRanked[1], 0]);
   });
@@ -656,6 +658,10 @@ describe("room card formats", () => {
       }
       expect(sim.s.phase).toBe("question"); // a draft is not an answer
       sim.advance(120_000);
+      if (kind === "number") {
+        expect(sim.s.phase).toBe("bet"); // the drafts are on the table
+        sim.advance(27_000);
+      }
       expect(sim.s.phase).toBe("reveal");
       // h scored its draft, p1 scored its (bad) draft, p2 sent nothing.
       expect(sim.s.results.map((r) => r.playerId)).toEqual(["h", "p1"]);
@@ -1042,8 +1048,9 @@ describe("room fuzz", () => {
         const card = sim.s.card!;
         if (x < 0.05) sim.raw({ type: "connect", id, connected: rand() < 0.7 });
         else if (x < 0.1) sim.advance(Math.floor(rand() * 20000));
-        else if (x < 0.12) sim.act(sim.ids[0], { type: sim.s.phase === "question" ? "close" : "next" });
+        else if (x < 0.12) sim.act(sim.ids[0], { type: sim.s.phase === "question" || sim.s.phase === "bet" ? "close" : "next" });
         else if (sim.s.phase === "reveal") sim.act(id, { type: "ready" });
+        else if (sim.s.phase === "bet") sim.act(id, { type: "bet", on: sim.ids[Math.floor(rand() * sim.ids.length)] });
         else if (card.type === "pick") sim.act(id, rand() < 0.2 ? { type: "bank" } : { type: "pick", option: Math.floor(rand() * 11) - 1 });
         else if (card.type === "order") sim.act(id, { type: "submitOrder", arrangement: [...card.items.keys()].sort(() => rand() - 0.5) });
         else if (card.type === "number") sim.act(id, { type: "submitNumber", value: Math.floor(rand() * 5000) });
@@ -1056,14 +1063,15 @@ describe("room fuzz", () => {
         if (s.phase === "reveal") {
           const total = s.results.reduce((n, x) => n + x.points, 0);
           expect(total).toBeGreaterThanOrEqual(0);
-          expect(s.results.every((x) => s.answers[x.playerId] != null)).toBe(true);
+          // Someone who sent nothing can still have bet.
+          expect(s.results.every((x) => s.answers[x.playerId] != null || x.bet != null)).toBe(true);
         }
         JSON.parse(JSON.stringify(s)); // stays plain JSON
       }
       // Force the game to the end if random play stalled.
       for (let i = 0; i < 100 && sim.s.phase !== "over"; i++) {
         sim.raw({ type: "connect", id: sim.ids[0], connected: true });
-        sim.act(sim.ids[0], { type: sim.s.phase === "question" ? "close" : "next" });
+        sim.act(sim.ids[0], { type: sim.s.phase === "question" || sim.s.phase === "bet" ? "close" : "next" });
       }
       expect(sim.s.phase).toBe("over");
       // A tie-break may reuse a number card when the packs have no other.

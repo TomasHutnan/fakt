@@ -6,7 +6,8 @@ import { nextPickWorth, pickPoints } from "../engine/scoring.ts";
 import { MAX_NAME, renameError, type ClientAction, type HiddenCard, type MyAnswer, type PlayerView, type RoomView } from "../engine/room.ts";
 import { timerShare } from "./timer.ts";
 import { CONNECT_TIMEOUT_MS, type ClientState, type RoomClient } from "../net/client.ts";
-import { CardAnswer, CardHead, CardNote, CardSource, describe, NumberInput, OrderInput } from "./Game.tsx";
+import { CardAnswer, CardHead, CardNote, CardSource, NumberInput, OrderInput, resultDetail } from "./Game.tsx";
+import { BetTiles, type Bettor } from "./Bets.tsx";
 import { QuickSettings } from "./QuickSettings.tsx";
 import { Segmented } from "./Screens.tsx";
 import type { Mode } from "../engine/game.ts";
@@ -151,6 +152,8 @@ export function RoomBody(props: RoomBodyProps) {
     case "question":
       // A new card starts clean, even when a reconnect skips the answers in between.
       return <Question key={view.card?.key} {...props} banner={banner} />;
+    case "bet":
+      return <RoomBets {...props} banner={banner} />;
     case "reveal":
       return <RoomReveal {...props} banner={banner} />;
     case "over":
@@ -564,7 +567,7 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
       </header>
       {banner}
       <section class={`q q--${card.type}${(mine?.type === "pick" || mine?.type === "chain") && mine.status !== "playing" ? ` q--${mine.status}` : ""}`}>
-        <CardHead card={card} />
+        <CardHead card={card} betting={view.betting} />
         <CardNotes view={view} />
         <h1 class="q__prompt">{tie(card.prompt)}</h1>
         {!answering(view, view.you) ? (
@@ -576,7 +579,7 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
             {card.type === "order" &&
               (mine ? <Sent /> : <OrderInput items={card.items} direction={card.direction} onSubmit={(arrangement) => send({ type: "submitOrder", arrangement })} onDraft={(arrangement) => draft({ type: "draft", arrangement })} />)}
             {card.type === "number" &&
-              (mine ? <Sent /> : <NumberInput unit={card.unit} decimals={card.decimals} onSubmit={(value) => send({ type: "submitNumber", value })} onDraft={(value) => draft({ type: "draft", value })} />)}
+              (mine ? <Sent /> : <NumberInput unit={card.unit} decimals={card.decimals} betting={view.betting} onSubmit={(value) => send({ type: "submitNumber", value })} onDraft={(value) => draft({ type: "draft", value })} />)}
             {card.type === "map" &&
               (mine ? <Sent /> : <MapInput map={card.map} color={view.players.find((p) => p.id === view.you)?.color ?? 0} onSubmit={(at) => send({ type: "submitMap", at })} onDraft={(at) => draft({ type: "draft", at })} />)}
             {card.type === "country" &&
@@ -589,6 +592,57 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
       {isController(view) && (
         <button type="button" class="btn btn--ghost btn--small" onClick={() => send({ type: "close" })}>
           {ui.closeRound}
+        </button>
+      )}
+    </div>
+  );
+}
+
+/** The guesses as tiles to bet on; read-only on the big screen. */
+function RoomTiles({ view, send }: { view: RoomView; send?: (a: ClientAction) => void }) {
+  const who = (id: string): Bettor => {
+    const p = view.players.find((x) => x.id === id);
+    return { name: p?.name ?? "?", color: p?.color ?? 0 };
+  };
+  const unit = view.card?.type === "number" ? view.card.unit : undefined;
+  return (
+    <BetTiles
+      tiles={view.tiles}
+      unit={unit}
+      who={who}
+      bets={(t) => (view.myBet != null && t.players.includes(view.myBet) ? [who(view.you!)] : [])}
+      onBet={send && view.myBet == null ? (t) => send({ type: "bet", on: t.players[0] }) : undefined}
+    />
+  );
+}
+
+/** Guess and bet: every guess is on show; one tap bets, the others' bets stay secret until the answer. */
+function RoomBets({ view, send, now, onLeave, banner }: Inner) {
+  const card = view.card!;
+  return (
+    <div class="screen screen--game screen--room">
+      <header class="topbar topbar--sticky">
+        <span class="topbar__title">{roundLabel(view)}</span>
+        <Timer view={view} now={now} />
+        <QuickSettings />
+        <Leave onLeave={onLeave} />
+      </header>
+      {banner}
+      <section class="q q--bet">
+        <CardHead card={card} betting />
+        <h1 class="q__prompt">{tie(card.prompt)}</h1>
+        <p class="q__hint">{ui.bet.room}</p>
+        <RoomTiles view={view} send={send} />
+        {view.myBet != null && (
+          <p class="notice" role="status">
+            {ui.bet.sent} {ui.waitingOthers}
+          </p>
+        )}
+      </section>
+      <Progress view={view} />
+      {isController(view) && (
+        <button type="button" class="btn btn--ghost btn--small" onClick={() => send({ type: "close" })}>
+          {ui.bet.close}
         </button>
       )}
     </div>
@@ -716,7 +770,7 @@ function Progress({ view }: { view: RoomView }) {
         ))}
       </span>
       <span class="room-progress__text">
-        {view.phase === "question" ? ui.answered(done, live.length) : ui.readyCount(done, live.length)}
+        {view.phase === "question" ? ui.answered(done, live.length) : view.phase === "bet" ? ui.bet.count(done, live.length) : ui.readyCount(done, live.length)}
         {news.length > 0 && ` · ${news.map((p) => `${p.name} ${ui.pickStatus[p.pick!.status]}`).join(" · ")}`}
       </span>
     </div>
@@ -724,7 +778,8 @@ function Progress({ view }: { view: RoomView }) {
 }
 
 function asTurns(view: RoomView): { turns: TurnResult[]; names: (r: TurnResult) => string } {
-  const turns = view.results.map((r) => ({ player: view.players.findIndex((p) => p.id === r.playerId), answer: r.answer, points: r.points }));
+  const index = (id: string) => view.players.findIndex((p) => p.id === id);
+  const turns = view.results.map((r): TurnResult => ({ player: index(r.playerId), answer: r.answer, points: r.points, ...(r.bet != null && index(r.bet) >= 0 ? { bet: index(r.bet) } : {}) }));
   return { turns, names: (r) => view.players[r.player]?.name ?? "?" };
 }
 
@@ -745,7 +800,7 @@ function RoomReveal({ view, send, now, onLeave, banner }: Inner) {
       {banner}
       {view.paused && !isController(view) && <p class="notice" role="status">{ui.pausedBy(playerName(view, view.controller))}</p>}
       <section class={`q q--reveal q--${card.type}`}>
-        <CardHead card={card} />
+        <CardHead card={card} betting={turns.some((t) => t.bet != null)} />
         <CardNotes view={view} />
         <h1 class="q__prompt">{tie(card.prompt)}</h1>
         <CardAnswer card={card} results={turns} names={names} color={(r) => view.players[r.player]?.color ?? 0} />
@@ -799,7 +854,7 @@ function RoundResults({ view, card, turns }: { view: RoomView; card: Card; turns
             <span class="result__name">
               <Avatar player={p} /> {p.name}
             </span>
-            <span class="result__detail">{t ? describe(card, t) : ui.noAnswer}</span>
+            <span class="result__detail">{t ? resultDetail(card, turns, t, (x) => view.players[x.player]?.name ?? "?") : ui.noAnswer}</span>
             <span class="result__points">+{t?.points ?? 0}</span>
           </li>
         );
@@ -1031,7 +1086,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
           {clock}
         </header>
         <section class={`q q--${card.type} tv-card`}>
-          <CardHead card={card} />
+          <CardHead card={card} betting={view.betting} />
           <CardNotes view={view} />
           <h1 class="q__prompt">{tie(card.prompt)}</h1>
           <AutoScroll class="tv-fill">
@@ -1062,6 +1117,24 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
         <Progress view={view} />
       </>
     );
+  } else if (view.phase === "bet") {
+    body = (
+      <>
+        <header class="topbar">
+          <span class="topbar__title">{roundLabel(view)}</span>
+          {clock}
+        </header>
+        <section class="q q--bet tv-card">
+          <CardHead card={view.card!} betting />
+          <h1 class="q__prompt">{tie(view.card!.prompt)}</h1>
+          <p class="q__hint">{ui.bet.room}</p>
+          <AutoScroll class="tv-fill">
+            <RoomTiles view={view} />
+          </AutoScroll>
+        </section>
+        <Progress view={view} />
+      </>
+    );
   } else if (view.phase === "reveal") {
     const card = view.full!;
     const { turns, names } = asTurns(view);
@@ -1072,7 +1145,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
           {clock}
         </header>
         <section class={`q q--reveal q--${card.type} tv-card`}>
-          <CardHead card={card} />
+          <CardHead card={card} betting={turns.some((t) => t.bet != null)} />
           <CardNotes view={view} />
           <h1 class="q__prompt">{tie(card.prompt)}</h1>
           <div class="tv-cols">
