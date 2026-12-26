@@ -187,7 +187,7 @@ questions:
     country: "NL"
     prompt: "Kráľ ktorej krajiny roky nenápadne lietal ako druhý pilot s bežnými cestujúcimi?"
     difficulty: 2
-    why: "Holandsko leží pri Severnom mori. Kráľ Willem-Alexander takto lietal už pred korunováciou a cestujúci ho spoznali len zriedka."
+    why: "Holandsko leží pri Severnom mori. Willem-Alexander takto lietal už skôr, než sa stal kráľom, a cestujúci ho spoznali len zriedka."
     source: "https://www.cbsnews.com/amp/news/dutch-king-pilot-klm-king-willem-alexander-last-flight-guest-pilot-netherlands; https://www.npr.org/sections/thetwo-way/2017/05/18/528946937/dutch-king-reveals-secret-life-as-part-time-pilot-on-klm-airline"
   - id: krajina-svajciarsko-kryty
     type: country
@@ -235,10 +235,10 @@ questions:
     type: country
     map: europe
     country: "IE"
-    prompt: "Ktorá európska krajina má v štátnom znaku hudobný nástroj?"
+    prompt: "Ktorá európska krajina má ako štátny znak hudobný nástroj?"
     difficulty: 2
     asOf: "2026"
-    why: "Írsko leží na ostrove západne od Británie. Harfu nájdeš aj na tamojších euro minciach a na vlajke prezidenta."
+    why: "Írsko leží na ostrove západne od Británie. Harfu nájdeš aj na tamojších eurominciach a na vlajke prezidenta."
     source: "https://enterprise.gov.ie/en/what-we-do/innovation-research-development/intellectual-property/trade-marks/state-emblems/; https://www.gov.ie/en/department-of-the-taoiseach/publications/the-harp"
   - id: krajina-island-elfovia
     type: country
@@ -321,7 +321,7 @@ questions:
     type: country
     map: world
     country: "ET"
-    prompt: "Kde má rok 13 mesiacov a kalendár mešká za naším o sedem až osem rokov?"
+    prompt: "Kde má úradný rok 13 mesiacov a kalendár mešká za naším o sedem až osem rokov?"
     difficulty: 2
     asOf: "2026"
     why: "Etiópia leží na východe Afriky. Dvanásť mesiacov má po 30 dní, trinásty len 5 či 6 a Nový rok prichádza v septembri."
@@ -330,9 +330,9 @@ questions:
     type: country
     map: world
     country: "PE"
-    prompt: "V ktorej krajine má Ježiš na obraze Poslednej večere v katedrále v Cuzcu na stole morča?"
+    prompt: "Kde má Ježiš na obraze v katedrále v bývalom hlavnom meste Inkov pri Poslednej večeri morča?"
     difficulty: 2
-    why: "Peru leží na západe Južnej Ameriky. Obraz namaľoval Marcos Zapata v 18. storočí. Niektorí tvrdia, že je to vlastne činčila."
+    why: "Peru leží na západe Južnej Ameriky. Obraz visí v Cuzcu a namaľoval ho Marcos Zapata v 18. storočí. Podľa niektorých je to činčila."
     source: "https://www.atlasobscura.com/places/guinea-pig-last-supper; https://www.selectlatinamerica.co.uk/peru/the-last-supper-with-a-guinea-pig/"
   - id: krajina-brazilia-hadi-ostrov
     type: country
@@ -407,7 +407,7 @@ questions:
     prompt: "Kde stojí chrám, v ktorom tisíce potkanov uctievajú a kŕmia ako posvätné?"
     difficulty: 1
     asOf: "2026"
-    why: "India leží v južnej Ázii. V chráme Karni Mata v Rádžasthane prináša šťastie, keď uvidíš vzácneho bieleho potkana."
+    why: "India leží v južnej Ázii. V chráme Karni Mata v Radžastane prináša šťastie, keď uvidíš vzácneho bieleho potkana."
     source: "https://www.discoverwildlife.com/people/karni-mata-temple-rats; https://incredibleindia.gov.in/en/rajasthan/bikaner/karni-mata-mandir"
   - id: krajina-mongolsko-kone
     type: country

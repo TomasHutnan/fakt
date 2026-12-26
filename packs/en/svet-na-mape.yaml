@@ -201,7 +201,7 @@ questions:
     why: "Denmark, in northern Europe. If you are still single at 30, it may be pepper."
     source: "https://www.visitdenmark.com/denmark/things-do/traditions-lifestyle/danish-traditions"
   - id: krajina-holandsko-kral-pilot
-    basis: "dd1a9a05"
+    basis: "52f26ff7"
     type: country
     map: europe
     country: "NL"
@@ -257,7 +257,7 @@ questions:
     why: "Romania, on the Black Sea. In the village of Săpânța, one grave asks visitors not to wake the mother-in-law."
     source: "https://www.aljazeera.com/gallery/2016/3/23/inside-romanias-happy-cemetery; https://www.euronews.com/culture/2017/09/21/visitors-laugh-in-the-face-of-death-at-romania-cemetery"
   - id: krajina-irsko-harfa
-    basis: "b21b440b"
+    basis: "f4996c86"
     type: country
     map: europe
     country: "IE"
@@ -353,23 +353,23 @@ questions:
     why: "Turkmenistan, in Central Asia by the Caspian Sea. January got the president's own nickname. The old names came back in 2008."
     source: "https://www.aljazeera.com/news/2008/4/24/turkmen-calendar-name-change-axed; https://www.rferl.org/a/1100487.html"
   - id: krajina-etiopia-13-mesiacov
-    basis: "e4262433"
+    basis: "d693bdff"
     type: country
     map: world
     country: "ET"
-    prompt: "Where does a year have 13 months, and the calendar run seven to eight years behind ours?"
+    prompt: "Where does the official year have 13 months, and the calendar run seven to eight years behind ours?"
     difficulty: 2
     asOf: "2026"
     why: "Ethiopia, in East Africa. Twelve months have 30 days, the 13th only 5 or 6, and New Year comes in September."
     source: "https://www.africanews.com/2019/09/12/ethiopia-enters-new-year-2012; https://www.sbs.com.au/language/amharic/en/article/unravelling-ethiopias-enigmatic-calendar-the-mystery-of-the-seven-year-age-difference/b7pgy3ml6"
   - id: krajina-peru-morca
-    basis: "9b9ef888"
+    basis: "40de4c20"
     type: country
     map: world
     country: "PE"
-    prompt: "In which country does a cathedral painting in Cusco show Jesus with a guinea pig on the table at the Last Supper?"
+    prompt: "In which country does a painting in the old Inca capital's cathedral show Jesus having guinea pig at the Last Supper?"
     difficulty: 2
-    why: "Peru, in western South America. Marcos Zapata painted it in the 18th century. Some say it is really a chinchilla."
+    why: "Peru, in western South America. The painting by Marcos Zapata has hung in Cusco since the 18th century. Some say it is a chinchilla."
     source: "https://www.atlasobscura.com/places/guinea-pig-last-supper; https://www.selectlatinamerica.co.uk/peru/the-last-supper-with-a-guinea-pig/"
   - id: krajina-brazilia-hadi-ostrov
     basis: "e7109814"
@@ -413,7 +413,7 @@ questions:
     type: country
     map: world
     country: "KR"
-    prompt: "Which country passed a law that made its people a year or two “younger” in 2023?"
+    prompt: "Which country used a law to make its people a year or two “younger” in 2023?"
     difficulty: 2
     why: "South Korea, on a peninsula in East Asia. By the old custom, a newborn was already one and turned two on New Year's Day."
     source: "https://www.irishtimes.com/world/asia-pacific/2022/12/09/south-koreans-to-become-younger-as-traditional-age-system-ditched"
@@ -446,7 +446,7 @@ questions:
     why: "Vietnam, in Southeast Asia. Its zodiac also has a buffalo in place of the ox."
     source: "https://e.vnexpress.net/news/arts/why-vietnam-is-celebrating-the-year-of-the-cat-not-the-rabbit-4562364.html; https://www.scmp.com/news/asia/southeast-asia/article/3207357/why-vietnam-celebrating-year-cat-not-rabbit"
   - id: krajina-india-potkany
-    basis: "5de460ca"
+    basis: "591a9f5d"
     type: country
     map: world
     country: "IN"
