@@ -1,0 +1,467 @@
+id: svet-na-mape
+title: The world on a map
+description: Where is it, and which country are we talking about? Answer by tapping a blank map.
+category: zemepis
+lang: en
+version: 1
+questions:
+  - id: mapa-reykjavik
+    basis: "917a7737"
+    type: map
+    map: europe
+    prompt: "Where is Reykjavík?"
+    place: "Reykjavík"
+    lat: 64.1475
+    lon: -21.935
+    difficulty: 1
+    why: "In south-west Iceland. It is the northernmost capital of any sovereign state."
+    source: "https://www.ebsco.com/research-starters/geography-and-cartography/reykjavik-iceland; https://www.wikidata.org/wiki/Q1764"
+  - id: mapa-santorini
+    basis: "e37b3a64"
+    type: map
+    map: europe
+    prompt: "Where is Santorini?"
+    place: "Santorini"
+    lat: 36.415
+    lon: 25.4325
+    difficulty: 2
+    why: "In the Aegean Sea north of Crete. It is what is left of a volcano that blew itself apart some 3,600 years ago."
+    source: "https://science.nasa.gov/earth/earth-observatory/santorini-volcano-greece-8872/; https://science.nasa.gov/earth/earth-observatory/santorini-greece-88926/; https://www.wikidata.org/wiki/Q129296"
+  - id: mapa-loch-ness
+    basis: "9ace2044"
+    type: map
+    map: europe
+    prompt: "Where is Loch Ness?"
+    place: "Loch Ness"
+    lat: 57.3
+    lon: -4.45
+    difficulty: 1
+    why: "In Scotland. It holds more water than all the lakes of England and Wales together, so the monster has room to swim."
+    source: "https://www.nature.scot/landscapes-and-habitats/habitat-types/lochs-rivers-and-wetlands/freshwater-lochs; https://www.wikidata.org/wiki/Q49650"
+  - id: mapa-gibraltarsky-prieliv
+    basis: "02c36ace"
+    type: map
+    map: europe
+    prompt: "Where is the Strait of Gibraltar?"
+    place: "Strait of Gibraltar"
+    lat: 35.9739
+    lon: -5.5161
+    difficulty: 1
+    why: "It links the Atlantic with the Mediterranean, and at its narrowest only 14 km separate Europe from Africa."
+    source: "https://science.nasa.gov/earth/earth-observatory/blooming-gibraltar-90058/; https://www.wikidata.org/wiki/Q36124"
+  - id: mapa-bajkal
+    basis: "50c075bf"
+    type: map
+    map: world
+    prompt: "Where is Lake Baikal?"
+    place: "Lake Baikal"
+    lat: 53.3028
+    lon: 108.0047
+    difficulty: 2
+    why: "In south-east Siberia. The world's deepest lake holds about a fifth of all the unfrozen surface fresh water on Earth."
+    source: "https://whc.unesco.org/en/list/754/; https://www.wikidata.org/wiki/Q5513"
+  - id: mapa-atacama
+    basis: "5a2cba2f"
+    type: map
+    map: world
+    prompt: "Where is the Atacama Desert?"
+    place: "Atacama Desert"
+    lat: -24.5
+    lon: -69.25
+    tolerance: 500
+    difficulty: 2
+    why: "In northern Chile along the Andes. Some places get no rain at all, yet after heavy rain the desert can burst into flower."
+    source: "https://science.nasa.gov/earth/earth-observatory/atacama-greening-144989/; https://www.wikidata.org/wiki/Q47141"
+  - id: mapa-timbuktu
+    basis: "40d77d60"
+    type: map
+    map: world
+    prompt: "Where is Timbuktu?"
+    place: "Timbuktu"
+    lat: 16.7733
+    lon: -2.9994
+    difficulty: 3
+    why: "In Mali, at the gateway to the Sahara. More than a byword for the middle of nowhere, it once had 180 Koranic schools."
+    source: "https://whc.unesco.org/en/list/119/; https://www.wikidata.org/wiki/Q9427"
+  - id: mapa-galapagy
+    basis: "cb840cbf"
+    type: map
+    map: world
+    prompt: "Where are the Galápagos Islands?"
+    place: "Galápagos Islands"
+    lat: -0.6667
+    lon: -90.55
+    difficulty: 2
+    why: "In the Pacific, about 1,000 km off the coast of Ecuador, which owns them. Their animals inspired Darwin's theory of evolution."
+    source: "https://whc.unesco.org/en/list/1/; https://www.wikidata.org/wiki/Q38095"
+  - id: mapa-kilimandzaro
+    basis: "088085fd"
+    type: map
+    map: world
+    prompt: "Where is Kilimanjaro?"
+    place: "Kilimanjaro"
+    lat: -3.0667
+    lon: 37.3592
+    difficulty: 1
+    why: "In Tanzania. At 5,895 m it is the highest point in Africa."
+    source: "https://whc.unesco.org/en/list/403/; https://www.wikidata.org/wiki/Q7296"
+  - id: mapa-mauricius
+    basis: "b253de67"
+    type: map
+    map: world
+    prompt: "Where is Mauritius?"
+    place: "Mauritius"
+    lat: -20.2
+    lon: 57.5
+    difficulty: 3
+    why: "In the Indian Ocean, east of Madagascar. It was the only home of the dodo, until people turned up."
+    source: "https://www.ebsco.com/research-starters/geography-and-cartography/mauritius; https://learningzone.oumnh.ox.ac.uk/dodo; https://www.wikidata.org/wiki/Q1027"
+  - id: krajina-moldavsko
+    basis: "589a4bc7"
+    type: country
+    map: europe
+    country: "MD"
+    prompt: "Where is Moldova?"
+    difficulty: 2
+    asOf: "2026"
+    why: "It is landlocked between Romania and Ukraine. The Mileștii Mici cellars hold over 1.5 million bottles of wine, enough for a Guinness record."
+    source: "https://www.fao.org/3/ca0329en/CA0329EN.pdf; https://www.nationalgeographic.com/travel/article/worlds-largest-wine-cellar; https://www.guinnessworldrecords.com/world-records/largest-wine-cellar-by-number-of-bottles"
+  - id: krajina-severne-macedonsko
+    basis: "80f35990"
+    type: country
+    map: europe
+    country: "MK"
+    prompt: "Where is North Macedonia?"
+    difficulty: 2
+    why: "It is in the Balkans, next to Albania and Greece. It shares Lake Ohrid, one of the oldest lakes on Earth."
+    source: "https://science.nasa.gov/earth/earth-observatory/a-pair-of-ancient-lakes-150360; https://www.bbc.com/news/world-europe-17550407"
+  - id: krajina-litva
+    basis: "e5b54368"
+    type: country
+    map: europe
+    country: "LT"
+    prompt: "Where is Lithuania?"
+    difficulty: 2
+    why: "It is on the Baltic Sea between Latvia and Poland. More than 100,000 crosses and other religious objects cover the Hill of Crosses near Šiauliai."
+    source: "https://www.fao.org/3/ca0328en/CA0328EN.pdf; https://www.nationalgeographic.com/travel/article/things-to-do-hill-of-crosses-religious-tourism"
+  - id: krajina-laos
+    basis: "5f2a181a"
+    type: country
+    map: world
+    country: "LA"
+    prompt: "Where is Laos?"
+    difficulty: 2
+    why: "It is landlocked in Southeast Asia between Thailand and Vietnam. Its Plain of Jars has stone jars up to nearly three metres tall."
+    source: "https://www.fao.org/3/ca0397en/CA0397EN.pdf; https://archaeology.org/issues/online/features/plain-of-jars/"
+  - id: krajina-paraguaj
+    basis: "e01a1642"
+    type: country
+    map: world
+    country: "PY"
+    prompt: "Where is Paraguay?"
+    difficulty: 2
+    asOf: "2026"
+    why: "It is landlocked in South America between Brazil, Argentina and Bolivia. Its flag has a different emblem on each side, so drawing it means drawing two."
+    source: "https://www.fao.org/3/ca0443es/CA0443ES.pdf; https://www.crwflags.com/fotw/flags/py.html"
+  - id: krajina-kirgizsko
+    basis: "dfffb14c"
+    type: country
+    map: world
+    country: "KG"
+    prompt: "Where is Kyrgyzstan?"
+    difficulty: 3
+    why: "It is in Central Asia between Kazakhstan and China. Its salty mountain lake Issyk-Kul usually stays ice-free in winter, and its name means “warm lake”."
+    source: "https://www.fao.org/3/ca0367en/CA0367EN.pdf; https://www.copernicus.eu/en/media/image-day-gallery/extreme-cold-weather-freezes-issyk-kul-lake"
+  - id: krajina-papua-nova-guinea
+    basis: "ebcad519"
+    type: country
+    map: world
+    country: "PG"
+    prompt: "Where is Papua New Guinea?"
+    difficulty: 1
+    asOf: "2026"
+    why: "It lies north of Australia, on the eastern half of New Guinea and nearby islands. It has over 850 indigenous languages, so an interpreter comes in handy."
+    source: "https://www.worldbank.org/en/country/png/overview; https://www.fao.org/3/ca0404en/CA0404EN.pdf"
+  - id: krajina-nikaragua
+    basis: "a7d5680b"
+    type: country
+    map: world
+    country: "NI"
+    prompt: "Where is Nicaragua?"
+    difficulty: 3
+    why: "It is in Central America between Honduras and Costa Rica. Bull sharks can reach Lake Nicaragua from the sea by river."
+    source: "https://www.fao.org/3/ca0421es/CA0421ES.pdf; https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bull-shark/"
+  - id: krajina-dansko-skorica
+    basis: "3f63816c"
+    type: country
+    map: europe
+    country: "DK"
+    prompt: "Where do single people get covered in cinnamon on their 25th birthday?"
+    difficulty: 3
+    why: "Denmark, in northern Europe. If you are still single at 30, it may be pepper."
+    source: "https://www.visitdenmark.com/denmark/things-do/traditions-lifestyle/danish-traditions"
+  - id: krajina-holandsko-kral-pilot
+    basis: "52f26ff7"
+    type: country
+    map: europe
+    country: "NL"
+    prompt: "Which country's king quietly flew passenger planes as a co-pilot for years?"
+    difficulty: 2
+    why: "The Netherlands, on the North Sea. King Willem-Alexander did it even before he became king, and passengers rarely recognised him."
+    source: "https://www.cbsnews.com/amp/news/dutch-king-pilot-klm-king-willem-alexander-last-flight-guest-pilot-netherlands; https://www.npr.org/sections/thetwo-way/2017/05/18/528946937/dutch-king-reveals-secret-life-as-part-time-pilot-on-klm-airline"
+  - id: krajina-svajciarsko-kryty
+    basis: "637c5e95"
+    type: country
+    map: europe
+    country: "CH"
+    prompt: "Which country has more places in underground shelters than people?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Switzerland, in the Alps. It has about 370,000 shelters, and some now serve as wine cellars or party rooms."
+    source: "https://www.swissinfo.ch/eng/demographics/switzerland-trying-to-keep-nuclear-shelters-up-and-running-with-some-being-turned-into-wine-cellars-or-party-rooms/91560820; https://www.letemps.ch/en/switzerland/some-30-car-parks-to-shelter-40-000-people-thun-tests-ways-to-protect-its-population-against-drone-attacks"
+  - id: krajina-spanielsko-colacho
+    basis: "ce9dc656"
+    type: country
+    map: europe
+    country: "ES"
+    prompt: "Where do men dressed as devils jump over babies lying in the street?"
+    difficulty: 2
+    why: "Spain, on the Iberian Peninsula. The El Colacho festival in the village of Castrillo de Murcia dates back to the 17th century."
+    source: "https://www.nationalgeographic.com/travel/article/el-colacho-baby-jumping-festival-murcia-spain"
+  - id: krajina-britania-syr
+    basis: "177c2f26"
+    type: country
+    map: europe
+    country: "GB"
+    prompt: "Where have people been racing down a steep hill after a rolling cheese since the 19th century?"
+    difficulty: 1
+    asOf: "2026"
+    why: "The United Kingdom, an island country in western Europe. The first one down keeps the Double Gloucester, which weighs about 3 kg."
+    source: "https://www.pbs.org/newshour/world/contestants-chase-cheese-wheel-down-a-hill-in-chaotic-u-k-race; https://www.nationalgeographic.com/travel/article/why-people-risk-their-lives-chasing-cheese"
+  - id: krajina-polsko-medved
+    basis: "3ba4a4b6"
+    type: country
+    map: europe
+    country: "PL"
+    prompt: "Which country's army had a bear with the rank of corporal in the Second World War?"
+    difficulty: 2
+    why: "Poland, on the Baltic Sea. Wojtek the bear carried artillery shells and retired to Edinburgh Zoo after the war."
+    source: "https://www.discoverwildlife.com/mammals/wojtek-bear; https://blog.historicenvironment.scot/2018/05/wojtek-the-bear-that-went-to-war"
+  - id: krajina-rumunsko-cintorin
+    basis: "2da1418a"
+    type: country
+    map: europe
+    country: "RO"
+    prompt: "Where is the “Merry Cemetery”, with colourful crosses and jokes about the dead?"
+    difficulty: 2
+    why: "Romania, on the Black Sea. In the village of Săpânța, one grave asks visitors not to wake the mother-in-law."
+    source: "https://www.aljazeera.com/gallery/2016/3/23/inside-romanias-happy-cemetery; https://www.euronews.com/culture/2017/09/21/visitors-laugh-in-the-face-of-death-at-romania-cemetery"
+  - id: krajina-irsko-harfa
+    basis: "f4996c86"
+    type: country
+    map: europe
+    country: "IE"
+    prompt: "Which European country has a musical instrument as its state emblem?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Ireland, on an island west of Great Britain. The harp is also on its euro coins and on the president's flag."
+    source: "https://enterprise.gov.ie/en/what-we-do/innovation-research-development/intellectual-property/trade-marks/state-emblems/; https://www.gov.ie/en/department-of-the-taoiseach/publications/the-harp"
+  - id: krajina-island-elfovia
+    basis: "60cdbfc4"
+    type: country
+    map: europe
+    country: "IS"
+    prompt: "In which country did worries about the homes of elves help to halt a road project?"
+    difficulty: 1
+    why: "Iceland, an island in the North Atlantic. Its phone book used to list people by first name."
+    source: "https://www.theguardian.com/world/2013/dec/22/elf-lobby-iceland-road-project; https://www.visir.is/g/2006106260065/the-icelandic-phone-book"
+  - id: krajina-francuzsko-svadba
+    basis: "9a346823"
+    type: country
+    map: europe
+    country: "FR"
+    prompt: "In which country can the president let you marry a fiancé who has already died?"
+    difficulty: 3
+    asOf: "2026"
+    why: "France, in western Europe. There are 60 to 100 requests a year, and about half are granted."
+    source: "https://www.connexionfrance.com/article/Practical/Everyday-Life/Why-a-Frenchwoman-has-been-allowed-to-marry-partner-who-died-in-2020; https://www.connexionfrance.com/magazine/did-you-know-marrying-a-dead-person-is-possible-in-france/721409"
+  - id: krajina-svedsko-koza
+    basis: "1f2a4330"
+    type: country
+    map: europe
+    country: "SE"
+    prompt: "Where do they build a giant straw goat before Christmas, only for someone to burn it down now and then?"
+    difficulty: 2
+    why: "Sweden, in Scandinavia. The town of Gävle has built one since 1966, and the very first burned on New Year's Eve."
+    source: "https://www.smithsonianmag.com/smart-news/50-years-swedish-city-has-celebrated-christmas-season-giant-straw-goat-180961259/; https://www.npr.org/sections/thetwo-way/2016/11/30/503881528/swedish-revelers-get-their-goat-again-as-holiday-tradition-meets-annual-arson"
+  - id: krajina-grecko-sukne
+    basis: "d4a155c3"
+    type: country
+    map: europe
+    country: "GR"
+    prompt: "Where does the guard of honour march in white skirts and shoes with big pompoms?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Greece, in the south of the Balkans. One skirt takes 30 metres of fabric, folded into 400 pleats."
+    source: "https://greekreporter.com/2024/12/13/presidential-guard-evzones-greece/; https://www.euronews.com/2018/05/25/the-men-behind-greece-s-presidential-guard-soldiers"
+  - id: krajina-taliansko-syr-banka
+    basis: "3b88d760"
+    type: country
+    map: europe
+    country: "IT"
+    prompt: "In which country does a bank accept huge wheels of cheese as security for a loan?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Italy, the “boot” of southern Europe. The bank Credem has done this since 1953, and the Parmesan matures in its vaults."
+    source: "https://www.library.hbs.edu/working-knowledge/a-bank-that-takes-parmesan-as-collateral-the-cheese-stands-a-loan; https://blogs.loc.gov/law/2024/10/when-loans-become-cheesy/"
+  - id: krajina-finsko-manzelky
+    basis: "a08c1bac"
+    type: country
+    map: europe
+    country: "FI"
+    prompt: "Where are the world championships in wife-carrying held?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Finland, in northern Europe. The winners of the race in Sonkajärvi get the carried partner's weight in beer."
+    source: "https://eukonkanto.fi/en/; https://www.euronews.com/2025/07/04/everything-you-need-to-know-about-the-wife-carrying-world-championship-in-finland"
+  - id: krajina-chorvatsko-kravata
+    basis: "ebf3dea3"
+    type: country
+    map: europe
+    country: "HR"
+    prompt: "The cravat, ancestor of the necktie, is named after soldiers from which present-day country?"
+    difficulty: 2
+    why: "Croatia, on the Adriatic. Its soldiers wore red scarves back in the 17th century, and 18 October is now Cravat Day there."
+    source: "https://www.gpb.org/news/2026/01/21/how-the-word-cravat-came-the-battlefields-of-17th-century-europe; https://www.kpbs.org/news/international/2026/01/21/how-the-word-cravat-came-from-the-battlefields-of-17th-century-europe"
+  - id: krajina-bolivia-den-mora
+    basis: "df8fed2b"
+    type: country
+    map: world
+    country: "BO"
+    prompt: "Which country celebrates the Day of the Sea every year, although it has no sea?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Bolivia, in the heart of South America. It lost its coast to Chile in a 19th-century war, but still has a navy."
+    source: "https://theworld.org/stories/2019/03/22/dia-del-mar; https://time.com/5413887/bolivia-chile-pacific/"
+  - id: krajina-turkmensko-mesiace
+    basis: "68b91c9d"
+    type: country
+    map: world
+    country: "TM"
+    prompt: "In which country did a president rename the month of April after his mother?"
+    difficulty: 3
+    why: "Turkmenistan, in Central Asia by the Caspian Sea. January got the president's own nickname. The old names came back in 2008."
+    source: "https://www.aljazeera.com/news/2008/4/24/turkmen-calendar-name-change-axed; https://www.rferl.org/a/1100487.html"
+  - id: krajina-etiopia-13-mesiacov
+    basis: "d693bdff"
+    type: country
+    map: world
+    country: "ET"
+    prompt: "Where does the official year have 13 months, and the calendar run seven to eight years behind ours?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Ethiopia, in East Africa. Twelve months have 30 days, the 13th only 5 or 6, and New Year comes in September."
+    source: "https://www.africanews.com/2019/09/12/ethiopia-enters-new-year-2012; https://www.sbs.com.au/language/amharic/en/article/unravelling-ethiopias-enigmatic-calendar-the-mystery-of-the-seven-year-age-difference/b7pgy3ml6"
+  - id: krajina-peru-morca
+    basis: "40de4c20"
+    type: country
+    map: world
+    country: "PE"
+    prompt: "In which country does a painting in the old Inca capital's cathedral show Jesus having guinea pig at the Last Supper?"
+    difficulty: 2
+    why: "Peru, in western South America. The painting by Marcos Zapata has hung in Cusco since the 18th century. Some say it is a chinchilla."
+    source: "https://www.atlasobscura.com/places/guinea-pig-last-supper; https://www.selectlatinamerica.co.uk/peru/the-last-supper-with-a-guinea-pig/"
+  - id: krajina-brazilia-hadi-ostrov
+    basis: "e7109814"
+    type: country
+    map: world
+    country: "BR"
+    prompt: "Which South American country has an island full of venomous snakes where ordinary tourists are not allowed?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Brazil, the largest country in South America. Queimada Grande is open to scientists, and the navy comes once a year to service the lighthouse."
+    source: "https://www.smithsonianmag.com/science-nature/snake-infested-island-deadliest-place-brazil-180951782/; https://www.discoverwildlife.com/animal-facts/snake-island-brazil-facts"
+  - id: krajina-australia-emu
+    basis: "9572e4b7"
+    type: country
+    map: world
+    country: "AU"
+    prompt: "Where did soldiers with machine guns lose a “war” against birds in 1932?"
+    difficulty: 1
+    why: "Australia, a country and a continent in one. The enemy were emus, big flightless birds that were ruining the farmers' crops."
+    source: "https://www.nationalgeographic.com/history/article/australian-emu-war-history; https://www.historyhit.com/the-great-emu-war/"
+  - id: krajina-botswana-slony
+    basis: "c1eba795"
+    type: country
+    map: world
+    country: "BW"
+    prompt: "Which country's president threatened in 2024 to send Germany 20,000 elephants?"
+    difficulty: 3
+    why: "Botswana, in southern Africa. It has about 130,000 elephants and was angry that Germany wanted to limit imports of hunting trophies."
+    source: "https://www.aljazeera.com/news/2024/4/3/botswana-threatens-to-send-20000-elephants-to-germany-in-conservation-row; https://www.cbsnews.com/news/botswana-germany-20000-elephants-trophy-hunting-row/"
+  - id: krajina-ekvador-klobuk
+    basis: "4c28e14e"
+    type: country
+    map: world
+    country: "EC"
+    prompt: "Which country do Panama hats really come from?"
+    difficulty: 2
+    why: "Ecuador, on the equator in western South America. The hats were shipped to the world through Panama, and workers on the canal wore them too."
+    source: "https://ich.unesco.org/en/RL/traditional-weaving-of-the-ecuadorian-toquilla-straw-hat-00729; https://www.wanderlustmagazine.com/inspiration/the-panama-hat-is-actually-from-ecuador/; https://globalvoices.org/2016/01/27/dont-be-confused-the-panama-hat-is-an-old-ecuadorian-tradition/"
+  - id: krajina-korea-vek
+    basis: "d9a51079"
+    type: country
+    map: world
+    country: "KR"
+    prompt: "Which country used a law to make its people a year or two “younger” in 2023?"
+    difficulty: 2
+    why: "South Korea, on a peninsula in East Asia. By the old custom, a newborn was already one and turned two on New Year's Day."
+    source: "https://www.irishtimes.com/world/asia-pacific/2022/12/09/south-koreans-to-become-younger-as-traditional-age-system-ditched"
+  - id: krajina-japonsko-kfc
+    basis: "2cb3e9d9"
+    type: country
+    map: world
+    country: "JP"
+    prompt: "Where is it a custom to eat KFC fried chicken at Christmas, ordered in advance?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Japan, an island country in East Asia. An advertising campaign in 1974 started it."
+    source: "https://www.sbs.com.au/news/article/kfc-for-christmas-why-is-this-tradition-big-in-japan-and-how-did-it-start/lailxix0s; https://global.kfc.com/stories/how-kentucky-for-christmas-began-in-japan/"
+  - id: krajina-novy-zeland-carodejnik
+    basis: "f3d99829"
+    type: country
+    map: world
+    country: "NZ"
+    prompt: "In which country did a city pay an official wizard for more than 20 years?"
+    difficulty: 3
+    why: "New Zealand, in the Pacific Ocean. Christchurch paid the wizard 16,000 local dollars a year until 2021."
+    source: "https://www.irishtimes.com/news/world/asia-pacific/magic-while-it-lasted-official-wizard-of-new-zealand-loses-contract-after-23-year-spell-1.4701330; https://www.nhpr.org/2021-10-15/a-new-zealand-city-is-taking-its-official-wizard-off-the-payroll-after-over-2-decades"
+  - id: krajina-vietnam-macka
+    basis: "2e9efd6a"
+    type: country
+    map: world
+    country: "VN"
+    prompt: "Where did people welcome the Year of the Cat in 2023, instead of the Year of the Rabbit?"
+    difficulty: 2
+    why: "Vietnam, in Southeast Asia. Its zodiac also has a buffalo in place of the ox."
+    source: "https://e.vnexpress.net/news/arts/why-vietnam-is-celebrating-the-year-of-the-cat-not-the-rabbit-4562364.html; https://www.scmp.com/news/asia/southeast-asia/article/3207357/why-vietnam-celebrating-year-cat-not-rabbit"
+  - id: krajina-india-potkany
+    basis: "591a9f5d"
+    type: country
+    map: world
+    country: "IN"
+    prompt: "Where is there a temple in which thousands of rats are fed and worshipped as holy?"
+    difficulty: 1
+    asOf: "2026"
+    why: "India, in South Asia. At the Karni Mata temple in Rajasthan, spotting a rare white rat brings good luck."
+    source: "https://www.discoverwildlife.com/people/karni-mata-temple-rats; https://incredibleindia.gov.in/en/rajasthan/bikaner/karni-mata-mandir"
+  - id: krajina-mongolsko-kone
+    basis: "200c2feb"
+    type: country
+    map: world
+    country: "MN"
+    prompt: "In which country are there about five million horses for three and a half million people?"
+    difficulty: 1
+    asOf: "2025"
+    why: "Mongolia, between Russia and China. Its sheep, goats, cattle, horses and camels add up to over 58 million."
+    source: "https://montsame.mn/en/article/livestock-numbers-up-08-percent-herder-households-down-by-16; https://www.aljazeera.com/sponsored/mongolias-love-affair-with-horses; https://www.worldometers.info/world-population/mongolia-population/"
