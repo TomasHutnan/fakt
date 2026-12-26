@@ -31,6 +31,7 @@ questions:
 ## What to watch for
 
 - **English gives the answer away.** Check every card for this. "Which waterways are man-made?" is a fair question in Slovak, but in English the answers are all "… Canal" and the wrong options "… Strait". Other traps: the English name contains the answer, one option is the only one that sounds English, an abbreviation spells itself out. Reword the question, swap options, or omit the card.
+- **Rewording changes which options are true.** After rewording a prompt, go through every option again, true and false. When "Nordic cross" became "off-centre cross", Greece suddenly fitted too.
 - **Slovak viewpoint.** "Our neighbour", "the same time as Slovakia", "in Slovak it is called": rewrite for a reader anywhere, or omit the card. Slovakia as one option among countries is fine.
 - **Cards about the Slovak language** (names, spelling, first letters): omit, or rebuild the card if it also works in English.
 - **Official English names**: films, books, institutions and places as English speakers know them (Cologne, Munich, Forbidden City), never a back-translation of the Slovak title.

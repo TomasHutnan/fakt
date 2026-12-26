@@ -37,7 +37,7 @@ The generator saves the searching. It does not make a card publishable:
 - **Rewrite the `why` lines.** The drafts only say "Film z roku 1985" or "Režíroval ho X": make them worth reading, and keep correct reasons free of the other options' names.
 - **Fix the Slovak**: prompts that dodge declension (`vydal(a)`, `interpreta X`), labels marked FIXME, Czech titles where the Slovak one is better known (or the other way round).
 - **Check years** marked `dates A–B` (festival vs. cinema premiere, early access vs. 1.0).
-- Mind `OVERLAP`, then run the usual pipeline: Hydrogen fact-check, `packs:check`, `node scripts/sweep-report.ts <pack>`.
+- Mind `OVERLAP`, then run the usual pipeline: Gemini Helium fact-check, `packs:check`, `node scripts/sweep-report.ts <pack>`.
 
 ## Adding a topic
 
