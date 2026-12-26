@@ -75,8 +75,12 @@ export function isStepped(type: Card["type"]): boolean {
   return type === "pick" || type === "chain";
 }
 
+/** Calendar years are written plainly: 1996, not "1 996". */
+export const isYear = (unit?: string) => /^(rok|year)(\s|$)/i.test(unit ?? "");
+
 /** `lang`: the pack's language for labels baked into a card, the UI language elsewhere. */
-export function formatNumber(n: number, lang = "sk"): string {
+export function formatNumber(n: number, lang = "sk", unit?: string): string {
+  if (isYear(unit)) return String(n);
   return n.toLocaleString(lang === "en" ? "en-GB" : "sk-SK", { maximumFractionDigits: 6 });
 }
 
@@ -110,7 +114,7 @@ function labelled(pack: Pack, q: OrderQ, it: OrderQ["items"][number]): OrderCard
   return {
     text: it.text,
     value: it.value,
-    label: it.label ?? `${formatNumber(it.value, pack.lang)}${q.unit ? ` ${q.unit}` : ""}`,
+    label: it.label ?? (isYear(q.unit) ? String(it.value) : `${formatNumber(it.value, pack.lang)}${q.unit ? ` ${q.unit}` : ""}`),
     ...(it.why ? { why: it.why } : {}),
   };
 }
