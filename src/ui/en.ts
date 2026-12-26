@@ -85,7 +85,7 @@ export const en: Texts = {
   formats: "Question types",
   formatsAll: "Turn all on",
   formatsOn: (on, all) => `${on} of ${all} on`,
-  formatsLast: "At least one type has to stay on.",
+  formatsLast: "At least one stays on.",
   allFormats: "All question types",
   someFormats: (on, all) => `${on} of ${all} question types`,
   formatNames: { pick: "Pick", order: "Put in order", chain: "Higher or lower", number: "Number", choice: "One of four", map: "Map", country: "Country" },

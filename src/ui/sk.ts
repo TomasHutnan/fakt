@@ -80,7 +80,7 @@ export const sk = {
   formats: "Typy otázok",
   formatsAll: "Zapnúť všetky",
   formatsOn: (on: number, all: number) => `Zapnuté: ${on} zo ${all}`,
-  formatsLast: "Aspoň jeden typ musí ostať zapnutý.",
+  formatsLast: "Aspoň jeden musí ostať.",
   allFormats: "Všetky typy otázok",
   someFormats: (on: number, all: number) => `${on} zo ${all} typov otázok`,
   formatNames: { pick: "Výber", order: "Zoradenie", chain: "Viac či menej", number: "Číslo", choice: "Jedna zo štyroch", map: "Mapa", country: "Krajina" },
