@@ -1,0 +1,843 @@
+id: svet-konspiracie-sekty
+title: "Conspiracies and cults"
+description: "Sorting proven fact from fiction: secret operations, conspiracy theories, polls on who believes them, and cults that made history."
+category: spolocnost
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+omitted:
+  kons-globsec-slovensko-tajne-skupiny: "asks for the figure for Slovaks alone, of interest mainly in Slovakia; the same poll is covered by the country ranking card"
+questions:
+  - id: kons-realne-alebo-teoria
+    basis: "423e6ebc"
+    type: pick
+    prompt: "Which of these sound like conspiracy theories but really happened or existed, as shown by declassified documents or investigations?"
+    difficulty: 2
+    tags: ["konšpirácie"]
+    source: "https://nsarchive2.gwu.edu/news/20010430/; https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://pmc.ncbi.nlm.nih.gov/articles/PMC9872801/; https://www.ebsco.com/research-starters/history/cointelpro/; https://www.smithsonianmag.com/smart-news/1950-us-released-bioweapon-san-francisco-180955819/; https://www.archives.gov/iwg/reports/nazi-war-crimes-interim-report-october-1999; https://www.archives.gov/research/investigations/watergate; https://en.wikipedia.org/wiki/MKUltra; https://en.wikipedia.org/wiki/Operation_Northwoods; https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study; https://en.wikipedia.org/wiki/COINTELPRO; https://en.wikipedia.org/wiki/Operation_Paperclip; https://en.wikipedia.org/wiki/Operation_Sea-Spray"
+    correct:
+      - text: "Project MKUltra"
+        why: "A CIA programme that ran from 1953 to 1973 and gave people drugs, mainly LSD, without their consent."
+      - text: "Operation Northwoods"
+        why: "Secret proposals by the US Joint Chiefs of Staff from March 1962 for pretexts to justify military action against Cuba; they were never carried out."
+      - text: "The Tuskegee syphilis study"
+        why: "From 1932 to 1972, doctors deliberately withheld effective treatment from hundreds of sick men and deceived them into believing they were receiving medical care."
+      - text: "COINTELPRO"
+        why: "A secret FBI programme that ran from 1956 to 1971 to monitor and disrupt political groups."
+      - text: "Operation Paperclip"
+        why: "After the war, the US secretly brought over hundreds of German scientists and technicians; according to the National Archives, 765 between 1945 and 1955."
+      - text: "Operation Sea-Spray"
+        why: "In September 1950 the US Navy sprayed the bacterium Serratia marcescens over San Francisco to test how vulnerable a big city was."
+      - text: "The Watergate scandal"
+        why: "A break-in at the Democrats' headquarters and its cover-up led to President Nixon's resignation in 1974."
+    wrong:
+      - text: "The Moon landings were faked"
+        why: "A debunked theory; six Apollo landings between 1969 and 1972 really happened."
+      - text: "Chemtrails"
+        why: "A debunked theory; the white trails behind planes are condensation trails made from water vapour."
+      - text: "Reptilian people rule the world"
+        why: "A theory popularised by David Icke; there is no evidence for it at all."
+      - text: "Birds Aren't Real (birds are government drones)"
+        why: "A deliberately satirical \"theory\" made up by Peter McIndoe in 2017."
+      - text: "Paul McCartney died in 1966"
+        why: "A rumour from the late 1960s; McCartney is alive, and Life magazine showed him alive with his family in 1969."
+      - text: "The German city of Bielefeld does not exist"
+        why: "A joke theory from 1994; Bielefeld has about 340,000 inhabitants."
+      - text: "Charlemagne never existed (phantom time)"
+        why: "A pseudohistorical theory by Heribert Illig from 1991; historians reject it."
+      - text: "A UFO crashed at Roswell"
+        why: "The debris from 1947 came from the secret Project Mogul, not from an alien craft."
+
+  - id: kons-po-roku-2000
+    basis: "4a09e421"
+    type: pick
+    prompt: "Which of these conspiracy theories (all of them false) first appeared after the year 2000?"
+    difficulty: 2
+    tags: ["konšpirácie", "história"]
+    source: "https://www.bbc.com/news/53498434; https://www.cbsnews.com/amp/news/birds-arent-real-origin-60-minutes-2022-05-01/; https://www.pbs.org/newshour/nation/pizzagate-gunman-d-c-sentenced-four-years-prison; https://www.openculture.com/2014/12/paul-mccartney-is-dead-hoax-started-at-an-american-college-newspaper.html; https://www.nbcwashington.com/news/national-international/germany-conspiracy-city/133048/?amp=1; https://skeptoid.com/episodes/4338; https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion; https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory; https://archive.org/stream/WeatherAsAForceMultiplier/WeatherAsAForceMultiplier_djvu.txt; https://en.wikipedia.org/wiki/QAnon; https://en.wikipedia.org/wiki/Birds_Aren%27t_Real; https://en.wikipedia.org/wiki/Pizzagate_conspiracy_theory; https://en.wikipedia.org/wiki/Paul_is_dead; https://en.wikipedia.org/wiki/Bielefeld_conspiracy; https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory; https://en.wikipedia.org/wiki/Moon_landing_conspiracy_theories; https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory"
+    correct:
+      - text: "QAnon"
+        why: "It took off in October 2017, when an anonymous poster posting as \"Q\" appeared on the forum 4chan."
+      - text: "Birds Aren't Real"
+        why: "Peter McIndoe made it up as a joke in Memphis the day after President Trump's inauguration in January 2017."
+      - text: "Pizzagate"
+        why: "A debunked rumour about a pizzeria in Washington, which led an armed man to storm the restaurant in December 2016."
+    wrong:
+      - text: "\"Paul is dead\" (Paul McCartney died)"
+        why: "The rumour of McCartney's death spread widely in 1969, and Life magazine disproved it the same year."
+      - text: "Bielefeld does not exist"
+        why: "Achim Held posted it on the internet in 1994."
+      - text: "Chemtrails"
+        why: "Believers point to a US Air Force study about the weather from 1996."
+      - text: "The Moon landings were faked"
+        why: "Various people have been claiming this since the mid-1970s."
+      - text: "Phantom time"
+        why: "Heribert Illig first presented it in 1991."
+      - text: "The Protocols of the Elders of Zion"
+        why: "This antisemitic forgery was first published in a Russian newspaper in 1903."
+      - text: "The Flat Earth Society"
+        why: "An English sign painter, Samuel Shenton, founded it in 1956."
+
+  - id: kons-mimozemstania
+    basis: "fac1122f"
+    adapted: "Option names for Roswell, Area 51 and the reptilians no longer say aliens or UFO, which gave the answers away; the claim is now explained in the reasons."
+    type: pick
+    prompt: "Which of these conspiracy theories (all debunked) claim that aliens are involved?"
+    difficulty: 1
+    tags: ["konšpirácie", "vesmír"]
+    source: "https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/; https://www.publicpolicypolling.com/wp-content/uploads/2017/09/PPP_Release_National_ConspiracyTheories_040213.pdf; https://en.wikipedia.org/wiki/Roswell_incident; https://en.wikipedia.org/wiki/Area_51; https://en.wikipedia.org/wiki/Reptilian_conspiracy_theory; https://en.wikipedia.org/wiki/Birds_Aren%27t_Real; https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory"
+    correct:
+      - text: "The Roswell conspiracy theory"
+        why: "The theory says the army is hiding a crashed alien craft. In 1947 the army spoke of a balloon, and a 1994 Air Force report said it was equipment from the secret Project Mogul."
+      - text: "The Area 51 conspiracy theory"
+        why: "It claims aliens are hidden there. Documents declassified in 2013 describe tests of spy planes such as the U-2, not aliens."
+      - text: "Reptilians secretly ruling the world"
+        why: "The theory says shape-shifting reptilian aliens are in control; in a 2013 PPP poll, 4% of US voters believed reptilians rule the world."
+    wrong:
+      - text: "Birds Aren't Real"
+        why: "In this satire, birds are government drones, not aliens."
+      - text: "Chemtrails"
+        why: "According to the theory, it is the government that sprays the trails behind planes, not aliens."
+      - text: "\"Paul is dead\" (Paul McCartney died)"
+        why: "According to the rumour, McCartney was replaced by an earthly lookalike."
+      - text: "Bielefeld does not exist"
+        why: "In the joke, \"they\" made the city up; aliens do not appear in the original version."
+      - text: "Phantom time"
+        why: "According to Illig, history was faked by Emperor Otto III and Pope Sylvester II."
+      - text: "QAnon"
+        why: "It claims that Donald Trump is waging a secret war against elites on Earth."
+      - text: "Pizzagate"
+        why: "A debunked rumour about a Washington pizzeria, with no aliens in it."
+
+  - id: kons-roswell-area51-fakty
+    basis: "da3ada65"
+    type: pick
+    prompt: "Which of these statements about Roswell and Area 51 are true?"
+    difficulty: 2
+    tags: ["konšpirácie", "vesmír"]
+    source: "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/; https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://en.wikipedia.org/wiki/Area_51; https://en.wikipedia.org/wiki/Roswell_incident"
+    correct:
+      - text: "Area 51 is in Nevada"
+        why: "It is a US Air Force facility next to Groom Lake, a dry lake bed."
+      - text: "The CIA did not officially acknowledge Area 51 until 2013"
+        why: "In August 2013 the CIA declassified a history of its aircraft programmes, with a map and references to Groom Lake, following a request made in 2005."
+      - text: "Area 51 was used to test the U-2 spy plane"
+        why: "The declassified CIA history of the U-2 programme is full of references to Groom Lake."
+      - text: "On 8 July 1947 the army announced it had recovered a \"flying disc\""
+        why: "The announcement from an army base made news across the US, and the army soon withdrew it."
+      - text: "The Roswell debris came from a secret programme"
+        why: "A 1994 Air Force report said it was radar reflectors from a secret programme to spy on the Soviet Union."
+    wrong:
+      - text: "Roswell is in Nevada"
+        why: "Roswell is in New Mexico."
+      - text: "The army claimed in 1947 that it had found a Project Mogul balloon"
+        why: "At the time the army spoke of an ordinary weather balloon; Project Mogul only came up in a 1994 report."
+      - text: "Area 51 was closed down in 1991"
+        why: "The base has been in use from 1955 to this day."
+      - text: "The CIA declassified an alien autopsy at Area 51"
+        why: "The documents declassified in 2013 describe tests of spy planes, nothing from outer space."
+      - text: "The Roswell incident happened in 1957"
+        why: "It happened in 1947."
+
+  - id: kons-pokusy-bez-suhlasu
+    basis: "cd7eb4df"
+    type: pick
+    prompt: "In which of these real, documented US cases were people experimented on without their knowledge or consent?"
+    difficulty: 3
+    tags: ["konšpirácie", "história"]
+    source: "https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://pmc.ncbi.nlm.nih.gov/articles/PMC9872801/; https://www.smithsonianmag.com/smart-news/1950-us-released-bioweapon-san-francisco-180955819/; https://nsarchive2.gwu.edu/news/20010430/; https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm; https://en.wikipedia.org/wiki/MKUltra; https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study; https://en.wikipedia.org/wiki/Operation_Sea-Spray; https://en.wikipedia.org/wiki/Operation_Northwoods; https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident; https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair"
+    correct:
+      - text: "MKUltra"
+        why: "From 1953 to 1973 the CIA gave people drugs, mainly LSD, without their consent."
+      - text: "The Tuskegee syphilis study"
+        why: "The men were deceived into believing they were receiving medical care, and effective treatment was deliberately withheld from them."
+      - text: "Operation Sea-Spray"
+        why: "In 1950 the Navy sprayed a bacterium over San Francisco to test how vulnerable a big city was; residents did not know about it."
+    wrong:
+      - text: "Operation Paperclip"
+        why: "This was the secret recruitment of German scientists after the Second World War, not experiments on people."
+      - text: "COINTELPRO"
+        why: "Secret surveillance and disruption of political groups by the FBI."
+      - text: "Operation Northwoods"
+        why: "It remained a proposal from 1962 and was never carried out."
+      - text: "The Watergate scandal"
+        why: "A political scandal involving a break-in and wiretapping, not a medical experiment."
+      - text: "The Iran–Contra affair"
+        why: "Secret arms sales to Iran between 1985 and 1987."
+      - text: "The Gulf of Tonkin incident"
+        why: "The second reported attack, on 4 August 1964, never happened, but it was not an experiment on people."
+      - text: "Project Mogul"
+        why: "A secret programme to spy on the Soviet Union; its equipment was found near Roswell."
+
+  - id: kons-povod-teorii
+    basis: "fff6e366"
+    type: pick
+    prompt: "Which of these statements about the origins of conspiracy theories and similar stories are true?"
+    difficulty: 2
+    tags: ["konšpirácie", "história"]
+    source: "https://www.nbcwashington.com/news/national-international/germany-conspiracy-city/133048/?amp=1; https://www.cbsnews.com/amp/news/birds-arent-real-origin-60-minutes-2022-05-01/; https://www.bbc.com/news/53498434; https://archive.org/stream/WeatherAsAForceMultiplier/WeatherAsAForceMultiplier_djvu.txt; https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion; https://www.openculture.com/2014/12/paul-mccartney-is-dead-hoax-started-at-an-american-college-newspaper.html; https://skeptoid.com/episodes/4338; https://en.wikipedia.org/wiki/Bielefeld_conspiracy; https://en.wikipedia.org/wiki/Birds_Aren%27t_Real; https://en.wikipedia.org/wiki/QAnon; https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory; https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion; https://en.wikipedia.org/wiki/Paul_is_dead; https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs"
+    correct:
+      - text: "Birds Aren't Real began as an improvised joke at a demonstration"
+        why: "Peter McIndoe, holding a placard, improvised it in Memphis the day after President Trump's inauguration in 2017."
+      - text: "The Bielefeld theory was made up by Achim Held as an internet joke"
+        why: "He posted it online in 1994 to make fun of conspiracy theories."
+      - text: "QAnon was started by posts on the forum 4chan"
+        why: "\"Q\" first posted in October 2017 and claimed to have \"Q clearance\", a security clearance."
+      - text: "Chemtrail believers point to a US Air Force study on controlling the weather"
+        why: "The 1996 study, Weather as a Force Multiplier: Owning the Weather in 2025, was only speculation about the future."
+      - text: "The Protocols of the Elders of Zion is largely copied from an older satire"
+        why: "The Times showed in 1921 that the text plagiarises a satire by Maurice Joly from 1864."
+      - text: "American university students spread the \"Paul is dead\" rumour"
+        why: "The first article appeared in 1969 in the student newspaper of Drake University."
+    wrong:
+      - text: "The Bielefeld theory was made up by the city council as an advertising stunt"
+        why: "A computer expert made it up; the city only offered a reward in 2019."
+      - text: "QAnon began on Facebook in 2012"
+        why: "It began on 4chan in October 2017."
+      - text: "The \"Paul is dead\" rumour began after John Lennon's murder"
+        why: "Lennon was shot in 1980; the McCartney rumour dates from 1966–1969."
+      - text: "The Flat Earth Society was founded in Texas"
+        why: "An Englishman, Samuel Shenton, founded it in 1956."
+      - text: "The Protocols of the Elders of Zion is a genuine 17th-century document"
+        why: "It is an antisemitic forgery, first published in Russia in 1903."
+      - text: "Chemtrails were invented in 1947 by a witness to the Roswell incident"
+        why: "The chemtrail theory dates from the late 1990s and has nothing to do with Roswell."
+
+  - id: kons-nikdy-sa-nestalo
+    basis: "0e8f5f92"
+    type: pick
+    prompt: "Which of these “events” never actually happened?"
+    difficulty: 3
+    tags: ["konšpirácie", "história"]
+    source: "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm; https://nsarchive2.gwu.edu/news/20010430/; https://www.nationalgeographic.com/history/article/us-government-conspiracy-declassified-secrets; https://www.pbs.org/newshour/nation/pizzagate-gunman-d-c-sentenced-four-years-prison; https://www.openculture.com/2014/12/paul-mccartney-is-dead-hoax-started-at-an-american-college-newspaper.html; https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/; https://www.smithsonianmag.com/smart-news/1950-us-released-bioweapon-san-francisco-180955819/; https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident; https://en.wikipedia.org/wiki/Operation_Northwoods; https://en.wikipedia.org/wiki/Roswell_incident; https://en.wikipedia.org/wiki/Pizzagate_conspiracy_theory; https://en.wikipedia.org/wiki/Paul_is_dead; https://en.wikipedia.org/wiki/Area_51; https://en.wikipedia.org/wiki/Operation_Sea-Spray"
+    correct:
+      - text: "A second attack on US ships in the Gulf of Tonkin (4 August 1964)"
+        why: "A declassified 2005 study confirmed that the attack did not happen, although the Johnson administration said at the time that it had."
+      - text: "Staged attacks under the Northwoods plan"
+        why: "The 1962 plan existed as a proposal, but it was never carried out."
+      - text: "An alien spacecraft crashing at Roswell"
+        why: "The debris belonged to the secret Project Mogul, as a 1994 Air Force report stated."
+      - text: "The uncovering of a child abuse ring at the Comet Ping Pong pizzeria"
+        why: "These were unfounded internet rumours from 2016."
+      - text: "The death of Paul McCartney in 1966"
+        why: "McCartney is alive; Life magazine showed him alive with his family in 1969."
+    wrong:
+      - text: "The Apollo 11 Moon landing"
+        why: "It happened in 1969 and was the first of six landings."
+      - text: "The spraying of bacteria over San Francisco"
+        why: "The US Navy's Operation Sea-Spray, September 1950."
+      - text: "The CIA admitting that Area 51 exists"
+        why: "The CIA did so in 2013."
+      - text: "A CIA programme giving people LSD without their consent"
+        why: "Project MKUltra, 1953–1973."
+      - text: "The transfer of German scientists to the US after the war"
+        why: "Operation Paperclip: 765 people between 1945 and 1955, according to the National Archives."
+
+  - id: kons-ppp-2013-poradie
+    basis: "c9162a0d"
+    type: order
+    prompt: "Order these claims by the percentage of US voters who believed them in a 2013 PPP poll (highest first)."
+    direction: desc
+    unit: "%"
+    asOf: "2013"
+    difficulty: 2
+    tags: ["konšpirácie", "prieskumy"]
+    source: "https://www.publicpolicypolling.com/wp-content/uploads/2017/09/PPP_Release_National_ConspiracyTheories_040213.pdf"
+    items:
+      - text: "The Kennedy assassination was a wider conspiracy"
+        value: 51
+        why: "The most widely believed theory in this list."
+      - text: "A secret elite is plotting a New World Order"
+        value: 28
+        why: "28% yes, 46% no."
+      - text: "A UFO crashed at Roswell"
+        value: 21
+        why: "21% yes, 32% did not know."
+      - text: "Television controls minds with hidden technology"
+        value: 15
+        why: "15% yes."
+      - text: "Fluoride in water is a sinister plot"
+        value: 9
+        why: "9% yes."
+      - text: "The Moon landing was faked"
+        value: 7
+        why: "7% yes, 84% no."
+      - text: "Reptilian people rule the world"
+        value: 4
+        why: "4% yes, the lowest figure in this list."
+
+  - id: kons-globsec-2022-krajiny
+    basis: "55374d61"
+    type: order
+    prompt: "GLOBSEC Trends 2022 poll: order these countries by the share of people who agreed that world affairs are decided not by elected leaders but by secret groups aiming to set up a totalitarian world order (highest first)."
+    direction: desc
+    unit: "%"
+    asOf: "2022"
+    note: "The poll was carried out in March 2022 in nine countries of central and eastern Europe."
+    difficulty: 3
+    tags: ["konšpirácie", "prieskumy", "slovensko"]
+    source: "GLOBSEC Trends 2022, s. 89 – https://spotmedia.ro/wp-content/uploads/2022/06/GLOBSEC-Trends-2022.pdf"
+    items:
+      - text: "Bulgaria"
+        value: 62
+        why: "62%, the highest of all nine countries surveyed."
+      - text: "Slovakia"
+        value: 52
+        why: "52%, second place among the countries surveyed."
+      - text: "Romania"
+        value: 47
+        why: "47%."
+      - text: "Poland"
+        value: 39
+        why: "39%."
+      - text: "Hungary"
+        value: 37
+        why: "37%."
+      - text: "Czechia"
+        value: 31
+        why: "31%, the lowest of all nine countries surveyed."
+
+  - id: kons-vznik-teorii-poradie
+    basis: "948d596c"
+    type: order
+    prompt: "Order these (false) conspiracy theories by the year they appeared or first spread (oldest first)."
+    direction: asc
+    difficulty: 2
+    tags: ["konšpirácie", "história"]
+    source: "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion; https://skeptoid.com/episodes/4338; https://www.openculture.com/2014/12/paul-mccartney-is-dead-hoax-started-at-an-american-college-newspaper.html; https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory; https://www.nbcwashington.com/news/national-international/germany-conspiracy-city/133048/?amp=1; https://www.bbc.com/news/53498434; https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion; https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs; https://en.wikipedia.org/wiki/Paul_is_dead; https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory; https://en.wikipedia.org/wiki/Bielefeld_conspiracy; https://en.wikipedia.org/wiki/QAnon"
+    items:
+      - text: "The Protocols of the Elders of Zion"
+        value: 1903
+        why: "This antisemitic forgery was published in instalments in the St Petersburg newspaper Znamya in autumn 1903."
+      - text: "The Flat Earth Society"
+        value: 1956
+        why: "Samuel Shenton founded it in 1956."
+      - text: "\"Paul is dead\""
+        value: 1969
+        why: "The rumour spread widely in 1969, after an article in a student newspaper."
+      - text: "Phantom time"
+        value: 1991
+        why: "Heribert Illig came up with it in 1991."
+      - text: "Bielefeld does not exist"
+        value: 1994
+        why: "Achim Held posted it on the internet in 1994."
+      - text: "QAnon"
+        value: 2017
+        why: "The first \"Q\" posts on 4chan date from October 2017."
+
+  - id: kons-ppp-mesiac
+    basis: "ecd07e95"
+    type: number
+    prompt: "What percentage of US voters in a 2013 PPP poll believed that the Moon landing was faked?"
+    answer: 7
+    unit: "%"
+    scale: linear
+    tolerance: 2
+    asOf: "2013"
+    why: "7% said yes, 84% no and 9% were not sure. The Apollo landings are thoroughly documented."
+    difficulty: 2
+    tags: ["konšpirácie", "prieskumy", "vesmír"]
+    source: "https://www.publicpolicypolling.com/wp-content/uploads/2017/09/PPP_Release_National_ConspiracyTheories_040213.pdf"
+
+  - id: kons-flat-earth-society-rok
+    basis: "a4cd7b33"
+    type: number
+    prompt: "In which year did Samuel Shenton found the Flat Earth Society?"
+    answer: 1956
+    scale: linear
+    tolerance: 5
+    why: "The English sign painter founded it in 1956; a year later Sputnik went up, and nobody seriously doubted any more that the Earth is round."
+    difficulty: 3
+    tags: ["konšpirácie", "história"]
+    source: "https://skeptoid.com/episodes/4338; https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs"
+
+  - id: kons-area51-priznanie
+    basis: "4d463b06"
+    type: number
+    prompt: "In which year did the CIA officially acknowledge that Area 51 exists?"
+    answer: 2013
+    scale: linear
+    tolerance: 3
+    why: "In August 2013 the CIA declassified its history of the U-2 programme, with references to Area 51, following a 2005 freedom of information request."
+    difficulty: 2
+    tags: ["konšpirácie"]
+    source: "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/; https://en.wikipedia.org/wiki/Area_51"
+
+  - id: kons-fantomovy-cas-roky
+    basis: "e475236d"
+    type: number
+    prompt: "According to the debunked phantom time theory, part of the early Middle Ages was made up. How many years does it say never happened?"
+    answer: 297
+    unit: "years"
+    scale: log
+    tolerance: 0.1
+    why: "297 years (614–911), Charlemagne included. Historians reject the theory."
+    difficulty: 3
+    tags: ["konšpirácie", "história"]
+    source: "https://www.abendzeitung-muenchen.de/inhalt.1200-todestag-karl-der-grosse-hat-nie-gelebt.4406bf48-c264-486a-a932-155afc26e797.html; https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory; https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory"
+
+  - id: kons-protokoly-odhalenie
+    basis: "88da5b47"
+    type: choice
+    prompt: "Which newspaper showed in 1921 that the antisemitic Protocols of the Elders of Zion was a forgery copied from a satire?"
+    difficulty: 3
+    tags: ["konšpirácie", "história"]
+    source: "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion; https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion"
+    correct: { text: "The Times", why: "Its reporter Philip Graves compared the text with an 1864 satire by Maurice Joly in a series of articles and proved it was plagiarised." }
+    wrong:
+      - text: "Frankfurter Zeitung"
+        why: "The proof came from The Times of London."
+      - text: "The New York Times"
+        why: "The proof came from The Times of London."
+      - text: "Le Monde"
+        why: "The proof came from The Times of London."
+
+  - id: kons-bielefeld-odmena
+    basis: "eee4b07f"
+    type: choice
+    prompt: "In 2019, how much did the city of Bielefeld offer to anyone who could prove beyond doubt that Bielefeld does not exist?"
+    difficulty: 2
+    tags: ["konšpirácie", "kuriozity"]
+    source: "https://www.nbcwashington.com/news/national-international/germany-conspiracy-city/133048/?amp=1; https://en.wikipedia.org/wiki/Bielefeld_conspiracy"
+    correct: { text: "€1 million", why: "A city of about 340,000 people had nothing to fear from proof that it does not exist." }
+    wrong:
+      - text: "A lifetime season ticket for the local football club"
+        why: "The city offered money, not a season ticket."
+      - text: "€100,000"
+        why: "The offer was ten times higher."
+      - text: "Honorary citizenship"
+        why: "The city offered €1 million."
+
+  - id: kons-chemtrails-povod
+    basis: "3e287005"
+    adapted: "The question asks what believers cite instead of which study, because only one option was a study."
+    type: choice
+    prompt: "What do believers in the chemtrail theory often cite as “evidence”?"
+    difficulty: 3
+    tags: ["konšpirácie"]
+    source: "https://archive.org/stream/WeatherAsAForceMultiplier/WeatherAsAForceMultiplier_djvu.txt; https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory"
+    correct: { text: "A 1996 US Air Force study on controlling the weather in 2025", why: "Weather as a Force Multiplier: Owning the Weather in 2025 speculated about how the air force might use the weather in the future; it is no proof of chemtrails." }
+    wrong:
+      - text: "A leaked manual for crop spraying"
+        why: "They point to a 1996 Air Force study."
+      - text: "Wreckage from a crash at Roswell"
+        why: "Roswell (1947) is linked to UFO theories, not chemtrails."
+      - text: "A science fiction film from the 1950s"
+        why: "They point to a US Air Force study on weather control, not a film."
+
+  - id: sekty-hromadna-smrt
+    basis: "6902d596"
+    type: pick
+    prompt: "Which of these movements ended in the mass death of their own members?"
+    difficulty: 1
+    tags: ["sekty"]
+    source: "https://jonestown.sdsu.edu/?p=16601; https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://www.nbcbayarea.com/news/national-international/heavens-gate-mass-suicide-remembered-25-years-later/2847747/; https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://ebsco.com/research-starters/history/waco-siege; https://www.ebsco.com/research-starters/politics-and-government/terrorists-use-sarin-gas-tokyo-subway-attack/; https://www.ebsco.com/research-starters/religion-and-philosophy/aum-shinrikyo-religious-movement/; https://www.nwcphp.org/docs/si/epi/Salmonellosis_article.pdf; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple; https://en.wikipedia.org/wiki/Waco_siege; https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack"
+    correct:
+      - text: "Peoples Temple (Jim Jones)"
+        why: "In 1978, 909 people, including 304 children, died at the Jonestown settlement in Guyana."
+      - text: "Heaven's Gate"
+        why: "In 1997 the bodies of 39 members were found in a house in California."
+      - text: "Order of the Solar Temple"
+        why: "74 people died in mass murders and suicides in Switzerland, France and Canada between 1994 and 1997."
+      - text: "Branch Davidians (David Koresh)"
+        why: "The 1993 siege near Waco ended in a fire in which 76 people died, including children."
+    wrong:
+      - text: "Aum Shinrikyo"
+        why: "The 1995 sarin attack on the Tokyo subway killed 14 people, passengers and subway staff, not members of the group."
+      - text: "Scientology"
+        why: "It has never ended in a mass death of its members."
+      - text: "The Raelians"
+        why: "The movement began in 1974 and says it has tens of thousands of members."
+      - text: "Unification Church (Sun Myung Moon)"
+        why: "Known for mass weddings rather than mass death."
+      - text: "The Grail Movement"
+        why: "The Grail Message has been spreading since the 1920s and has never been linked to a mass death of followers."
+      - text: "Children of God"
+        why: "The movement now goes by the name The Family International."
+      - text: "The Rajneeshees in Oregon"
+        why: "Their 1984 salmonella attack killed nobody; 751 people were poisoned."
+
+  - id: sekty-ufo-mimozemstania
+    basis: "63147f71"
+    type: pick
+    prompt: "In the teachings of which of these movements do aliens or spaceships play a part?"
+    difficulty: 2
+    tags: ["sekty", "vesmír"]
+    source: "https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://www.cs.cmu.edu/~dst/Library/Shelf/la90/la90-1b.html; https://en.wikipedia.org/wiki/Ra%C3%ABlism; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Xenu"
+    correct:
+      - text: "The Raelians"
+        why: "Raël says that on 13 December 1973 he was contacted by the Elohim, aliens who created humanity."
+      - text: "Heaven's Gate"
+        why: "Members believed that after death they would board a spaceship hidden behind Comet Hale–Bopp."
+      - text: "Scientology"
+        why: "The more secret part of its teaching features Xenu, ruler of a Galactic Confederacy 75 million years ago."
+    wrong:
+      - text: "Peoples Temple"
+        why: "Pentecostal Christianity with elements of socialism, no aliens."
+      - text: "Branch Davidians"
+        why: "The group grew out of the Seventh-day Adventists."
+      - text: "Unification Church"
+        why: "A new religious movement from Seoul that broke away from Christianity."
+      - text: "Children of God"
+        why: "David Berg's Christian movement from California."
+      - text: "The Manson Family"
+        why: "Manson preached a coming apocalyptic race war, \"Helter Skelter\"."
+      - text: "Aum Shinrikyo"
+        why: "A Japanese new religion with Buddhist roots and apocalyptic prophecies."
+      - text: "The Grail Movement"
+        why: "It is based on Abd-ru-shin's Grail Message, In the Light of Truth, not on UFOs."
+
+  - id: sekty-vodcovia
+    basis: "741c79b9"
+    type: pick
+    prompt: "Which of these people founded or led a cult or new religious movement?"
+    difficulty: 2
+    tags: ["sekty", "osobnosti"]
+    source: "https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.ebsco.com/research-starters/history/l-ron-hubbard/; https://www.ebsco.com/research-starters/biography/shoko-asahara/; https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://www.ebsco.com/research-starters/biography/sun-myung-moon/; https://ebsco.com/research-starters/psychology/life-coaching; https://abc7news.com/news/notorious-cult-leader-and-murderer-charles-manson-dead-in-prison-at-83/2672455/; https://jonestown.sdsu.edu/?p=16601; https://en.wikipedia.org/wiki/Jim_Jones; https://en.wikipedia.org/wiki/David_Koresh; https://en.wikipedia.org/wiki/Marshall_Applewhite; https://en.wikipedia.org/wiki/L._Ron_Hubbard; https://en.wikipedia.org/wiki/Shoko_Asahara; https://en.wikipedia.org/wiki/Ra%C3%ABl; https://en.wikipedia.org/wiki/Unification_Church; https://en.wikipedia.org/wiki/NXIVM; https://en.wikipedia.org/wiki/Charles_Manson; https://en.wikipedia.org/wiki/Jonestown"
+    correct:
+      - text: "Jim Jones"
+        why: "He founded the Peoples Temple in Indianapolis in the 1950s."
+      - text: "David Koresh"
+        why: "Leader of the Branch Davidians near Waco, born Vernon Wayne Howell."
+      - text: "Marshall Applewhite"
+        why: "A former music teacher who co-founded Heaven's Gate with Bonnie Nettles."
+      - text: "L. Ron Hubbard"
+        why: "A science fiction writer who founded the Church of Scientology."
+      - text: "Shoko Asahara"
+        why: "Founder of Aum Shinrikyo, executed in 2018."
+      - text: "Raël (Claude Vorilhon)"
+        why: "A French journalist who founded the Raelian movement."
+      - text: "Sun Myung Moon"
+        why: "He founded the Unification Church in South Korea in 1954."
+      - text: "Keith Raniere"
+        why: "Leader of NXIVM, sentenced to 120 years in prison."
+      - text: "Charles Manson"
+        why: "Leader of the group known as the Manson Family, convicted in 1971."
+    wrong:
+      - text: "Leo Ryan"
+        why: "A US congressman who went to look into Jonestown and was shot dead as he was leaving, having travelled there with journalists."
+      - text: "Dennis Wilson"
+        why: "The Beach Boys' drummer, who met Manson in the late 1960s."
+      - text: "Alan Hale"
+        why: "An astronomer, co-discoverer of Comet Hale–Bopp."
+      - text: "Philip Graves"
+        why: "The journalist who exposed the Protocols of the Elders of Zion as a forgery."
+      - text: "Samuel Shenton"
+        why: "He founded the Flat Earth Society, not a religious movement."
+      - text: "Peter McIndoe"
+        why: "The author of the Birds Aren't Real satire, not a religion."
+
+  - id: sekty-heavens-gate-fakty
+    basis: "7f26226d"
+    type: pick
+    prompt: "Which of these are connected with the Heaven's Gate cult?"
+    difficulty: 2
+    tags: ["sekty"]
+    source: "https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.nbcbayarea.com/news/national-international/heavens-gate-mass-suicide-remembered-25-years-later/2847747/; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Marshall_Applewhite"
+    correct:
+      - text: "Comet Hale–Bopp"
+        why: "Members believed a spaceship was waiting for them behind the comet."
+      - text: "Members wearing Nike trainers"
+        why: "All were found dressed in black and wearing Nike trainers."
+      - text: "39 dead"
+        why: "21 women and 18 men aged from 26 to 72."
+      - text: "Rancho Santa Fe, California"
+        why: "The bodies were found in a house in this exclusive suburb of San Diego."
+      - text: "A founder who had taught music"
+        why: "Marshall Applewhite was a music teacher before the movement began."
+      - text: "The year 1997"
+        why: "The bodies were found on 26 March 1997."
+    wrong:
+      - text: "Guyana"
+        why: "That was where the Peoples Temple's Jonestown settlement was."
+      - text: "A 51-day FBI siege"
+        why: "That happened near Waco in 1993."
+      - text: "Sarin"
+        why: "It was used by Aum Shinrikyo on the Tokyo subway."
+      - text: "Halley's Comet"
+        why: "The comet in question was Hale–Bopp."
+      - text: "A collection of 93 Rolls-Royces"
+        why: "That belonged to Bhagwan Shree Rajneesh (Osho)."
+      - text: "The year 1978"
+        why: "That was the year of the Jonestown tragedy."
+
+  - id: sekty-v-usa
+    basis: "c9f761c6"
+    type: pick
+    prompt: "Which of these cult-related events and places were in the United States?"
+    difficulty: 2
+    tags: ["sekty", "geografia"]
+    source: "https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://www.nwcphp.org/docs/si/epi/Salmonellosis_article.pdf; https://abc7news.com/news/notorious-cult-leader-and-murderer-charles-manson-dead-in-prison-at-83/2672455/; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.culteducation.com/pdf/nxivm/RANIERE%20Verdict%20Press%20Release%20.pdf; https://jonestown.sdsu.edu/?p=16601; https://www.ebsco.com/research-starters/politics-and-government/terrorists-use-sarin-gas-tokyo-subway-attack/; https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://www.themoscowtimes.com/archive/great-white-brotherhood-down-but-not-out; https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://www.ebsco.com/research-starters/biography/sun-myung-moon/; https://en.wikipedia.org/wiki/Waco_siege; https://en.wikipedia.org/wiki/1984_Rajneeshee_bioterror_attack; https://en.wikipedia.org/wiki/Manson_Family; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/NXIVM; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack; https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple; https://en.wikipedia.org/wiki/Marina_Tsvigun; https://en.wikipedia.org/wiki/Ra%C3%ABl"
+    correct:
+      - text: "The siege of the Branch Davidians"
+        why: "The Mount Carmel compound near Waco, Texas, 1993."
+      - text: "The Rajneeshee salmonella attack"
+        why: "Salad bars in the town of The Dalles, Oregon, 1984."
+      - text: "The Manson Family murders"
+        why: "Los Angeles, 1969."
+      - text: "The Heaven's Gate suicides"
+        why: "Rancho Santa Fe, California, 1997."
+      - text: "NXIVM's headquarters"
+        why: "According to the US Department of Justice, it was based in Albany, New York."
+    wrong:
+      - text: "The Jonestown tragedy"
+        why: "The group was American, but the Jonestown settlement was in Guyana, South America."
+      - text: "Aum Shinrikyo's sarin attack"
+        why: "The Tokyo subway, Japan, 1995."
+      - text: "The 1994 Order of the Solar Temple massacre"
+        why: "The victims died in Switzerland and in Quebec, Canada, not in the US."
+      - text: "The White Brotherhood's occupation of Saint Sophia Cathedral"
+        why: "Kyiv, Ukraine, 1993."
+      - text: "Raël's claimed encounter with aliens"
+        why: "According to Raël, it took place in France in December 1973."
+      - text: "The founding of the Unification Church"
+        why: "South Korea, 1954."
+
+  - id: sekty-vznik-v-europe
+    basis: "b88d7287"
+    type: pick
+    prompt: "Which of these movements were founded in Europe?"
+    difficulty: 2
+    tags: ["sekty", "geografia"]
+    source: "https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://reachouttrust.org/the-grail-foundation/; https://www.themoscowtimes.com/archive/great-white-brotherhood-down-but-not-out; https://www.ebsco.com/research-starters/biography/sun-myung-moon/; https://www.ebsco.com/research-starters/history/family-international-new-religious-movement; https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple; https://en.wikipedia.org/wiki/Ra%C3%ABlism; https://en.wikipedia.org/wiki/Grail_Movement; https://en.wikipedia.org/wiki/Marina_Tsvigun; https://en.wikipedia.org/wiki/Aum_Shinrikyo; https://en.wikipedia.org/wiki/Unification_Church; https://en.wikipedia.org/wiki/The_Family_International; https://en.wikipedia.org/wiki/Peoples_Temple"
+    correct:
+      - text: "Order of the Solar Temple"
+        why: "It was formed in Geneva as a secret order uniting several groups."
+      - text: "The Raelians"
+        why: "Raël, the founder, is French, and the movement began in France in 1974."
+      - text: "The Grail Movement"
+        why: "It emerged in Germany around Oskar Ernst Bernhardt (Abd-ru-shin), who began publishing the lectures of the Grail Message in 1923."
+      - text: "The White Brotherhood"
+        why: "A Ukrainian cult of the early 1990s led by Maria Devi Christos (Marina Tsvigun)."
+    wrong:
+      - text: "Scientology"
+        why: "It was founded in the US."
+      - text: "Peoples Temple"
+        why: "Founded in Indianapolis, USA, in the 1950s."
+      - text: "Heaven's Gate"
+        why: "It was founded in the US."
+      - text: "Aum Shinrikyo"
+        why: "Tokyo, Japan."
+      - text: "Unification Church"
+        why: "Seoul, South Korea, 1954."
+      - text: "Children of God"
+        why: "Huntington Beach, California, 1968."
+      - text: "NXIVM"
+        why: "New York State, USA."
+
+  - id: sekty-jonestown-fakty
+    basis: "c844f107"
+    type: pick
+    prompt: "Which of these facts about the Jonestown tragedy are true?"
+    difficulty: 2
+    tags: ["sekty", "história"]
+    source: "https://jonestown.sdsu.edu/?p=16601; https://www.history.com/this-day-in-history/november-18/mass-suicide-at-jonestown; https://www.ebsco.com/research-starters/history/peoples-temple-members-commit-mass-suicide; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Peoples_Temple"
+    correct:
+      - text: "It happened in Guyana"
+        why: "The settlement was in remote jungle in Guyana, South America."
+      - text: "It happened on 18 November 1978"
+        why: "A total of 918 people died in several places that day."
+      - text: "304 children were among the dead"
+        why: "Of the 909 victims in the settlement itself, 304 were under 18."
+      - text: "A US congressman was shot dead beforehand"
+        why: "Leo Ryan was killed with four others as they were leaving from an airstrip near the settlement."
+      - text: "Most of the victims died of cyanide poisoning"
+        why: "The poison, mixed with sedatives, was injected into people or given to them in a drink."
+      - text: "The Peoples Temple was founded by Jim Jones in Indianapolis"
+        why: "This was in the 1950s; in 1965 the movement moved to California."
+    wrong:
+      - text: "It happened in Texas"
+        why: "Texas was the scene of the Branch Davidian siege near Waco in 1993."
+      - text: "The victims were poisoned with sarin"
+        why: "Sarin was used by Japan's Aum Shinrikyo."
+      - text: "An FBI raid ended it"
+        why: "The FBI besieged the compound near Waco; Jonestown was in Guyana, out of the FBI's reach."
+      - text: "It happened in 1987"
+        why: "It was in 1978."
+      - text: "The group was waiting for a comet"
+        why: "That was Heaven's Gate, with Comet Hale–Bopp."
+
+  - id: sekty-vodca-zomrel-s-clenmi
+    basis: "2c18cf1d"
+    type: pick
+    prompt: "Which of these leaders died along with their followers in their own group's tragedy?"
+    difficulty: 2
+    tags: ["sekty", "osobnosti"]
+    source: "https://jonestown.sdsu.edu/?p=16601; https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://abc7news.com/news/notorious-cult-leader-and-murderer-charles-manson-dead-in-prison-at-83/2672455/; https://www.ebsco.com/research-starters/biography/shoko-asahara/; https://www.ebsco.com/research-starters/history/l-ron-hubbard/; https://www.ebsco.com/research-starters/history/guru-bhagwan-shree-rajneesh-indicted-immigration-fraud/; https://www.ebsco.com/research-starters/biography/sun-myung-moon/; https://www.ebsco.com/research-starters/history/family-international-new-religious-movement; https://en.wikipedia.org/wiki/Jim_Jones; https://en.wikipedia.org/wiki/David_Koresh; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Joseph_Di_Mambro; https://en.wikipedia.org/wiki/Charles_Manson; https://en.wikipedia.org/wiki/Shoko_Asahara; https://en.wikipedia.org/wiki/L._Ron_Hubbard; https://en.wikipedia.org/wiki/Osho; https://en.wikipedia.org/wiki/Unification_Church; https://en.wikipedia.org/wiki/The_Family_International"
+    correct:
+      - text: "Jim Jones"
+        why: "He died of a gunshot wound at Jonestown on 18 November 1978."
+      - text: "David Koresh"
+        why: "He died on 19 April 1993 at the Mount Carmel compound near Waco during the final assault."
+      - text: "Marshall Applewhite"
+        why: "He was among the 39 dead in 1997."
+      - text: "Joseph Di Mambro"
+        why: "The co-founder of the Order of the Solar Temple was among the dead in Switzerland in 1994."
+    wrong:
+      - text: "Charles Manson"
+        why: "He died in prison in California in 2017."
+      - text: "Shoko Asahara"
+        why: "He was executed in Japan in 2018."
+      - text: "L. Ron Hubbard"
+        why: "He died in 1986."
+      - text: "Bhagwan Shree Rajneesh (Osho)"
+        why: "He died in 1990."
+      - text: "Sun Myung Moon"
+        why: "He died in 2012."
+      - text: "David Berg"
+        why: "The leader of the Children of God died in 1994; Karen Zerby and her husband then led the movement."
+
+  - id: sekty-tragedie-rok
+    basis: "50cbd0c1"
+    type: order
+    prompt: "Put these cult-related events in chronological order (oldest first)."
+    direction: asc
+    difficulty: 2
+    tags: ["sekty", "história"]
+    source: "https://abc7news.com/news/notorious-cult-leader-and-murderer-charles-manson-dead-in-prison-at-83/2672455/; https://jonestown.sdsu.edu/?p=16601; https://www.nwcphp.org/docs/si/epi/Salmonellosis_article.pdf; https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://www.ebsco.com/research-starters/politics-and-government/terrorists-use-sarin-gas-tokyo-subway-attack/; https://www.history.com/this-day-in-history/heavens-gate-cult-members-found-dead; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Manson_Family; https://en.wikipedia.org/wiki/1984_Rajneeshee_bioterror_attack; https://en.wikipedia.org/wiki/Waco_siege; https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group)"
+    items:
+      - text: "The Manson Family murders"
+        value: 1969
+        why: "Los Angeles, 1969."
+      - text: "The Jonestown tragedy"
+        value: 1978
+        why: "18 November 1978, Guyana."
+      - text: "The Rajneeshee salmonella attack"
+        value: 1984
+        why: "September to October 1984, Oregon."
+      - text: "The Waco siege"
+        value: 1993
+        why: "28 February to 19 April 1993."
+      - text: "The Tokyo subway sarin attack"
+        value: 1995
+        why: "20 March 1995."
+      - text: "The Heaven's Gate suicides"
+        value: 1997
+        why: "The bodies were found on 26 March 1997."
+
+  - id: sekty-obete-poradie
+    basis: "fae27cbb"
+    type: order
+    prompt: "Order these tragedies by the number of deaths (highest first)."
+    direction: desc
+    unit: "deaths"
+    difficulty: 2
+    tags: ["sekty", "história"]
+    source: "https://jonestown.sdsu.edu/?p=16601; https://abc13.com/waco-branch-davidian-compound-fire/1892261/; https://ebsco.com/research-starters/history/waco-siege; https://www.swissinfo.ch/eng/multimedia/the-1994-solar-temple-cult-deaths-in-switzerland/40878686; https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.ebsco.com/research-starters/religion-and-philosophy/aum-shinrikyo-religious-movement/; https://en.wikipedia.org/wiki/Jonestown; https://en.wikipedia.org/wiki/Waco_siege; https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group); https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack"
+    items:
+      - text: "Jonestown (1978)"
+        value: 909
+        why: "909 died in the settlement itself; 918 including the other locations."
+      - text: "Order of the Solar Temple (1994–1997)"
+        value: 74
+        why: "A total of 74 dead in Switzerland, France and Canada."
+      - text: "Heaven's Gate (1997)"
+        value: 39
+        why: "39 members were found dead."
+      - text: "Tokyo subway sarin attack (1995)"
+        value: 14
+        why: "14 dead and more than 5,500 injured."
+
+  - id: sekty-heavens-gate-pocet
+    basis: "8b447a78"
+    type: number
+    prompt: "How many members of Heaven's Gate died in the mass suicide of 1997?"
+    answer: 39
+    unit: "people"
+    scale: linear
+    tolerance: 4
+    why: "39 people, 21 women and 18 men, including the leader Marshall Applewhite."
+    difficulty: 2
+    tags: ["sekty"]
+    source: "https://www.rollingstone.com/feature/heavens-gate-20-years-later-10-things-you-didnt-know-114563/; https://www.nbcbayarea.com/news/national-international/heavens-gate-mass-suicide-remembered-25-years-later/2847747/; https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group)"
+
+  - id: sekty-osho-rolls-royce
+    basis: "9e0326ef"
+    type: number
+    prompt: "According to most sources, how many Rolls-Royce cars did the guru Bhagwan Shree Rajneesh (Osho) have in Oregon?"
+    answer: 93
+    unit: "cars"
+    scale: log
+    tolerance: 0.15
+    why: "93; every day he drove through Rajneeshpuram in one of them and greeted his followers."
+    difficulty: 2
+    tags: ["sekty", "kuriozity"]
+    source: "https://99percentinvisible.org/episode/rajneeshpuram/transcript/; https://www.ebsco.com/research-starters/history/guru-bhagwan-shree-rajneesh-indicted-immigration-fraud/; https://en.wikipedia.org/wiki/Osho; https://en.wikipedia.org/wiki/Rajneeshpuram"
+
+  - id: sekty-waco-dni
+    basis: "13dfaca4"
+    type: number
+    prompt: "How many days did the 1993 siege of the Branch Davidians near Waco, Texas, last?"
+    answer: 51
+    unit: "days"
+    scale: linear
+    tolerance: 5
+    why: "51 days, from 28 February to 19 April 1993, when the compound went up in flames."
+    difficulty: 2
+    tags: ["sekty", "história"]
+    source: "https://www.history.com/this-day-in-history/branch-davidian-compound-burns; https://ebsco.com/research-starters/history/waco-siege; https://en.wikipedia.org/wiki/Waco_siege"
+
+  - id: sekty-tokio-latka
+    basis: "4de4666a"
+    type: choice
+    prompt: "What did the cult Aum Shinrikyo release on the Tokyo subway in 1995?"
+    difficulty: 1
+    tags: ["sekty", "história"]
+    source: "https://www.ebsco.com/research-starters/religion-and-philosophy/aum-shinrikyo-religious-movement/; https://www.ebsco.com/research-starters/politics-and-government/terrorists-use-sarin-gas-tokyo-subway-attack/; https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack"
+    correct: { text: "Sarin", why: "The nerve agent killed 14 people and injured more than 5,500." }
+    wrong:
+      - text: "Anthrax"
+        why: "It was sarin that was used on the Tokyo subway."
+      - text: "Cyanide"
+        why: "Cyanide is linked to Jonestown."
+      - text: "Chlorine"
+        why: "It was sarin that was used on the Tokyo subway."
+
+  - id: sekty-hubbard-povolanie
+    basis: "31c9b379"
+    type: choice
+    prompt: "What was L. Ron Hubbard, the founder of Scientology, known for before he founded the movement?"
+    difficulty: 1
+    tags: ["sekty", "osobnosti"]
+    source: "https://www.ebsco.com/research-starters/history/l-ron-hubbard/; https://en.wikipedia.org/wiki/L._Ron_Hubbard"
+    correct: { text: "Writing pulp science fiction and fantasy", why: "He made his name with science fiction and fantasy stories in the 1930s; Dianetics only came in 1950." }
+    wrong:
+      - text: "Acting in Hollywood"
+        why: "He was a writer, not an actor."
+      - text: "Working as a psychiatrist"
+        why: "He was not a psychiatrist; his book Dianetics is pseudoscience."
+      - text: "Flying as a NASA astronaut"
+        why: "He wrote science fiction; he was not an astronaut."
+
+  - id: sekty-rael-povolanie
+    basis: "d1af1f35"
+    type: choice
+    prompt: "How did the Frenchman Claude Vorilhon make a living before, as Raël, he declared himself a messenger of aliens?"
+    difficulty: 3
+    tags: ["sekty", "osobnosti"]
+    source: "https://www.ebsco.com/research-starters/religion-and-philosophy/raelism/; https://en.wikipedia.org/wiki/Ra%C3%ABl"
+    correct: { text: "As a sports car journalist", why: "In 1971 he founded the motoring magazine Autopop, where he test-drove sports cars." }
+    wrong:
+      - text: "As an astronomer"
+        why: "He was a motoring journalist."
+      - text: "As a Catholic priest"
+        why: "He was a motoring journalist."
+      - text: "As an air force pilot"
+        why: "He was a motoring journalist and test driver."
+
+  - id: sekty-radznis-utok
+    basis: "cd099f93"
+    type: choice
+    prompt: "In 1984, what did followers of the guru Rajneesh use to poison salad bars in the town of The Dalles, Oregon, in order to sway local elections?"
+    difficulty: 2
+    tags: ["sekty", "história"]
+    source: "https://www.nwcphp.org/docs/si/epi/Salmonellosis_article.pdf; https://en.wikipedia.org/wiki/1984_Rajneeshee_bioterror_attack"
+    correct: { text: "Salmonella", why: "751 people fell ill and at least 45 were taken to hospital; nobody died." }
+    wrong:
+      - text: "Arsenic"
+        why: "They used salmonella bacteria."
+      - text: "LSD"
+        why: "LSD is linked to the CIA's MKUltra programme."
+      - text: "Anthrax"
+        why: "They used salmonella bacteria."

@@ -1,0 +1,1012 @@
+id: svet-sport
+title: "World sport"
+description: "Triathlon and pentathlon, chess and hobbyhorsing, rules and measurements, Olympics and Paralympics, world championships, the Tour de France, the Stanley Cup and the Super Bowl."
+category: sport
+lang: en
+version: 1
+questions:
+  - id: triatlon-fakty
+    basis: "364ee5ec"
+    type: pick
+    prompt: "Which statements about triathlon are true?"
+    difficulty: 2
+    source: "https://www.olympedia.org/sports/TRI; https://www.ironman.com/history; https://en.wikipedia.org/wiki/Triathlon"
+    correct:
+      - text: "An Olympic triathlon is a 1.5 km swim, a 40 km bike ride and a 10 km run"
+        why: "This is known as the Olympic or standard distance."
+      - text: "Triathlon has been an Olympic sport since Sydney 2000"
+        why: "The IOC recognised the sport in September 1994, six years before its Olympic debut."
+      - text: "An Ironman includes a 3.86 km swim"
+        why: "Originally 2.4 miles: the first rules said “Swim 2.4 miles!”."
+      - text: "The bike leg of an Ironman is over 180 km"
+        why: "To be exact, 180.2 km, or 112 miles."
+      - text: "An Ironman ends with a full marathon"
+        why: "A full marathon is 42.195 km."
+      - text: "The first Ironman was held in Hawaii in 1978"
+        why: "15 competitors started; the name came from the line “whoever finishes we'll call the Iron Man”."
+    wrong:
+      - text: "A triathlon starts with running and ends with swimming"
+        why: "The order is swim, bike, run."
+      - text: "The swim in an Olympic triathlon is 3.8 km"
+        why: "That is the Ironman; the Olympic course is 1.5 km."
+      - text: "Triathlon has been an Olympic sport since Atlanta 1996"
+        why: "It made its debut four years later, in Sydney."
+      - text: "An Ironman ends with a half marathon"
+        why: "A full Ironman ends with a full marathon, 26.2 miles."
+      - text: "The bike leg of an Olympic triathlon is 90 km"
+        why: "It is 40 km; 90 km is the half Ironman."
+
+  - id: moderny-patboj
+    basis: "719c5a19"
+    type: pick
+    prompt: "Which five events made up the modern pentathlon up to and including the Paris 2024 Olympics?"
+    difficulty: 2
+    source: "https://www.uipmworld.org/sport/uipm-modern-pentathlon; https://www.olympedia.org/sports/MPN; https://www.uipmworld.org/sport/uipm-obstacle"
+    correct:
+      - text: "Épée fencing"
+        why: "Bouts are decided by a single touch: whoever hits first wins."
+      - text: "Freestyle swimming"
+        why: "In Paris 2024 the distance was 200 m."
+      - text: "Riding a randomly drawn horse"
+        why: "Show jumping on an unfamiliar horse; Paris 2024 was the last Olympics with riding."
+      - text: "Pistol shooting"
+        why: "Athletes shoot a laser pistol from ten metres."
+      - text: "Running"
+        why: "Whoever finishes the laser run first wins the whole pentathlon."
+    wrong:
+      - text: "Obstacle course"
+        why: "It replaced horse riding in 2025 and makes its Olympic debut at Los Angeles 2028."
+      - text: "Archery"
+        why: "The shooting is done with a pistol, not a bow."
+      - text: "Cycling"
+        why: "The bicycle belongs to triathlon, not pentathlon."
+      - text: "Javelin throw"
+        why: "That was part of the ancient pentathlon, not the modern one."
+      - text: "Wrestling"
+        why: "Wrestling was also part of the ancient pentathlon, along with running, jumping, discus and javelin."
+
+  - id: loh-hostitelia-viackrat
+    basis: "2329c0a3"
+    type: pick
+    prompt: "Which cities have hosted the Summer Olympics at least twice?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.olympedia.org/editions; https://la28.org/en/newsroom/LA28_Olympic_Sport_Program.html; https://en.wikipedia.org/wiki/Summer_Olympic_Games"
+    correct:
+      - text: "London"
+        why: "Three times: 1908, 1948 and 2012, the first city in history to do so."
+      - text: "Paris"
+        why: "In 1900, 1924 and 2024, exactly a hundred years after the 1924 Games."
+      - text: "Los Angeles"
+        why: "In 1932 and 1984, and it will host for the third time in 2028."
+      - text: "Athens"
+        why: "The first modern Games in 1896 and then again in 2004."
+      - text: "Tokyo"
+        why: "In 1964 and 2020, the first Asian city to host them twice."
+    wrong:
+      - text: "Beijing"
+        why: "It has had the Summer Games once (2008), but also the Winter Games in 2022, the first city to host both."
+      - text: "Berlin"
+        why: "Only once, in 1936."
+      - text: "Rome"
+        why: "Only once, in 1960; the first Paralympic Games were held there the same year."
+      - text: "Munich"
+        why: "Only once, in 1972."
+      - text: "Moscow"
+        why: "Only once, in 1980."
+      - text: "Helsinki"
+        why: "Hosted in 1952; the 1940 Games, moved there from Tokyo, were cancelled because of the war."
+      - text: "Sydney"
+        why: "Only once, in 2000; Australia also had Melbourne 1956 and will have Brisbane in 2032."
+
+  - id: zoh-krajiny-viackrat
+    basis: "1eeee7cd"
+    type: pick
+    prompt: "Which countries have hosted the Winter Olympics at least twice?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/Winter_Olympic_Games"
+    correct:
+      - text: "USA"
+        why: "Four times: Lake Placid 1932 and 1980, Squaw Valley 1960, Salt Lake City 2002."
+      - text: "France"
+        why: "Chamonix 1924, Grenoble 1968, Albertville 1992."
+      - text: "Italy"
+        why: "Cortina d'Ampezzo 1956, Turin 2006 and Milan–Cortina 2026."
+      - text: "Switzerland"
+        why: "Twice, both times in St. Moritz: 1928 and 1948."
+      - text: "Austria"
+        why: "Twice in Innsbruck: 1964 and 1976."
+      - text: "Norway"
+        why: "Oslo 1952 and Lillehammer 1994."
+      - text: "Japan"
+        why: "Sapporo 1972 and Nagano 1998."
+      - text: "Canada"
+        why: "Calgary 1988 and Vancouver 2010."
+    wrong:
+      - text: "Germany"
+        why: "Only once, Garmisch-Partenkirchen 1936."
+      - text: "Sweden"
+        why: "It has never hosted the Winter Olympics, although it has won dozens of gold medals at them."
+      - text: "Russia"
+        why: "Only once, Sochi 2014."
+      - text: "China"
+        why: "Only once, Beijing 2022."
+      - text: "South Korea"
+        why: "Only once, PyeongChang 2018."
+
+  - id: zoh-2026-sporty
+    basis: "f720dbf2"
+    type: pick
+    prompt: "Which of these sports were on the programme of the Milan–Cortina 2026 Winter Olympics?"
+    difficulty: 1
+    source: "https://www.olympedia.org/editions/72; https://www.olympedia.org/sports/CUR; https://en.wikipedia.org/wiki/2026_Winter_Olympics"
+    correct:
+      - text: "Ski mountaineering"
+        why: "A brand-new sport that made its debut in 2026 with three events."
+      - text: "Curling"
+        why: "It was already at the first Winter Games in Chamonix 1924."
+      - text: "Skeleton"
+        why: "You slide head first on your stomach."
+      - text: "Nordic combined"
+        why: "Ski jumping plus cross-country skiing."
+      - text: "Short track"
+        why: "Short track speed skating had nine events in 2026."
+      - text: "Biathlon"
+        why: "Its forerunner, the military patrol, was at the Games back in 1924."
+      - text: "Luge"
+        why: "Five medal events."
+    wrong:
+      - text: "Bandy"
+        why: "Hockey with a ball on a large ice rink was only a demonstration sport in Oslo 1952."
+      - text: "Sled dog racing"
+        why: "A demonstration sport in Lake Placid 1932."
+      - text: "Skijoring"
+        why: "Being towed on skis behind an animal, a demonstration sport in St. Moritz 1928."
+      - text: "Winter pentathlon"
+        why: "Demonstrated in 1948: cross-country skiing, shooting, downhill, fencing and horse riding."
+      - text: "Speed skiing"
+        why: "A demonstration sport in Albertville 1992, then never again."
+      - text: "Ice stock sport"
+        why: "A German relative of curling, demonstrated in 1936 and 1964."
+
+  - id: pariz-2024-sporty
+    basis: "faf2d986"
+    type: pick
+    prompt: "Which of these sports were on the programme of the Paris 2024 Summer Olympics?"
+    difficulty: 1
+    source: "https://www.olympedia.org/editions/63; https://la28.org/en/newsroom/LA28_Olympic_Sport_Program.html; https://en.wikipedia.org/wiki/2024_Summer_Olympics"
+    correct:
+      - text: "Breaking"
+        why: "It made its Olympic debut in Paris as the only completely new sport."
+      - text: "Skateboarding"
+        why: "It first appeared at the Games in Tokyo 2020."
+      - text: "Surfing"
+        why: "The surfing was held in Tahiti, French Polynesia, on the other side of the world."
+      - text: "Sport climbing"
+        why: "It debuted in Tokyo and was split into two competitions in Paris."
+      - text: "Golf"
+        why: "It returned to the Games in 2016 after more than a hundred years."
+      - text: "Rugby sevens"
+        why: "An Olympic sport since 2016."
+      - text: "Modern pentathlon"
+        why: "Paris was the last time it included horse riding."
+    wrong:
+      - text: "Karate"
+        why: "It has been at the Games only once, in Tokyo 2020."
+      - text: "Baseball"
+        why: "It was missing in Paris and returns at Los Angeles 2028."
+      - text: "Cricket"
+        why: "It was at the Games only in 1900 and returns in 2028."
+      - text: "Squash"
+        why: "It has never been at the Olympics; the first time will be Los Angeles 2028."
+      - text: "Flag football"
+        why: "The non-contact version of American football will not debut until 2028."
+      - text: "Lacrosse"
+        why: "It was last a medal sport at the Games in 1908 and returns in 2028."
+
+  - id: loh-vitazi-hodnotenia
+    basis: "43444e1d"
+    type: pick
+    prompt: "Which teams have topped the Summer Olympics medal table, ranked by gold medals, at least once?"
+    difficulty: 3
+    asOf: "2024"
+    source: "https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table"
+    correct:
+      - text: "USA"
+        why: "Has topped the table at 19 of 30 Summer Games; in Paris 2024 it took silver medals to decide the order."
+      - text: "Soviet Union"
+        why: "Six times, first in Melbourne 1956."
+      - text: "China"
+        why: "Once, at its home Games in Beijing 2008."
+      - text: "Great Britain"
+        why: "Once, at its home Games in London 1908."
+      - text: "France"
+        why: "Once, at its home Games in Paris 1900."
+      - text: "Germany"
+        why: "Once, at its home Games in Berlin 1936."
+      - text: "Unified Team"
+        why: "The former Soviet republics competed together at Barcelona 1992 and won."
+    wrong:
+      - text: "Greece"
+        why: "In 1896 it had the most medals, but came second to the USA on golds."
+      - text: "Sweden"
+        why: "At its home Games in 1912 it had the most medals, but was second on golds."
+      - text: "Japan"
+        why: "It did not manage it even at its home Games in Tokyo in 1964 or 2020."
+      - text: "Australia"
+        why: "It did not manage it even at home in Sydney 2000."
+      - text: "Hungary"
+        why: "It has over 180 golds, but has never topped the table at any Games."
+      - text: "Italy"
+        why: "It did not manage it even at its home Games in Rome 1960."
+
+  - id: zoh-vitazi-hodnotenia
+    basis: "931d42f3"
+    type: pick
+    prompt: "Which countries have topped the Winter Olympics medal table, ranked by gold medals, at least once?"
+    difficulty: 3
+    asOf: "2026-02"
+    source: "https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table"
+    correct:
+      - text: "Norway"
+        why: "Has topped it 11 times (once jointly), the last four in a row, with a record 18 golds in 2026."
+      - text: "Soviet Union"
+        why: "Seven times between 1956 and 1988."
+      - text: "USA"
+        why: "Once, at its home Games in Lake Placid 1932."
+      - text: "Germany"
+        why: "Three times: 1992, 1998 and 2006."
+      - text: "East Germany"
+        why: "Once, in Sarajevo 1984."
+      - text: "Canada"
+        why: "Once, at its home Games in Vancouver 2010."
+      - text: "Russia"
+        why: "In Lillehammer 1994, its first Winter Games as a separate country."
+      - text: "Sweden"
+        why: "In 1948 it shared first place with a Nordic neighbour."
+    wrong:
+      - text: "Austria"
+        why: "It has over 70 golds, but has never topped a Winter Olympics medal table."
+      - text: "Switzerland"
+        why: "It did not manage it even at its two home Games in St. Moritz."
+      - text: "Netherlands"
+        why: "It has over 50 golds, but that has never been enough to finish top."
+      - text: "Italy"
+        why: "It did not manage it even at its three home Winter Olympics."
+      - text: "Japan"
+        why: "It did not manage it even at home in Sapporo or Nagano."
+
+  - id: ms-futbal-vitazi
+    basis: "4475019c"
+    type: pick
+    prompt: "Which countries have won the men's football (soccer) World Cup?"
+    difficulty: 1
+    asOf: "2026-07"
+    source: "https://www.espn.com/soccer/story/_/id/48913452/who-won-men-world-cup-all-winners-list-stats; https://www.espn.com/soccer/story/_/id/49403084/2026-world-cup-final-spain-argentina-score-ferran-torres-champions-title; https://en.wikipedia.org/wiki/FIFA_World_Cup"
+    correct:
+      - text: "Brazil"
+        why: "A record five titles, most recently in 2002."
+      - text: "Germany"
+        why: "Four titles, three of them as West Germany."
+      - text: "Italy"
+        why: "Four titles, the first two in 1934 and 1938."
+      - text: "Argentina"
+        why: "Three titles; it lost the 2026 final 1–0 after extra time."
+      - text: "France"
+        why: "Won in 1998 and 2018."
+      - text: "Uruguay"
+        why: "Won the first World Cup in 1930 and again in 1950."
+      - text: "Spain"
+        why: "Won in 2010 and 2026, neither time in Europe."
+      - text: "England"
+        why: "Its only title came at home in 1966."
+    wrong:
+      - text: "Netherlands"
+        why: "Lost three finals: 1974, 1978 and 2010."
+      - text: "Hungary"
+        why: "Two lost finals, in 1938 and 1954."
+      - text: "Czechoslovakia"
+        why: "Twice in the final, in 1934 and 1962, and lost both times."
+      - text: "Sweden"
+        why: "Its best was reaching the final at its home World Cup in 1958."
+      - text: "Croatia"
+        why: "Lost the 2018 final to France."
+
+  - id: ms-futbal-hostitelia
+    basis: "16eb2578"
+    type: pick
+    prompt: "Which countries have hosted or co-hosted the men's football World Cup at least twice?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.espn.com/soccer/story/_/id/48913452/who-won-men-world-cup-all-winners-list-stats; https://www.archives.fifa.com/fifa_world_cup; https://en.wikipedia.org/wiki/FIFA_World_Cup"
+    correct:
+      - text: "Mexico"
+        why: "Three times: 1970, 1986 and, with its two neighbours, 2026; the first country to do so."
+      - text: "USA"
+        why: "In 1994 and jointly in 2026."
+      - text: "Italy"
+        why: "In 1934 and 1990."
+      - text: "France"
+        why: "In 1938 and 1998."
+      - text: "Brazil"
+        why: "In 1950 and 2014."
+      - text: "Germany"
+        why: "In 1974 as West Germany, then in 2006."
+    wrong:
+      - text: "Spain"
+        why: "Once so far, in 1982; the second time will be in 2030."
+      - text: "England"
+        why: "Only once, in 1966."
+      - text: "Argentina"
+        why: "Once so far, in 1978; in 2030 it will stage one opening match."
+      - text: "Uruguay"
+        why: "The first World Cup in 1930; in 2030 it gets one opening match."
+      - text: "Canada"
+        why: "Only once, as co-host in 2026."
+      - text: "Japan"
+        why: "Only once, together with South Korea in 2002."
+      - text: "Sweden"
+        why: "Only once, in 1958."
+
+  - id: tenis-pravidla
+    basis: "657256eb"
+    type: pick
+    prompt: "Which statements about tennis and the Grand Slams are true?"
+    difficulty: 1
+    asOf: "2026-11"
+    source: "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html; https://www.espn.com/sports/tennis/wimbledon10/news/story?id=5322284; https://africa.espn.com/tennis/story/_/id/33516267/grand-slams-test-10-point-tiebreak-final-set-all-four-majors; https://ausopen.com/articles/news/10-grass-court-tournaments-you-may-never-have-known-existed; https://en.wikipedia.org/wiki/Tennis_scoring_system"
+    correct:
+      - text: "Points in a game are counted 15, 30, 40"
+        why: "The fourth point wins the game; 40–40 is called “deuce”."
+      - text: "A score of zero in a game is called “love”"
+        why: "In a tiebreak the points are counted “zero, one, two, three”."
+      - text: "Wimbledon is played on grass"
+        why: "It has been played on it since 1877."
+      - text: "The French Open is played on clay"
+        why: "The only Grand Slam played on it."
+      - text: "The Australian Open was played on grass until 1987"
+        why: "Since 1988 it has been played on hard courts."
+      - text: "All four Grand Slams use a 10-point tiebreak at 6–6 in the deciding set"
+        why: "A common rule since 2022."
+      - text: "A player can win a match despite winning fewer points"
+        why: "In a five-set match in 2010 Isner beat Mahut, although Mahut won 24 more points."
+    wrong:
+      - text: "The US Open is played on clay"
+        why: "It was played on clay only from 1975 to 1977; today it is on hard courts."
+      - text: "The oldest Grand Slam is the US Open"
+        why: "The US Open began in 1881, Wimbledon four years earlier."
+      - text: "The Australian Open is held in Sydney"
+        why: "It is held in Melbourne."
+      - text: "A standard tiebreak is played to 10 points"
+        why: "A standard tiebreak is played to 7 with a two-point margin; 10 is only for the deciding set."
+      - text: "The longest set at Wimbledon in 2010 ended 30–28"
+        why: "The fifth set of Isner against Mahut ended 70–68."
+
+  - id: paralympiada-fakty
+    basis: "099859cc"
+    type: pick
+    prompt: "Which statements about the Paralympics are true?"
+    difficulty: 2
+    source: "https://www.paralympic.org/ipc/history; https://www.paralympic.org/news/sport-week-history-sitting-volleyball; https://www.paralympic.org/news/sport-week-history-wheelchair-rugby; https://paralympic.org/news/sport-week-10-things-know-about-goalball; https://en.wikipedia.org/wiki/Paralympic_Games"
+    correct:
+      - text: "The first Paralympic Games were held in Rome in 1960"
+        why: "They were in the same city as the Olympics, with 400 athletes from 23 countries."
+      - text: "The Paralympics grew out of games held in Stoke Mandeville, England"
+        why: "Dr Ludwig Guttmann organised the first competitions there for wheelchair users on 29 July 1948."
+      - text: "Goalball is played three against three with a ball that has bells inside"
+        why: "The ball weighs 1.25 kg and the players wear eyeshades."
+      - text: "Sitting volleyball was invented in the Netherlands"
+        why: "In 1956, by combining volleyball with the German game sitzball."
+      - text: "Wheelchair rugby was born in Canada"
+        why: "Invented in Winnipeg in the late 1970s (paralympic.org says 1977, other sources 1976)."
+      - text: "The first Winter Paralympics were held in Sweden"
+        why: "In Örnsköldsvik in 1976."
+      - text: "The prefix “para” today means “alongside”: Games held alongside the Olympics"
+        why: "It apparently began as wordplay by paraplegics, blending “paraplegic” and “Olympic”."
+    wrong:
+      - text: "The first Paralympic Games were held in Tokyo in 1964"
+        why: "Tokyo had the second Games; the first were four years earlier in Rome."
+      - text: "The Paralympics have always been held in the same city as the Olympics"
+        why: "In 1968 they were in Tel Aviv while the Olympics were in Mexico City; in 1972 they were in Heidelberg."
+      - text: "In goalball the ball is kicked"
+        why: "It is thrown by hand and never kicked."
+      - text: "Sitting volleyball was invented in the USA"
+        why: "It was invented in the Netherlands; ordinary volleyball was born in the USA."
+      - text: "Boccia has been in the Paralympics since the first Games in 1960"
+        why: "It was not added until 1984."
+
+  - id: tour-de-france
+    basis: "4912770f"
+    type: pick
+    prompt: "Which statements about the Tour de France are true?"
+    difficulty: 1
+    asOf: "2026-11"
+    source: "https://www.procyclingstats.com/race/tour-de-france/history; https://www.nbcsports.com/cycling/news/2026-tour-de-france-jerseys-what-do-the-yellow-green-white-and-polka-dot-jerseys-mean; https://www.cyclingweekly.com/news/racing/tour-de-france/tour-de-france-the-jerseys-59552; https://en.wikipedia.org/wiki/Tour_de_France"
+    correct:
+      - text: "The first Tour was held in 1903"
+        why: "2026 saw the 113th edition."
+      - text: "It was originally organised by the newspaper L'Auto"
+        why: "The paper was printed on yellow paper."
+      - text: "The green jersey is worn by the leader of the points classification"
+        why: "Points are awarded for stage finishes and intermediate sprints."
+      - text: "The polka dot jersey is worn by the best climber"
+        why: "Red dots on a white background."
+      - text: "The white jersey goes to the best rider under 26"
+        why: "The young riders' classification."
+      - text: "It usually has 21 stages"
+        why: "It lasts three weeks; the 2026 edition had 21 stages and started in Barcelona."
+      - text: "In 2024 it did not finish in Paris"
+        why: "Because of the Olympics it ended with a time trial from Monaco to Nice."
+      - text: "The last rider in the overall standings is nicknamed the “red lantern”"
+        why: "In French “lanterne rouge”, after the red light on the last carriage of a train."
+    wrong:
+      - text: "The race leader wears a pink jersey"
+        why: "Pink is for the leader of the Giro d'Italia; on the Tour it is yellow."
+      - text: "The overall leader wears a red jersey"
+        why: "The red jersey is from the Vuelta; the Tour leader wears yellow."
+      - text: "It has been held every year without a break since 1903"
+        why: "It was not held during the two world wars."
+      - text: "The polka dot jersey is worn by the best sprinter"
+        why: "The dots are for climbers; sprinters fight for green."
+      - text: "The white jersey goes to the best rider under 23"
+        why: "The limit is 26."
+
+  - id: stanley-cup-fakty
+    basis: "b0ce7ebe"
+    type: pick
+    prompt: "Which statements about the Stanley Cup are true?"
+    difficulty: 2
+    asOf: "2026-06"
+    source: "https://www.hhof.com/thecollection/stanleycup_history.html; https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf; https://www.nhl.com/news/stanley-cup-has-incredible-125-years-of-history-287633638; https://en.wikipedia.org/wiki/Stanley_Cup"
+    correct:
+      - text: "It is named after a Governor General of Canada"
+        why: "Lord Stanley of Preston donated it as a prize for Canada's best amateur team."
+      - text: "It is the oldest trophy for professional sports teams in North America"
+        why: "It was ordered in 1892 and first awarded in 1893."
+      - text: "The names of winning players are engraved on the cup"
+        why: "This has been done since 1924, which is unusual for a trophy."
+      - text: "It was not awarded in 1919 because of the Spanish flu epidemic"
+        why: "It is one of only two years without a winner."
+      - text: "It was not awarded in 2005 because of an NHL lockout"
+        why: "The whole 2004–05 season was lost."
+      - text: "There are actually three Stanley Cups"
+        why: "The original bowl, the presentation cup and a replica at the Hall of Fame in Toronto."
+      - text: "Full rings of names are replaced over time"
+        why: "Once every 13 years the top band is retired to the Hall of Fame vault."
+    wrong:
+      - text: "A new cup is made every year"
+        why: "It is the same cup; only a band of names changes."
+      - text: "It is made of pure gold"
+        why: "The original bowl was silver; today's cup is a silver and nickel alloy."
+      - text: "It was donated by a British king"
+        why: "It was donated by Lord Stanley, Governor General of Canada."
+      - text: "It has been awarded every year without exception since 1893"
+        why: "It was not awarded in 1919 or 2005."
+      - text: "Names have been engraved on it since the very first season"
+        why: "It has been done regularly only since 1924."
+
+  - id: super-bowl-fakty
+    basis: "1b541c20"
+    type: pick
+    prompt: "Which statements about the Super Bowl are true?"
+    difficulty: 2
+    asOf: "2026-02"
+    source: "https://www.espn.com/nfl/superbowl/history/winners; https://www.nfl.com/news/seahawks-patriots-in-super-bowl-lx-what-we-learned-from-seattle-s-29-13-win; https://www.nfl.com/news/super-bowl-50-marks-landmark-occasion-for-nfl-s-biggest-stage-0ap3000000465802; https://www.profootballhof.com/news/moments-in-nfl-history-championship-trophy-gets-new-iconic-name; https://www.nfl.com/news/nfl-season-to-feature-17-regular-season-games-per-team; https://en.wikipedia.org/wiki/Super_Bowl"
+    correct:
+      - text: "The first Super Bowl was played in January 1967"
+        why: "It was at first called the AFL–NFL World Championship Game; the name Super Bowl was applied to it later."
+      - text: "The games are numbered with Roman numerals"
+        why: "For example, the 2022 game was LVI."
+      - text: "The 2016 Super Bowl had no Roman numeral"
+        why: "Instead of “L” it was called Super Bowl 50."
+      - text: "The winner receives the Vince Lombardi Trophy"
+        why: "It has officially carried the name since 1970; it is made of silver by Tiffany & Co."
+      - text: "Pittsburgh and New England share the record for most titles, with six"
+        why: "One of them also has the most appearances: 12."
+      - text: "Super Bowl LX was won by the Seattle Seahawks"
+        why: "They won 29–13 and got revenge on their opponents for a 2015 defeat."
+      - text: "Since 2022 it has been played on the second Sunday in February"
+        why: "The 2021 season was the first with 17 games; Super Bowl LVI was on 13 February 2022."
+    wrong:
+      - text: "Super Bowl LX was won by the New England Patriots"
+        why: "The Patriots lost 29–13 to Seattle."
+      - text: "The Dallas Cowboys have won the most titles"
+        why: "The record of six titles belongs to the Steelers and the Patriots."
+      - text: "The first Super Bowl was played in 1950"
+        why: "The first was played in January 1967."
+      - text: "The winner receives the Stanley Cup"
+        why: "The Stanley Cup is an ice hockey trophy; the NFL's is the Vince Lombardi Trophy."
+      - text: "The Super Bowl is always played in January"
+        why: "Super Bowl LVI was on 13 February 2022."
+
+  - id: curling-fakty
+    basis: "10c99e0b"
+    type: pick
+    prompt: "Which statements about curling are true?"
+    difficulty: 2
+    source: "https://worldcurling.org/about/curling/; https://worldcurling.org/about/history/; https://en.wikipedia.org/wiki/Curling"
+    correct:
+      - text: "A team has four players"
+        why: "In mixed doubles there are only two."
+      - text: "Each player delivers two stones in an end"
+        why: "A team has eight stones, so sixteen are thrown in each end."
+      - text: "The stones are made of granite"
+        why: "A special kind of dense granite is used."
+      - text: "Sweeping reduces friction, so the stone travels further"
+        why: "Sweeping warms the ice; the stone can go a couple of metres further and curls less."
+      - text: "A game usually has eight or ten ends"
+        why: "Ten ends in the traditional game, eight in some formats."
+      - text: "Curling comes from Scotland"
+        why: "The first written record of the game is from 1540, from the town of Paisley."
+      - text: "It is nicknamed “the roaring game”"
+        why: "The stone rumbles as it slides across the ice."
+      - text: "It was already at the first Winter Olympics in Chamonix 1924"
+        why: "The IOC only recognised the 1924 results as official in 2006."
+    wrong:
+      - text: "A stone weighs about 5 kg"
+        why: "It weighs 17 to 20 kg."
+      - text: "Sweeping slows the stone down"
+        why: "Sweeping reduces friction, so the stone goes further and straighter."
+      - text: "A team has six players"
+        why: "There are four."
+      - text: "The stones are made of cast iron"
+        why: "They are granite."
+      - text: "Curling was invented in Canada"
+        why: "Canada is a powerhouse today, but the sport comes from Scotland."
+      - text: "A game has three periods of 20 minutes"
+        why: "That is ice hockey; curling is played in ends."
+
+  - id: bodove-hodnoty
+    basis: "4ff58d7a"
+    type: pick
+    prompt: "Which of these scoring values are correct?"
+    difficulty: 2
+    source: "https://passport.world.rugby/media/jxrnmptk/2026en-laws-of-the-game-compressed.pdf; https://media.nfl.com/content/dam/communications/Official%20Playing%20Rules/2025%20Official%20Playing%20Rules.pdf; https://apps.lords.org/assets/Uploads/MCC-Laws-of-Cricket-2017-Code-Final-18-Apr.pdf; https://dartswdf.com/storage/uploads/fb05b306-c92c-4f08-b512-affb092a1b3d/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf; https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-v1-1.pdf; https://snookerhq.com/records/147-breaks/; https://en.wikipedia.org/wiki/Rugby_union"
+    correct:
+      - text: "Rugby union: a try is worth 5 points"
+        why: "It also gives the team a chance to score more with a kick at goal."
+      - text: "Rugby union: a penalty goal is worth 3 points"
+        why: "The same as a drop goal."
+      - text: "American football: a touchdown is worth 6 points"
+        why: "It is followed by a kick for 1 point or a play for 2."
+      - text: "American football: a field goal is worth 3 points"
+        why: "A kick through the posts by the attacking team."
+      - text: "Cricket: a hit over the boundary without bouncing scores 6 runs"
+        why: "If the ball touches the ground on the way, it is four."
+      - text: "Darts: the inner bullseye scores 50"
+        why: "The ring around it scores 25."
+      - text: "Darts: the maximum with three darts is 180"
+        why: "Three darts in the treble twenty."
+      - text: "Snooker: a maximum break is 147"
+        why: "15 reds with 15 blacks make 120, and the six colours add 27."
+    wrong:
+      - text: "Rugby union: a try is worth 3 points"
+        why: "A try is 5 points; 3 is for a penalty goal."
+      - text: "Rugby union: a conversion is worth 3 points"
+        why: "A conversion after a try is worth 2."
+      - text: "American football: a touchdown is worth 7 points"
+        why: "A touchdown is 6; the seventh point comes from the kick afterwards."
+      - text: "Cricket: a hit over the boundary without bouncing scores 10 runs"
+        why: "It scores six."
+      - text: "Darts: the inner bullseye scores 100"
+        why: "It scores 50, and the outer ring 25."
+      - text: "Basketball: a free throw is worth 2 points"
+        why: "A free throw is worth 1 point."
+
+  - id: bojove-umenia-japonsko
+    basis: "e82af2b2"
+    type: pick
+    prompt: "Which of these martial arts and combat sports come from Japan?"
+    difficulty: 1
+    source: "https://www.olympedia.org/sports/JUD; https://www.olympedia.org/sports/SUM; https://www.olympedia.org/sports/KEN; https://aikikai.or.jp/eng/aikido/history/; https://www.olympedia.org/sports/TKW; https://en.wikipedia.org/wiki/Judo"
+    correct:
+      - text: "Judo"
+        why: "Created by Jigoro Kano, who opened the first school, the Kodokan, in 1882."
+      - text: "Sumo"
+        why: "It was shown at the Tokyo 1964 Olympics as a demonstration sport."
+      - text: "Kendo"
+        why: "Japanese fencing; a demonstration sport at Tokyo 1964 along with two other Japanese disciplines."
+      - text: "Aikido"
+        why: "Its founder, Morihei Ueshiba, began using the name in 1942."
+      - text: "Jujutsu"
+        why: "The old Japanese art from which Kano created his new style."
+    wrong:
+      - text: "Taekwondo"
+        why: "It comes from Korea and has been an Olympic sport since 2000."
+      - text: "Capoeira"
+        why: "A Brazilian blend of fighting, dance and music."
+      - text: "Muay Thai"
+        why: "Also called Thai boxing; it comes from Thailand."
+      - text: "Sambo"
+        why: "A Soviet wrestling sport, officially recognised in 1938."
+      - text: "Savate"
+        why: "French boxing; the name means “old shoe”."
+      - text: "Wushu"
+        why: "The sport form of Chinese martial arts."
+      - text: "Brazilian jiu-jitsu"
+        why: "It has Japanese roots in jujutsu, but as a separate sport it arose in Brazil."
+
+  - id: sporty-z-usa
+    basis: "75ce38b1"
+    type: pick
+    prompt: "Which of these sports originated in the USA?"
+    difficulty: 1
+    source: "https://springfield.edu/about/birthplace-of-basketball; https://www.fivb.com/volleyball/the-game/history/; https://www.ncaa.com/news/football/article/2017-11-06/college-football-history-heres-when-1st-game-was-played; https://www.olympedia.org/sports/SBL; https://www.olympedia.org/sports/SKB; https://en.wikipedia.org/wiki/Basketball"
+    correct:
+      - text: "Basketball"
+        why: "Invented by James Naismith in 1891 at what is now Springfield College."
+      - text: "Volleyball"
+        why: "Invented by William Morgan in 1895 in Holyoke, who called it “mintonette”."
+      - text: "American football"
+        why: "The first college game was played by Rutgers and Princeton in 1869."
+      - text: "Softball"
+        why: "It arose in the late 19th century as a variant of baseball and was also called mushball or kitten ball."
+      - text: "Skateboarding"
+        why: "The first skateboards appeared in the USA in the 1940s; it has been an Olympic sport since Tokyo 2020."
+    wrong:
+      - text: "Golf"
+        why: "It comes from 15th-century Scotland."
+      - text: "Ice hockey"
+        why: "The first organised game was played in Montreal in 1875."
+      - text: "Handball"
+        why: "The first rules of modern handball were drawn up in Berlin in 1917."
+      - text: "Rugby"
+        why: "It was born at a school in the English town of Rugby."
+      - text: "Cricket"
+        why: "The first definite mention is from 16th-century south-east England."
+      - text: "Table tennis"
+        why: "It arose in England in the 19th century."
+
+  - id: sach-pravidla
+    basis: "cfe58227"
+    type: pick
+    prompt: "Which of these are real chess rules under the FIDE Laws of Chess?"
+    difficulty: 2
+    source: "https://handbook.fide.com/chapter/E012023"
+    correct:
+      - text: "White moves first"
+        why: "The player with the light pieces starts, and then the players take turns."
+      - text: "A pawn that reaches the last rank may be promoted to a knight"
+        why: "A pawn can be promoted to a queen, rook, bishop or knight."
+      - text: "A pawn may be promoted to a piece the player has not lost"
+        why: "The rules say the choice is not limited to captured pieces; you can even have three queens."
+      - text: "A pawn that has just advanced two squares can be captured en passant"
+        why: "Only on the very next move; after that the chance is gone."
+      - text: "Castling with a rook is not allowed if the king or that rook has already moved"
+        why: "The right to castle is lost after the first move of the king or of that rook."
+      - text: "Castling is not allowed if the king passes over a square attacked by the opponent"
+        why: "The king may not be in check, pass through an attacked square or end up on one."
+      - text: "If the player to move has no legal move and their king is not in check, it is a draw"
+        why: "This position is called stalemate."
+      - text: "If the same position occurs three times, a player may claim a draw"
+        why: "The repetitions need not be consecutive; after five the draw is automatic."
+      - text: "After 50 moves by each player with no pawn move or capture, a draw may be claimed"
+        why: "This is the fifty-move rule; after 75 moves the draw is automatic."
+      - text: "The “touch-move” rule applies"
+        why: "A player who deliberately touches their own piece must move it if possible; to merely adjust it, say “j'adoube” first."
+      - text: "The king cannot be captured; the game ends with checkmate"
+        why: "A move that leaves your own king in check is illegal, so a king is never actually captured."
+    wrong:
+      - text: "Stalemate is a win for the player who caused it"
+        why: "Stalemate is a draw, which is why even a position with less material can be saved."
+      - text: "The king may castle even while in check"
+        why: "Castling out of check is not allowed."
+      - text: "A pawn can be promoted to a king"
+        why: "Only to a queen, rook, bishop or knight."
+      - text: "A pawn on the last rank can be promoted only once the opponent allows it"
+        why: "The player chooses the piece; no permission is needed."
+      - text: "After a threefold repetition the game must end in a draw even if nobody claims it"
+        why: "With three repetitions the draw must be claimed; it is automatic only at five."
+      - text: "Castling may pass through one of your own pieces, as long as there is only one"
+        why: "There may be no pieces between the king and the rook."
+      - text: "Black moves first"
+        why: "White moves first."
+      - text: "If you touch a piece, you can change your mind until you let go of it on a square"
+        why: "The “touch-move” rule applies; you may only adjust a piece if you announce it first (j'adoube)."
+      - text: "Players can never agree to a draw"
+        why: "The FIDE Laws allow a draw by agreement; only the rules of a particular event can forbid it."
+
+  - id: hobbyhorsing-fakty
+    basis: "71481459"
+    type: pick
+    prompt: "Which statements about hobbyhorsing are true?"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://www.horseandhound.co.uk/features/hobbyhorse-championships-791315"
+    correct:
+      - text: "There are competitions in dressage and show jumping"
+        why: "Riders compete on a stick horse, not a real one."
+      - text: "Most riders are girls aged between 12 and 18"
+        why: "It is mainly a sport for teenage girls."
+      - text: "Finnish hobbyhorsing fans began organising as early as 2004"
+        why: "The sport really took off only around 2016."
+      - text: "A film called Hobbyhorse Revolution was made about hobbyhorsing"
+        why: "The 2017 Finnish documentary introduced the community to a wider public."
+      - text: "The Finnish championships are held in the city of Seinäjoki"
+        why: "They draw hundreds of riders and thousands of spectators; the first Finnish championships were in 2012."
+      - text: "Finland has over 10,000 hobbyhorsing enthusiasts"
+        why: "Finland is the promised land for stick horse riders."
+      - text: "Hobbyhorsing has also spread to Russia, France and the Netherlands"
+        why: "A sport of Finnish origin is now found in many countries."
+    wrong:
+      - text: "Hobbyhorsing is part of the Olympic Games"
+        why: "It is not an Olympic sport."
+      - text: "Hobbyhorsing was originally a Scottish game"
+        why: "It started in Finland."
+      - text: "Only adult men may compete"
+        why: "Most riders are girls and young women."
+      - text: "Competitors ride motorised horses"
+        why: "They are powered only by the rider's own strength and imagination."
+      - text: "Competitions are ridden on live ponies"
+        why: "Riders use stick horses, and the “horses” run on the riders' own legs."
+
+  - id: grandslamy-vznik
+    basis: "4c49a23b"
+    type: order
+    prompt: "Put the Grand Slam tennis tournaments in order, oldest first."
+    direction: asc
+    difficulty: 3
+    source: "https://ausopen.com/articles/news/10-grass-court-tournaments-you-may-never-have-known-existed; https://www.itftennis.com/media/2101/surfaces-history-of-tennis-courts.pdf; https://en.wikipedia.org/wiki/Grand_Slam_(tennis)"
+    items:
+      - { text: "Wimbledon", value: 1877, why: "The oldest tennis tournament in the world." }
+      - { text: "US Open", value: 1881, why: "It was played on grass until 1974." }
+      - { text: "French Open", value: 1891, why: "It has counted as a Grand Slam only since 1925." }
+      - { text: "Australian Open", value: 1905, why: "The first edition was called the Australasian Championships." }
+
+  - id: hmotnost-lopt
+    basis: "e095d1f5"
+    type: order
+    prompt: "Put these balls and pucks in order by weight, heaviest first."
+    direction: desc
+    unit: "g"
+    difficulty: 1
+    source: "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-v1-1.pdf; https://www.theifab.com/laws/latest/the-ball/; https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf; https://content.mlb.com/documents/2/2/4/305750224/2019_Official_Baseball_Rules_FINAL_.pdf; https://www.itftennis.com/media/14104/2025-technical-booklet.pdf; https://www.randa.org/en/roe/the-rules-of-equipment/part-4-conformance-of-balls; https://db.ittf.com/sites/default/files/public/2020-02/2019ITTFHandbook_v2.pdf; https://en.wikipedia.org/wiki/Basketball"
+    items:
+      - { text: "Men's basketball", value: 600, label: "580–620 g", why: "Size 7 under FIBA rules." }
+      - { text: "Football (soccer ball)", value: 430, label: "410–450 g", why: "A circumference of 68 to 70 cm." }
+      - { text: "Ice hockey puck", value: 163, label: "156–170 g", why: "Hard vulcanised rubber." }
+      - { text: "Baseball", value: 145, label: "142–149 g", why: "The rules specify 5 to 5¼ ounces." }
+      - { text: "Tennis ball", value: 58, label: "56–59.4 g", why: "A diameter of 6.54 to 6.86 cm." }
+      - { text: "Golf ball", value: 46, label: "at most 45.93 g", why: "The rules set only an upper limit." }
+      - { text: "Table tennis ball", value: 2.7, label: "2.7 g", why: "A diameter of 40 mm." }
+
+  - id: dlzka-zapasu
+    basis: "2c4e49ac"
+    type: order
+    prompt: "Put these sports in order by the regulation playing time of a match, longest first (without stoppage time or overtime)."
+    direction: desc
+    unit: "min"
+    difficulty: 1
+    source: "https://www.theifab.com/laws/latest/the-duration-of-the-match/; https://passport.world.rugby/laws-of-the-game/laws-by-number/5-time/; https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf; https://official.nba.com/rule-no-5-scoring-and-timing/; https://digitalhub.fifa.com/m/20d52e6779b53321/original/FUTSAL-Laws-of-the-Game-2025-2026.pdf; https://en.wikipedia.org/wiki/Association_football"
+    items:
+      - { text: "Football (soccer)", value: 90, why: "Two halves of 45 minutes." }
+      - { text: "Rugby union", value: 80, why: "Two halves of 40 minutes." }
+      - { text: "Ice hockey", value: 60, why: "Three periods of 20 minutes of actual playing time." }
+      - { text: "NBA basketball", value: 48, why: "Four quarters of 12 minutes; under FIBA rules they are 10." }
+      - { text: "Futsal", value: 40, why: "Two halves of 20 minutes." }
+
+  - id: hraci-na-ihrisku
+    basis: "333e08e0"
+    type: order
+    prompt: "Put these sports in order by the number of players one team has on the field or court, most first."
+    direction: desc
+    unit: "players"
+    difficulty: 1
+    source: "https://resources.afl.com.au/afl/document/2025/03/21/19a8bff6-8f49-45b9-b686-83a64db02fe0/LEGAL_2025_150532_Laws-of-the-Game_Booklet_Digital_FA.pdf; https://passport.world.rugby/media/jxrnmptk/2026en-laws-of-the-game-compressed.pdf; https://www.theifab.com/laws/latest/the-players/; https://content.mlb.com/documents/2/2/4/305750224/2019_Official_Baseball_Rules_FINAL_.pdf; https://www.ihf.info/media-center/news/handball-101-understand-essentials-olympic-handball-tournament-begins; https://www.fivb.com/volleyball/the-game/basic-rules/; https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-v1-1.pdf; https://en.wikipedia.org/wiki/Australian_rules_football"
+    items:
+      - { text: "Australian rules football", value: 18, why: "A team can have at most 18 players on the field." }
+      - { text: "Rugby union", value: 15, why: "Eight players from each team bind together in a scrum." }
+      - { text: "Football (soccer)", value: 11, why: "At most eleven players per team, one of them the goalkeeper." }
+      - { text: "Baseball", value: 9, why: "The teams take turns batting and fielding." }
+      - { text: "Handball", value: 7, why: "Six court players and a goalkeeper." }
+      - { text: "Volleyball", value: 6, why: "Six players on court; when they win back the serve they rotate one position." }
+      - { text: "Basketball", value: 5, why: "The same as in futsal." }
+
+  - id: loh-zlate-medaily
+    basis: "eae251d8"
+    type: order
+    prompt: "Put these countries in order by gold medals won at all Summer Olympics, most first."
+    direction: desc
+    unit: "gold medals"
+    difficulty: 2
+    asOf: "2024"
+    source: "https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table"
+    items:
+      - { text: "USA", value: 1106, why: "The only country with over a thousand golds." }
+      - { text: "Soviet Union", value: 395, why: "It competed at the Summer Games only from 1952 to 1988." }
+      - { text: "France", value: 243, why: "It has hosted the Summer Games three times, always in Paris." }
+      - { text: "Italy", value: 229, why: "It has hosted the Summer Olympics only once, in Rome in 1960." }
+      - { text: "Hungary", value: 187, why: "It has more golds than Australia, which has 180." }
+
+  - id: zoh-zlate-medaily
+    basis: "757da8dd"
+    type: order
+    prompt: "Put these countries in order by gold medals won at all Winter Olympics, most first."
+    direction: desc
+    unit: "gold medals"
+    difficulty: 2
+    asOf: "2026-02"
+    source: "https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/All-time_Olympic_Games_medal_table"
+    items:
+      - { text: "Norway", value: 166, why: "Leads the all-time Winter Games table, in which the different German teams are counted separately." }
+      - { text: "USA", value: 126, why: "It has hosted the Winter Olympics four times." }
+      - { text: "Canada", value: 82, why: "It has hosted the Winter Olympics twice, in Calgary and Vancouver." }
+      - { text: "Switzerland", value: 69, why: "It has hosted the Games twice in St. Moritz." }
+      - { text: "Italy", value: 52, why: "It has hosted the Winter Olympics three times, most recently in 2026." }
+
+  - id: sach-fide-rating
+    basis: "a08b7fc6"
+    type: order
+    prompt: "Put these chess players in order by their FIDE rating in classical chess, highest first."
+    direction: desc
+    unit: "points"
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://ratings.fide.com/a_top.php?list=open"
+    items:
+      - { text: "Magnus Carlsen", value: 2823, why: "World number one, although he no longer defends the world title." }
+      - { text: "Hikaru Nakamura", value: 2792, why: "An American grandmaster, also known as a streamer and blitz specialist." }
+      - { text: "Fabiano Caruana", value: 2783, why: "An American grandmaster who challenged for the world title in 2018." }
+      - { text: "Nodirbek Abdusattorov", value: 2772, why: "An Uzbek from the young generation that is pushing the veterans." }
+      - { text: "Anish Giri", value: 2747, why: "A Dutch player who has been among the world's best since he was young." }
+      - { text: "Viswanathan Anand", value: 2739, why: "A multiple world champion, born in 1969, still playing among the world elite." }
+      - { text: "Gukesh Dommaraju", value: 2710, why: "World champion since 2024, yet only 26th in the rankings." }
+
+  - id: ironman-bicykel
+    basis: "dee6277f"
+    type: number
+    prompt: "How many kilometres is the bike leg of an Ironman triathlon?"
+    answer: 180
+    unit: "km"
+    scale: log
+    tolerance: 0.05
+    why: "Exactly 180.2 km (112 miles), after a 3.86 km swim and before a full marathon."
+    difficulty: 2
+    source: "https://www.ironman.com/history; https://en.wikipedia.org/wiki/Ironman_Triathlon"
+
+  - id: snooker-maximum
+    basis: "307d77e2"
+    type: number
+    prompt: "How many points is a maximum break in snooker?"
+    answer: 147
+    unit: "points"
+    scale: linear
+    tolerance: 5
+    why: "All 15 reds with 15 blacks make 120 and the six colours add 27; up to November 2026, 248 had been made in official professional matches."
+    difficulty: 2
+    asOf: "2026-11"
+    source: "https://snookerhq.com/records/147-breaks/; https://en.wikipedia.org/wiki/Maximum_break"
+
+  - id: curling-kamen
+    basis: "d1b95e29"
+    type: number
+    prompt: "What is the maximum weight of a curling stone, in kilograms?"
+    answer: 20
+    unit: "kg"
+    scale: log
+    tolerance: 0.15
+    why: "A stone of special granite weighs nearly 20 kg; the rules allow at most 19.96 kg (44 pounds)."
+    difficulty: 2
+    source: "https://worldcurling.org/about/curling/; https://en.wikipedia.org/wiki/Curling"
+
+  - id: stanley-cup-hmotnost
+    basis: "28e974e1"
+    type: number
+    prompt: "How many kilograms does the Stanley Cup weigh?"
+    answer: 16
+    unit: "kg"
+    scale: log
+    tolerance: 0.15
+    why: "34.5 pounds, about 15.6 kg, and nearly 90 cm tall, yet players still lift it over their heads."
+    difficulty: 3
+    source: "https://www.hhof.com/thecollection/stanleycup_history.html; https://en.wikipedia.org/wiki/Stanley_Cup"
+
+  - id: tour-prvy-rocnik
+    basis: "2c33fb67"
+    type: number
+    prompt: "In which year was the first Tour de France held?"
+    answer: 1903
+    scale: linear
+    tolerance: 5
+    why: "It was organised by the newspaper L'Auto; the only gaps were during the two world wars."
+    difficulty: 2
+    source: "https://www.procyclingstats.com/race/tour-de-france/history; https://en.wikipedia.org/wiki/Tour_de_France"
+
+  - id: lasker-roky
+    basis: "5a20fbee"
+    type: number
+    prompt: "For how many years was Emanuel Lasker world chess champion?"
+    answer: 27
+    unit: "years"
+    scale: linear
+    tolerance: 1
+    why: "He held the title from 1894 to 1921, the longest reign in chess history."
+    difficulty: 2
+    source: "https://www.chess.com/article/view/emanuel-lasker"
+
+  - id: carlsen-zapasy
+    basis: "a9dd9496"
+    type: number
+    prompt: "How many matches for the classical world chess championship has Magnus Carlsen won?"
+    answer: 5
+    unit: "matches"
+    scale: linear
+    tolerance: 1
+    why: "He took the title from Anand in 2013 and defended it in 2014, 2016, 2018 and 2021; in 2023 he chose not to defend it."
+    difficulty: 2
+    source: "https://www.chess.com/players/magnus-carlsen"
+
+  - id: prva-zoh
+    basis: "10d13f40"
+    type: choice
+    prompt: "Where were the first Winter Olympics held, in 1924?"
+    difficulty: 2
+    source: "https://www.olympedia.org/editions; https://en.wikipedia.org/wiki/Winter_Olympic_Games"
+    correct: { text: "Chamonix", why: "A French resort below Mont Blanc; the Finns and Norwegians together won more medals there than everyone else." }
+    wrong:
+      - { text: "St. Moritz", why: "The second Winter Games in 1928, and again in 1948." }
+      - { text: "Lake Placid", why: "The third Games in 1932, the first outside Europe." }
+      - { text: "Oslo", why: "The 1952 Games; the Olympic flame was lit in Morgedal." }
+
+  - id: giro-dres
+    basis: "7d49c674"
+    type: choice
+    prompt: "What colour is the leader's jersey in the Giro d'Italia cycling race?"
+    difficulty: 1
+    source: "https://www.giroditalia.it/en/magliarosa/; https://www.procyclingstats.com/race/giro-d-italia/history; https://en.wikipedia.org/wiki/Giro_d%27Italia"
+    correct: { text: "Pink", why: "The maglia rosa; it was introduced in 1931 by a journalist at La Gazzetta dello Sport, the newspaper that had organised the Giro since 1909." }
+    wrong:
+      - { text: "Yellow", why: "Yellow is worn by the leader of the Tour de France." }
+      - { text: "Red", why: "Red is worn by the leader of the Vuelta." }
+      - { text: "Green", why: "Green goes to the leader of the points classification at the Tour." }
+
+  - id: ms-2026-vitaz
+    basis: "98a0ebd1"
+    type: choice
+    prompt: "Who won the 2026 football World Cup in the USA, Mexico and Canada?"
+    difficulty: 1
+    asOf: "2026-07"
+    source: "https://www.espn.com/soccer/story/_/id/49403084/2026-world-cup-final-spain-argentina-score-ferran-torres-champions-title; https://www.espn.com/soccer/story/_/id/49395836/england-deliver-world-cup-third-place-match-ages-win-france; https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    correct: { text: "Spain", why: "Its second title after 2010; Ferran Torres scored the goal in the 106th minute." }
+    wrong:
+      - { text: "Argentina", why: "It lost the final, its fourth defeat in a World Cup final." }
+      - { text: "England", why: "Finished third." }
+      - { text: "France", why: "Finished fourth." }
+
+  - id: stanley-cup-najviac
+    basis: "35024558"
+    type: choice
+    prompt: "Which team has won the Stanley Cup the most times?"
+    difficulty: 2
+    asOf: "2026-06"
+    source: "https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf; https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions"
+    correct: { text: "Montreal Canadiens", why: "23 titles since the NHL was founded and one from 1916, 24 in all, more than anyone else." }
+    wrong:
+      - { text: "Toronto Maple Leafs", why: "13 titles, the last in 1967." }
+      - { text: "Detroit Red Wings", why: "11 titles." }
+      - { text: "Boston Bruins", why: "6 titles and as many as 14 lost finals." }
+
+  - id: sach-prve-ms
+    basis: "90922464"
+    type: choice
+    prompt: "In which year was the first officially recognised world chess championship match played, won by Wilhelm Steinitz?"
+    difficulty: 3
+    source: "https://www.chess.com/article/view/steinitz-the-official-world-chess-champion"
+    correct: { text: "1886", why: "Steinitz beat Johannes Zukertort 12.5–7.5 in a match played in New York, St. Louis and New Orleans." }
+    wrong:
+      - { text: "1851", why: "The London tournament won by Adolf Anderssen; there was no official title yet." }
+      - { text: "1924", why: "The year the international chess federation, FIDE, was founded." }
+      - { text: "1948", why: "Mikhail Botvinnik won the first world championship run by FIDE." }
+
+  - id: hobbyhorsing-krajina
+    basis: "00ff5000"
+    type: choice
+    prompt: "In which country did hobbyhorsing, a sport in which riders jump over obstacles on a stick horse, originate?"
+    difficulty: 1
+    source: "https://www.horseandhound.co.uk/features/hobbyhorse-championships-791315"
+    correct: { text: "Finland", why: "Fans there had been organising since 2004, and championships are held in Seinäjoki." }
+    wrong:
+      - { text: "Ireland", why: "The hobby horse appears in Irish literature and folk traditions, but not as a competitive sport." }
+      - { text: "Germany", why: "The stick horse appears in 16th-century artworks there, but the sport did not start there." }
+      - { text: "Spain", why: "16th-century Spanish art also shows stick horses, but the competitive sport does not come from there." }
