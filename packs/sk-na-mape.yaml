@@ -1,0 +1,349 @@
+id: sk-na-mape
+title: Slovensko na mape
+description: Mestá a obce opísané cez to, čím sú známe. Uhádni, ktoré to je, a zapichni špendlík.
+category: zemepis
+lang: sk
+version: 1
+questions:
+  - id: kde-trnava
+    type: map
+    map: slovakia
+    prompt: "Ktorému mestu sa pre množstvo kostolov hovorí Malý Rím?"
+    place: "Trnava"
+    lat: 48.3777
+    lon: 17.5862
+    why: "Trnava, krajské mesto na západe Slovenska. Jej Chrám sv. Mikuláša bol v rokoch 1543 – 1820 katedrálou ostrihomského arcibiskupa."
+    difficulty: 1
+    source: "https://www.noviny.sk/zaujimavosti/1221092-maly-rim-na-slovensku-trnava-fascinuje-turistov-svojimi-historickymi-kuskami; https://slovakia.travel/en/st-nicholas-basilica-trnava; https://sk.wikipedia.org/wiki/Trnava"
+
+  - id: kde-piestany
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste je symbolom socha muža, ktorý láme barlu?"
+    place: "Piešťany"
+    lat: 48.5833
+    lon: 17.8333
+    why: "Piešťany, kúpeľné mesto na západe Slovenska. Barlolámač od sochára Roberta Kühmayera stojí na Kolonádovom moste od roku 1933."
+    difficulty: 1
+    source: "https://www.teraz.sk/trnavsky-kraj/v-piestanoch-mozte-obdivovat-obnove/882145-clanok.html; https://sk.wikipedia.org/wiki/Piešťany"
+
+  - id: kde-skalica
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste vyrábali počítače Didaktik?"
+    place: "Skalica"
+    lat: 48.8436
+    lon: 17.2264
+    why: "Skalica na Záhorí pri českej hranici. Model Didaktik Gama bol klonom britského ZX Spectra, vyrábalo ho družstvo zamerané na učebné pomôcky."
+    difficulty: 3
+    source: "https://www.denik.cz/pocitace-a-mobily/didaktik-pocitac-retro.html; https://www.wikidata.org/wiki/Q649076"
+
+  - id: kde-senec
+    type: map
+    map: slovakia
+    prompt: "Pri ktorom meste sú jazerá, ktorým sa kedysi hovorilo Slovenské Tahiti?"
+    place: "Senec"
+    lat: 48.2189
+    lon: 17.3997
+    why: "Senec, asi 25 km od Bratislavy. Jazerá začali vznikať v roku 1845, keď tu ťažili štrk na stavbu železnice."
+    difficulty: 2
+    source: "https://sita.sk/cestujsi/areal-slnecnych-jazier-ponuka-rekreaciu-uz-takmer-100-rokov/"
+
+  - id: kde-stupava
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste sa každú jeseň oslavuje kapusta na slávnosti Dni zelá?"
+    place: "Stupava"
+    lat: 48.2833
+    lon: 17.0333
+    why: "Stupava na Záhorí, kúsok od Bratislavy. Tunajšie Stupavské zelé má od Európskej únie chránené označenie pôvodu."
+    difficulty: 2
+    source: "https://slovakia.travel/en/the-cabbage-days; https://www.noviny.sk/slovensko/264162-prve-originalne-stupavske-zele-je-na-svete"
+
+  - id: kde-komarno
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste stojí Nádvorie Európy s domami v štýloch z rôznych krajín?"
+    place: "Komárno"
+    lat: 47.7633
+    lon: 18.1283
+    why: "Komárno na Dunaji, na hranici s Maďarskom. Do nádvoria vedie päť brán pomenovaných po panovníkoch."
+    difficulty: 2
+    source: "https://komarno.sk/en/miesta/europe-place/; https://sk.wikipedia.org/wiki/Komárno"
+
+  - id: kde-sturovo
+    type: map
+    map: slovakia
+    prompt: "Z ktorého mesta vidno rovno cez Dunaj na obrovskú baziliku v Ostrihome?"
+    place: "Štúrovo"
+    lat: 47.7992
+    lon: 18.7181
+    why: "Štúrovo na juhu Slovenska, spojené s Ostrihomom mostom. Do roku 1948 sa mesto volalo Parkan."
+    difficulty: 1
+    source: "https://www.cestujlevne.com/pruvodce/madarsko/ostrihom/most-marie-valerie; https://en.wikipedia.org/wiki/Štúrovo"
+
+  - id: kde-trencin
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste pripomína nápis na skale víťazstvo rímskeho vojska z roku 179?"
+    place: "Trenčín"
+    lat: 48.8942
+    lon: 18.0406
+    why: "Trenčín na strednom Považí. Latinský nápis na hradnej skale spomína 855 vojakov a tábor Laugaricio."
+    difficulty: 1
+    source: "https://www.teraz.sk/magazin/rimania-laugaricio-povesti-trencin-kvadi/255506-clanok.html; https://sk.wikipedia.org/wiki/Trenčín"
+
+  - id: kde-nitra
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste podopiera roh paláca svalnatý Corgoň?"
+    place: "Nitra"
+    lat: 48.3147
+    lon: 18.0875
+    why: "Nitra, mesto na rovnomennej rieke asi 90 km od Bratislavy. Podľa povesti bol Corgoň kováč, ktorý hádzal na Turkov balvany."
+    difficulty: 2
+    source: "https://www.vypadni.sk/en/corgon; https://sk.wikipedia.org/wiki/Nitra"
+
+  - id: kde-topolcianky
+    type: map
+    map: slovakia
+    prompt: "Kde chovajú lipicany a v zámku kedysi trávil leto prezident Masaryk?"
+    place: "Topoľčianky"
+    lat: 48.4189
+    lon: 18.4119
+    why: "Topoľčianky, obec v okrese Zlaté Moravce. Národný žrebčín tu funguje od roku 1921."
+    difficulty: 2
+    source: "https://slovakia.travel/en/national-stud-farm-in-topolcianky; https://slovakia.travel/en/topolcianky-manor-house-and-castle; https://sk.wikipedia.org/wiki/Topoľčianky"
+
+  - id: kde-partizanske
+    type: map
+    map: slovakia
+    prompt: "Ktoré mladé mesto vybudovala firma Baťa a krátko sa volalo Baťovany?"
+    place: "Partizánske"
+    lat: 48.6333
+    lon: 18.3667
+    why: "Partizánske na juhu Trenčianskeho kraja. Za deň jeho vzniku historici považujú 8. august 1938, keď sa začalo kopať."
+    difficulty: 2
+    source: "https://www.teraz.sk/trenciansky-kraj/batu-v-partizanskom-pripomina-nielen/355530-clanok.html; https://sk.wikipedia.org/wiki/Partizánske"
+
+  - id: kde-dunajska-streda
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste hrá doma futbalový klub DAC?"
+    place: "Dunajská Streda"
+    lat: 47.9961
+    lon: 17.6147
+    why: "Dunajská Streda na južnom Slovensku, v Podunajskej nížine. Štadión klubu má 12 700 miest."
+    difficulty: 1
+    source: "https://stadiumdb.com/stadiums/svk/mol_arena; https://sk.wikipedia.org/wiki/Dunajská_Streda"
+    asOf: "2026-12"
+
+  - id: kde-martin
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste je Národný cintorín, kde odpočíva básnik Janko Jesenský?"
+    place: "Martin"
+    lat: 49.0636
+    lon: 18.9214
+    why: "Martin, historické centrum Turca. Na tunajšom cintoríne leží aj spisovateľ Martin Kukučín."
+    difficulty: 2
+    source: "https://www.teraz.sk/import/cintoriny-svet-sr-foto/288669-clanok.html; https://sk.wikipedia.org/wiki/Martin_(mesto_na_Slovensku)"
+
+  - id: kde-turcianske-teplice
+    type: map
+    map: slovakia
+    prompt: "V ktorom kúpeľnom meste stojí kupolovitá budova zvaná Modrý kúpeľ?"
+    place: "Turčianske Teplice"
+    lat: 48.8589
+    lon: 18.8636
+    why: "Turčianske Teplice v Hornom Turci. Je to aj rodisko maliara Mikuláša Galandu."
+    difficulty: 3
+    source: "https://slovakia.travel/en/turcianske-teplice; https://slovakia.travel/en/spa-of-turcianske-teplice; https://sk.wikipedia.org/wiki/Turčianske_Teplice"
+
+  - id: kde-terchova
+    type: map
+    map: slovakia
+    prompt: "Nad ktorou obcou stojí plechový Jánošík vysoký 7,5 metra?"
+    place: "Terchová"
+    lat: 49.2575
+    lon: 19.0311
+    why: "Terchová v Malej Fatre, pri ceste do Vrátnej doliny. Sochu vytvoril Ján Kulich v roku 1988."
+    difficulty: 1
+    source: "https://slovakia.travel/en/the-monument-of-juraj-janosik-terchova"
+
+  - id: kde-cicmany
+    type: map
+    map: slovakia
+    prompt: "V ktorej obci zdobia drevenice biele maľované ornamenty?"
+    place: "Čičmany"
+    lat: 48.9559
+    lon: 18.5167
+    why: "Čičmany v Žilinskom kraji. Ich vzory sa v roku 2012 dostali na oblečenie slovenských olympionikov v Londýne."
+    difficulty: 2
+    source: "https://www.e15.cz/magazin/cicmany-jsou-svetove-prosluly-skvost-stredniho-slovenska-1344849; https://www.noviny.sk/slovensko/960422-video-dedinka-cicmany-laka-na-svoje-malovane-klenoty"
+
+  - id: kde-liptovsky-mikulas
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste v roku 1713 odsúdili Juraja Jánošíka na smrť?"
+    place: "Liptovský Mikuláš"
+    lat: 49.0811
+    lon: 19.6181
+    why: "Liptovský Mikuláš v srdci Liptova. Rozsudok padol 17. marca 1713 a Jánošíka popravili zavesením na hák."
+    difficulty: 2
+    source: "https://ct24.ceskatelevize.cz/clanek/svet/janosik-skoncil-na-haku-za-zebro-tak-se-zrodila-legenda-300129"
+
+  - id: kde-zvolen
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste stojí v parku pod zámkom pancierový vlak Hurban?"
+    place: "Zvolen"
+    lat: 48.5783
+    lon: 19.1247
+    why: "Zvolen na strednom Slovensku. Vlak v parku je replika vyrobená pre film Deň, ktorý neumrie."
+    difficulty: 2
+    source: "https://www.teraz.sk/regiony/pancierovy-vlak-vo-zvolene-dokumentuje/818236-clanok.html"
+
+  - id: kde-detva
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste sa konajú Folklórne slávnosti pod Poľanou?"
+    place: "Detva"
+    lat: 48.5612
+    lon: 19.4188
+    why: "Detva na Podpoľaní. Slávnosti sa tu konajú od roku 1966, vždy v júli."
+    difficulty: 2
+    source: "https://slovakia.travel/en/the-folklore-festival-polana"
+
+  - id: kde-kremnica
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste razia slovenské euromince?"
+    place: "Kremnica"
+    lat: 48.7044
+    lon: 18.9183
+    why: "Kremnica, staré banské mesto na strednom Slovensku. Prvé mince tu začali raziť už po roku 1328, keď mesto dostalo kráľovské výsady."
+    difficulty: 1
+    source: "https://podnikam.sk/?p=105272; https://www.mint.sk/en/about-us"
+
+  - id: kde-banska-bystrica
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste stojí Pamätník SNP, stavba rozdelená na dve časti?"
+    place: "Banská Bystrica"
+    lat: 48.7353
+    lon: 19.1453
+    why: "Banská Bystrica na strednom Slovensku. Obe časti pamätníka od architekta Dušana Kuzmu spája most a pod ním horí večný oheň."
+    difficulty: 1
+    source: "https://slovakia.travel/en/the-memorial-and-the-museum-of-the-slovak-national-uprising-snp-in-banska-bystrica"
+
+  - id: kde-svit
+    type: map
+    map: slovakia
+    prompt: "Ktoré mesto pod Tatrami má meno zo skratky viskózovej továrne?"
+    place: "Svit"
+    lat: 49.0583
+    lon: 20.2025
+    why: "Svit, hneď vedľa Popradu. Vznikol v roku 1934 okolo Baťovho závodu a rozlohou patrí k najmenším mestám na Slovensku."
+    difficulty: 2
+    source: "https://www.teraz.sk/regiony/svit-najmladsie-mesto-vznik-bata/128416-clanok.html; https://en.wikipedia.org/wiki/Svit"
+
+  - id: kde-kezmarok
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste na letnom festivale vyberajú Kráľa remesla?"
+    place: "Kežmarok"
+    lat: 49.1383
+    lon: 20.4292
+    why: "Kežmarok na Spiši, pod Tatrami. Festival Európske ľudové remeslo (EĽRO) býva v júli."
+    difficulty: 2
+    source: "https://sita.sk/kezmarok-zaplnili-remeselnici-zacal-sa-oblubeny-festival/; https://www.teraz.sk/regiony/kezmarok-jubilejny-rocnik-europske/464971-clanok.html"
+    asOf: "2026-12"
+
+  - id: kde-stara-lubovna
+    type: map
+    map: slovakia
+    prompt: "Na hrade pri ktorom meste ukrývali v 17. storočí poľské korunovačné klenoty?"
+    place: "Stará Ľubovňa"
+    lat: 49.3167
+    lon: 20.6833
+    why: "Stará Ľubovňa na severe Spiša, neďaleko poľských hraníc. Klenoty tu boli počas švédskej potopy a dnes hrad ukazuje ich repliky."
+    difficulty: 3
+    source: "https://dzieje.pl/node/5897"
+
+  - id: kde-bardejov
+    type: map
+    map: slovakia
+    prompt: "Pri ktorom meste sú kúpele, kde sa v roku 1895 liečila cisárovná Sisi?"
+    place: "Bardejov"
+    lat: 49.2927
+    lon: 21.2756
+    why: "Bardejov na severovýchode Slovenska. Cisárovná má v tamojšom kúpeľnom parku bronzovú sochu z roku 1903."
+    difficulty: 2
+    source: "https://www.teraz.sk/import/historia-zivot-rakuskej-cisarovny-sissi/347252-clanok.html; https://www.teraz.sk/regiony/sucastou-alzbetinskeho-dna-je-vys/570081-clanok.html"
+
+  - id: kde-levoca
+    type: map
+    map: slovakia
+    prompt: "Na námestí ktorého mesta stojí železná klietka hanby?"
+    place: "Levoča"
+    lat: 49.0228
+    lon: 20.5906
+    why: "Levoča na Spiši. Klietka pochádza zo 16. storočia a zdobia ju kovové ľalie a srdcia."
+    difficulty: 2
+    source: "https://sita.sk/do-klietky-hanby-v-levoci-sa-uz-da-dostat-aj-bez-previnenia/"
+
+  - id: kde-spisska-nova-ves
+    type: map
+    map: slovakia
+    prompt: "Ktoré mesto sa pýši najdlhším šošovkovitým námestím v Európe?"
+    place: "Spišská Nová Ves"
+    lat: 48.95
+    lon: 20.5667
+    why: "Spišská Nová Ves na Spiši. Na námestí stojí kostol s 87-metrovou vežou, najvyššou kostolnou vežou na Slovensku."
+    difficulty: 2
+    source: "https://sita.sk/turistov-v-spisskej-novej-vsi-laka-kostolna-veza/; https://slovakia.travel/en/the-trip-to-the-tallest-tower-of-slovakia-spisska-nova-ves"
+
+  - id: kde-kosice
+    type: map
+    map: slovakia
+    prompt: "Ktoré mesto má najstaršiu zachovanú mestskú erbovú listinu v Európe?"
+    place: "Košice"
+    lat: 48.7167
+    lon: 21.25
+    why: "Košice, metropola východného Slovenska. Listinu z roku 1369 im vydal kráľ Ľudovít Veľký a dodnes ju chráni mestský archív."
+    difficulty: 1
+    source: "https://www.teraz.sk/regiony/erbova-listina-mesta-kosice/93347-clanok.html"
+
+  - id: kde-presov
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste sa soľ kedysi varila v soľovare, ktorý je dnes pamiatkou?"
+    place: "Prešov"
+    lat: 49.0
+    lon: 21.2333
+    why: "Prešov v Šariši. Kamennú soľ tu ťažili, kým bane nezaliala voda, potom ju vyvárali zo soľanky."
+    difficulty: 2
+    source: "https://sita.sk/presovska-sol-sa-vari-uz-210-rokov/"
+
+  - id: kde-medzilaborce
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste stojí bronzový Andy Warhol s dáždnikom?"
+    place: "Medzilaborce"
+    lat: 49.2717
+    lon: 21.9042
+    why: "Medzilaborce na severovýchode pri poľských hraniciach. Múzeum založené v roku 1991 bolo prvé na svete venované Warholovi."
+    difficulty: 2
+    source: "https://www.noviny.sk/slovensko/30804-poskodili-sochu-andyho-warhola; https://goout.net/sk/andy-warhol-museum-of-modern-art/vzqxef/"
+
+  - id: kde-cierna-nad-tisou
+    type: map
+    map: slovakia
+    prompt: "V ktorom pohraničnom meste rokoval Dubček s Brežnevom tri týždne pred vpádom vojsk v roku 1968?"
+    place: "Čierna nad Tisou"
+    lat: 48.417
+    lon: 22.0887
+    why: "Čierna nad Tisou v juhovýchodnom cípe Slovenska. Vlaky smerom na Ukrajinu tu musia zmeniť rozchod koľají."
+    difficulty: 3
+    source: "https://ct24.ceskatelevize.cz/clanek/domaci/1968-cierna-nad-tisou-misto-kde-mel-dubcek-podlehnout-311806; https://en.wikipedia.org/wiki/Čierna_nad_Tisou"
