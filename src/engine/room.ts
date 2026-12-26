@@ -2,6 +2,7 @@ import type { Pack } from "../content/types.ts";
 import { buildDeck, numberDecimals, type Card } from "./cards.ts";
 import { cardFor, scoreCard, typesFor, type Answer, type Mode, type TurnResult } from "./game.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
+import { isLatLon, type LatLon, type MapId } from "./geo.ts";
 import { createRng } from "./rng.ts";
 import { pickPoints, type WipeRule } from "./scoring.ts";
 import { tiebreakKey, tiebreakPoints, tiedLeaders } from "./tiebreak.ts";
@@ -13,12 +14,12 @@ import { roundRecord, socialLines, titles, type RoundRecord, type SocialLine, ty
 // Time comes in through actions (`now`), so the reducer stays pure and testable.
 
 export type Pace = "none" | "calm" | "fast";
-export type CardKind = "pick" | "order" | "number" | "choice" | "compare";
+export type CardKind = "pick" | "order" | "number" | "choice" | "compare" | "map";
 
 /** Seconds to answer, by pace and card kind. Starting guesses, to tune at a playtest. */
 export const ANSWER_SECONDS: Record<Exclude<Pace, "none">, Record<CardKind, number>> = {
-  calm: { pick: 60, order: 45, number: 30, choice: 20, compare: 15 },
-  fast: { pick: 35, order: 25, number: 20, choice: 12, compare: 8 },
+  calm: { pick: 60, order: 45, number: 30, choice: 20, compare: 15, map: 30 },
+  fast: { pick: 35, order: 25, number: 20, choice: 12, compare: 8, map: 20 },
 };
 
 /** Seconds the last player has to pick the pack, by pace. */
@@ -26,8 +27,8 @@ export const PACK_PICK_SECONDS: Record<Exclude<Pace, "none">, number> = { calm: 
 
 /** Seconds the answers stay up before the room moves on by itself, by pace and card kind. */
 export const REVEAL_SECONDS: Record<Exclude<Pace, "none">, Record<CardKind, number>> = {
-  calm: { pick: 30, order: 25, number: 20, choice: 20, compare: 15 },
-  fast: { pick: 20, order: 15, number: 12, choice: 12, compare: 10 },
+  calm: { pick: 30, order: 25, number: 20, choice: 20, compare: 15, map: 25 },
+  fast: { pick: 20, order: 15, number: 12, choice: 12, compare: 10, map: 15 },
 };
 
 /** After a pause, the answers stay up at least this long. */
@@ -138,8 +139,9 @@ export type ClientAction =
   | { type: "submitOrder"; arrangement: number[] }
   | { type: "submitNumber"; value: number }
   | { type: "submitChoice"; option: number }
-  /** The phone's current unsent answer (one of the three fields, matching the card); scored if time runs out. */
-  | { type: "draft"; arrangement?: number[]; value?: number; option?: number }
+  | { type: "submitMap"; at: LatLon }
+  /** The phone's current unsent answer (one of the fields, matching the card); scored if time runs out. */
+  | { type: "draft"; arrangement?: number[]; value?: number; option?: number; at?: LatLon }
   | { type: "close" }
   | { type: "ready" }
   | { type: "next" }
@@ -449,6 +451,10 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       if (!Number.isInteger(a.option) || a.option < 0 || a.option >= s.card.options.length) return s;
       return answer(s, a.by, { type: "choice", option: a.option }, a.now, packs);
 
+    case "submitMap":
+      if (!accepting(s, a) || s.card?.type !== "map" || s.answers[a.by] || !isLatLon(a.at)) return s;
+      return answer(s, a.by, { type: "map", at: { lat: a.at.lat, lon: a.at.lon } }, a.now, packs);
+
     case "close":
       if (s.phase !== "question" || a.by !== controllerId(s)) return s;
       return closeQuestion(s, a.now);
@@ -516,13 +522,14 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
 }
 
 /** A draft that would be a valid submitted answer to this card, or null. */
-function validDraft(card: Card, a: { arrangement?: unknown; value?: unknown; option?: unknown }): Answer | null {
+function validDraft(card: Card, a: { arrangement?: unknown; value?: unknown; option?: unknown; at?: unknown }): Answer | null {
   if (card.type === "order") {
     const n = card.items.length;
     const arr = a.arrangement;
     const ok = Array.isArray(arr) && arr.length === n && new Set(arr).size === n && arr.every((i) => Number.isInteger(i) && i >= 0 && i < n);
     return ok ? { type: "order", arrangement: (arr as number[]).slice() } : null;
   }
+  if (card.type === "map") return isLatLon(a.at) ? { type: "map", at: { lat: a.at.lat, lon: a.at.lon } } : null;
   if (card.type === "number") return typeof a.value === "number" && Number.isFinite(a.value) ? { type: "number", value: a.value } : null;
   if (card.type === "choice")
     return typeof a.option === "number" && Number.isInteger(a.option) && a.option >= 0 && a.option < card.options.length ? { type: "choice", option: a.option } : null;
@@ -687,6 +694,7 @@ export type HiddenCard = {
   | { type: "order"; direction: "asc" | "desc"; unit?: string; items: { text: string }[] }
   | { type: "number"; unit?: string; decimals: number }
   | { type: "choice"; options: { text: string }[]; compare?: "asc" | "desc" }
+  | { type: "map"; map: MapId }
 );
 
 export function hideCard(card: Card, showCount: boolean): HiddenCard {
@@ -723,6 +731,8 @@ export function hideCard(card: Card, showCount: boolean): HiddenCard {
         options: card.options.map((o) => ({ text: o.text })),
         ...(card.compare ? { compare: card.compare } : {}),
       };
+    case "map":
+      return { ...base, type: "map", map: card.map };
   }
 }
 

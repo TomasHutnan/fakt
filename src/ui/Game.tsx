@@ -1,7 +1,7 @@
 import { createContext, type ComponentChildren } from "preact";
 import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { Pack } from "../content/types.ts";
-import type { Card, ChoiceCard, NumberCard, OrderCard, PickCard } from "../engine/cards.ts";
+import type { Card, ChoiceCard, MapCard, NumberCard, OrderCard, PickCard } from "../engine/cards.ts";
 import { formatNumber, numberDecimals } from "../engine/cards.ts";
 import { parseNumber } from "./number.ts";
 import {
@@ -19,6 +19,7 @@ import { nextPickWorth, orderPoints, pickPoints } from "../engine/scoring.ts";
 import { socialLines, titles } from "../engine/social.ts";
 import { QuickSettings } from "./QuickSettings.tsx";
 import { useScrollTop } from "./scroll.ts";
+import { distanceText, MapAnswer, MapInput, PinDot, type MapPin } from "./Map.tsx";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { cardRef, ratingFields, type CardRef } from "./links.ts";
 import { DEMO, ReportPanel, send } from "./Report.tsx";
@@ -163,6 +164,7 @@ function Turn({ state, dispatch }: { state: GameState; dispatch: (a: Action) => 
       {s.card.type === "pick" && s.answer?.type === "pick" && (
         <PickTurn card={s.card} answer={s.answer} state={s} dispatch={dispatch} />
       )}
+      {s.card.type === "map" && <MapTurn card={s.card} state={s} dispatch={dispatch} />}
       {s.card.type === "order" && <OrderTurn card={s.card} state={s} dispatch={dispatch} />}
       {s.card.type === "number" && <NumberTurn card={s.card} state={s} dispatch={dispatch} />}
       {s.card.type === "choice" && <ChoiceTurn card={s.card} state={s} dispatch={dispatch} />}
@@ -476,7 +478,12 @@ function ChoiceTurn({ card, state, dispatch }: { card: ChoiceCard; state: GameSt
   );
 }
 
-/** Turn end for order, number and choice when answers are shown to each player. */
+function MapTurn({ card, state, dispatch }: { card: MapCard; state: GameState; dispatch: (a: Action) => void }) {
+  if (state.phase === "turnEnd") return <TurnReveal state={state} />;
+  return <MapInput map={card.map} color={currentPlayer(state)} onSubmit={(at) => dispatch({ type: "submitMap", at })} />;
+}
+
+/** Turn end for order, number, map and choice when answers are shown to each player. */
 function TurnReveal({ state }: { state: GameState }) {
   const s = state;
   // Only reachable with revealEach off from a game saved before that setting existed: show nothing.
@@ -484,7 +491,7 @@ function TurnReveal({ state }: { state: GameState }) {
   const r = s.results[s.results.length - 1];
   if (!r) return <TurnEnd state={s} />;
   // Ranked number scoring needs everyone's guess, so points come after the round.
-  const points = s.card.type === "number" && s.players.length > 1 ? null : scoreCard(s.card, [r], s.settings.wipe, 1)[0];
+  const points = (s.card.type === "number" || s.card.type === "map") && s.players.length > 1 ? null : scoreCard(s.card, [r], s.settings.wipe, 1)[0];
   const title =
     s.card.type === "choice"
       ? points
@@ -492,7 +499,9 @@ function TurnReveal({ state }: { state: GameState }) {
         : ui.busted
       : s.card.type === "order"
         ? describe(s.card, r)
-        : s.card.type === "number"
+        : s.card.type === "map"
+          ? describe(s.card, r)
+          : s.card.type === "number"
           ? ui.yourGuess(describe(s.card, r))
           : "";
   return (
@@ -569,6 +578,8 @@ function InPlaceAnswer({ card, result }: { card: Card; result: TurnResult }) {
         </ol>
       );
     }
+    case "map":
+      return <MapAnswer card={card} pins={a.type === "map" && a.at ? [{ at: a.at, color: result.player }] : []} />;
     case "number":
       return (
         <>
@@ -590,7 +601,18 @@ function InPlaceAnswer({ card, result }: { card: Card; result: TurnResult }) {
 }
 
 /** The solution of a card; `names` labels who chose each option. */
-export function CardAnswer({ card, results, names }: { card: Card; results: TurnResult[]; names: (r: TurnResult) => string }) {
+export function CardAnswer({
+  card,
+  results,
+  names,
+  color = (r) => r.player,
+}: {
+  card: Card;
+  results: TurnResult[];
+  names: (r: TurnResult) => string;
+  /** Player colour of a map pin; players' order by default. */
+  color?: (r: TurnResult) => number;
+}) {
   const who = (pred: (r: TurnResult) => boolean) => results.filter(pred).map(names);
   switch (card.type) {
     case "pick":
@@ -612,6 +634,10 @@ export function CardAnswer({ card, results, names }: { card: Card; results: Turn
           })}
         </ul>
       );
+    case "map": {
+      const pins = results.flatMap((r): MapPin[] => (r.answer.type === "map" && r.answer.at ? [{ at: r.answer.at, color: color(r), name: names(r) }] : []));
+      return <MapAnswer card={card} pins={pins} />;
+    }
     case "order":
       return (
         <ol class="order-list order-list--reveal">
@@ -673,14 +699,16 @@ function Reveal({ state, dispatch, packs }: { state: GameState; dispatch: (a: Ac
   const over = useMemo(() => !!s.tiebreak || isFinalRound(s), [s]);
   const multi = s.players.length > 1;
   // Each player already saw the answer on their turn: the round ends with scores only.
+  // Except on a map: everyone's pins together are the best part.
   const full = !s.settings.revealEach;
+  const showAnswer = full || (card.type === "map" && multi);
 
   return (
     <section class={`q q--reveal q--${card.type}`}>
       <CardHead card={card} />
       <h1 class="q__prompt">{tie(card.prompt)}</h1>
 
-      {full && (
+      {showAnswer && (
         <CardAnswer
           card={card}
           results={card.type === "pick" && !multi ? [] : s.results}
@@ -692,7 +720,10 @@ function Reveal({ state, dispatch, packs }: { state: GameState; dispatch: (a: Ac
       <ul class="results">
         {s.results.map((r) => (
           <li class={`result${r.points > 0 ? " result--scored" : ""}`}>
-            <span class="result__name">{s.players[r.player].name}</span>
+            <span class="result__name">
+              {card.type === "map" && <PinDot color={r.player} />}
+              {s.players[r.player].name}
+            </span>
             <span class="result__detail">{describe(card, r)}</span>
             <span class="result__points">+{r.points}</span>
           </li>
@@ -730,6 +761,7 @@ export function describe(card: Card, r: TurnResult): string {
     if (a.status === "busted") return `${ui.busted} (${good} ✓)`;
     return `${good} ✓`;
   }
+  if (card.type === "map" && a.type === "map") return a.at ? distanceText(card, a.at) : ui.noAnswer;
   if (card.type === "order" && a.type === "order") {
     return ui.positions(orderPoints(card, a.arrangement).correctPositions, card.solution.length);
   }

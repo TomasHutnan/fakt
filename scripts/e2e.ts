@@ -10,6 +10,7 @@ const browser = await chromium.launch();
 const only = process.argv[3];
 const errors: string[] = [];
 let compareCards = 0;
+let mapPins = 0;
 let reportLinks = 0;
 let packPicks = 0;
 let socialLines = 0;
@@ -99,6 +100,14 @@ async function playGame(page: Page, mode: "classic" | "mix", players: string[], 
       const bank = page.locator(".q--pick .actions .btn--primary");
       if ((await bank.count()) && (await bank.isEnabled()) && Math.random() < 0.4) await bank.click();
       else await pick.nth(Math.floor(Math.random() * (await pick.count()))).click();
+      continue;
+    }
+    if (await page.locator(".q--map").count()) {
+      mapPins++;
+      if (Math.random() < 0.3) await page.locator(".map__zoom").click();
+      const box = (await page.locator(".map__frame").boundingBox())!;
+      await page.mouse.click(box.x + box.width * (0.1 + Math.random() * 0.7), box.y + box.height * (0.1 + Math.random() * 0.6));
+      await page.locator(".q--map .actions .btn--primary:not([disabled])").click();
       continue;
     }
     if (await page.locator(".q--order:not(.q--reveal) .order-item--draggable").count()) {
@@ -237,7 +246,7 @@ await Promise.all(
   }),
 );
 await browser.close();
-console.log(`compare cards seen: ${compareCards}, reports sent: ${reportLinks}, pack picks: ${packPicks}, social lines: ${socialLines}`);
+console.log(`compare cards seen: ${compareCards}, map pins: ${mapPins}, reports sent: ${reportLinks}, pack picks: ${packPicks}, social lines: ${socialLines}`);
 if (!only && !packPicks) errors.push("no pack pick seen");
 if (!only && !socialLines) errors.push("no social line seen");
 if (!only && !reportLinks) errors.push("no report sent");

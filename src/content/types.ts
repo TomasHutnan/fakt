@@ -1,3 +1,5 @@
+import type { MapId } from "../engine/geo.ts";
+
 // Pack format. Source files are YAML in packs/, built to JSON in public/packs/.
 // The same shape is accepted by the in-app importer (YAML or JSON).
 
@@ -65,7 +67,20 @@ export interface ChoiceQuestion extends QuestionBase {
   wrong: Option[];
 }
 
-export type Question = PickQuestion | OrderQuestion | NumberQuestion | ChoiceQuestion;
+/** Put a pin on a blank map; the distance scores. */
+export interface MapQuestion extends QuestionBase {
+  type: "map";
+  map: MapId;
+  /** Name of the place, shown at the right spot afterwards. */
+  place: string;
+  lat: number;
+  lon: number;
+  /** Kilometres off that still count as spot on; default per map (see MAPS), more for large things like a desert. */
+  tolerance?: number;
+  why: string;
+}
+
+export type Question = PickQuestion | OrderQuestion | NumberQuestion | ChoiceQuestion | MapQuestion;
 export type QuestionType = Question["type"];
 
 /** Topic sections of the pack list, in display order. 18+ and imported packs get their own sections. */

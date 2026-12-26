@@ -12,6 +12,8 @@ import { Segmented } from "./Screens.tsx";
 import type { Mode } from "../engine/game.ts";
 import type { WipeRule } from "../engine/scoring.ts";
 import { useScrollTop } from "./scroll.ts";
+import { MapInput, MapView } from "./Map.tsx";
+import { PLAYER_COLORS } from "./colors.ts";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { lang, ui } from "./i18n.ts";
 import { tie } from "./typo.ts";
@@ -20,7 +22,6 @@ import { tie } from "./typo.ts";
 // RoomBody is pure (view in, actions out), so the design gallery can show it without a server.
 
 /** Fixed player colours, readable with white text in light and dark designs. */
-export const PLAYER_COLORS = ["#2f6db5", "#c0571c", "#2c8a4b", "#8b47a8", "#b8324f", "#0f8a8a", "#a37a00", "#5a5fc2", "#c2408f", "#4f7a1f", "#7a5230", "#3b6f8f"];
 
 export interface RoomBodyProps {
   view: RoomView;
@@ -568,6 +569,8 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
               (mine ? <Sent /> : <OrderInput items={card.items} direction={card.direction} onSubmit={(arrangement) => send({ type: "submitOrder", arrangement })} onDraft={(arrangement) => draft({ type: "draft", arrangement })} />)}
             {card.type === "number" &&
               (mine ? <Sent /> : <NumberInput unit={card.unit} decimals={card.decimals} onSubmit={(value) => send({ type: "submitNumber", value })} onDraft={(value) => draft({ type: "draft", value })} />)}
+            {card.type === "map" &&
+              (mine ? <Sent /> : <MapInput map={card.map} color={view.players.find((p) => p.id === view.you)?.color ?? 0} onSubmit={(at) => send({ type: "submitMap", at })} onDraft={(at) => draft({ type: "draft", at })} />)}
             {card.type === "choice" && <ChoiceInput card={card} mine={mine} send={send} />}
           </>
         )}
@@ -712,7 +715,7 @@ function RoomReveal({ view, send, now, onLeave, banner }: Inner) {
         <CardHead card={card} />
         <CardNotes view={view} />
         <h1 class="q__prompt">{tie(card.prompt)}</h1>
-        <CardAnswer card={card} results={turns} names={names} />
+        <CardAnswer card={card} results={turns} names={names} color={(r) => view.players[r.player]?.color ?? 0} />
         <RoundResults view={view} card={card} turns={turns} />
         <SocialList lines={view.social} name={(i) => view.players[i]?.name ?? "?"} />
         {!view.screens && view.players.length > 1 && (
@@ -1018,6 +1021,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
                 ))}
               </ul>
             )}
+            {card.type === "map" && <MapView map={card.map} />}
             {card.type === "number" && card.unit && <p class="q__hint">{card.unit}</p>}
           </AutoScroll>
         </section>
@@ -1039,7 +1043,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
           <h1 class="q__prompt">{tie(card.prompt)}</h1>
           <div class="tv-cols">
             <AutoScroll key={`a-${view.round}`}>
-              <CardAnswer card={card} results={turns} names={names} />
+              <CardAnswer card={card} results={turns} names={names} color={(r) => view.players[r.player]?.color ?? 0} />
             </AutoScroll>
             <AutoScroll key={`r-${view.round}`}>
               <div class="stack">

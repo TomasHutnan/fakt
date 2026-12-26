@@ -31,6 +31,7 @@ export const sk = {
       body: [
         "Predvolený režim. Okrem výberu prídu aj iné karty: zoradiť položky podľa hodnoty, tipnúť číslo alebo vybrať jednu zo štyroch. Kto chce len výbery, zvolí pri novej hre Klasiku.",
         "Pri čísle vyhráva najbližší tip. Kto je presne, dostane bonus.",
+        "Pri mape zapichneš špendlík tam, kde podľa teba miesto leží. Boduje sa rovnako ako číslo: rozhoduje, kto je najbližšie.",
       ],
     },
     {
@@ -113,6 +114,12 @@ export const sk = {
   compareHint: (dir: "asc" | "desc"): string =>
     dir === "desc" ? "Ktorá z dvoch je v tomto poradí vyššie?" : "Ktorá z dvoch je v tomto poradí skôr?",
   compareLabel: (dir: "asc" | "desc"): string => (dir === "desc" ? "Čo je viac?" : "Čo je menej?"),
+  mapHint: "Ťukni na mapu a špendlík potiahni na presné miesto.",
+  mapLabel: "Mapa: špendlík posúvaš aj šípkami",
+  mapZoomIn: "Priblížiť",
+  mapZoomOut: "Oddialiť",
+  mapOff: (km: string) => `${km} km vedľa`,
+  mapHit: (km: string) => `V cieli! (${km} km)`,
   dragHint: "Potiahni riadok na správne miesto.",
   orderHint: (dir: "asc" | "desc"): string => (dir === "desc" ? "Najvyššie hore." : "Najnižšie hore."),
   moveUp: "Posunúť vyššie",
@@ -386,6 +393,8 @@ export const sk = {
     number: "Číslo",
     choice: "Jedna zo štyroch",
     compare: "Čo je viac?",
+    map: "Mapa",
+    mapAnswer: "Mapa: odpoveď",
     answer: "Odpoveď po ťahu",
     reveal: "Výsledky kola",
     over: "Koniec",

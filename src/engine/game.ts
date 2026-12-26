@@ -1,15 +1,19 @@
 import type { Pack, QuestionType } from "../content/types.ts";
 import { buildDeck, makeCard, makeCompareCard, type Card } from "./cards.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
+import { isLatLon, type LatLon } from "./geo.ts";
 import { createRng, type Rng } from "./rng.ts";
 import { roundRecord, type RoundRecord } from "./social.ts";
 import { tiebreakKey, tiebreakPoints, tiedLeaders } from "./tiebreak.ts";
 import {
+  mapError,
   numberRankedPoints,
   numberSoloPoints,
   orderPoints,
   pickTurnPoints,
   POINTS,
+  rankedPoints,
+  soloPoints,
   type WipeRule,
 } from "./scoring.ts";
 
@@ -67,7 +71,8 @@ export type Answer =
   | { type: "pick"; picks: number[]; status: "playing" | "banked" | "busted" | "complete" }
   | { type: "order"; arrangement: number[] }
   | { type: "number"; value: number | null }
-  | { type: "choice"; option: number };
+  | { type: "choice"; option: number }
+  | { type: "map"; at: LatLon | null };
 
 export interface TurnResult {
   player: number;
@@ -113,12 +118,13 @@ export type Action =
   | { type: "submitOrder"; arrangement: number[] }
   | { type: "submitNumber"; value: number }
   | { type: "submitChoice"; option: number }
+  | { type: "submitMap"; at: LatLon }
   | { type: "endTurn" } // turnEnd -> next handover or reveal
   | { type: "nextRound" } // reveal -> next round or over
   | { type: "choosePack"; packId: string }; // choosePack -> handover
 
 export function typesFor(mode: Mode): QuestionType[] {
-  return mode === "classic" ? ["pick"] : ["pick", "order", "number", "choice"];
+  return mode === "classic" ? ["pick"] : ["pick", "order", "number", "choice", "map"];
 }
 
 export interface NewGameInput {
@@ -190,6 +196,8 @@ function initialAnswer(card: Card): Answer {
       return { type: "number", value: null };
     case "choice":
       return { type: "choice", option: -1 };
+    case "map":
+      return { type: "map", at: null };
   }
 }
 
@@ -235,6 +243,10 @@ export function reduce(s: GameState, a: Action, packs: Pack[]): GameState {
       if (s.phase !== "play" || s.card.type !== "choice") return s;
       if (a.option < 0 || a.option >= s.card.options.length) return s;
       return finishTurn({ ...s, answer: { type: "choice", option: a.option } }, packs);
+
+    case "submitMap":
+      if (s.phase !== "play" || s.card.type !== "map" || !isLatLon(a.at)) return s;
+      return finishTurn({ ...s, answer: { type: "map", at: { lat: a.at.lat, lon: a.at.lon } } }, packs);
 
     case "endTurn":
       return s.phase === "turnEnd" ? advance(s, packs) : s;
@@ -366,6 +378,10 @@ export function scoreCard(card: Card, results: TurnResult[], wipe: WipeRule, pla
       return results.map((r) => (r.answer.type === "pick" ? pickTurnPoints(card, r.answer.picks, wipe) : 0));
     case "order":
       return results.map((r) => (r.answer.type === "order" ? orderPoints(card, r.answer.arrangement).points : 0));
+    case "map": {
+      const errors = results.map((r) => mapError(card, r.answer.type === "map" ? r.answer.at : null));
+      return playerCount > 1 ? rankedPoints(errors) : errors.map(soloPoints);
+    }
     case "choice":
       return results.map((r) =>
         r.answer.type === "choice" && card.options[r.answer.option]?.correct

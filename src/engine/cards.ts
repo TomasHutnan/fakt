@@ -1,4 +1,5 @@
 import type { Option, Pack, Question, QuestionType } from "../content/types.ts";
+import { MAPS, type MapId } from "./geo.ts";
 import { int, shuffle, type Rng } from "./rng.ts";
 
 // A Card is one concrete play of a Question: options drawn and shuffled.
@@ -59,7 +60,18 @@ export interface ChoiceCard extends CardBase {
   compare?: "asc" | "desc";
 }
 
-export type Card = PickCard | OrderCard | NumberCard | ChoiceCard;
+export interface MapCard extends CardBase {
+  type: "map";
+  map: MapId;
+  place: string;
+  lat: number;
+  lon: number;
+  /** Kilometres off that still count as spot on. */
+  tolerance: number;
+  why: string;
+}
+
+export type Card = PickCard | OrderCard | NumberCard | ChoiceCard | MapCard;
 
 /** `lang`: the pack's language for labels baked into a card, the UI language elsewhere. */
 export function formatNumber(n: number, lang = "sk"): string {
@@ -124,6 +136,8 @@ export function makeCard(pack: Pack, q: Question, rng: Rng): Card {
         why: q.why,
         ...(q.unit ? { unit: q.unit } : {}),
       };
+    case "map":
+      return { ...base, type: "map", map: q.map, place: q.place, lat: q.lat, lon: q.lon, tolerance: q.tolerance ?? MAPS[q.map].tolerance, why: q.why };
     case "choice": {
       const wrong = shuffle(rng, q.wrong).slice(0, 3).map((o) => ({ ...o, correct: false }));
       return { ...base, type: "choice", options: shuffle(rng, [{ ...q.correct, correct: true }, ...wrong]) };

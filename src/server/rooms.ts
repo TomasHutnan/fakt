@@ -570,7 +570,7 @@ function emptyRoom(): RoomState {
 
 // A record, so adding a ClientAction type without listing it here fails the type check.
 const CLIENT_ACTION_TYPES: Record<ClientAction["type"], true> = {
-  start: true, pick: true, bank: true, submitOrder: true, submitNumber: true, submitChoice: true, draft: true, close: true,
+  start: true, pick: true, bank: true, submitOrder: true, submitNumber: true, submitChoice: true, submitMap: true, draft: true, close: true,
   ready: true, next: true, pause: true, resume: true, kick: true, rename: true, settings: true, again: true, choosePack: true,
 };
 const CLIENT_ACTIONS = new Set<string>(Object.keys(CLIENT_ACTION_TYPES));
