@@ -1,0 +1,891 @@
+id: svet-geografia
+title: World geography
+description: Capitals, borders, rivers, mountains, flags, money and famous landmarks from around the world.
+category: zemepis
+lang: en
+version: 1
+omitted:
+  exonyma-nemecke-mesta: about Slovak names of German cities
+  staty-stan: "the option names themselves show which countries end in -stan, so there is nothing to guess"
+questions:
+  - id: hlavne-mesta-miesanie
+    basis: "b0189a2d"
+    type: pick
+    prompt: "Which of these cities are the capitals of their countries?"
+    difficulty: 2
+    source: "https://www.swissinfo.ch/eng/swiss-oddities/why-switzerland-hasnt-got-a-capital-city/89071876; https://www.hurriyetdailynews.com/ankara-marks-102-years-as-turkiyes-capital-with-official-ceremonies-214639; https://www.worldatlas.com/articles/what-is-the-capital-of-australia.html; https://www.worldatlas.com/articles/what-is-the-capital-of-nigeria.html; https://news.yahoo.com/kazakhstan-capital-nur-sultan-reverts-140239641.html; https://theconversation.com/tanzania-has-moved-its-capital-from-dar-after-a-50-year-wait-but-is-dodoma-ready-206508; https://www12.senado.leg.br/noticias/infomaterias/2020/05/brasilia-60-anos-2014-a-festa-de-inauguracao; https://en.wikipedia.org/wiki/List_of_national_capitals"
+    correct:
+      - text: "Canberra"
+        why: "The capital of Australia, created as a compromise between two rival big cities."
+      - text: "Ankara"
+        why: "Turkey's capital since 1923, although the country's largest city is elsewhere."
+      - text: "Brasília"
+        why: "Brazil's capital, built from scratch and inaugurated on 21 April 1960."
+      - text: "Bern"
+        why: "Switzerland officially has no capital; Bern is called the federal city and serves as the capital in practice."
+      - text: "Abuja"
+        why: "Nigeria's capital since 12 December 1991, though not its most populous city."
+      - text: "Astana"
+        why: "Kazakhstan's capital since 1997; from 2019 to 2022 it was called Nur-Sultan."
+      - text: "Dodoma"
+        why: "Tanzania's capital; after decades of plans, the government moved there from a city on the coast."
+    wrong:
+      - text: "Sydney"
+        why: "Australia's largest city, but the capital is Canberra."
+      - text: "Melbourne"
+        why: "An Australian city, but the capital is Canberra."
+      - text: "Istanbul"
+        why: "Turkey's largest city; the capital is Ankara."
+      - text: "Rio de Janeiro"
+        why: "A Brazilian city, but the capital is Brasília."
+      - text: "Zurich"
+        why: "Switzerland's largest city, but the government sits in Bern."
+      - text: "Lagos"
+        why: "Nigeria's largest city; the capital is Abuja."
+      - text: "Almaty"
+        why: "Kazakhstan's former capital; today the capital is Astana."
+      - text: "Dar es Salaam"
+        why: "Tanzania's former capital; today the capital is Dodoma."
+
+  - id: susedia-nemecka
+    basis: "b36815f1"
+    type: pick
+    prompt: "Which countries share a land border with Germany?"
+    difficulty: 2
+    source: "https://www.deutschland.de/en/topic/politics/germany-nine-neighbours-facts; https://en.wikipedia.org/wiki/Germany"
+    correct:
+      - text: "Denmark"
+        why: "Germany's shortest land border, about 68 km long."
+      - text: "Poland"
+        why: "A border about 467 km long."
+      - text: "Czechia"
+        why: "Germany's longest border, about 815 km."
+      - text: "Austria"
+        why: "A border about 784 km long."
+      - text: "Switzerland"
+        why: "A southern border about 348 km long, partly running through Lake Constance."
+      - text: "France"
+        why: "A western border about 451 km long."
+      - text: "Luxembourg"
+        why: "A small grand duchy with a border of about 138 km with Germany."
+      - text: "Belgium"
+        why: "A western border about 167 km long."
+      - text: "Netherlands"
+        why: "A north-western border about 577 km long."
+    wrong:
+      - text: "Italy"
+        why: "No shared border: Austria and Switzerland lie in between."
+      - text: "Hungary"
+        why: "No shared border: Austria is in the way."
+      - text: "Slovakia"
+        why: "No shared border: Czechia and Austria lie in between."
+      - text: "Sweden"
+        why: "The Baltic Sea separates it from Germany."
+      - text: "Slovenia"
+        why: "No shared border: Austria is in the way."
+      - text: "Liechtenstein"
+        why: "No shared border: Austria and Switzerland keep them apart."
+
+  - id: susedia-madarska
+    basis: "4d26a00c"
+    type: pick
+    prompt: "Which countries border Hungary?"
+    difficulty: 3
+    source: "https://www.worldatlas.com/articles/which-countries-border-hungary.html; https://en.wikipedia.org/wiki/Hungary"
+    correct:
+      - text: "Austria"
+        why: "The western border."
+      - text: "Slovakia"
+        why: "The northern border."
+      - text: "Ukraine"
+        why: "A short border in the north-east."
+      - text: "Romania"
+        why: "The border in the east and south-east."
+      - text: "Serbia"
+        why: "A southern border."
+      - text: "Croatia"
+        why: "A south-western border."
+      - text: "Slovenia"
+        why: "A short border in the south-west."
+    wrong:
+      - text: "Czechia"
+        why: "No shared border: Slovakia and Austria lie in between."
+      - text: "Poland"
+        why: "No shared border: Slovakia is in the way."
+      - text: "Bulgaria"
+        why: "No shared border: Romania and Serbia lie in between."
+      - text: "Bosnia and Herzegovina"
+        why: "No shared border: Croatia and Serbia lie in between."
+      - text: "Moldova"
+        why: "No shared border: Romania is in the way."
+      - text: "Italy"
+        why: "No shared border: Slovenia is in the way."
+
+  - id: dunaj-hlavne-mesta
+    basis: "b949bab1"
+    type: pick
+    prompt: "Which capital cities stand right on the Danube?"
+    difficulty: 2
+    source: "https://www.worldatlas.com/articles/which-river-passes-through-most-national-capital-cities.html; https://en.wikipedia.org/wiki/Danube"
+    correct:
+      - text: "Vienna"
+        why: "The Danube flows through the Austrian capital."
+      - text: "Bratislava"
+        why: "The Danube flows through the Slovak capital."
+      - text: "Budapest"
+        why: "The Danube flows through the Hungarian capital."
+      - text: "Belgrade"
+        why: "The Danube flows through the Serbian capital."
+    wrong:
+      - text: "Prague"
+        why: "The Danube does not flow through it."
+      - text: "Zagreb"
+        why: "Croatia touches the Danube, but its capital is not on it."
+      - text: "Sofia"
+        why: "The Danube runs along Bulgaria's border, but Sofia is far from it."
+      - text: "Bucharest"
+        why: "The Danube runs along Romania's border, but not past the capital."
+      - text: "Kyiv"
+        why: "Not on the Danube; the river in Kyiv is the Dnieper."
+      - text: "Ljubljana"
+        why: "The Danube does not flow through it."
+      - text: "Warsaw"
+        why: "The Danube does not flow through it."
+      - text: "Berlin"
+        why: "The Danube does not flow through it."
+      - text: "Paris"
+        why: "The Danube does not flow through it."
+      - text: "Rome"
+        why: "The Danube does not flow through it."
+
+  - id: vnutrozemske-staty-europy
+    basis: "89741e4c"
+    type: pick
+    prompt: "Which European countries are landlocked?"
+    difficulty: 2
+    source: "https://www.worldatlas.com/articles/the-landlocked-countries-of-europe.html; https://en.wikipedia.org/wiki/Landlocked_country"
+    correct:
+      - text: "Slovakia"
+        why: "It has no coast."
+      - text: "Austria"
+        why: "A landlocked country."
+      - text: "Hungary"
+        why: "A landlocked country."
+      - text: "Switzerland"
+        why: "A landlocked country."
+      - text: "Luxembourg"
+        why: "A small country with no coast."
+      - text: "Serbia"
+        why: "A landlocked country."
+      - text: "Moldova"
+        why: "A landlocked country."
+      - text: "North Macedonia"
+        why: "A landlocked country in the Balkans."
+      - text: "Belarus"
+        why: "A large landlocked country in Eastern Europe."
+    wrong:
+      - text: "Slovenia"
+        why: "It has a short stretch of Adriatic coast."
+      - text: "Croatia"
+        why: "It has a long Adriatic coastline."
+      - text: "Bulgaria"
+        why: "It has a Black Sea coast."
+      - text: "Romania"
+        why: "It has a Black Sea coast."
+      - text: "Albania"
+        why: "It has an Adriatic coast."
+      - text: "Montenegro"
+        why: "It has an Adriatic coast."
+
+  - id: ostrovne-staty
+    basis: "93eb34b2"
+    type: pick
+    prompt: "Which of these are island countries?"
+    difficulty: 1
+    source: "https://www.worldatlas.com/articles/which-are-the-island-countries-of-the-world.html; https://en.wikipedia.org/wiki/List_of_island_countries"
+    correct:
+      - text: "Malta"
+        why: "An island country in the Mediterranean."
+      - text: "Iceland"
+        why: "An island country in the Atlantic."
+      - text: "Madagascar"
+        why: "An island country off the coast of Africa."
+      - text: "Sri Lanka"
+        why: "An island off the southern tip of India."
+      - text: "Philippines"
+        why: "An island country in South-East Asia."
+      - text: "Japan"
+        why: "A country on an archipelago in East Asia."
+      - text: "Cuba"
+        why: "An island country in the Caribbean."
+      - text: "Fiji"
+        why: "An archipelago in the Pacific Ocean."
+    wrong:
+      - text: "Denmark"
+        why: "Most of the country lies on the Jutland peninsula, so it is not an island country."
+      - text: "Malaysia"
+        why: "Part of the country is on the Asian mainland, so it is not an island country."
+      - text: "Italy"
+        why: "The main part of the country is on the Apennine Peninsula."
+      - text: "Greece"
+        why: "It has lots of islands, but the main part is on the mainland."
+
+  - id: najvacsie-krajiny-prva-sestka
+    basis: "e32a4260"
+    type: pick
+    prompt: "Which countries are among the six largest in the world by area?"
+    difficulty: 2
+    source: "https://www.worldometers.info/geography/largest-countries-in-the-world/; https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+    correct:
+      - text: "Russia"
+        why: "The largest of all, at more than 17 million km²."
+      - text: "Canada"
+        why: "The second-largest country in the world."
+      - text: "China"
+        why: "Third or fourth largest, depending on how area is measured."
+      - text: "USA"
+        why: "Third or fourth largest, depending on how area is measured."
+      - text: "Brazil"
+        why: "The fifth-largest country in the world."
+      - text: "Australia"
+        why: "The sixth-largest country in the world."
+    wrong:
+      - text: "India"
+        why: "Seventh, but with far more people."
+      - text: "Argentina"
+        why: "The eighth-largest in the world."
+      - text: "Kazakhstan"
+        why: "The ninth-largest country in the world."
+      - text: "Algeria"
+        why: "The tenth-largest country in the world."
+      - text: "DR Congo"
+        why: "The eleventh-largest country in the world."
+      - text: "Saudi Arabia"
+        why: "The twelfth-largest in the world."
+      - text: "Mexico"
+        why: "Number thirteen in the world."
+      - text: "Indonesia"
+        why: "Fourteenth, even though it is spread over thousands of islands."
+
+  - id: stredoeuropsky-cas
+    basis: "d04e3307"
+    type: pick
+    prompt: "Which of these countries use Central European Time?"
+    asOf: "2026-11"
+    difficulty: 2
+    source: "https://www.timeanddate.com/time/zones/cet; https://www.timeanddate.com/time/europe/general-information.html; https://en.wikipedia.org/wiki/Time_in_Europe"
+    correct:
+      - text: "Germany"
+        why: "The whole country is on Central European Time."
+      - text: "Poland"
+        why: "On Central European Time."
+      - text: "Italy"
+        why: "On Central European Time."
+      - text: "Spain (mainland)"
+        why: "It uses Central European Time despite lying far to the west."
+      - text: "Norway"
+        why: "On Central European Time."
+      - text: "Croatia"
+        why: "On Central European Time."
+      - text: "Denmark"
+        why: "On Central European Time."
+      - text: "Hungary"
+        why: "On Central European Time."
+    wrong:
+      - text: "Portugal"
+        why: "Mainland Portugal uses Western European Time, an hour behind."
+      - text: "United Kingdom"
+        why: "It uses Greenwich Mean Time, an hour behind."
+      - text: "Ireland"
+        why: "It uses Western European Time."
+      - text: "Finland"
+        why: "Eastern European Time, an hour ahead."
+      - text: "Greece"
+        why: "Eastern European Time, an hour ahead."
+      - text: "Romania"
+        why: "Eastern European Time, an hour ahead."
+      - text: "Iceland"
+        why: "It uses Western European Time and has no summer time."
+
+  - id: krajiny-s-eurom
+    basis: "c5c57390"
+    type: pick
+    prompt: "Which of these countries have the euro as their official currency?"
+    asOf: "2026-11"
+    difficulty: 2
+    source: "https://www.ecb.europa.eu/euro/intro/html/index.en.html; https://economy-finance.ec.europa.eu/euro/enlargement-euro-area_en; https://en.wikipedia.org/wiki/Eurozone"
+    correct:
+      - text: "Slovenia"
+        why: "Adopted the euro in 2007."
+      - text: "Croatia"
+        why: "Adopted the euro on 1 January 2023."
+      - text: "Bulgaria"
+        why: "Adopted the euro on 1 January 2026."
+      - text: "Finland"
+        why: "A eurozone member that joined before 2007."
+      - text: "Ireland"
+        why: "A eurozone member that joined before 2007."
+      - text: "Greece"
+        why: "A eurozone member that joined before 2007."
+      - text: "Estonia"
+        why: "Adopted the euro in 2011."
+      - text: "Malta"
+        why: "Adopted the euro in 2008."
+      - text: "Cyprus"
+        why: "Adopted the euro in 2008."
+    wrong:
+      - text: "Sweden"
+        why: "In the EU, but it has kept its own currency."
+      - text: "Denmark"
+        why: "The only EU member with an opt-out from adopting the euro; it keeps its krone."
+      - text: "Poland"
+        why: "It uses the złoty."
+      - text: "Czechia"
+        why: "It uses the Czech koruna."
+      - text: "Hungary"
+        why: "It uses the forint."
+      - text: "Romania"
+        why: "In the EU, but does not have the euro yet."
+
+  - id: seversky-kriz
+    basis: "3466e72f"
+    adapted: "The prompt no longer says Nordic cross (it gives the answer away) and describes the cross instead; the reason for Greece follows the new wording."
+    type: pick
+    prompt: "Which countries have an off-centre cross that reaches all four edges of their flag, with the upright nearer the flagpole?"
+    difficulty: 1
+    source: "https://www.flagdb.com/articles/dannebrog-nordic-flags-history; https://en.wikipedia.org/wiki/Nordic_cross_flag"
+    correct:
+      - text: "Denmark"
+        why: "Its flag has a Nordic cross."
+      - text: "Finland"
+        why: "Its flag has a Nordic cross."
+      - text: "Iceland"
+        why: "Its flag has a Nordic cross."
+      - text: "Norway"
+        why: "Its flag has a Nordic cross."
+      - text: "Sweden"
+        why: "Its flag has a Nordic cross."
+    wrong:
+      - text: "Switzerland"
+        why: "There is a cross, but it is symmetrical and on a square flag."
+      - text: "Greece"
+        why: "Its cross sits only in the top corner, next to the stripes."
+      - text: "United Kingdom"
+        why: "The Union Jack combines several crosses, but none of them is off-centre like this."
+      - text: "Estonia"
+        why: "A blue, black and white horizontal tricolour."
+      - text: "Netherlands"
+        why: "A red, white and blue horizontal tricolour."
+      - text: "Austria"
+        why: "A red, white and red horizontal flag."
+      - text: "Poland"
+        why: "A white and red horizontal flag."
+
+  - id: pamiatky-v-azii
+    basis: "c5fa666c"
+    type: pick
+    prompt: "Which of these famous landmarks are in Asia?"
+    difficulty: 1
+    source: "https://www.nationalgeographic.com/travel/world-heritage/article/taj-mahal; https://www.nationalgeographic.com/history/history-magazine/article/petra; https://crwflags.com/fotw/FLAGS/kh.html; https://www.ourchinastory.com/en/amp/16029; https://www.skyscrapercenter.com/building/burj-khalifa/3; https://www.nationalgeographic.com/travel/world-heritage/article/machu-picchu; https://en.wikipedia.org/wiki/Angkor_Wat"
+    correct:
+      - text: "Taj Mahal"
+        why: "In Agra, India; Shah Jahan had it built as a tomb for his wife."
+      - text: "Angkor Wat"
+        why: "A temple complex in Cambodia that also appears on the Cambodian flag."
+      - text: "Petra"
+        why: "A Nabataean city in Jordan; the Swiss traveller Burckhardt rediscovered it for the Western world in 1812."
+      - text: "Forbidden City"
+        why: "The imperial palace in Beijing; legend gives it 9,999 rooms, but the latest count found 9,371."
+      - text: "Burj Khalifa"
+        why: "The world's tallest building stands in Dubai."
+    wrong:
+      - text: "Machu Picchu"
+        why: "An Inca city in Peru."
+      - text: "Chichén Itzá"
+        why: "A Maya city in Mexico."
+      - text: "Christ the Redeemer"
+        why: "The statue stands in Rio de Janeiro, Brazil."
+      - text: "Great Sphinx"
+        why: "It sits at Giza in Egypt."
+      - text: "Sagrada Família"
+        why: "A church in Barcelona, Spain."
+      - text: "Acropolis"
+        why: "The famous one is in Athens, Greece."
+      - text: "Brandenburg Gate"
+        why: "It stands in Berlin, Germany."
+
+  - id: rovnik-staty
+    basis: "2f7468f2"
+    adapted: "Ecuador replaced by DR Congo (on the equator, per the worldatlas source): in English the name Ecuador gives the answer away."
+    type: pick
+    prompt: "Which countries does the equator cross on land?"
+    difficulty: 3
+    source: "https://worldatlas.com/articles/countries-on-the-equator.html; https://worldpopulationreview.com/country-rankings/equator-countries; https://en.wikipedia.org/wiki/Equator"
+    correct:
+      - text: "DR Congo"
+        why: "The equator runs through its territory."
+      - text: "Colombia"
+        why: "The equator runs through Colombia."
+      - text: "Brazil"
+        why: "The equator runs through Brazil."
+      - text: "Gabon"
+        why: "The equator crosses Gabon."
+      - text: "Uganda"
+        why: "The equator runs through Uganda."
+      - text: "Kenya"
+        why: "The equator runs through Kenya."
+      - text: "Somalia"
+        why: "The equator runs through Somalia."
+      - text: "Indonesia"
+        why: "The equator runs through Indonesia."
+    wrong:
+      - text: "Nigeria"
+        why: "The equator does not cross its land."
+      - text: "Tanzania"
+        why: "The equator does not cross its land."
+      - text: "Peru"
+        why: "The equator does not cross its land."
+      - text: "Venezuela"
+        why: "The equator does not cross its land."
+      - text: "Ethiopia"
+        why: "The equator does not cross its land."
+      - text: "Philippines"
+        why: "The equator does not cross its land."
+      - text: "Madagascar"
+        why: "The equator does not cross its land."
+
+  - id: poradie-vrcholy
+    basis: "9ed8a35a"
+    type: order
+    prompt: "Order these peaks from highest to lowest."
+    direction: desc
+    unit: "m"
+    difficulty: 2
+    source: "https://www.worldatlas.com/articles/the-seven-summits.html; https://en.wikipedia.org/wiki/Seven_Summits"
+    items:
+      - { text: "Aconcagua", value: 6961 }
+      - { text: "Denali", value: 6190 }
+      - { text: "Kilimanjaro", value: 5895 }
+      - { text: "Elbrus", value: 5642 }
+      - { text: "Mount Vinson", value: 4892 }
+
+  - id: poradie-rozloha
+    basis: "9c09e418"
+    type: order
+    prompt: "Order these countries from largest to smallest by area."
+    direction: desc
+    unit: "km²"
+    difficulty: 2
+    source: "https://www.worldometers.info/geography/largest-countries-in-the-world/; https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+    items:
+      - { text: "Russia", value: 17098242 }
+      - { text: "Brazil", value: 8515770 }
+      - { text: "Australia", value: 7741220 }
+      - { text: "India", value: 3287263 }
+      - { text: "Argentina", value: 2780400 }
+
+  - id: poradie-rieky
+    basis: "c19af3fb"
+    type: order
+    prompt: "Order these European rivers from longest to shortest."
+    direction: desc
+    unit: "km"
+    difficulty: 3
+    source: "https://www.worldatlas.com/webimage/countrys/euriv3.htm; https://en.wikipedia.org/wiki/Volga"
+    items:
+      - { text: "Volga", value: 3531 }
+      - { text: "Danube", value: 2850 }
+      - { text: "Dnieper", value: 2201 }
+      - { text: "Rhine", value: 1233 }
+
+  - id: poradie-oceany
+    basis: "c0428e09"
+    type: order
+    prompt: "Order the oceans from largest to smallest."
+    direction: desc
+    unit: "million km²"
+    difficulty: 1
+    source: "https://worldatlas.com/articles/the-oceans-of-the-world-by-size.html; https://en.wikipedia.org/wiki/Ocean"
+    items:
+      - { text: "Pacific Ocean", value: 168.7 }
+      - { text: "Atlantic Ocean", value: 85.1 }
+      - { text: "Indian Ocean", value: 70.6 }
+      - { text: "Southern Ocean", value: 22.0 }
+      - { text: "Arctic Ocean", value: 15.6 }
+
+  - id: obyvatelia-japonsko
+    basis: "9039907e"
+    type: number
+    prompt: "How many people live in Japan?"
+    answer: 124000000
+    unit: "people"
+    scale: log
+    tolerance: 0.05
+    asOf: "2024"
+    why: "According to the World Bank, about 124 million in 2024."
+    difficulty: 2
+    source: "https://api.worldbank.org/v2/country/JPN;DEU/indicator/SP.POP.TOTL?format=json&date=2023:2024; https://en.wikipedia.org/wiki/List_of_countries_by_population_(United_Nations)"
+
+  - id: obyvatelia-nemecko
+    basis: "4dd8112a"
+    type: number
+    prompt: "How many people live in Germany?"
+    answer: 83500000
+    unit: "people"
+    scale: log
+    tolerance: 0.05
+    asOf: "2024"
+    why: "According to the World Bank, about 83.5 million in 2024, the most in the EU."
+    difficulty: 2
+    source: "https://api.worldbank.org/v2/country/JPN;DEU/indicator/SP.POP.TOTL?format=json&date=2023:2024; https://en.wikipedia.org/wiki/List_of_countries_by_population_(United_Nations)"
+
+  - id: casove-pasma-rusko
+    basis: "dd6bf5a5"
+    type: number
+    prompt: "How many time zones does Russia have?"
+    answer: 11
+    unit: "time zones"
+    scale: linear
+    tolerance: 1
+    asOf: "2026-11"
+    why: "From Kaliningrad (UTC+2) to Kamchatka (UTC+12), 11 zones in all."
+    difficulty: 2
+    source: "https://www.timeanddate.com/time/zone/russia; https://en.wikipedia.org/wiki/Time_in_Russia"
+
+  - id: clenovia-osn
+    basis: "1deb0e38"
+    type: number
+    prompt: "How many member states does the United Nations have?"
+    answer: 193
+    unit: "states"
+    scale: linear
+    tolerance: 5
+    asOf: "2026-11"
+    why: "The UN has 193 member states."
+    difficulty: 2
+    source: "https://www.un.org/en/about-us; https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations"
+
+  - id: vyska-burdz-chalifa
+    basis: "0c0a0f1e"
+    type: number
+    prompt: "How tall is Dubai's Burj Khalifa, the world's tallest building, in metres?"
+    answer: 828
+    unit: "m"
+    scale: linear
+    tolerance: 20
+    asOf: "2026-11"
+    why: "Its architectural height is 828 m, or about 829.8 m to the tip of the antenna."
+    difficulty: 2
+    source: "https://www.skyscrapercenter.com/building/burj-khalifa/3; https://en.wikipedia.org/wiki/Burj_Khalifa"
+
+  - id: choice-machu-picchu
+    basis: "f4eacf2a"
+    type: choice
+    prompt: "In which country is the Inca city of Machu Picchu?"
+    difficulty: 1
+    source: "https://www.nationalgeographic.com/travel/world-heritage/article/machu-picchu; https://en.wikipedia.org/wiki/Machu_Picchu"
+    correct: { text: "Peru", why: "It sits high in the Peruvian Andes above the Urubamba River; Hiram Bingham brought it to the world's attention in 1911." }
+    wrong:
+      - { text: "Bolivia", why: "It borders Peru, but Machu Picchu is not there." }
+      - { text: "Ecuador", why: "The Incas ruled there too, but Machu Picchu is elsewhere." }
+      - { text: "Chile", why: "The Inca Empire reached into it, but Machu Picchu is not in Chile." }
+
+  - id: choice-vlajka-taliansko
+    basis: "bdcf929c"
+    type: choice
+    prompt: "Which country has a flag of three vertical stripes in green, white and red, with no emblem at all?"
+    difficulty: 1
+    source: "https://crwflags.com/fotw/flags/it.html; https://crwflags.com/fotw/flags/hu.html; https://crwflags.com/fotw/flags/mx.html; https://crwflags.com/fotw/flags/ie.html; https://en.wikipedia.org/wiki/Flag_of_Italy"
+    correct: { text: "Italy", why: "A vertical tricolour inspired by the French one; the republic adopted its present form on 19 June 1946." }
+    wrong:
+      - { text: "Hungary", why: "Its flag is red, white and green, but the stripes are horizontal." }
+      - { text: "Mexico", why: "The stripes match, but there is a national coat of arms with an eagle in the middle." }
+      - { text: "Ireland", why: "Vertical stripes, but green, white and orange." }
+
+  - id: vlavo-jazda
+    basis: "3ae40ac4"
+    type: pick
+    prompt: "In which countries do people drive on the left?"
+    difficulty: 1
+    source: "https://www.worldstandards.eu/cars/list-of-left-driving-countries/; https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+    correct:
+      - text: "United Kingdom"
+        why: "Driving on the left goes back centuries here and spread around the world with the empire."
+      - text: "Japan"
+        why: "It was never part of the British Empire, yet traffic keeps left there too."
+      - text: "India"
+        why: "Left-hand traffic is a leftover from British rule."
+      - text: "Australia"
+        why: "Traffic keeps left, just as in neighbouring New Zealand."
+      - text: "Ireland"
+        why: "Traffic keeps left all over the island."
+      - text: "Cyprus"
+        why: "A former British colony and EU member that drives on the left."
+      - text: "Malta"
+        why: "A former British colony where traffic keeps left."
+      - text: "Thailand"
+        why: "It drives on the left, although Cambodia, Laos and Myanmar drive on the right."
+    wrong:
+      - text: "Sweden"
+        why: "It drove on the left until 1967, when the whole country switched to the right."
+      - text: "USA"
+        why: "Traffic keeps right."
+      - text: "Canada"
+        why: "Traffic keeps right."
+      - text: "France"
+        why: "Traffic keeps right."
+      - text: "Brazil"
+        why: "Traffic keeps right."
+      - text: "China (mainland)"
+        why: "Traffic keeps right."
+      - text: "Mexico"
+        why: "Traffic keeps right."
+
+  - id: dagen-h-rok
+    basis: "ad996068"
+    type: number
+    prompt: "In which year did Sweden switch overnight from driving on the left to driving on the right?"
+    answer: 1967
+    scale: linear
+    tolerance: 2
+    why: "It happened on Sunday 3 September 1967, and the operation was called Dagen H."
+    difficulty: 3
+    source: "https://moneyweek.com/335527/3-september-1967-sweden-switches-to-driving-on-right-hand-side-of-the-road; https://en.wikipedia.org/wiki/Dagen_H"
+
+  - id: casove-pasma-francuzsko
+    basis: "73d0a72c"
+    type: number
+    prompt: "How many time zones does France have, counting its overseas territories?"
+    answer: 12
+    unit: "time zones"
+    scale: linear
+    tolerance: 1
+    asOf: "2026-11"
+    why: "It is the islands in the Pacific, the Indian Ocean and the Caribbean that do it; mainland France has just one."
+    difficulty: 3
+    source: "https://www.timeanddate.com/time/country-with-the-most-time-zones.html; https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
+
+  - id: najvyssia-hora-sveta
+    basis: "ca0471fd"
+    type: number
+    prompt: "How high is Mount Everest, the world's highest mountain, in metres above sea level?"
+    answer: 8849
+    unit: "m"
+    scale: linear
+    tolerance: 50
+    asOf: "2026-11"
+    why: "A joint survey by Nepal and China, announced in 2020, gave 8,848.86 m."
+    difficulty: 1
+    source: "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres; https://en.wikipedia.org/wiki/Mount_Everest"
+
+  - id: staty-afriky
+    basis: "b32bcc72"
+    type: number
+    prompt: "How many sovereign states are there in Africa?"
+    answer: 54
+    unit: "states"
+    scale: linear
+    tolerance: 2
+    asOf: "2026-11"
+    why: "That is almost a third of all UN members."
+    difficulty: 2
+    source: "https://www.worldatlas.com/articles/how-many-countries-are-in-africa.html; https://en.wikipedia.org/wiki/Africa"
+
+  - id: poradie-pustatiny
+    basis: "8541218b"
+    type: order
+    prompt: "Order these deserts from largest to smallest."
+    direction: desc
+    unit: "km²"
+    difficulty: 2
+    source: "https://www.worldatlas.com/geography/the-10-largest-deserts-in-the-world.html; https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+    items:
+      - { text: "Sahara", value: 9000000 }
+      - { text: "Arabian Desert", value: 2600000 }
+      - { text: "Gobi", value: 1300000 }
+      - { text: "Patagonian Desert", value: 670000 }
+
+  - id: poradie-najmensie-staty
+    basis: "6d78cb06"
+    type: order
+    prompt: "Order these countries from smallest to largest by area."
+    direction: asc
+    unit: "km²"
+    asOf: "2026-11"
+    difficulty: 2
+    source: "https://www.worldatlas.com/geography/the-smallest-countries-in-the-world.html; https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+    items:
+      - { text: "Vatican City", value: 0.49 }
+      - { text: "Monaco", value: 2 }
+      - { text: "Nauru", value: 21 }
+      - { text: "San Marino", value: 61 }
+      - { text: "Liechtenstein", value: 160 }
+
+  - id: umele-kanaly
+    basis: "f606adfa"
+    adapted: "The words canal and strait removed from the options (they gave the answer away); English Channel, which cannot lose its word, replaced by the Dardanelles (source added)."
+    type: pick
+    prompt: "Canal or strait? Pick the waterways that were dug by people."
+    difficulty: 2
+    source: "https://transportgeography.org/contents/chapter1/emergence-of-mechanized-transportation-systems/major-artificial-canals/; https://www.guinnessworldrecords.com/world-records/69081-deepest-canal; https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx; https://en.wikipedia.org/wiki/Corinth_Canal; https://www.worldatlas.com/straits/dardanelles-strait.html"
+    correct:
+      - text: "Suez"
+        why: "Links the Mediterranean and the Red Sea; it opened in 1869."
+      - text: "Panama"
+        why: "Links the Atlantic with the Pacific; it opened in 1914."
+      - text: "Kiel"
+        why: "Links the North Sea and the Baltic, so ships do not have to sail round Denmark."
+      - text: "Corinth"
+        why: "A canal in Greece, completed in 1893."
+    wrong:
+      - text: "Gibraltar"
+        why: "A natural strait between Spain and Morocco."
+      - text: "Bosphorus"
+        why: "A natural strait running through Istanbul."
+      - text: "Dardanelles"
+        why: "A natural strait in north-western Turkey, known to the ancient Greeks as the Hellespont."
+      - text: "Hormuz"
+        why: "A natural strait between the Persian Gulf and the Gulf of Oman."
+      - text: "Malacca"
+        why: "A natural strait between the Malay Peninsula and Sumatra."
+      - text: "Magellan"
+        why: "A natural strait at the southern tip of South America."
+
+  - id: pohoria-azie
+    basis: "673bb264"
+    type: pick
+    prompt: "Which of these mountain ranges are in Asia?"
+    difficulty: 1
+    source: "https://worldatlas.com/articles/the-world-s-tallest-mountain-ranges.html; https://www.worldatlas.com/mountains/major-mountain-ranges-of-asia.html; https://en.wikipedia.org/wiki/List_of_mountain_ranges"
+    correct:
+      - text: "Himalayas"
+        why: "The world's highest mountain range, home to Mount Everest."
+      - text: "Karakoram"
+        why: "Home to K2, the second-highest mountain in the world."
+      - text: "Hindu Kush"
+        why: "Stretches from Afghanistan to Pakistan."
+      - text: "Tian Shan"
+        why: "The name means Heavenly Mountains."
+      - text: "Altai"
+        why: "Spans Russia, Kazakhstan, Mongolia and China."
+    wrong:
+      - text: "Andes"
+        why: "The longest mountain range in the world, in South America."
+      - text: "Alps"
+        why: "A range in central Europe."
+      - text: "Pyrenees"
+        why: "The mountains on the border between Spain and France."
+      - text: "Rockies"
+        why: "A range in North America."
+      - text: "Atlas"
+        why: "A range in North Africa."
+      - text: "Appalachians"
+        why: "A range in eastern North America."
+
+  - id: zeme-podla-osob
+    basis: "3f763381"
+    type: pick
+    prompt: "Which countries are named after a particular person or family?"
+    difficulty: 2
+    source: "https://worldpopulationreview.com/country-rankings/countries-named-after-people; https://www.worldatlas.com/articles/countries-of-the-world-that-are-named-after-people.html; https://en.wikipedia.org/wiki/List_of_country-name_etymologies"
+    correct:
+      - text: "Bolivia"
+        why: "Named after Simón Bolívar, a leader of the fight for independence."
+      - text: "Colombia"
+        why: "The name means the land of Columbus."
+      - text: "Philippines"
+        why: "Named after King Philip II of Spain."
+      - text: "Saudi Arabia"
+        why: "Named after its ruling dynasty, the House of Saud."
+      - text: "Mauritius"
+        why: "The island was named after Maurice of Orange, the Dutch stadtholder."
+    wrong:
+      - text: "Argentina"
+        why: "The name comes from argentum, Latin for silver."
+      - text: "Ecuador"
+        why: "Spanish for equator."
+      - text: "Brazil"
+        why: "Named after brazilwood, a tree used for dye, not after a person."
+      - text: "Australia"
+        why: "From the Latin australis, meaning southern."
+      - text: "Costa Rica"
+        why: "Spanish for rich coast."
+      - text: "Iceland"
+        why: "The name means just what it says: land of ice."
+
+  - id: obklopene-staty
+    basis: "1d5933bd"
+    type: pick
+    prompt: "Which countries are completely surrounded by one other country?"
+    difficulty: 2
+    source: "https://www.worldatlas.com/articles/which-are-the-three-enclaved-countries-of-the-world.html; https://en.wikipedia.org/wiki/List_of_enclaves_and_exclaves"
+    correct:
+      - text: "Lesotho"
+        why: "It lies entirely inside South Africa."
+      - text: "San Marino"
+        why: "Completely surrounded by Italy."
+      - text: "Vatican City"
+        why: "The world's smallest state lies inside Rome."
+    wrong:
+      - text: "Monaco"
+        why: "Its only land neighbour is France, but it has a Mediterranean coast."
+      - text: "Andorra"
+        why: "It borders two countries, Spain and France."
+      - text: "Liechtenstein"
+        why: "It borders two countries, Switzerland and Austria."
+      - text: "Luxembourg"
+        why: "It borders three countries."
+      - text: "Brunei"
+        why: "Malaysia wraps around it, but it also has a coast on the South China Sea."
+      - text: "Eswatini"
+        why: "It borders two countries, South Africa and Mozambique."
+      - text: "Malta"
+        why: "An island country surrounded by sea."
+
+  - id: choice-dvojnasobne-vnutrozemsky
+    basis: "062a290c"
+    type: choice
+    prompt: "Which of these countries is doubly landlocked, meaning that all its neighbours are landlocked too?"
+    difficulty: 3
+    source: "https://www.worldatlas.com/articles/doubly-landlocked-countries.html; https://en.wikipedia.org/wiki/Liechtenstein"
+    correct: { text: "Liechtenstein", why: "Its only neighbours are Switzerland and Austria; the other doubly landlocked country is Uzbekistan." }
+    wrong:
+      - { text: "Luxembourg", why: "It also borders Belgium and France, which have coasts." }
+      - { text: "Slovakia", why: "It borders Poland and Ukraine, which have access to the sea." }
+      - { text: "Hungary", why: "It borders Croatia and Romania, which have coasts." }
+
+  - id: choice-tri-hlavne-mesta
+    basis: "9ed2876f"
+    type: choice
+    prompt: "Which of these countries has three capitals, one each for the government, parliament and the courts?"
+    difficulty: 2
+    source: "https://www.cfr.org/articles/south-africas-three-capitals; https://en.wikipedia.org/wiki/South_Africa"
+    correct: { text: "South Africa", why: "The government sits in Pretoria, parliament in Cape Town and the Supreme Court of Appeal in Bloemfontein." }
+    wrong:
+      - { text: "Bolivia", why: "It has two: Sucre is the constitutional capital and La Paz the seat of government." }
+      - { text: "Netherlands", why: "Amsterdam is the capital, but the government and parliament sit in The Hague." }
+      - { text: "Sri Lanka", why: "The official capital is Sri Jayawardenepura Kotte, while Colombo is the commercial centre." }
+
+  - id: choice-stara-hlavne-mjanmarsko
+    basis: "675f9c40"
+    type: choice
+    prompt: "Which city was Myanmar's capital before the government built Naypyidaw and moved there?"
+    difficulty: 3
+    source: "https://www.ebsco.com/research-starters/geography-and-cartography/naypyidaw-burma; https://en.wikipedia.org/wiki/Naypyidaw"
+    correct: { text: "Yangon", why: "Also known as Rangoon, it was the capital for more than a hundred years." }
+    wrong:
+      - { text: "Mandalay", why: "A royal capital in the 19th century, but not the one just before Naypyidaw." }
+      - { text: "Bagan", why: "A medieval city of temples." }
+      - { text: "Bangkok", why: "The capital of neighbouring Thailand." }
+
+  - id: choice-najvacsi-ostrov
+    basis: "a9d9a747"
+    type: choice
+    prompt: "Which is the world's largest island, if Australia counts as a continent?"
+    difficulty: 1
+    source: "https://www.worldatlas.com/geography/10-largest-islands-in-the-world.html; https://en.wikipedia.org/wiki/List_of_islands_by_area"
+    correct: { text: "Greenland", why: "It covers more than 2 million km² and belongs to Denmark." }
+    wrong:
+      - { text: "New Guinea", why: "The second-largest, shared by Indonesia and Papua New Guinea." }
+      - { text: "Borneo", why: "The third-largest, shared by three countries." }
+      - { text: "Madagascar", why: "The fourth-largest island in the world." }

@@ -21,7 +21,7 @@ const SHOTS: { name: string; design: string; demo: string; scheme: "light" | "da
 
 const browser = await chromium.launch();
 for (const s of SHOTS) {
-  const ctx = await browser.newContext({ viewport: s.viewport ?? PHONE, colorScheme: s.scheme, deviceScaleFactor: s.viewport ? 1 : 2 });
+  const ctx = await browser.newContext({ locale: "sk-SK", viewport: s.viewport ?? PHONE, colorScheme: s.scheme, deviceScaleFactor: s.viewport ? 1 : 2 });
   const page = await ctx.newPage();
   await page.goto(`${base}?design=${s.design}&demo=${s.demo}`);
   await page.waitForTimeout(500);

@@ -1,9 +1,13 @@
-// Plays full games through the real UI. Usage: node scripts/e2e.ts [baseUrl]
+// Plays full games through the real UI. Usage: node scripts/e2e.ts [baseUrl] [scenario]
+// A scenario name (e.g. english, review, mix/2) runs just that one.
 // Needs a running server (npm run build && npx vite preview).
 import { chromium, type Page } from "playwright";
+import { en } from "../src/ui/en.ts";
+import { sk, type Texts } from "../src/ui/sk.ts";
 
 const base = process.argv[2] ?? "http://localhost:4173/";
 const browser = await chromium.launch();
+const only = process.argv[3];
 const errors: string[] = [];
 let compareCards = 0;
 let reportLinks = 0;
@@ -12,8 +16,10 @@ let socialLines = 0;
 /** Form responses the app tried to send; intercepted, never reach Google. */
 const posts: URLSearchParams[] = [];
 
-async function newPage(): Promise<Page> {
-  const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+/** The browser language decides which UI language a new visitor gets. */
+async function newPage(locale = "sk-SK"): Promise<Page> {
+  const page = await browser.newPage({ viewport: { width: 390, height: 844 }, locale });
+  page.setDefaultTimeout(8000);
   await page.route("https://docs.google.com/forms/**", (route) => {
     posts.push(new URLSearchParams(route.request().postData() ?? ""));
     return route.fulfill({ status: 200, body: "" });
@@ -21,24 +27,29 @@ async function newPage(): Promise<Page> {
   return page;
 }
 
-async function playGame(page: Page, mode: "Klasika" | "Mix", players: string[], revealEach: boolean) {
+async function playGame(page: Page, mode: "classic" | "mix", players: string[], revealEach: boolean, t: Texts = sk) {
   await page.goto(base);
   await page.evaluate(() => localStorage.clear());
   await page.goto(base);
   if (!revealEach) {
-    await page.getByRole("button", { name: "Nastavenia" }).click();
-    await page.getByRole("button", { name: "Všetkým po kole" }).click();
+    await page.getByRole("button", { name: t.settings }).click();
+    await page.getByRole("button", { name: t.revealEachOff }).click();
     await page.locator(".topbar .btn").first().click();
   }
-  await page.getByRole("button", { name: "Nová hra" }).click();
+  await page.getByRole("button", { name: t.newGame }).click();
   // Set players
   const inputs = page.locator(".player-row input");
   while ((await inputs.count()) > players.length) await page.locator(".player-row .btn--icon").last().click();
-  while ((await inputs.count()) < players.length) await page.getByRole("button", { name: /Pridať hráča/ }).click();
+  while ((await inputs.count()) < players.length) await page.getByRole("button", { name: t.addPlayer }).click();
   for (let i = 0; i < players.length; i++) await inputs.nth(i).fill(players[i]);
-  await page.getByRole("button", { name: mode, exact: true }).click();
-  await page.getByRole("button", { name: "5 kôl" }).click();
-  await page.getByRole("button", { name: "Začať hru" }).click();
+  await page.getByRole("button", { name: mode === "classic" ? t.modeClassic : t.modeMix, exact: true }).click();
+  await page.getByRole("button", { name: t.rounds(5) }).click();
+  await page.getByRole("button", { name: t.start }).click();
+  // Fail at once when the game cannot start (no questions), not after 400 idle steps.
+  await page.locator(".screen--setup .error").waitFor({ timeout: 300 }).then(
+    async () => { throw new Error(`${mode}: ${await page.locator(".screen--setup .error").textContent()}`); },
+    () => {},
+  );
 
   // Set when the player leaves a scrolled-down screen: the next screen must start at the top.
   let expectTop = false;
@@ -60,11 +71,11 @@ async function playGame(page: Page, mode: "Klasika" | "Mix", players: string[], 
       continue;
     }
     if (await page.locator(".turnend").count()) {
-      const report = page.locator(".q__source .link-btn", { hasText: "Nahlásiť chybu" });
+      const report = page.locator(".q__source .link-btn", { hasText: t.reportCard });
       // Once per game: open the report panel and send a report (the form post is intercepted).
       if (!reportLinks && (await report.count())) {
         await report.click();
-        await page.locator(".report .segmented__opt", { hasText: "Nuda" }).click();
+        await page.locator(".report .segmented__opt", { hasText: t.problems.boring }).click();
         await page.locator(".report__comment").fill("test");
         await page.locator(".report .btn--primary").click();
         await page.locator(".report--sent").waitFor({ timeout: 3000 });
@@ -126,48 +137,110 @@ async function dragFirstToLast(page: Page) {
   if (last !== first) errors.push(`drag did not move "${first}" to the end (last is "${last}")`);
 }
 
-for (const [mode, players, revealEach] of [
-  ["Klasika", ["Ana", "Bo", "Cyril"], true],
-  ["Mix", ["Ana", "Bo"], true],
-  ["Mix", ["Ana", "Bo", "Cyril"], false],
-  ["Mix", ["Sólo"], true],
-  ["Mix", ["Sólo"], false],
-  ["Klasika", ["Sólo"], true],
-] as const) {
-  const page = await newPage();
-  page.on("pageerror", (e) => errors.push(`${mode}/${players.length}: ${e.message}`));
-  page.on("console", (m) => m.type() === "error" && errors.push(`${mode}/${players.length} console: ${m.text()}`));
-  await playGame(page, mode, [...players], revealEach);
-  const title = await page.locator(".over__title").textContent();
-  if (players.length > 1 && !(await page.locator(".title-row").count())) errors.push(`${mode}/${players.length}: no titles at the end`);
-  console.log(`✓ ${mode} with ${players.length} player(s), answers ${revealEach ? "per turn" : "after round"}: ${title}`);
-  await page.close();
-}
+/** Independent scenarios, each on its own page; four run at a time. */
+const scenarios: { name: string; run: () => Promise<void> }[] = (
+  [
+    ["classic", ["Ana", "Bo", "Cyril"], true],
+    ["mix", ["Ana", "Bo"], true],
+    ["mix", ["Ana", "Bo", "Cyril"], false],
+    ["mix", ["Sólo"], true],
+    ["mix", ["Sólo"], false],
+    ["classic", ["Sólo"], true],
+  ] as const
+).map(([mode, players, revealEach]) => ({
+  name: `${mode}/${players.length}`,
+  run: async () => {
+    const page = await newPage();
+    page.on("pageerror", (e) => errors.push(`${mode}/${players.length}: ${e.message}`));
+    page.on("console", (m) => m.type() === "error" && errors.push(`${mode}/${players.length} console: ${m.text()}`));
+    await playGame(page, mode, [...players], revealEach);
+    const title = await page.locator(".over__title").textContent();
+    if (players.length > 1 && !(await page.locator(".title-row").count())) errors.push(`${mode}/${players.length}: no titles at the end`);
+    console.log(`✓ ${mode} with ${players.length} player(s), answers ${revealEach ? "per turn" : "after round"}: ${title}`);
+    await page.close();
+  },
+}));
 // Game over: rate a card, then quick start from Home with the same players.
-{
-  const page = await newPage();
-  page.on("pageerror", (e) => errors.push(`review: ${e.message}`));
-  await playGame(page, "Klasika", ["Ana", "Bo"], true);
-  await page.locator(".review__btn").first().click();
-  // Leaving the screen sends the rating right away instead of after the delay.
-  await page.getByRole("button", { name: "Domov" }).click();
-  await page.waitForTimeout(300);
-  const rating = posts.find((b) => b.get("entry.295936394") === "👍");
-  if (!rating?.get("entry.395949983")) errors.push(`rating not sent: ${posts.map(String).join(" | ")}`);
-  const report = posts.find((b) => b.get("entry.1415300164") === "Nuda");
-  if (report?.get("entry.1837133220") !== "test" || !report.get("entry.265971660")) errors.push(`report not sent: ${posts.map(String).join(" | ")}`);
-  await page.getByRole("button", { name: /Rýchla hra/ }).click();
-  if (!(await page.locator(".handover").count())) errors.push("quick start did not start a game");
-  const round = (await page.locator(".handover__round").textContent()) ?? "";
-  if (!round.includes("/ 5")) errors.push(`quick start round label: ${round}`);
-  console.log("✓ rating and report sent, quick start");
-  await page.close();
-}
+scenarios.push({
+  name: "review",
+  run: async () => {
+    const page = await newPage();
+    page.on("pageerror", (e) => errors.push(`review: ${e.message}`));
+    await playGame(page, "classic", ["Ana", "Bo"], true);
+    await page.locator(".review__btn").first().click();
+    // Leaving the screen sends the rating right away instead of after the delay.
+    await page.getByRole("button", { name: "Domov" }).click();
+    await page.waitForTimeout(300);
+    const rating = posts.find((b) => b.get("entry.295936394") === "👍");
+    if (!rating?.get("entry.395949983")) errors.push(`rating not sent: ${posts.map(String).join(" | ")}`);
+    const report = posts.find((b) => b.get("entry.1415300164") === "Nuda");
+    if (report?.get("entry.1837133220") !== "test" || !report.get("entry.265971660")) errors.push(`report not sent: ${posts.map(String).join(" | ")}`);
+    await page.getByRole("button", { name: /Rýchla hra/ }).click();
+    if (!(await page.locator(".handover").count())) errors.push("quick start did not start a game");
+    const round = (await page.locator(".handover__round").textContent()) ?? "";
+    if (!round.includes("/ 5")) errors.push(`quick start round label: ${round}`);
+    console.log("✓ rating and report sent, quick start");
+    await page.close();
+  },
+});
+// English: a visitor with an English browser, then the language switch.
+scenarios.push({
+  name: "english",
+  run: async () => {
+    const page = await newPage("en-GB");
+    page.on("pageerror", (e) => errors.push(`english: ${e.message}`));
+    page.on("console", (m) => m.type() === "error" && errors.push(`english console: ${m.text()}`));
+    await playGame(page, "mix", ["Ana", "Bo"], true, en);
+    const htmlLang = await page.evaluate(() => document.documentElement.lang);
+    if (htmlLang !== "en") errors.push(`html lang is ${htmlLang}`);
+    await page.getByRole("button", { name: en.home, exact: true }).click();
+    // Slovak-only packs are listed last and are off.
+    await page.getByRole("button", { name: en.packs }).click();
+    const foreign = page.locator(".pack-group").last();
+    if (!(await foreign.textContent())?.includes(en.groupForeign)) errors.push("no section for Slovak-only packs");
+    await foreign.locator(".pack-group__head").click();
+    if (await foreign.locator("input:checked").count()) errors.push("a Slovak-only pack is on for English players");
+    await page.getByRole("button", { name: en.allOn }).click();
+    if (await foreign.locator("input:checked").count()) errors.push("“Turn all on” switched on Slovak-only packs");
+    // An English pack turned off stays off in Slovak on the first visit there.
+    const own = page.locator(".pack-group").first();
+    await own.locator(".pack-group__head").click();
+    const box = own.locator("input.toggle").first();
+    const id = await box.getAttribute("id");
+    await box.uncheck();
+    await page.locator(".topbar .btn").first().click();
+    await page.getByRole("button", { name: "Slovenčina" }).click();
+    await page.getByRole("button", { name: sk.newGame }).waitFor();
+    await page.getByRole("button", { name: sk.packs }).click();
+    const closed = page.locator(".pack-group__head[aria-expanded=false]");
+    while (await closed.count()) await closed.first().click();
+    if (await page.locator(`#${id}`).isChecked()) errors.push(`${id} was turned off in English but is on in Slovak`);
+    const on = await page.locator("input.toggle:checked").count();
+    if (on < 20) errors.push(`only ${on} packs on after switching to Slovak`);
+    await page.reload();
+    await page.getByRole("button", { name: sk.newGame }).waitFor();
+    console.log(`✓ English game, switch to Slovak (${on} packs on)`);
+    await page.close();
+  },
+});
+const queue = scenarios.filter((s) => !only || s.name === only);
+if (!queue.length) errors.push(`no scenario ${only}: ${scenarios.map((s) => s.name).join(", ")}`);
+await Promise.all(
+  Array.from({ length: 4 }, async () => {
+    for (let s = queue.shift(); s; s = queue.shift()) {
+      try {
+        await s.run();
+      } catch (e) {
+        errors.push(`${s.name}: ${(e as Error).message.split("\n").slice(0, 3).join(" ")}`);
+      }
+    }
+  }),
+);
 await browser.close();
 console.log(`compare cards seen: ${compareCards}, reports sent: ${reportLinks}, pack picks: ${packPicks}, social lines: ${socialLines}`);
-if (!packPicks) errors.push("no pack pick seen");
-if (!socialLines) errors.push("no social line seen");
-if (!reportLinks) errors.push("no report sent");
+if (!only && !packPicks) errors.push("no pack pick seen");
+if (!only && !socialLines) errors.push("no social line seen");
+if (!only && !reportLinks) errors.push("no report sent");
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);

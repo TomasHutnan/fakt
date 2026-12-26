@@ -40,6 +40,7 @@ describe("English packs against their Slovak originals", () => {
   it("reads numbers in both notations", () => {
     expect(numbersIn("1 234,5 km a 3 roky", "sk")).toEqual(numbersIn("1,234.5 km and 3 years", "en"));
     expect(numbersIn("v roku 2024 a 100 dní", "sk")).toEqual(["100", "2024"]);
+    expect(numbersIn("17 mil. km2", "sk")).toEqual(numbersIn("17 million km²", "en"));
   });
   it("reads the authoring keys from raw YAML data", () => {
     expect(extrasOf({ omitted: { a: "b" }, questions: [{ id: "x", basis: 12345678, adapted: "y" }] })).toEqual({

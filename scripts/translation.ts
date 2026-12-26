@@ -34,7 +34,8 @@ export function extrasOf(raw: unknown): EnglishExtras {
 }
 
 /** Numbers in a text, whatever the language's separators: "1 234,5" and "1,234.5" are both "1234.5". */
-export function numbersIn(text: string, lang: "sk" | "en"): string[] {
+export function numbersIn(raw: string, lang: "sk" | "en"): string[] {
+  const text = raw.replace(/\b(k?m)[23]\b/g, "$1"); // "km2" is a unit, not a 2
   const t =
     lang === "sk"
       ? text.replace(/(\d)[\s\u00a0\u202f](?=\d{3}(?!\d))/g, "$1").replace(/(\d),(?=\d)/g, "$1.")

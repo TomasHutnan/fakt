@@ -375,7 +375,10 @@ export function App() {
             enabled={activeIds}
             fresh={fresh}
             onToggle={(id, on) => updateEnabled(on ? [...activeIds, id] : activeIds.filter((x) => x !== id))}
-            onSetAll={(on) => updateEnabled(on ? packs.map((p) => p.id) : [])}
+            onSetAll={(on) => updateEnabled(
+                // "All" leaves out packs in a language the player may not read; their section has its own switch.
+                on ? packs.filter((p) => !isForeign(p, lang) || imported.includes(p) || activeIds.includes(p.id)).map((p) => p.id) : [],
+              )}
             onSetMany={(ids, on) =>
               updateEnabled(on ? [...activeIds, ...ids.filter((id) => !activeIds.includes(id))] : activeIds.filter((id) => !ids.includes(id)))
             }
