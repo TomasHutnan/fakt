@@ -5,7 +5,7 @@ category: kultura
 lang: en
 license: CC0-1.0
 adult: false
-version: 1
+version: 2
 questions:
   - id: filmy-spielberg
     basis: "bf3104a6"
@@ -633,3 +633,36 @@ questions:
         why: "Luigi does not appear in Donkey Kong at all; he debuted in Mario Bros. (1983)."
       - text: "Red Cap"
         why: "He was not called that; he got a red cap so that no hair had to be drawn."
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-tatooine
+    basis: "71be0b3a"
+    type: country
+    map: world
+    country: "TN"
+    prompt: "Which country has the town that gave the Star Wars planet Tatooine its name?"
+    difficulty: 2
+    why: "Tunisia, in North Africa between Algeria and Libya. George Lucas borrowed the name of the town of Tataouine and filmed in the country too."
+    source: "https://www.pylcrow.com/deep-cuts/tatooine/; https://may4bewithyou.com/did-you-know-tatooine-was-named-after-a-real-city-in-tunisia-ty95/; https://www.fao.org/3/ca0212fr/CA0212FR.pdf"
+  - id: mapa-dubrovnik-hra-o-trony
+    basis: "950ceba3"
+    type: map
+    map: europe
+    prompt: "Where is the city that played King's Landing in Game of Thrones?"
+    place: "Dubrovnik"
+    lat: 42.6403
+    lon: 18.1083
+    difficulty: 1
+    why: "In the south of Croatia. The show's Red Keep is really Fort Lovrijenac, on a rock above the sea."
+    source: "https://www.dallasnews.com/arts-entertainment/travel/2019/04/16/following-the-trail-of-thrones-on-croatia-s-dalmatian-coast/; https://travel.valamar.com/is-it-worth-going-on-a-game-of-thrones-tour-in-dubrovnik/; https://www.wikidata.org/wiki/Q1722"
+  - id: mapa-hobbiton
+    basis: "918ec6fd"
+    type: map
+    map: world
+    prompt: "Where is Hobbiton, the film village of the hobbits?"
+    place: "Hobbiton"
+    lat: -37.8575
+    lon: 175.6797
+    difficulty: 2
+    why: "In the Waikato region of New Zealand. Location scouts spotted it from the air and moved the hobbits onto a sheep farm."
+    source: "https://www.hobbitontours.com/discover/our-story/; https://www.wikidata.org/wiki/Q18924400"

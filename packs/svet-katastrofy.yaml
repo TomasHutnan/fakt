@@ -5,7 +5,7 @@ category: historia
 lang: sk
 license: CC0-1.0
 adult: false
-version: 1
+version: 2
 questions:
   # ---------------------------------------------------------------- PICK
   - id: katastrofy-ludia
@@ -573,3 +573,35 @@ questions:
       - { text: "Zemetrasenie, ktoré zmenilo tok riek", why: "Príčinou boli zavlažovacie kanály, nie zemetrasenie." }
       - { text: "Ťažba ropy pod morským dnom", why: "Príčinou bolo odklonenie riek." }
       - { text: "Sopečná erupcia", why: "Žiadna erupcia ho nevysušila." }
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-cernobyl
+    type: map
+    map: europe
+    prompt: "Kde stojí Černobyľská jadrová elektráreň?"
+    place: "Černobyľ"
+    lat: 51.3896
+    lon: 30.0991
+    difficulty: 1
+    why: "Na severe Ukrajiny. Nad zničeným reaktorom stojí oceľový oblúk široký 257 metrov."
+    source: "https://www.ebrd.com/chornobyl; https://www.wikidata.org/wiki/Q215419"
+  - id: mapa-pompeje
+    type: map
+    map: europe
+    prompt: "Kde ležia ruiny Pompejí?"
+    place: "Pompeje"
+    lat: 40.7506
+    lon: 14.4897
+    difficulty: 1
+    why: "Pri Neapole na juhu Talianska. Na stenách sa tu zachovali volebné heslá, takže kampane otravovali ľudí už v staroveku."
+    source: "https://www.nationalgeographic.com/history/article/pompeii; https://www.ancient-origins.net/news-history-archaeology/pompeii-electoral-inscriptions-0019463; https://www.wikidata.org/wiki/Q43332"
+  - id: mapa-vrak-titanicu
+    type: map
+    map: world
+    prompt: "Kde leží vrak Titanicu?"
+    place: "Vrak Titanicu"
+    lat: 41.7325
+    lon: -49.9469
+    difficulty: 2
+    why: "V Atlantiku stovky kilometrov od Newfoundlandu, asi 3 800 metrov hlboko. Našli ho až po 73 rokoch."
+    source: "https://www.whoi.edu/press-room/news-release/titanic-40th/; https://www.history.com/this-day-in-history/september-1/wreck-of-the-titanic-found; https://www.wikidata.org/wiki/Q3018259"

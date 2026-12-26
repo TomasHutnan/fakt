@@ -5,7 +5,7 @@ category: veda
 lang: sk
 license: CC0-1.0
 adult: false
-version: 2
+version: 3
 questions:
   # ---------------------------------------------------------------- pick
   - id: vw-bratislava-modely
@@ -599,3 +599,25 @@ questions:
         why: V Gabčíkove sa používajú plavebné komory.
       - text: Podzemným tunelom popod hrádzu elektrárne
         why: V Gabčíkove sa používajú plavebné komory.
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-jaslovske-bohunice
+    type: map
+    map: slovakia
+    prompt: "Kde stojí jadrová elektráreň Jaslovské Bohunice?"
+    place: "Jaslovské Bohunice"
+    lat: 48.4944
+    lon: 17.6806
+    difficulty: 1
+    why: "Neďaleko Trnavy. V roku 1972 sa tu rozbehol reaktor prvej československej jadrovej elektrárne."
+    source: "https://oenergetice.cz/jaderne-elektrarny/prvni-ceskoslovenskou-jadernou-elektrarnu-provazela-smula-a-havarie; https://www.wikidata.org/wiki/Q833602"
+  - id: mapa-ciernohronska-zeleznica
+    type: map
+    map: slovakia
+    prompt: "Kde premáva Čiernohronská železnica?"
+    place: "Čierny Balog"
+    lat: 48.7461
+    lon: 19.6578
+    difficulty: 2
+    why: "V Čiernom Balogu pri Brezne. Vlak tu prechádza popri futbalovom ihrisku priamo pred očami divákov."
+    source: "https://www.railtarget.eu/passenger/choochoo-on-the-pitch-how-a-vintage-train-became-a-star-attraction-at-cierny-balogs-football-matches-6431.html; https://www.chz.sk/en/schedules/; https://slovakia.travel/en/the-ciernohronska-railway-cierny-balog; https://www.wikidata.org/wiki/Q459204"

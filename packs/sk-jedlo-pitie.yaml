@@ -5,7 +5,7 @@ category: jedlo
 lang: sk
 license: CC0-1.0
 adult: false
-version: 2
+version: 3
 questions:
   - id: vinohradnicke-oblasti
     type: pick
@@ -382,3 +382,25 @@ questions:
       - { text: "Brezno", why: "Horehronie má tradíciu ovčiarstva, ale Vagačova manufaktúra stála v Detve." }
     difficulty: 3
     source: https://spectator.sme.sk/politics-and-society/c/bryndza-maker-gets-a-memorial-tablet
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-hurbanovo-pivovar
+    type: map
+    map: slovakia
+    prompt: "Kde sa varí pivo Zlatý Bažant?"
+    place: "Hurbanovo"
+    lat: 47.8727
+    lon: 18.1916
+    difficulty: 1
+    why: "V Hurbanove na juhu, medzi riekami Žitava a Nitra. Pivovar sa chváli, že jeho plechovka bola v roku 1978 na palube Sojuzu 29 vo vesmíre."
+    source: "https://zlatybazant.sk/en/brewery/history; https://www.wikidata.org/wiki/Q856402"
+  - id: mapa-zazriva
+    type: map
+    map: slovakia
+    prompt: "Kde sa vyrábajú zázrivské korbáčiky?"
+    place: "Zázrivá"
+    lat: 49.2792
+    lon: 19.1583
+    difficulty: 2
+    why: "V Zázrivej na Orave, neďaleko Terchovej. Podľa povesti vznikol prvý korbáčik náhodou, keď malému Jankovi spadol kúsok syra do horúcej vody."
+    source: "https://www.startitup.sk/korbaciky-vraj-vznikli-nahodou-a-vsetci-si-ich-zamilovali-jedle-zlato-zo-zazrivej-fascinuje-svojim-pribehom/; https://indprop.gov.sk/swift_data/source/pdf/specifikacie_op_oz/zazrivsky_korbacik.pdf; https://www.wikidata.org/wiki/Q247105"

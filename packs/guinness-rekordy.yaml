@@ -4,7 +4,7 @@ description: Najvyšší, najstarší, najrýchlejší a najdrahší – ľudia,
 category: kultura
 lang: sk
 adult: false
-version: 2
+version: 3
 questions:
   # ---------------------------------------------------------------- PICK
   - id: najstarsi-ludia
@@ -566,3 +566,34 @@ questions:
       - { text: Čína, why: "Budha z Chrámu jari bol najvyšší do roku 2018." }
       - { text: USA, why: "Socha slobody má bez podstavca okolo 46 metrov." }
       - { text: Brazília, why: "Kristus Spasiteľ v Riu má okolo 30 metrov." }
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-najviac-ostrovov
+    type: country
+    map: europe
+    country: "SE"
+    prompt: "Ktorá krajina má podľa oficiálnych sčítaní najviac ostrovov na svete?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Švédsko na severe Európy. Napočítali ich 267 570, aj s tými v jazerách a riekach, no obývaných je menej než tisíc."
+    source: "https://www.scandinaviastandard.com/t-sweden-267570-islands-official-count/; https://www.islands.com/1912831/unexpected-europe-country-most-islands-sweden/; https://sweden.se/life/society/key-facts-about-sweden"
+  - id: mapa-najhlbsie-miesto
+    type: map
+    map: world
+    prompt: "Kde je najhlbšie miesto oceánov?"
+    place: "Priepasť Challenger"
+    lat: 11.3733
+    lon: 142.5917
+    difficulty: 1
+    why: "V Tichom oceáne juhozápadne od Guamu. Priepasť Challenger je hlboká takmer 11 kilometrov, takže šnorchel nechajte doma."
+    source: "https://oceanservice.noaa.gov/facts/oceandepth.html; https://www.wikidata.org/wiki/Q459173"
+  - id: mapa-tristan-da-cunha
+    type: map
+    map: world
+    prompt: "Kde leží Tristan da Cunha, najodľahlejšie obývané súostrovie?"
+    place: "Tristan da Cunha"
+    lat: -37.115
+    lon: -12.285
+    difficulty: 3
+    why: "Uprostred južného Atlantiku. Žije tu len okolo 220 ľudí a letisko nemajú, takže na návštevu sa pláva loďou."
+    source: "https://www.tristandc.com/tour.php; https://www.tristandc.com/population.php; https://www.tristandc.com/visits.php; https://www.wikidata.org/wiki/Q2454241"

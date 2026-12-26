@@ -5,7 +5,7 @@ category: zemepis
 lang: sk
 license: CC0-1.0
 adult: false
-version: 4
+version: 5
 questions:
   # ================================================================ ZÁZRAKY SVETA
   - id: pam-novych-7-zazrakov
@@ -666,3 +666,11 @@ questions:
     difficulty: 2
     why: "V Kambodži v provincii Siem Reap. Chrám je taký slávny, že ho majú aj na štátnej vlajke."
     source: "https://whc.unesco.org/en/list/668/; https://crwflags.com/fotw/flags/kh.html; https://www.wikidata.org/wiki/Q43473"
+  - id: krajina-sudan-pyramidy
+    type: country
+    map: world
+    country: "SD"
+    prompt: "Ktorá africká krajina má viac starovekých pyramíd než Egypt?"
+    difficulty: 2
+    why: "Sudán, južný sused Egypta pri Červenom mori. Len pri meste Meroe ich postavili asi 200 a sú nápadne štíhle."
+    source: "https://www.nationalgeographic.com/history/history-magazine/article/ancient-egypt-nubian-kingdom-pyramids-sudan; https://www.fao.org/3/i9808en/I9808EN.pdf"

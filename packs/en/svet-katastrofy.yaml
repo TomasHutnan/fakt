@@ -5,7 +5,7 @@ category: historia
 lang: en
 license: CC0-1.0
 adult: false
-version: 1
+version: 2
 omitted:
   katastrofy-slovensko: "asks which disasters struck the territory of today's Slovakia; a local viewpoint, and the place names give the answers away"
   katastrofy-a1: "detailed questions about a 1977 accident at a Slovak nuclear plant; too local to be fair to players elsewhere"
@@ -505,3 +505,38 @@ questions:
       - { text: "An earthquake that changed the course of rivers", why: "Irrigation canals were the cause, not an earthquake." }
       - { text: "Drilling for oil beneath the seabed", why: "The cause was the diversion of rivers." }
       - { text: "A volcanic eruption", why: "No eruption dried it out." }
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-cernobyl
+    basis: "775753e2"
+    type: map
+    map: europe
+    prompt: "Where is the Chernobyl nuclear power plant?"
+    place: "Chernobyl"
+    lat: 51.3896
+    lon: 30.0991
+    difficulty: 1
+    why: "In northern Ukraine. A steel arch 257 metres wide stands over the destroyed reactor."
+    source: "https://www.ebrd.com/chornobyl; https://www.wikidata.org/wiki/Q215419"
+  - id: mapa-pompeje
+    basis: "22096200"
+    type: map
+    map: europe
+    prompt: "Where are the ruins of Pompeii?"
+    place: "Pompeii"
+    lat: 40.7506
+    lon: 14.4897
+    difficulty: 1
+    why: "Near Naples in southern Italy. Election slogans survive on its walls, so campaigns pestered people even back then."
+    source: "https://www.nationalgeographic.com/history/article/pompeii; https://www.ancient-origins.net/news-history-archaeology/pompeii-electoral-inscriptions-0019463; https://www.wikidata.org/wiki/Q43332"
+  - id: mapa-vrak-titanicu
+    basis: "367f7d24"
+    type: map
+    map: world
+    prompt: "Where does the wreck of the Titanic lie?"
+    place: "Titanic wreck"
+    lat: 41.7325
+    lon: -49.9469
+    difficulty: 2
+    why: "In the Atlantic, hundreds of kilometres off Newfoundland, about 3,800 metres down. It took 73 years to find it."
+    source: "https://www.whoi.edu/press-room/news-release/titanic-40th/; https://www.history.com/this-day-in-history/september-1/wreck-of-the-titanic-found; https://www.wikidata.org/wiki/Q3018259"

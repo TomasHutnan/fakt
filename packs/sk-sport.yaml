@@ -3,7 +3,7 @@ title: Šport
 description: Hokej, futbal, olympijské zlato, tenis a Peter Sagan – slovenský šport od Gotenburgu po Atlantu.
 category: sport
 lang: sk
-version: 2
+version: 3
 questions:
   # ---------------------------------------------------------------- PICK
   - id: stanley-cup-slovaci
@@ -624,3 +624,15 @@ questions:
     difficulty: 1
     source: "https://www.fotmob.com/players/41658/marek-hamsik; https://en.wikipedia.org/wiki/Marek_Ham%C5%A1%C3%ADk"
     tags: [futbal]
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-slovakia-ring
+    type: map
+    map: slovakia
+    prompt: "Kde je pretekársky okruh Slovakia Ring?"
+    place: "Slovakia Ring"
+    lat: 48.0539
+    lon: 17.5708
+    difficulty: 2
+    why: "Pri Orechovej Potôni, neďaleko Bratislavy. Hneď pri okruhu je aj záchranná stanica pre zvieratá."
+    source: "https://slovakiaring.sk/en/history; https://www.wikidata.org/wiki/Q427654"

@@ -5,7 +5,7 @@ category: historia
 lang: sk
 license: CC0-1.0
 adult: false
-version: 2
+version: 3
 questions:
   - id: prezidenti-sr
     type: pick
@@ -423,3 +423,25 @@ questions:
       - { text: "Ľudovít Štúr", why: "Bol na päťstovke." }
       - { text: "Anton Bernolák", why: "Bol na dvojstovke." }
       - { text: "Andrej Hlinka", why: "Bol na tisícke." }
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-uhrovec
+    type: map
+    map: slovakia
+    prompt: "Kde sa narodil Ľudovít Štúr?"
+    place: "Uhrovec"
+    lat: 48.75
+    lon: 18.3333
+    difficulty: 1
+    why: "V Uhrovci v okrese Bánovce nad Bebravou. V tom istom dome sa o viac ako sto rokov neskôr narodil Alexander Dubček."
+    source: "https://www.teraz.sk/regiony/v-uhrovci-si-pripomenuli-210-vyrocie/915987-clanok.html; https://www.wikidata.org/wiki/Q749646"
+  - id: mapa-mikova
+    type: map
+    map: slovakia
+    prompt: "Z ktorej dediny pochádzali rodičia Andyho Warhola?"
+    place: "Miková"
+    lat: 49.2942
+    lon: 21.8232
+    difficulty: 3
+    why: "Z Mikovej v okrese Stropkov na severovýchode. Andy sa narodil až v Pittsburghu, no mamine rusínske piesne neskôr vydal na platni."
+    source: "https://www.teraz.sk/kultura/projekt-andy-warhol-piesne-/192938-clanok.html; https://www.wikidata.org/wiki/Q730977"

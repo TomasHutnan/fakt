@@ -3,7 +3,7 @@ title: "World sport"
 description: "Triathlon and pentathlon, chess and hobbyhorsing, rules and measurements, Olympics and Paralympics, world championships, the Tour de France, the Stanley Cup and the Super Bowl."
 category: sport
 lang: en
-version: 1
+version: 2
 questions:
   - id: triatlon-fakty
     basis: "364ee5ec"
@@ -1010,3 +1010,25 @@ questions:
       - { text: "Ireland", why: "The hobby horse appears in Irish literature and folk traditions, but not as a competitive sport." }
       - { text: "Germany", why: "The stick horse appears in 16th-century artworks there, but the sport did not start there." }
       - { text: "Spain", why: "16th-century Spanish art also shows stick horses, but the competitive sport does not come from there." }
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-tejo
+    basis: "be66a925"
+    type: country
+    map: world
+    country: "CO"
+    prompt: "In which country is the national sport throwing a metal disc at targets filled with gunpowder?"
+    difficulty: 3
+    why: "Colombia, between the Pacific and the Caribbean. The game is called tejo, it is the national sport by law, and a good throw is rewarded with a bang."
+    source: "https://colombia.justia.com/nacionales/leyes/ley-613-de-2000/gdoc/; https://www.radionacional.co/noticia/cultura/asi-se-juega-tejo-deporte-autoctono-colombia; https://www.fao.org/3/ca0572es/CA0572ES.pdf"
+  - id: mapa-le-mans
+    basis: "7f02cb00"
+    type: map
+    map: europe
+    prompt: "Where is the famous 24 Hours of Le Mans car race held?"
+    place: "Le Mans"
+    lat: 47.9499
+    lon: 0.2075
+    difficulty: 2
+    why: "In France, south-west of Paris. Part of the circuit is made of ordinary roads that everyday traffic uses the rest of the year."
+    source: "https://www.24h-lemans.com/en/news/why-is-the-24-hours-of-le-mans-run-on-public-roads-58347; https://www.wikidata.org/wiki/Q174090"

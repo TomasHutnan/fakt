@@ -4,7 +4,7 @@ description: "Who can really fly, who has how many legs, who lives where, who is
 category: zemepis
 lang: en
 adult: false
-version: 1
+version: 2
 questions:
   - id: zv-naozaj-lietaju
     basis: "c8391c1c"
@@ -738,3 +738,26 @@ questions:
       - { text: "30", why: "15 pairs is the smallest number an adult centipede has." }
       - { text: "42", why: "Many large centipedes have 21 pairs of legs." }
       - { text: "46", why: "Some large centipedes have 23 pairs of legs." }
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-tucniak-rytier
+    basis: "10579b7f"
+    type: country
+    map: europe
+    country: "NO"
+    prompt: "Which country’s Royal Guard has a knighted penguin as its mascot?"
+    difficulty: 2
+    asOf: "2023"
+    why: "Norway, the land of fjords in northern Europe. Sir Nils Olav lives at Edinburgh Zoo and made it to major general in 2023."
+    source: "https://www.guinnessworldrecords.com/news/2023/10/worlds-highest-ranking-penguin-sir-nils-olav-promoted-to-major-general-759192; https://www.edinburghzoo.org.uk/news/sir-nils-olav-promoted-edinburgh-zoo; https://www.bbc.com/news/world-europe-17743896"
+  - id: mapa-komodo
+    basis: "4ba1e9df"
+    type: map
+    map: world
+    prompt: "Where is Komodo Island?"
+    place: "Komodo"
+    lat: -8.5769
+    lon: 119.4511
+    difficulty: 2
+    why: "In Indonesia, west of the island of Flores. Visitors to the national park may not wander alone, because the woods are full of dragons."
+    source: "https://worldheritageoutlook.iucn.org/explore-sites/komodo-national-park; https://www.nationalgeographic.com/travel/article/where-to-see-komodo-dragons; https://www.wikidata.org/wiki/Q107640"

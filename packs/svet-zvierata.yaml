@@ -4,7 +4,7 @@ description: "Kto naozaj lieta, kto má koľko nôh, kde kto žije, kto už vyhy
 category: zemepis
 lang: sk
 adult: false
-version: 3
+version: 4
 questions:
   # ---------------------------------------------------------------- PICK
   - id: zv-naozaj-lietaju
@@ -763,3 +763,24 @@ questions:
       - { text: "30", why: "15 párov je najmenší počet, aký má dospelá stonožka." }
       - { text: "42", why: "21 párov nôh majú mnohé veľké stonožky." }
       - { text: "46", why: "23 párov nôh majú niektoré veľké stonožky." }
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-tucniak-rytier
+    type: country
+    map: europe
+    country: "NO"
+    prompt: "Ktorej krajiny kráľovská garda má za maskota tučniaka pasovaného za rytiera?"
+    difficulty: 2
+    asOf: "2023"
+    why: "Nórska, krajiny fjordov na severe Európy. Sir Nils Olav býva v zoo v Edinburghu a v roku 2023 to dotiahol na generálmajora."
+    source: "https://www.guinnessworldrecords.com/news/2023/10/worlds-highest-ranking-penguin-sir-nils-olav-promoted-to-major-general-759192; https://www.edinburghzoo.org.uk/news/sir-nils-olav-promoted-edinburgh-zoo; https://www.bbc.com/news/world-europe-17743896"
+  - id: mapa-komodo
+    type: map
+    map: world
+    prompt: "Kde leží ostrov Komodo?"
+    place: "Komodo"
+    lat: -8.5769
+    lon: 119.4511
+    difficulty: 2
+    why: "V Indonézii západne od ostrova Flores. V tamojšom národnom parku sa turisti nesmú túlať sami, lebo lesy sú plné varanov."
+    source: "https://worldheritageoutlook.iucn.org/explore-sites/komodo-national-park; https://www.nationalgeographic.com/travel/article/where-to-see-komodo-dragons; https://www.wikidata.org/wiki/Q107640"

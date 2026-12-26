@@ -3,7 +3,7 @@ title: Film a televízia
 description: Slovenské a československé filmy, herci, seriály, rozprávky a televízne šou.
 category: kultura
 lang: sk
-version: 2
+version: 3
 questions:
   - id: film-sulik-rezia
     type: pick
@@ -415,3 +415,15 @@ questions:
       - { text: Ladislav Chudík, why: "Hral v rozprávke Soľ nad zlato." }
       - { text: Marián Labuda, why: "Hral v komédii Pacho, hybský zbojník." }
       - { text: Juraj Kukura, why: "Hral v rozprávke Soľ nad zlato." }
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-sabinov
+    type: map
+    map: slovakia
+    prompt: "V ktorom meste nakrúcali film Obchod na korze?"
+    place: "Sabinov"
+    lat: 49.1
+    lon: 21.1
+    difficulty: 1
+    why: "Sabinov je na východe neďaleko Prešova. Film získal Oscara a miestni komparzisti si vraj za pár dní zarobili aj niekoľko mesačných platov."
+    source: "https://www.teraz.sk/magazin/archiv-fotky-obchod-na-korze-sabinov/191993-clanok.html; https://www.noviny.sk/slovensko/601197-oscarovy-obchod-na-korze-oslavuje-55-rokov-co-sa-vtedy-dialo-v-sabinove; https://www.wikidata.org/wiki/Q837478"

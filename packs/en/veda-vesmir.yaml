@@ -5,7 +5,7 @@ category: veda
 lang: en
 license: CC0-1.0
 adult: false
-version: 1
+version: 2
 omitted:
   ivan-bella-rok: "the year the first Slovak cosmonaut flew; a player from elsewhere has no way of knowing it"
   slovenski-vynalezci: "about inventors born in what is now Slovakia, mostly unknown abroad"
@@ -880,3 +880,25 @@ questions:
         why: "Hundreds of light years away."
       - text: "Betelgeuse"
         why: "A red supergiant hundreds of light years away."
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-gagarin-start
+    basis: "b8089b32"
+    type: country
+    map: world
+    country: "KZ"
+    prompt: "From which present-day country did Yuri Gagarin blast off into space?"
+    difficulty: 1
+    why: "Kazakhstan, between Russia and China, from the Baikonur Cosmodrome. In 1961 it was still part of the Soviet Union."
+    source: "https://www.planetary.org/space-missions/vostok-1; https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1; https://www.fao.org/3/ca0366en/CA0366EN.pdf"
+  - id: mapa-cern
+    basis: "fbd40d71"
+    type: map
+    map: europe
+    prompt: "Where is CERN, the laboratory with the giant particle accelerators?"
+    place: "CERN"
+    lat: 46.2345
+    lon: 6.0491
+    difficulty: 2
+    why: "Near Geneva, on the border of Switzerland and France. The World Wide Web was invented here too, so thank physicists for cat videos."
+    source: "https://home.cern/about/who-we-are; https://home.cern/science/computing/the-birth-of-the-web/where-web-was-born/; https://www.wikidata.org/wiki/Q42944"

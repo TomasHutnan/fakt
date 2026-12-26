@@ -5,7 +5,7 @@ category: veda
 lang: sk
 license: CC0-1.0
 adult: false
-version: 3
+version: 4
 questions:
   # ---------------------------------------------------------------- pick
   - id: vesmir-mesiace
@@ -887,3 +887,23 @@ questions:
       - { text: Sírius, why: "Najjasnejšia hviezda nočnej oblohy, vzdialená asi 8,6 svetelného roka." }
       - { text: Polárka, why: "Vzdialená stovky svetelných rokov." }
       - { text: Betelgeuze, why: "Červený nadobor vzdialený stovky svetelných rokov." }
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-gagarin-start
+    type: country
+    map: world
+    country: "KZ"
+    prompt: "Z územia ktorej dnešnej krajiny odštartoval Jurij Gagarin do vesmíru?"
+    difficulty: 1
+    why: "Z Kazachstanu medzi Ruskom a Čínou, z kozmodrómu Bajkonur. V roku 1961 to bola ešte súčasť Sovietskeho zväzu."
+    source: "https://www.planetary.org/space-missions/vostok-1; https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1; https://www.fao.org/3/ca0366en/CA0366EN.pdf"
+  - id: mapa-cern
+    type: map
+    map: europe
+    prompt: "Kde sídli CERN, laboratórium s obrími urýchľovačmi častíc?"
+    place: "CERN"
+    lat: 46.2345
+    lon: 6.0491
+    difficulty: 2
+    why: "Pri Ženeve na hranici Švajčiarska a Francúzska. Okrem častíc tu vznikol aj web, bez ktorého by nebolo toľko videí s mačkami."
+    source: "https://home.cern/about/who-we-are; https://home.cern/science/computing/the-birth-of-the-web/where-web-was-born/; https://www.wikidata.org/wiki/Q42944"

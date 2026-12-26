@@ -3,7 +3,7 @@ title: Svet a zemepis
 description: Hlavné mestá, susedia, rieky, vrchy, vlajky, meny a slávne pamiatky z celého sveta.
 category: zemepis
 lang: sk
-version: 4
+version: 5
 questions:
   - id: hlavne-mesta-miesanie
     type: pick
@@ -1015,3 +1015,70 @@ questions:
     difficulty: 3
     why: "V Indickom oceáne východne od Madagaskaru. Bol to jediný domov vtáka dodo, kým tam neprišli ľudia."
     source: "https://www.ebsco.com/research-starters/geography-and-cartography/mauritius; https://learningzone.oumnh.ox.ac.uk/dodo; https://www.wikidata.org/wiki/Q1027"
+  - id: krajina-moldavsko
+    type: country
+    map: europe
+    country: "MD"
+    prompt: "Kde leží Moldavsko?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Vo vnútrozemí medzi Rumunskom a Ukrajinou. V pivniciach Mileștii Mici tam leží viac než milión a pol fliaš vína, čo stačilo na Guinnessov rekord."
+    source: "https://www.fao.org/3/ca0329en/CA0329EN.pdf; https://www.nationalgeographic.com/travel/article/worlds-largest-wine-cellar; https://www.guinnessworldrecords.com/world-records/largest-wine-cellar-by-number-of-bottles"
+  - id: krajina-severne-macedonsko
+    type: country
+    map: europe
+    country: "MK"
+    prompt: "Kde leží Severné Macedónsko?"
+    difficulty: 2
+    why: "Na Balkáne, kde susedí s Albánskom a Gréckom. Delí sa o Ohridské jazero, ktoré patrí k najstarším na Zemi."
+    source: "https://science.nasa.gov/earth/earth-observatory/a-pair-of-ancient-lakes-150360; https://www.bbc.com/news/world-europe-17550407"
+  - id: krajina-litva
+    type: country
+    map: europe
+    country: "LT"
+    prompt: "Kde leží Litva?"
+    difficulty: 2
+    why: "Pri Baltskom mori medzi Lotyšskom a Poľskom. Na Hore krížov pri meste Šiauliai je vyše 100 000 krížov a iných náboženských predmetov."
+    source: "https://www.fao.org/3/ca0328en/CA0328EN.pdf; https://www.nationalgeographic.com/travel/article/things-to-do-hill-of-crosses-religious-tourism"
+  - id: krajina-laos
+    type: country
+    map: world
+    country: "LA"
+    prompt: "Kde leží Laos?"
+    difficulty: 2
+    why: "Vo vnútrozemí juhovýchodnej Ázie medzi Thajskom a Vietnamom. Na Planine džbánov tam stoja kamenné nádoby vysoké až takmer tri metre."
+    source: "https://www.fao.org/3/ca0397en/CA0397EN.pdf; https://archaeology.org/issues/online/features/plain-of-jars/"
+  - id: krajina-paraguaj
+    type: country
+    map: world
+    country: "PY"
+    prompt: "Kde leží Paraguaj?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Vo vnútrozemí Južnej Ameriky medzi Brazíliou, Argentínou a Bolíviou. Jeho vlajka má vpredu iný znak než vzadu, takže nakresliť ju znamená nakresliť dve."
+    source: "https://www.fao.org/3/ca0443es/CA0443ES.pdf; https://www.crwflags.com/fotw/flags/py.html"
+  - id: krajina-kirgizsko
+    type: country
+    map: world
+    country: "KG"
+    prompt: "Kde leží Kirgizsko?"
+    difficulty: 3
+    why: "V Strednej Ázii medzi Kazachstanom a Čínou. Slané horské jazero Issyk-Kuľ tu v zime obyčajne nezamrzne a jeho meno znamená „teplé jazero“."
+    source: "https://www.fao.org/3/ca0367en/CA0367EN.pdf; https://www.copernicus.eu/en/media/image-day-gallery/extreme-cold-weather-freezes-issyk-kul-lake"
+  - id: krajina-papua-nova-guinea
+    type: country
+    map: world
+    country: "PG"
+    prompt: "Kde leží Papua-Nová Guinea?"
+    difficulty: 1
+    asOf: "2026"
+    why: "Severne od Austrálie, na východe ostrova Nová Guinea a priľahlých ostrovoch. Má vyše 850 pôvodných jazykov, takže tlmočník sa tu zíde."
+    source: "https://www.worldbank.org/en/country/png/overview; https://www.fao.org/3/ca0404en/CA0404EN.pdf"
+  - id: krajina-nikaragua
+    type: country
+    map: world
+    country: "NI"
+    prompt: "Kde leží Nikaragua?"
+    difficulty: 3
+    why: "V Strednej Amerike medzi Hondurasom a Kostarikou. Do jazera Nikaragua sa z mora po riekach dostávajú žraloky býčie."
+    source: "https://www.fao.org/3/ca0421es/CA0421ES.pdf; https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bull-shark/"

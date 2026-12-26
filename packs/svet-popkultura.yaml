@@ -5,7 +5,7 @@ category: kultura
 lang: sk
 license: CC0-1.0
 adult: false
-version: 3
+version: 4
 questions:
   - id: filmy-spielberg
     type: pick
@@ -613,3 +613,33 @@ questions:
         why: Luigi sa v hre Donkey Kong vôbec neobjavil; debutoval až v hre Mario Bros. (1983).
       - text: Red Cap
         why: Takto sa postava nevolala; červenú čiapku dostal, aby sa nemuseli kresliť vlasy.
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-tatooine
+    type: country
+    map: world
+    country: "TN"
+    prompt: "V ktorej krajine leží mesto, po ktorom dostala meno planéta Tatooine zo Star Wars?"
+    difficulty: 2
+    why: "V Tunisku na severe Afriky medzi Alžírskom a Líbyou. George Lucas si požičal meno mesta Tataouine a v krajine aj nakrúcal."
+    source: "https://www.pylcrow.com/deep-cuts/tatooine/; https://may4bewithyou.com/did-you-know-tatooine-was-named-after-a-real-city-in-tunisia-ty95/; https://www.fao.org/3/ca0212fr/CA0212FR.pdf"
+  - id: mapa-dubrovnik-hra-o-trony
+    type: map
+    map: europe
+    prompt: "Kde leží mesto, ktoré v seriáli Hra o tróny hralo hlavné mesto kráľovstva?"
+    place: "Dubrovník"
+    lat: 42.6403
+    lon: 18.1083
+    difficulty: 1
+    why: "Na juhu Chorvátska. Kráľovský hrad zo seriálu je v skutočnosti pevnosť Lovrijenac na skale nad morom."
+    source: "https://www.dallasnews.com/arts-entertainment/travel/2019/04/16/following-the-trail-of-thrones-on-croatia-s-dalmatian-coast/; https://travel.valamar.com/is-it-worth-going-on-a-game-of-thrones-tour-in-dubrovnik/; https://www.wikidata.org/wiki/Q1722"
+  - id: mapa-hobbiton
+    type: map
+    map: world
+    prompt: "Kde stojí Hobbiton, filmová dedinka hobitov?"
+    place: "Hobbiton"
+    lat: -37.8575
+    lon: 175.6797
+    difficulty: 2
+    why: "Na Novom Zélande v kraji Waikato. Filmári si to miesto vyhliadli z lietadla a hobitov nasťahovali na ovčiu farmu."
+    source: "https://www.hobbitontours.com/discover/our-story/; https://www.wikidata.org/wiki/Q18924400"

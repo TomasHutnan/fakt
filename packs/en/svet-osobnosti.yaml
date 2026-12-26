@@ -5,7 +5,7 @@ category: historia
 lang: en
 license: CC0-1.0
 adult: false
-version: 1
+version: 2
 questions:
   - id: leonardo-diela
     basis: "b5483d99"
@@ -874,3 +874,25 @@ questions:
       - { text: "Louis Pasteur", why: "He invented pasteurisation and a rabies vaccine." }
       - { text: "Robert Koch", why: "He identified the germ that causes tuberculosis." }
       - { text: "Marie Curie", why: "She discovered polonium and radium." }
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-freddie-mercury
+    basis: "b48990c9"
+    type: country
+    map: world
+    country: "TZ"
+    prompt: "In which present-day country was Freddie Mercury born?"
+    difficulty: 2
+    why: "Tanzania, on Africa’s Indian Ocean coast. He was born on Zanzibar, then a British protectorate, and only moved to England as a teenager."
+    source: "https://southasianbritain-prod.rit.bris.ac.uk/people/freddie-mercury; https://www.sahistory.org.za/dated-event/freddie-mercury-bulsara-singer-and-songwriter-born-zanzibar-africa; https://www.fao.org/3/i9836en/I9836EN.pdf"
+  - id: mapa-svata-helena
+    basis: "8d1a0bd9"
+    type: map
+    map: world
+    prompt: "Where is Saint Helena, the island of Napoleon's exile?"
+    place: "Saint Helena"
+    lat: -15.965
+    lon: -5.715
+    difficulty: 3
+    why: "In the South Atlantic, far off Africa. The island is British, but the house where Napoleon died now belongs to France."
+    source: "https://www.napoleon.org/en/magazine/places/island-of-st-helena/; https://www.sainthelena.gov.sh/st-helena-hosts-delegation-of-french-diplomats/; https://www.wikidata.org/wiki/Q34497"

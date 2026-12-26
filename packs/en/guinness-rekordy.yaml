@@ -4,7 +4,7 @@ description: "The tallest, oldest, fastest and most expensive: people, animals, 
 category: kultura
 lang: en
 adult: false
-version: 1
+version: 2
 questions:
   - id: najstarsi-ludia
     basis: "c32c2835"
@@ -561,3 +561,37 @@ questions:
       - { text: "China", why: "The Spring Temple Buddha was the tallest until 2018." }
       - { text: "United States", why: "Without its pedestal, the Statue of Liberty is about 46 metres." }
       - { text: "Brazil", why: "Christ the Redeemer in Rio is about 30 metres tall." }
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-najviac-ostrovov
+    basis: "e8eec9b2"
+    type: country
+    map: europe
+    country: "SE"
+    prompt: "Which country has the most islands in the world, going by official counts?"
+    difficulty: 2
+    asOf: "2026"
+    why: "Sweden, in northern Europe. It counted 267,570, including those in lakes and rivers, but fewer than a thousand have people living on them."
+    source: "https://www.scandinaviastandard.com/t-sweden-267570-islands-official-count/; https://www.islands.com/1912831/unexpected-europe-country-most-islands-sweden/; https://sweden.se/life/society/key-facts-about-sweden"
+  - id: mapa-najhlbsie-miesto
+    basis: "0076aaa4"
+    type: map
+    map: world
+    prompt: "Where is the deepest place in the ocean?"
+    place: "Challenger Deep"
+    lat: 11.3733
+    lon: 142.5917
+    difficulty: 1
+    why: "In the Pacific, south-west of Guam. The Challenger Deep is nearly 11 kilometres down, so leave the snorkel at home."
+    source: "https://oceanservice.noaa.gov/facts/oceandepth.html; https://www.wikidata.org/wiki/Q459173"
+  - id: mapa-tristan-da-cunha
+    basis: "cd3a7250"
+    type: map
+    map: world
+    prompt: "Where is Tristan da Cunha, the world's most remote inhabited island group?"
+    place: "Tristan da Cunha"
+    lat: -37.115
+    lon: -12.285
+    difficulty: 3
+    why: "In the middle of the South Atlantic. Only about 220 people live there and there is no airport, so visitors come by boat."
+    source: "https://www.tristandc.com/tour.php; https://www.tristandc.com/population.php; https://www.tristandc.com/visits.php; https://www.wikidata.org/wiki/Q2454241"

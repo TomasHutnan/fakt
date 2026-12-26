@@ -3,7 +3,7 @@ title: Šport vo svete
 description: Triatlon a päťboj, šach a hobbyhorsing, pravidlá a rozmery, olympiády a paralympiády, majstrovstvá sveta, Tour de France, Stanleyho pohár aj Super Bowl.
 category: sport
 lang: sk
-version: 5
+version: 6
 questions:
   # ---------------------------------------------------------------- PICK
   - id: triatlon-fakty
@@ -1042,3 +1042,23 @@ questions:
     source: https://www.horseandhound.co.uk/features/hobbyhorse-championships-791315
     note: "Ďalší zdroj: en.wikipedia.org/wiki/Hobby_horsing"
     tags: [hobbyhorsing]
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-tejo
+    type: country
+    map: world
+    country: "CO"
+    prompt: "V ktorej krajine je národným športom hádzanie kovového disku na terče s pušným prachom?"
+    difficulty: 3
+    why: "V Kolumbii medzi Tichým oceánom a Karibským morom. Hra sa volá tejo, národným športom je zo zákona a za presný hod sa odmeňuje výbuchom."
+    source: "https://colombia.justia.com/nacionales/leyes/ley-613-de-2000/gdoc/; https://www.radionacional.co/noticia/cultura/asi-se-juega-tejo-deporte-autoctono-colombia; https://www.fao.org/3/ca0572es/CA0572ES.pdf"
+  - id: mapa-le-mans
+    type: map
+    map: europe
+    prompt: "Kde sa jazdia slávne automobilové preteky 24 hodín Le Mans?"
+    place: "Le Mans"
+    lat: 47.9499
+    lon: 0.2075
+    difficulty: 2
+    why: "Vo Francúzsku juhozápadne od Paríža. Časť okruhu tvoria bežné cesty, po ktorých inokedy jazdia obyčajné autá."
+    source: "https://www.24h-lemans.com/en/news/why-is-the-24-hours-of-le-mans-run-on-public-roads-58347; https://www.wikidata.org/wiki/Q174090"

@@ -3,7 +3,7 @@ title: World geography
 description: Capitals, borders, rivers, mountains, flags, money and famous landmarks from around the world.
 category: zemepis
 lang: en
-version: 2
+version: 3
 omitted:
   exonyma-nemecke-mesta: about Slovak names of German cities
   staty-stan: "the option names themselves show which countries end in -stan, so there is nothing to guess"
@@ -1002,3 +1002,78 @@ questions:
     difficulty: 3
     why: "In the Indian Ocean, east of Madagascar. It was the only home of the dodo, until people turned up."
     source: "https://www.ebsco.com/research-starters/geography-and-cartography/mauritius; https://learningzone.oumnh.ox.ac.uk/dodo; https://www.wikidata.org/wiki/Q1027"
+  - id: krajina-moldavsko
+    basis: "589a4bc7"
+    type: country
+    map: europe
+    country: "MD"
+    prompt: "Where is Moldova?"
+    difficulty: 2
+    asOf: "2026"
+    why: "It is landlocked between Romania and Ukraine. The Mileștii Mici cellars hold over 1.5 million bottles of wine, enough for a Guinness record."
+    source: "https://www.fao.org/3/ca0329en/CA0329EN.pdf; https://www.nationalgeographic.com/travel/article/worlds-largest-wine-cellar; https://www.guinnessworldrecords.com/world-records/largest-wine-cellar-by-number-of-bottles"
+  - id: krajina-severne-macedonsko
+    basis: "80f35990"
+    type: country
+    map: europe
+    country: "MK"
+    prompt: "Where is North Macedonia?"
+    difficulty: 2
+    why: "It is in the Balkans, next to Albania and Greece. It shares Lake Ohrid, one of the oldest lakes on Earth."
+    source: "https://science.nasa.gov/earth/earth-observatory/a-pair-of-ancient-lakes-150360; https://www.bbc.com/news/world-europe-17550407"
+  - id: krajina-litva
+    basis: "e5b54368"
+    type: country
+    map: europe
+    country: "LT"
+    prompt: "Where is Lithuania?"
+    difficulty: 2
+    why: "It is on the Baltic Sea between Latvia and Poland. More than 100,000 crosses and other religious objects cover the Hill of Crosses near Šiauliai."
+    source: "https://www.fao.org/3/ca0328en/CA0328EN.pdf; https://www.nationalgeographic.com/travel/article/things-to-do-hill-of-crosses-religious-tourism"
+  - id: krajina-laos
+    basis: "5f2a181a"
+    type: country
+    map: world
+    country: "LA"
+    prompt: "Where is Laos?"
+    difficulty: 2
+    why: "It is landlocked in Southeast Asia between Thailand and Vietnam. Its Plain of Jars has stone jars up to nearly three metres tall."
+    source: "https://www.fao.org/3/ca0397en/CA0397EN.pdf; https://archaeology.org/issues/online/features/plain-of-jars/"
+  - id: krajina-paraguaj
+    basis: "e01a1642"
+    type: country
+    map: world
+    country: "PY"
+    prompt: "Where is Paraguay?"
+    difficulty: 2
+    asOf: "2026"
+    why: "It is landlocked in South America between Brazil, Argentina and Bolivia. Its flag has a different emblem on each side, so drawing it means drawing two."
+    source: "https://www.fao.org/3/ca0443es/CA0443ES.pdf; https://www.crwflags.com/fotw/flags/py.html"
+  - id: krajina-kirgizsko
+    basis: "dfffb14c"
+    type: country
+    map: world
+    country: "KG"
+    prompt: "Where is Kyrgyzstan?"
+    difficulty: 3
+    why: "It is in Central Asia between Kazakhstan and China. Its salty mountain lake Issyk-Kul usually stays ice-free in winter, and its name means “warm lake”."
+    source: "https://www.fao.org/3/ca0367en/CA0367EN.pdf; https://www.copernicus.eu/en/media/image-day-gallery/extreme-cold-weather-freezes-issyk-kul-lake"
+  - id: krajina-papua-nova-guinea
+    basis: "ebcad519"
+    type: country
+    map: world
+    country: "PG"
+    prompt: "Where is Papua New Guinea?"
+    difficulty: 1
+    asOf: "2026"
+    why: "It lies north of Australia, on the eastern half of New Guinea and nearby islands. It has over 850 indigenous languages, so an interpreter comes in handy."
+    source: "https://www.worldbank.org/en/country/png/overview; https://www.fao.org/3/ca0404en/CA0404EN.pdf"
+  - id: krajina-nikaragua
+    basis: "a7d5680b"
+    type: country
+    map: world
+    country: "NI"
+    prompt: "Where is Nicaragua?"
+    difficulty: 3
+    why: "It is in Central America between Honduras and Costa Rica. Bull sharks can reach Lake Nicaragua from the sea by river."
+    source: "https://www.fao.org/3/ca0421es/CA0421ES.pdf; https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bull-shark/"

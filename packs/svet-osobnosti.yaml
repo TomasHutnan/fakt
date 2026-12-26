@@ -5,7 +5,7 @@ category: historia
 lang: sk
 license: CC0-1.0
 adult: false
-version: 4
+version: 5
 questions:
   # ================================================================ PICK
   - id: leonardo-diela
@@ -621,3 +621,23 @@ questions:
       - { text: Louis Pasteur, why: "Vynašiel pasterizáciu a vakcínu proti besnote." }
       - { text: Robert Koch, why: "Objavil pôvodcu tuberkulózy." }
       - { text: Maria Curieová-Skłodowská, why: "Objavila polónium a rádium." }
+
+  # ---------------------------------------------------------------- map
+  - id: krajina-freddie-mercury
+    type: country
+    map: world
+    country: "TZ"
+    prompt: "V ktorej dnešnej krajine sa narodil Freddie Mercury?"
+    difficulty: 2
+    why: "V Tanzánii na východe Afriky pri Indickom oceáne. Prišiel na svet na ostrove Zanzibar, vtedy britskom protektoráte, a do Anglicka sa presťahoval až ako tínedžer."
+    source: "https://southasianbritain-prod.rit.bris.ac.uk/people/freddie-mercury; https://www.sahistory.org.za/dated-event/freddie-mercury-bulsara-singer-and-songwriter-born-zanzibar-africa; https://www.fao.org/3/i9836en/I9836EN.pdf"
+  - id: mapa-svata-helena
+    type: map
+    map: world
+    prompt: "Kde leží Svätá Helena, ostrov Napoleonovho vyhnanstva?"
+    place: "Svätá Helena"
+    lat: -15.965
+    lon: -5.715
+    difficulty: 3
+    why: "V južnom Atlantiku ďaleko od Afriky. Ostrov je britský, ale dom, v ktorom Napoleon dožil, dnes patrí Francúzsku."
+    source: "https://www.napoleon.org/en/magazine/places/island-of-st-helena/; https://www.sainthelena.gov.sh/st-helena-hosts-delegation-of-french-diplomats/; https://www.wikidata.org/wiki/Q34497"

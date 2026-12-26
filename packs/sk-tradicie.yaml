@@ -5,7 +5,7 @@ category: tradicie
 lang: sk
 license: CC0-1.0
 adult: false
-version: 2
+version: 3
 questions:
   # ---------------------------------------------------------------- pick
   - id: vianoce-stedry-vecer
@@ -639,3 +639,15 @@ questions:
         why: Český architekt, s obnovou Čičmian po požiari nie je spájaný.
       - text: Emil Belluš
         why: Slovenský architekt, s obnovou Čičmian po požiari nie je spájaný.
+
+  # ---------------------------------------------------------------- map
+  - id: mapa-vychodna
+    type: map
+    map: slovakia
+    prompt: "Kde sa koná folklórny festival Východná?"
+    place: "Východná"
+    lat: 49.0586
+    lon: 19.8892
+    difficulty: 2
+    why: "Na hornom Liptove pod Tatrami. Prvý amfiteáter pre folklórne slávnosti tu postavili už v roku 1954."
+    source: "https://festivalvychodna.sk/en; https://www.teraz.sk/kultura/folklorny-festival-vychodna-vyrocie/85056-clanok.html; https://www.wikidata.org/wiki/Q1091679"
