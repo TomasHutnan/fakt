@@ -1,0 +1,619 @@
+id: svet-preslapy
+title: Famous blunders
+description: "Ships that sank before leaving the harbour, space probes lost to unit mix-ups, airports without planes and products nobody wanted – all documented."
+category: spolocnost
+lang: en
+license: CC0-1.0
+adult: false
+version: 1
+questions:
+  - id: preslapy-softver
+    basis: "737252cc"
+    type: pick
+    prompt: "Which of these accidents were caused by an error in software or in a guidance program?"
+    difficulty: 2
+    tags: [vesmír, technika]
+    source: "https://en.wikipedia.org/wiki/Ariane_flight_V88 https://en.wikipedia.org/wiki/Mariner_1 https://en.wikipedia.org/wiki/Schiaparelli_EDM https://en.wikipedia.org/wiki/Hubble_Space_Telescope https://en.wikipedia.org/wiki/Genesis_(spacecraft) https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa https://en.wikipedia.org/wiki/20_Fenchurch_Street https://en.wikipedia.org/wiki/Lake_Peigneur https://www.npr.org/sections/thetwo-way/2014/05/22/314888843/too-beaucoup-france-s-new-trains-are-wider-than-its-platforms https://en.wikipedia.org/wiki/Ciudad_Real_Central_Airport"
+    correct:
+      - { text: "The explosion of the Ariane 5 rocket on its first flight (1996)", why: "A conversion from a 64-bit number to a 16-bit one overflowed in code carried over from Ariane 4." }
+      - { text: "The destruction of the Mariner 1 probe (1962)", why: "A single overbar was missing from the handwritten mathematical specification of the guidance system; Arthur C. Clarke called it “the most expensive hyphen in history”." }
+      - { text: "The crash of the Schiaparelli lander on Mars (2016)", why: "A calculation briefly showed a negative altitude, so it acted as if it had already landed – in fact it was 3.7 km above the surface." }
+    wrong:
+      - { text: "The blurred pictures from the Hubble Space Telescope", why: "The mirror was ground precisely, but to the wrong shape: one element in the testing device was out of place by 1.3 mm." }
+      - { text: "The parachute of the Genesis capsule failing to open (2004)", why: "The parachute switches were fitted the wrong way round because of a faulty drawing – a hardware error, not a program error." }
+      - { text: "The tilt of the Leaning Tower of Pisa", why: "The tilt is down to soft ground and foundations only about three metres deep." }
+      - { text: "Car parts melting beneath London's Walkie-Talkie skyscraper", why: "The curved glass front focused the sun's rays onto the street." }
+      - { text: "The disappearance of Lake Peigneur in Louisiana (1980)", why: "An oil rig's drill broke through the roof of a salt mine under the lake and the water poured in." }
+      - { text: "French trains being wider than the platforms (2014)", why: "The railways were given incomplete measurements: the data covered only platforms less than 30 years old." }
+      - { text: "The failure of Ciudad Real airport in Spain", why: "Its operator went bankrupt in 2012, when the last airline left." }
+
+  - id: preslapy-jednotky
+    basis: "0ef72c75"
+    type: pick
+    prompt: "In which of these blunders did a mix-up of units or differing measuring systems play the main role?"
+    difficulty: 2
+    tags: [technika, jednotky]
+    source: "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter https://en.wikipedia.org/wiki/Gimli_Glider https://en.wikipedia.org/wiki/Laufenburg,_Germany https://www.thelocal.com/20100903/29599 https://en.wikipedia.org/wiki/Ariane_flight_V88 https://en.wikipedia.org/wiki/Hubble_Space_Telescope https://en.wikipedia.org/wiki/Millennium_Bridge,_London https://www.npr.org/sections/thetwo-way/2014/05/22/314888843/too-beaucoup-france-s-new-trains-are-wider-than-its-platforms https://en.wikipedia.org/wiki/S-80_Plus-class_submarine https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa https://en.wikipedia.org/wiki/Castell%C3%B3n%E2%80%93Costa_Azahar_Airport"
+    correct:
+      - { text: "The loss of the Mars Climate Orbiter probe (1999)", why: "One program calculated thruster impulse in pound-force seconds, the other expected newton-seconds." }
+      - { text: "A Boeing 767 running out of fuel in mid-air in 1983", why: "The fuel was converted using a density in pounds per litre instead of kilograms per litre; the tanks held only 45% of what was needed." }
+      - { text: "A bridge over the Rhine at Laufenburg whose two halves did not meet (2003)", why: "Germany measures height above sea level from the North Sea, Switzerland from the Mediterranean; the known 27 cm difference was doubled to 54 cm by mistake." }
+    wrong:
+      - { text: "The explosion of the Ariane 5 rocket (1996)", why: "A number did not fit into a 16-bit variable; the units were fine." }
+      - { text: "The wrongly ground mirror of the Hubble Space Telescope", why: "The fault came from badly assembled testing optics, with one element out of place by 1.3 mm." }
+      - { text: "The swaying of London's Millennium Bridge", why: "Walkers set the bridge rocking by unknowingly falling into step with its movement." }
+      - { text: "French trains being wider than the platforms", why: "The data on the platforms was incomplete, not in the wrong units." }
+      - { text: "Spain's overweight S-80 submarines", why: "The designers got the weight wrong by about 100 tonnes; units had nothing to do with it." }
+      - { text: "The Leaning Tower of Pisa", why: "The tilt is down to soft ground and shallow foundations." }
+      - { text: "Castellón airport, which stood without planes for years", why: "It was opened in 2011 with no airlines and no licence to operate." }
+
+  - id: preslapy-vasa
+    basis: "a1e1413d"
+    type: pick
+    prompt: "Which statements about the Swedish warship Vasa are true?"
+    difficulty: 2
+    tags: [lode, história]
+    source: "https://www.vasamuseet.se/en/explore/vasa-history/disaster; https://www.vasamuseet.se/en/explore/vasa-history/inquest; https://www.vasamuseet.se/en/explore/vasa-history/salvage; https://www.vasamuseet.se/en/explore/vasa-history/timeline; https://theworld.org/stories/2013/08/15/new-clues-emerge-centuries-old-swedish-shipwreck; https://en.wikipedia.org/wiki/Vasa_(ship)"
+    correct:
+      - { text: "It sank on its maiden voyage in 1628", why: "It set sail on 10 August 1628 and sank while still in Stockholm harbour." }
+      - { text: "During a stability test, 30 men ran back and forth across its deck", why: "The test was stopped after only a few runs because the vice-admiral feared the ship would capsize at the quay – and it was still sent to sea." }
+      - { text: "Water got in through the open gun ports", why: "A stronger gust of wind made it heel until the lower gun ports went under water." }
+      - { text: "It was raised from the seabed in 1961", why: "It had lain on the bottom for 333 years and survived almost whole." }
+      - { text: "In the end nobody was punished for the sinking", why: "The inquiry before a tribunal of the Privy Council and the Admiralty ended without any punishment." }
+      - { text: "The builders used rulers with feet of different lengths", why: "Four rulers were found: two in Swedish feet, two in Amsterdam feet." }
+    wrong:
+      - { text: "Polish ships sank it in a battle", why: "It sank on its own, a few minutes after meeting a stronger wind, with no enemy in sight." }
+      - { text: "King Gustavus Adolphus was on board", why: "The king was busy with the war against Poland and Lithuania and was waiting impatiently for the ship to set sail." }
+      - { text: "The wreck still lies on the seabed", why: "It stands in the Vasa Museum in Stockholm, almost completely preserved." }
+      - { text: "It sank in the harbour of Gothenburg", why: "It sank in Stockholm, where it was also built." }
+      - { text: "None of its bronze cannons were found until 1961", why: "Divers with a diving bell had recovered almost all of them back in 1663–1665." }
+
+  - id: preslapy-pisa
+    basis: "6ccfad73"
+    type: pick
+    prompt: "Which statements about the Leaning Tower of Pisa are true?"
+    difficulty: 1
+    tags: [stavby, taliansko]
+    source: "https://www.cnn.com/2001/WORLD/europe/12/15/pisa.tower/; https://practical.engineering/blog/2023/12/19/how-engineers-straightened-the-leaning-tower-of-pisa; https://pisa.guide/en/leaning-tower-of-pisa-history-and-facts/; https://research-information.bris.ac.uk/en/publications/leaning-tower-of-pisa-recent-advances-on-dynamic-response-and-soi/; https://www.cnn.com/travel/article/leaning-tower-of-pisa-tilt-scli-intl/index.html; https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+    correct:
+      - { text: "It started to lean while it was still being built", why: "Work stopped in 1178, when the tower was about a third of its height – and already leaning." }
+      - { text: "Its foundations are only about three metres deep", why: "And in soft, unstable ground – the design was flawed from the start." }
+      - { text: "It is slightly curved", why: "The builders made the upper floors taller on one side to make up for the tilt." }
+      - { text: "It is the bell tower of a cathedral", why: "The bell chamber on top was not added until 1372." }
+      - { text: "It was closed to the public in 1990", why: "It reopened in December 2001 after a decade of work to stabilise it." }
+      - { text: "The tilt was reduced by removing soil from under the higher side", why: "About 70 tonnes of soil in all." }
+      - { text: "The soft ground protects it from earthquakes", why: "According to a 2018 study, the soil stops the tower resonating with the shaking of the ground." }
+    wrong:
+      - { text: "It began to lean after bombing in the Second World War", why: "It had been leaning since the 12th century." }
+      - { text: "After the repairs it stands perfectly straight", why: "The tilt was reduced by only about half a degree (40 cm at the top); the tower still leans." }
+      - { text: "An earthquake caused the tilt", why: "The tilt is down to soft ground; the tower has in fact survived earthquakes." }
+      - { text: "A concrete block was built next to it as a counterweight", why: "The counterweight was made of lead – hundreds of tonnes of ingots, removed once the tower was stable." }
+      - { text: "The tilt now grows year after year", why: "After the work of 1993–2001, the tilt has in fact been slowly decreasing." }
+
+  - id: preslapy-mosty
+    basis: "86f95e28"
+    type: pick
+    prompt: "Which statements about London's Millennium Bridge and America's Tacoma Narrows Bridge are true?"
+    difficulty: 1
+    tags: [stavby, mosty]
+    source: "https://www.citybridgefoundation.org.uk/news-and-blog/its-25-up-for-londons-iconic-millennium-bridge; https://www.sciencedaily.com/releases/2005/11/051103080801.htm; https://www.wsdot.wa.gov/tnbhistory/collapse.htm; https://www.wsdot.wa.gov/tnbhistory/; https://www.historylink.org/file/5048; http://news.bbc.co.uk/2/hi/uk_news/741512.stm; https://en.wikipedia.org/wiki/Millennium_Bridge,_London; https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+    correct:
+      - { text: "The Millennium Bridge had to be closed within three days of opening", why: "It opened on Saturday 10 June 2000; Londoners started calling it the Wobbly Bridge." }
+      - { text: "The Millennium Bridge was set swaying by the walkers themselves", why: "Without realising it, they fell into step with the sway and made it even bigger." }
+      - { text: "Dozens of dampers calmed the Millennium Bridge", why: "About 90 dampers were fitted and the bridge was closed for over a year." }
+      - { text: "The Tacoma Narrows Bridge collapsed in the same year it opened", why: "It opened on 1 July 1940 and collapsed on 7 November 1940." }
+      - { text: "The Tacoma bridge was nicknamed Galloping Gertie", why: "It was already rippling while being finished, and on the night after the opening it began to gallop." }
+      - { text: "The only one to die in the Tacoma bridge collapse was a dog", why: "Tubby the dog stayed in a car in the middle of the bridge; he bit his would-be rescuer and could not be saved." }
+    wrong:
+      - { text: "A hurricane destroyed the Tacoma bridge", why: "A wind of about 68 km/h was enough to set the bridge twisting." }
+      - { text: "The Millennium Bridge had to be demolished and built again", why: "It was fixed with dampers and reopened in February 2002." }
+      - { text: "The Millennium Bridge also carries cars", why: "It is a steel suspension footbridge for pedestrians only." }
+      - { text: "No new bridge was ever built on the site of the Tacoma bridge", why: "A new bridge opened at the same spot in 1950." }
+      - { text: "The Millennium Bridge opened exactly on schedule", why: "It opened on 10 June 2000, about a month late." }
+
+  - id: preslapy-produkty
+    basis: "58d9856c"
+    type: pick
+    prompt: "Which statements about products that flopped are true?"
+    difficulty: 2
+    tags: [výrobky, technika]
+    source: "https://www.gsmarena.com/flashback_androids_homely_cousin_dies_twice_at_the_hands_of_microsoft_and_verizon-news-44863.php; https://variety.com/2020/digital/news/quibi-officially-shuts-down-1234842926/; https://www.engadget.com/2242784/nintendo-most-unsuccessful-console-not-gamecube-wii-u/; https://www.lanemotormuseum.org/collection/bicycles/item/sinclair-c5-1985/; https://fortune.com/2015/09/09/amazon-killing-fire-phone/; https://fortune.com/2017/04/19/juicero-investors-hands/; https://www.motorcities.org/story-of-the-week/2015/the-rise-and-fall-of-the-1960-edsel-ford; https://www.theregister.com/2009/11/02/nokia_n_gage_closure/; https://blog.google/innovation-and-ai/technology/safety-security/project-strobe/; https://bgr.com/2328039/why-microsoft-zune-discontinued; https://en.wikipedia.org/wiki/Microsoft_Kin"
+    correct:
+      - { text: "Microsoft pulled its Kin phones from sale in the same year it launched them", why: "They were on sale for only 48 days." }
+      - { text: "The streaming service Quibi raised 1.75 billion dollars from investors", why: "It launched in April 2020 and shut down in December 2020." }
+      - { text: "The Nintendo Virtual Boy showed games only in red and black", why: "It never reached Europe, and Nintendo quietly withdrew it after a few months." }
+      - { text: "The Sinclair C5 electric vehicle had a top speed of 24 km/h", why: "Because it was so slow, you could drive it without a driving licence." }
+      - { text: "Amazon took a 170 million dollar write-down over its Fire Phone", why: "In August 2015 the last units sold out and Amazon made no more." }
+      - { text: "The juice packs for the Juicero press could also be squeezed by hand", why: "Bloomberg showed this in April 2017; even some investors had not known." }
+      - { text: "Edsel was a Ford car brand", why: "Ford scrapped it in November 1959, less than two and a half years after launching it." }
+    wrong:
+      - { text: "Apple made the Kin phones", why: "They were Microsoft phones, made by Sharp and sold by Verizon." }
+      - { text: "Quibi lasted more than three years", why: "It shut down after less than eight months." }
+      - { text: "The Virtual Boy sold more than 10 million units", why: "It sold only about 770,000 units – the fewest of any Nintendo console." }
+      - { text: "The Sinclair C5 ran on petrol", why: "It was electric and ran on a battery." }
+      - { text: "Sony made the Zune music player", why: "Microsoft sold the Zune from 2006 and stopped making it in 2011." }
+      - { text: "Samsung made the N-Gage gaming phone", why: "Nokia made it; it hoped to sell 6 million and sold only about 2 million." }
+      - { text: "The Google+ social network was closed after one year", why: "Google did not close it until 2019, although 90% of sessions on it lasted less than five seconds." }
+
+  - id: preslapy-new-coke
+    basis: "515db394"
+    type: pick
+    prompt: "In 1985 Coca-Cola replaced its recipe with a new one, New Coke. Which statements about this are true?"
+    difficulty: 1
+    tags: [výrobky, reklama]
+    source: "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever; https://www.coca-colacompany.com/about-us/history/coke-history-1985-new-coke-and-stranger-things; https://en.wikipedia.org/wiki/New_Coke"
+    correct:
+      - { text: "In blind tests, people liked it better than the original", why: "Coca-Cola chose it after tests with almost 200,000 people." }
+      - { text: "The original recipe returned that same year", why: "Under the name Coca-Cola Classic; the return was announced on 11 July 1985." }
+      - { text: "The consumer hotline was getting more than 1,500 calls a day", why: "Before the change it had been around 400." }
+      - { text: "New Coke was later sold as Coke II", why: "It was later renamed Coke II; today it is no longer sold in the USA." }
+      - { text: "In 2019 it briefly came back because of the series Stranger Things", why: "It was a limited promotional tie-in with Netflix." }
+    wrong:
+      - { text: "The change came in the year of Coca-Cola's 100th birthday", why: "It was a year earlier: the drink was created in 1886 and marked its centenary in 1986." }
+      - { text: "People already disliked it in the tests", why: "On the contrary, it clearly won the tests – the problem was not the taste but the change." }
+      - { text: "The original recipe did not come back for five years", why: "It came back after less than three months." }
+      - { text: "New Coke was a Pepsi product", why: "It was Coca-Cola's own move." }
+      - { text: "New Coke vanished from shops as soon as the original Coca-Cola returned", why: "It stayed on sale alongside Classic and later as Coke II." }
+
+  - id: preslapy-ber
+    basis: "b1f0b27d"
+    type: pick
+    prompt: "Which statements about Berlin's new airport, BER, are true?"
+    difficulty: 1
+    tags: [letiská, nemecko]
+    source: "https://www.airport-technology.com/features/berlin-brandenburg-construction-timeline/; https://www.bundesregierung.de/breg-en/service/archive/ber-opens-1806626; https://corporate.berlin-airport.de/en/company-media/history/berlin-brandenburg-airport.html; https://en.wikipedia.org/wiki/Berlin_Brandenburg_Airport"
+    correct:
+      - { text: "It was originally due to open in 2011", why: "The plan was to open in October 2011." }
+      - { text: "It finally opened in October 2020", why: "On 31 October 2020, in the middle of the pandemic." }
+      - { text: "The biggest problem was the fire protection system", why: "Fire protection was the main cause of the delays." }
+      - { text: "An inspection found more than 20,000 faults in the fire alarms and emergency lighting alone", why: "All of them had to be fixed before the airport could open." }
+      - { text: "The second terminal did not open until 2022", why: "Because of the pandemic, it was opened on 24 March 2022." }
+      - { text: "Tegel airport was closed after BER opened", why: "The last airlines had moved out of Tegel by 8 November 2020." }
+    wrong:
+      - { text: "BER was built on the site of Tempelhof airport", why: "Tempelhof is no longer an airport; BER stands next to the former Schönefeld airport." }
+      - { text: "Construction cost less than planned", why: "The first building phase cost about 5.9 billion euros and the work dragged on for years." }
+      - { text: "BER opened in 2012 and was closed again straight away", why: "The opening planned for June 2012 was called off on 8 May 2012; the first flights did not come until 2020." }
+      - { text: "Tegel airport still operates alongside BER", why: "Tegel closed in November 2020, when all the airlines moved to BER." }
+
+  - id: preslapy-bizarne
+    basis: "1df3438c"
+    type: pick
+    prompt: "Which of these bizarre stories really happened?"
+    difficulty: 1
+    tags: [kuriozity]
+    source: "https://edition.cnn.com/2013/09/03/world/europe/uk-london-building-melts-car; https://www.evergreenmuseum.org/exhibit/the-spruce-goose/; https://www.futura-sciences.com/en/in-1980-a-texaco-crew-drilling-in-louisianas-lake-peigneur-punched-into-a-salt-mine-below-within-hours-the-whole-lake-drained-into-it-and-all-55-miners-got-out-alive_903751/; https://en.wikipedia.org/wiki/20_Fenchurch_Street https://en.wikipedia.org/wiki/Hughes_H-4_Hercules https://en.wikipedia.org/wiki/Lake_Peigneur https://telex.hu/english/2023/05/08/the-canopy-walkway-without-a-canopy-built-from-eu-funds https://en.wikipedia.org/wiki/Genesis_(spacecraft)"
+    correct:
+      - { text: "Sunlight reflected off a London skyscraper melted parts of a parked car", why: "The owner was paid £946 for repairs; people started calling the building the Walkie-Scorchie." }
+      - { text: "A journalist fried an egg in a pan on the pavement below the Walkie-Talkie skyscraper", why: "The beam reflected off the building was up to six times stronger than direct sunlight." }
+      - { text: "The giant wooden aircraft Spruce Goose took off only once", why: "In 1947 it flew for less than a minute, just above the water of a harbour." }
+      - { text: "A whole lake in Louisiana drained into a salt mine", why: "In 1980 a drill pierced the roof of the mine; the backflow created a 50-metre waterfall." }
+      - { text: "Hungary used EU funds to build a treetop walkway with no trees around it", why: "The forest near the village of Nyírmártonfalva was felled in 2022; the mayor promised to replant it." }
+      - { text: "A helicopter was supposed to catch a capsule with samples from the Sun in mid-air", why: "That was the plan for the Genesis mission, but the parachute did not open and in 2004 the capsule crashed into the Utah desert." }
+    wrong:
+      - { text: "The Walkie-Talkie skyscraper won a prize for the best new building", why: "Quite the opposite: in 2015 it received the Carbuncle Cup for the worst new building in Britain." }
+      - { text: "Dozens of people died when Lake Peigneur drained", why: "Not a single person died; three dogs did." }
+      - { text: "Lake Peigneur has stayed dry ever since", why: "It filled up again, this time with salt water from a canal and a coastal bay." }
+      - { text: "The Spruce Goose flew across the Atlantic", why: "It flew only a short way over Long Beach harbour." }
+      - { text: "None of the 11 barges swallowed by Lake Peigneur was ever seen again", why: "Nine of the eleven popped back up to the surface a few days later." }
+
+  - id: preslapy-hubble
+    basis: "6d207227"
+    type: pick
+    prompt: "Which statements about the flaw in the Hubble Space Telescope are true?"
+    difficulty: 2
+    tags: [vesmír]
+    source: "https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/; https://arxiv.org/pdf/1203.0002; https://airandspace.si.edu/collection-objects/mirror-primary-backup-hubble-space-telescope/nasm_A20010288000; https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+    correct:
+      - { text: "The mirror was too flat at its edge", why: "By about 0.003 mm (according to NASA) – enough to blur the image." }
+      - { text: "The mirror was ground very precisely, but to the wrong shape", why: "That is why it could be corrected like eyesight: with “glasses” that had the same error in reverse." }
+      - { text: "The flaw was caused by a badly assembled testing device", why: "One of its elements was out of place by 1.3 mm." }
+      - { text: "Astronauts carried out the repair in 1993", why: "The space shuttle mission STS-61 installed the COSTAR corrective optics." }
+      - { text: "Kodak made a backup mirror", why: "It never flew and is now on display at the National Air and Space Museum." }
+    wrong:
+      - { text: "Astronauts replaced the mirror in orbit", why: "It could not be swapped in orbit, so the telescope got corrective optics." }
+      - { text: "The telescope was brought back to Earth for repair", why: "That would have been too expensive and slow." }
+      - { text: "The mirror was off by several millimetres", why: "The error was only a few thousandths of a millimetre, a thousand times smaller." }
+      - { text: "A Russian rocket launched Hubble", why: "The space shuttle Discovery carried it up on 24 April 1990." }
+      - { text: "The flaw was not fixed until 2009", why: "The first servicing mission, STS-61, fixed it back in December 1993." }
+
+  - id: preslapy-rozpocty
+    basis: "557a6bff"
+    type: pick
+    prompt: "Which statements about over-budget and unfinished construction projects are true?"
+    difficulty: 2
+    tags: [stavby, peniaze]
+    source: "https://www.abc.net.au/news/2013-10-20/40-years-of-the-sydney-opera-house/5025816; https://mhnsw.au/utzon-v-the-minister/; https://www.archdaily.com/111869/ad-classics-the-scottish-parliament-enric-miralles; https://www.cbc.ca/news/canada/montreal/quebec-s-big-owe-stadium-debt-is-over-1.602530; https://www.dezeen.com/2017/04/07/garden-bridge-thomas-heatherwick-margaret-hodge-review-sadiq-khan-london-uk-news/; https://en.wikipedia.org/wiki/Sydney_Opera_House"
+    correct:
+      - { text: "According to a 1957 estimate, the Sydney Opera House was to cost 7 million Australian dollars", why: "It ended up costing 102 million and was finished in 1973." }
+      - { text: "The often-quoted first estimate for the Scottish Parliament building was 40 million pounds", why: "The final bill was about 414 million pounds, but the 40 million was an estimate for an office building without the land, not for this building." }
+      - { text: "Montreal spent three whole decades paying off its 1976 Olympic Stadium", why: "The last payment came in mid-November 2006; because of its cost, the stadium was nicknamed the Big Owe." }
+      - { text: "Smokers chipped in to pay for Montreal's Olympic Stadium", why: "It was paid off with a special tobacco tax; a 2006 smoking ban slowed the payments." }
+      - { text: "Tens of millions of pounds of public money went on London's Garden Bridge although it was never built", why: "By April 2017 it was 37.4 million pounds; meanwhile the cost estimate had jumped from 60 million to over 200 million." }
+    wrong:
+      - { text: "The Sydney Opera House was completed by its designer, Jørn Utzon", why: "Utzon resigned in 1966 and an Australian team finished the building." }
+      - { text: "The Garden Bridge now links the two banks of the Thames", why: "The footbridge was never built." }
+      - { text: "The Scottish Parliament has been meeting in its own building since 1999", why: "Until 2004 it met in the Church of Scotland's assembly hall on the Mound." }
+      - { text: "The roof of Montreal's Olympic Stadium was finished in time for the Games", why: "The roof was not added until about ten years after the stadium opened." }
+      - { text: "The Sydney Opera House ended up costing twice the estimate", why: "It cost almost 15 times as much: 102 million instead of 7." }
+
+  - id: preslapy-prilezitosti
+    basis: "ffec47d1"
+    type: pick
+    prompt: "Which statements about missed opportunities are true?"
+    difficulty: 1
+    tags: [hudba, biznis]
+    asOf: "2026-11"
+    source: "https://www.beatlesbible.com/1962/01/01/recording-decca-audition/; https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-digital-revolution/1975-the-invention/; https://www.financierworldwide.com/eastman-kodak-finally-exits-bankruptcy; https://www.cnbc.com/make-it/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html; https://en.wikipedia.org/wiki/Decca_audition; https://en.wikipedia.org/wiki/Steven_Sasson"
+    correct:
+      - { text: "The record company Decca turned down the Beatles after an audition in 1962", why: "The audition was on 1 January 1962; the Beatles recorded 15 songs at it." }
+      - { text: "Decca later signed the Rolling Stones", why: "Dick Rowe signed them on George Harrison's recommendation." }
+      - { text: "A Kodak engineer built the first digital camera", why: "Steven Sasson built it in 1975." }
+      - { text: "Kodak filed for bankruptcy protection in 2012", why: "The proceedings began in January 2012 and it came out of them in 2013." }
+      - { text: "Blockbuster had the chance to buy Netflix for 50 million dollars in 2000", why: "It turned the offer down, and itself filed for bankruptcy protection in 2010." }
+      - { text: "The last Blockbuster shop in the world is in Oregon", why: "The only one still open is in the city of Bend." }
+    wrong:
+      - { text: "Ringo Starr played the drums at the Decca audition", why: "Pete Best was still the drummer then." }
+      - { text: "The Beatles' Decca audition was held in Liverpool", why: "It was at Decca's studio in West Hampstead, London." }
+      - { text: "The first digital camera saved pictures to a floppy disk", why: "It saved them to an audio cassette." }
+      - { text: "Blockbuster bought Netflix in 2000", why: "It turned the offer down – and Netflix later outgrew it." }
+      - { text: "The first digital camera had a resolution of 1 megapixel", why: "It had 100 × 100 pixels, or 0.01 megapixels." }
+
+  - id: preslapy-vlaky-ponorky
+    basis: "ba9f0ed0"
+    type: pick
+    prompt: "Which statements about French trains and Spanish submarines are true?"
+    difficulty: 2
+    tags: [doprava, technika]
+    source: "https://www.npr.org/sections/thetwo-way/2014/05/22/314888843/too-beaucoup-france-s-new-trains-are-wider-than-its-platforms https://en.wikipedia.org/wiki/S-80_Plus-class_submarine"
+    correct:
+      - { text: "New French regional trains were a few centimetres too wide for old platforms", why: "The satirical weekly Le Canard enchaîné revealed the problem in 2014." }
+      - { text: "About 1,300 platforms had to be altered in France", why: "The track operator had sent the measurements only for platforms less than 30 years old." }
+      - { text: "Spain's S-80 submarines came out about 100 tonnes too heavy", why: "For a submarine, that is more than enough to make it sink unless it is changed." }
+      - { text: "The S-80 submarines had to be lengthened by about 10 metres", why: "A longer hull made up for the excess weight." }
+      - { text: "The S-80 submarines are being built by a state-owned shipyard in Cartagena", why: "The company Navantia is building four of them for the Spanish navy." }
+    wrong:
+      - { text: "The French trains were too tall for the tunnels", why: "The problem was their width at the platforms." }
+      - { text: "The French trains were half a metre too wide", why: "Only by a few centimetres." }
+      - { text: "The S-80 submarines were too light and could not dive", why: "On the contrary, they were too heavy." }
+      - { text: "Spain cancelled the S-80 project", why: "The first submarine, Isaac Peral, was launched in 2021." }
+      - { text: "The French trains had to be returned to the manufacturer", why: "The trains stayed; it was the platforms that were rebuilt." }
+
+  - id: preslapy-pepsi
+    basis: "8f1f53fc"
+    adapted: "The prompt and options say military aircraft instead of Harrier jet, which would answer the Apache option."
+    type: pick
+    prompt: "A 1996 Pepsi advert showed that collecting Pepsi Points could get you a military aircraft. Which statements about the case are true?"
+    difficulty: 2
+    tags: [reklama, súd]
+    source: "https://www.cbsnews.com/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet/; https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc."
+    correct:
+      - { text: "Extra points could be bought for 10 cents each", why: "A 21-year-old student noticed this and raised 700,000 dollars from investors." }
+      - { text: "The case ended up in court", why: "The court ruled that no reasonable person could have taken the offer seriously." }
+      - { text: "Pepsi said the advert was just a joke", why: "Its spokesman said that tens of millions of people “saw the spot, got the joke and laughed”." }
+      - { text: "Pepsi later changed the advert and raised the price of the aircraft", why: "In the new version it cost 700 million points." }
+      - { text: "Netflix made a documentary series about the case", why: "Pepsi, Where's My Jet? came out in 2022." }
+    wrong:
+      - { text: "The student got the aircraft in the end", why: "Pepsi refused and the court sided with the company." }
+      - { text: "The points could only be exchanged for drinks", why: "They could also be swapped for things like T-shirts and leather jackets." }
+      - { text: "The case was heard in London", why: "It was heard by a US federal court." }
+      - { text: "The advert offered an Apache helicopter", why: "It was a Harrier jet, which can take off vertically." }
+      - { text: "An appeals court overturned the ruling", why: "It upheld it." }
+
+  - id: preslapy-britania
+    basis: "250398b5"
+    type: pick
+    prompt: "Which of these blunders happened in the United Kingdom?"
+    difficulty: 1
+    tags: [geografia]
+    source: "https://www.beatlesbible.com/1962/01/01/recording-decca-audition/; https://edition.cnn.com/2013/09/03/world/europe/uk-london-building-melts-car; https://www.lanemotormuseum.org/collection/bicycles/item/sinclair-c5-1985/; https://www.dezeen.com/2017/04/07/garden-bridge-thomas-heatherwick-margaret-hodge-review-sadiq-khan-london-uk-news/; https://www.archdaily.com/111869/ad-classics-the-scottish-parliament-enric-miralles; https://code7700.com/case_study_air_canada_143.htm; https://www.thelocal.de/20100903/29599; https://www.abc.net.au/news/2013-10-20/40-years-of-the-sydney-opera-house/5025816; https://english.elpais.com/elpais/2015/07/17/inenglish/1437141343_057819.html; https://www.cbc.ca/news/canada/montreal/quebec-s-big-owe-stadium-debt-is-over-1.602530; https://www.luxuo.com/culture/design/elbphilharmonie-opens-in-hamburg-germany-dazzling-concert-hall-takes-its-bow-after-6-year-delay.html; https://en.wikipedia.org/wiki/Decca_audition"
+    correct:
+      - { text: "The audition after which Decca turned down the Beatles", why: "Decca's studio in West Hampstead, London, 1 January 1962." }
+      - { text: "The skyscraper whose reflection melted cars", why: "20 Fenchurch Street in London, nicknamed the Walkie-Talkie." }
+      - { text: "The Sinclair C5 electric vehicle that nobody wanted", why: "A vehicle by the British inventor Clive Sinclair." }
+      - { text: "The river footbridge that cost millions and was never built", why: "The Garden Bridge was meant to cross the Thames in London." }
+      - { text: "The parliament whose building cost many times the estimate", why: "The Scottish Parliament in Edinburgh." }
+    wrong:
+      - { text: "The airliner that ran out of fuel at a height of 11 km", why: "It happened in Canada; the Boeing 767 made an emergency landing at Gimli, Manitoba." }
+      - { text: "The bridge whose two halves missed each other by 54 cm", why: "It links Germany and Switzerland at Laufenburg." }
+      - { text: "The opera house that cost almost 15 times more than planned", why: "The Sydney Opera House in Australia." }
+      - { text: "The airport for which 10,000 euros was offered", why: "Ciudad Real in Spain." }
+      - { text: "The hugely over-budget concert hall on the banks of the Elbe", why: "The Elbphilharmonie in Hamburg." }
+      - { text: "The Olympic stadium that took three decades to pay off", why: "Montreal in Canada." }
+
+  - id: preslapy-sondy
+    basis: "384bc72f"
+    type: pick
+    prompt: "Which statements about space probe accidents are true?"
+    difficulty: 3
+    tags: [vesmír]
+    source: "https://www.space.com/space-exploration/on-this-day-in-space-september-8-2026; https://www.esa.int/articles/schiaparelli-landing-investigation-completed; https://science.nasa.gov/mission/mariner-1/; https://en.wikipedia.org/wiki/Genesis_(spacecraft); https://en.wikipedia.org/wiki/Schiaparelli_EDM; https://en.wikipedia.org/wiki/Mariner_1"
+    correct:
+      - { text: "The parachute switches in the Genesis capsule were fitted the wrong way round", why: "The error was already in the design drawings, so neither the main nor the backup parachute deployed." }
+      - { text: "The Genesis capsule was bringing particles of the solar wind to Earth", why: "Scientists rescued at least some of the samples, although they shattered into thousands of pieces on impact." }
+      - { text: "The Schiaparelli lander switched on its post-landing systems while still 3.7 km above Mars", why: "Its braking engines fired for about 3 seconds instead of 30." }
+      - { text: "Schiaparelli was a joint mission of Europe and Russia", why: "It was part of the ExoMars programme of ESA and Roscosmos." }
+      - { text: "Mariner 1 was meant to be the first American probe to fly past Venus", why: "It was destroyed together with its launch rocket shortly after lift-off, for safety reasons." }
+    wrong:
+      - { text: "The Genesis capsule came down in the ocean", why: "It crashed into the Utah desert." }
+      - { text: "Schiaparelli was destroyed because its parachute did not open", why: "The parachute opened; it was the altitude calculation that failed." }
+      - { text: "Mariner 1 crashed on the Moon", why: "It was destroyed shortly after lift-off from Florida." }
+      - { text: "The Genesis capsule was carrying rock samples from Mars", why: "It collected particles of the solar wind." }
+      - { text: "Schiaparelli was an American NASA lander", why: "It was European and Russian; NASA only published a picture of the landing site." }
+
+  - id: preslapy-rok-starsie
+    basis: "7a3df0de"
+    type: order
+    prompt: "Put these blunders in order of the year they happened (oldest first)."
+    direction: asc
+    difficulty: 2
+    tags: [história]
+    source: "https://www.vasamuseet.se/en/explore/vasa-history/disaster; https://www.wsdot.wa.gov/tnbhistory/collapse.htm; https://www.evergreenmuseum.org/exhibit/the-spruce-goose/; https://www.motorcities.org/story-of-the-week/2015/the-rise-and-fall-of-the-1960-edsel-ford; https://science.nasa.gov/mission/mariner-1/; https://en.wikipedia.org/wiki/Vasa_(ship)"
+    items:
+      - { text: "The sinking of the ship Vasa", value: 1628, why: "10 August, on its maiden voyage, still in Stockholm harbour." }
+      - { text: "The collapse of the Tacoma Narrows Bridge", value: 1940, why: "It fell on 7 November in a wind of about 68 km/h." }
+      - { text: "The only flight of the giant aircraft Spruce Goose", value: 1947, why: "2 November; it was in the air for less than a minute." }
+      - { text: "The launch of the Edsel car brand", value: 1957, why: "Ford launched it in September 1957 and scrapped it in November 1959." }
+      - { text: "The destruction of the Mariner 1 probe", value: 1962, why: "22 July, shortly after lift-off towards Venus." }
+
+  - id: preslapy-rok-novsie
+    basis: "9a87c69f"
+    type: order
+    prompt: "Put these blunders in order of the year they happened (oldest first)."
+    direction: asc
+    difficulty: 2
+    tags: [história]
+    source: "https://www.futura-sciences.com/en/in-1980-a-texaco-crew-drilling-in-louisianas-lake-peigneur-punched-into-a-salt-mine-below-within-hours-the-whole-lake-drained-into-it-and-all-55-miners-got-out-alive_903751/; https://code7700.com/case_study_air_canada_143.htm; https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever; https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/; https://www-users.cse.umn.edu/~arnold/disasters/ariane5rep.html; https://www.latimes.com/archives/la-xpm-1999-oct-01-mn-17288-story.html; https://en.wikipedia.org/wiki/Lake_Peigneur"
+    items:
+      - { text: "Lake Peigneur drains into a salt mine", value: 1980, why: "20 November 1980 in Louisiana." }
+      - { text: "A Boeing 767 runs out of fuel at a height of about 11 km", value: 1983, why: "23 July; the plane glided to a former air force base at Gimli." }
+      - { text: "Coca-Cola launches New Coke", value: 1985, why: "23 April, a year before the drink's centenary." }
+      - { text: "The Hubble telescope is launched with a faulty mirror", value: 1990, why: "24 April, aboard the space shuttle Discovery." }
+      - { text: "The Ariane 5 rocket explodes on its first flight", value: 1996, why: "4 June 1996, about half a minute after lift-off." }
+      - { text: "The Mars Climate Orbiter probe is lost", value: 1999, why: "23 September, while being steered into orbit around Mars." }
+
+  - id: preslapy-meskanie
+    basis: "dfd0b6b1"
+    type: order
+    prompt: "Put these in order of how many years later than planned they opened or were finished (longest delay first)."
+    direction: desc
+    unit: "years"
+    difficulty: 3
+    tags: [stavby]
+    source: "https://www.abc.net.au/news/2013-10-20/40-years-of-the-sydney-opera-house/5025816; https://www.airport-technology.com/features/berlin-brandenburg-construction-timeline/; https://www.luxuo.com/culture/design/elbphilharmonie-opens-in-hamburg-germany-dazzling-concert-hall-takes-its-bow-after-6-year-delay.html; https://www.archdaily.com/111869/ad-classics-the-scottish-parliament-enric-miralles; https://en.wikipedia.org/wiki/Sydney_Opera_House"
+    items:
+      - { text: "Sydney Opera House", value: 10, why: "It was meant to be ready for Australia Day 1963 and opened in October 1973." }
+      - { text: "Berlin's BER airport", value: 9, why: "The plan said 2011; it opened in October 2020." }
+      - { text: "Elbphilharmonie in Hamburg", value: 6, why: "According to AFP, it was more than six years late and cost ten times the original budget; it opened in January 2017." }
+      - { text: "Scottish Parliament building", value: 3, why: "It was due to open in 2001 and opened in 2004." }
+
+  - id: preslapy-naklady
+    basis: "1c949dcd"
+    type: order
+    prompt: "Put these projects in order of how much they cost (most expensive first)."
+    direction: desc
+    unit: "million euros"
+    difficulty: 2
+    tags: [peniaze, eurofondy]
+    source: "https://en.wikipedia.org/wiki/Elbphilharmonie https://en.wikipedia.org/wiki/Castell%C3%B3n%E2%80%93Costa_Azahar_Airport https://eca.europa.eu/lists/ecadocuments/sr14_21/qjab14021enc.pdf https://telex.hu/english/2023/05/08/the-canopy-walkway-without-a-canopy-built-from-eu-funds"
+    items:
+      - { text: "Elbphilharmonie concert hall in Hamburg", value: 866, why: "866 million euros; in 2007 the expected figure was 241 million." }
+      - { text: "Castellón airport in Spain", value: 150, why: "About 150 million euros by the time it opened in 2011 with no planes." }
+      - { text: "Runway extension at Córdoba airport", value: 70, why: "More than 70 million euros; according to European auditors, without any needs assessment." }
+      - { text: "Treetop walkway in the Hungarian village of Nyírmártonfalva", value: 0.16, why: "60 million forints of EU funds, about 161,000 euros." }
+
+  - id: preslapy-ber-roky
+    basis: "897ca5e9"
+    type: number
+    prompt: "How many years after construction began did Berlin's BER airport open?"
+    answer: 14
+    unit: "years"
+    scale: linear
+    tolerance: 2
+    why: "Building started in 2006 and it opened on 31 October 2020 – it was originally meant to be ready in five years."
+    difficulty: 2
+    tags: [letiská, nemecko]
+    source: "https://www.airport-technology.com/features/berlin-brandenburg-construction-timeline/; https://www.bundesregierung.de/breg-en/service/archive/ber-opens-1806626; https://en.wikipedia.org/wiki/Berlin_Brandenburg_Airport"
+
+  - id: preslapy-vasa-metre
+    basis: "6e123b40"
+    type: number
+    prompt: "How many metres did the ship Vasa manage to sail on its maiden voyage before sinking?"
+    answer: 1300
+    unit: "m"
+    scale: log
+    tolerance: 0.25
+    why: "About 1,300 metres; it sank while still in Stockholm harbour, a few minutes after the first stronger gust of wind."
+    difficulty: 2
+    tags: [lode, história]
+    source: "https://www.vasamuseet.se/en/explore/vasa-history/timeline; https://en.wikipedia.org/wiki/Vasa_(ship)"
+
+  - id: preslapy-pisa-roky
+    basis: "b9074b31"
+    type: number
+    prompt: "How many years did it take to build the Leaning Tower of Pisa?"
+    answer: 199
+    unit: "years"
+    scale: log
+    tolerance: 0.15
+    why: "The foundations were laid in 1173 and the bell chamber on top was finished in 1372; there were long breaks in the work."
+    difficulty: 2
+    tags: [stavby, taliansko]
+    source: "https://pisa.guide/en/leaning-tower-of-pisa-history-and-facts/; https://www.cnn.com/2001/WORLD/europe/12/15/pisa.tower/; https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+
+  - id: preslapy-kodak-sekundy
+    basis: "80246170"
+    type: number
+    prompt: "How many seconds did the first digital camera (Kodak, 1975) need to save one picture?"
+    answer: 23
+    unit: "s"
+    scale: log
+    tolerance: 0.3
+    why: "It took 23 seconds to write a picture of 100 × 100 pixels to a mini cassette."
+    difficulty: 3
+    tags: [technika, fotografia]
+    source: "https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-digital-revolution/1975-the-invention/; https://en.wikipedia.org/wiki/Steven_Sasson"
+
+  - id: preslapy-pepsi-body
+    basis: "df9ff4e2"
+    type: number
+    prompt: "For how many Pepsi Points did a 1996 Pepsi advert offer a Harrier jet?"
+    answer: 7000000
+    unit: "points"
+    scale: log
+    tolerance: 0.3
+    why: "7 million; since points could be bought for 10 cents each, the jet would have come to 700,000 dollars."
+    difficulty: 2
+    tags: [reklama, súd]
+    source: "https://www.cbsnews.com/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet/; https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc."
+
+  - id: preslapy-mco-jednotky
+    basis: "41d8f386"
+    type: choice
+    prompt: "Which mix-up destroyed the Mars Climate Orbiter probe in 1999?"
+    difficulty: 2
+    tags: [vesmír, jednotky]
+    source: "https://www.latimes.com/archives/la-xpm-1999-oct-01-mn-17288-story.html; https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
+    correct: { text: "Pound-force seconds instead of newton-seconds", why: "The contractor's ground software calculated thruster impulse in US units while the other side expected metric ones – an error by a factor of 4.45. NASA admitted that a check had been missing." }
+    wrong:
+      - { text: "Miles instead of kilometres", why: "The distances were fine; it was the impulse of the engine burns that was converted wrongly." }
+      - { text: "Degrees Fahrenheit instead of Celsius", why: "Temperature had nothing to do with the accident; the probe came in much lower over Mars than planned." }
+      - { text: "Feet instead of metres", why: "The low altitude was only the result – the cause was wrongly converted engine impulse." }
+
+  - id: preslapy-decca
+    basis: "8d2cd44b"
+    type: choice
+    prompt: "Who did the record company Decca sign in 1962 instead of the Beatles?"
+    difficulty: 2
+    tags: [hudba]
+    source: "https://www.beatlesbible.com/1962/01/01/recording-decca-audition/; https://en.wikipedia.org/wiki/Decca_audition; https://en.wikipedia.org/wiki/Gerry_and_the_Pacemakers; https://en.wikipedia.org/wiki/The_Shadows"
+    correct: { text: "Brian Poole and the Tremeloes", why: "They auditioned the same day and came from Dagenham, so they were easier to work with." }
+    wrong:
+      - { text: "The Rolling Stones", why: "Decca did not sign them until later – after it had turned down the Beatles." }
+      - { text: "Gerry and the Pacemakers", why: "Like the Beatles, they were managed by Brian Epstein, and they recorded for Columbia, another EMI label." }
+      - { text: "The Shadows", why: "Cliff Richard's backing band, not a new Decca discovery." }
+
+  - id: preslapy-ariane
+    basis: "79f662e3"
+    type: choice
+    prompt: "Why did the Ariane 5 rocket explode on its first flight in 1996?"
+    difficulty: 1
+    tags: [vesmír, technika]
+    source: "https://www-users.cse.umn.edu/~arnold/disasters/ariane5rep.html; https://www.esa.int/media-advisories/news-media/media/media-advisories/n-33-1996-ariane-501-presentation-of-inquiry-board-report; https://en.wikipedia.org/wiki/Ariane_flight_V88"
+    correct: { text: "A number in the software did not fit into its variable", why: "A 64-bit number did not fit into a 16-bit variable in code carried over from Ariane 4; the navigation system shut down and the rocket destroyed itself." }
+    wrong:
+      - { text: "Lightning struck the rocket", why: "The inquiry found the cause in the software of the navigation system." }
+      - { text: "Oxygen leaked from a tank", why: "The cause was a failure of the navigation software; the rocket was then destroyed by its own self-destruct system." }
+      - { text: "A mix-up between metric and imperial units", why: "The units were fine; the culprit was a variable with too small a range." }
+
+  - id: preslapy-spruce-goose
+    basis: "082d1751"
+    type: choice
+    prompt: "What was the giant aircraft nicknamed the Spruce Goose mainly built from?"
+    difficulty: 1
+    tags: [letectvo]
+    source: "https://www.evergreenmuseum.org/exhibit/the-spruce-goose/; https://www.history.com/this-day-in-history/november-2/spruce-goose-flies; https://en.wikipedia.org/wiki/Hughes_H-4_Hercules"
+    correct: { text: "Birch wood", why: "Despite the nickname it was mainly birch; spruce played only a minor part." }
+    wrong:
+      - { text: "Spruce wood", why: "Spruce was only a minor material; critics came up with the nickname." }
+      - { text: "Aluminium", why: "Aluminium was restricted during the war, which is why it was built of wood." }
+      - { text: "Steel", why: "It was made of wood – steel and aluminium were restricted during the war." }
+
+  - id: preslapy-schabowski
+    basis: "ececffd8"
+    type: pick
+    prompt: "Which statements about the press conference of 9 November 1989, after which the Berlin Wall fell, are true?"
+    difficulty: 1
+    tags: [história, tlačová konferencia]
+    source: "https://www.ostseewelle.de/programm/podcasts/Der-Mann-der-die-Mauer-%C3%B6ffnete-id773188.html; https://www.deutschlandfunk.de/film-bornholmer-strasse-vom-oberstleutnant-der-keinen-100.html; https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
+    correct:
+      - { text: "Schabowski missed a notice that the new travel rules were not to be released until the next day", why: "That is why Berliners learnt of them that same evening." }
+      - { text: "Asked when the rules took effect, he answered “immediately, without delay”", why: "He concluded from the text that they applied at once; the spokesman for the East German leadership was wrong." }
+      - { text: "He announced the new travel rules live on East German television", why: "Within minutes, the first people turned up at the border crossings asking whether they could go to the West." }
+      - { text: "The first border crossing was opened by Harald Jäger, an officer of the Stasi, the state security ministry", why: "At the Bornholmer Straße crossing he ignored orders, stopped the checks and raised the barrier." }
+      - { text: "Schabowski was a member of the ruling party's Politburo", why: "The Politburo was the highest body of the SED." }
+    wrong:
+      - { text: "Schabowski read out the travel announcement right at the start of the press conference", why: "He read it only towards the end." }
+      - { text: "The text on travel was released as planned the next morning", why: "It was meant to be released in the morning, but Schabowski read it out that evening." }
+      - { text: "Erich Honecker was still head of state and of the party at the time", why: "In October 1989 the Politburo forced him to step down and Egon Krenz replaced him." }
+      - { text: "The border was opened on the instructions of the party leadership", why: "Jäger, the officer in charge of the crossing, decided when no clear orders reached him." }
+      - { text: "Schabowski was the prime minister of East Germany at the time", why: "He was a party official and the leadership's unofficial spokesman." }
+
+  - id: preslapy-ever-given
+    basis: "74e66e53"
+    type: pick
+    prompt: "Which statements about the ship Ever Given, which blocked the Suez Canal in March 2021, are true?"
+    difficulty: 1
+    tags: [doprava, lode]
+    source: "https://porteconomicsmanagement.org/pemp/contents/part10/port-resilience/suez-canal-blockage-2021/; https://seaowlgroup.com/suez-canal-blockage/; https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction; https://en.wikipedia.org/wiki/Ever_Given"
+    correct:
+      - { text: "The ship is 400 metres long", why: "It wedged itself in a single-lane stretch of the canal and stopped all traffic." }
+      - { text: "The canal was blocked for six days", why: "From 23 to 29 March 2021, until tugs and dredgers freed the ship." }
+      - { text: "Strong wind and a sandstorm played a part in the accident", why: "They made the ship lose its ability to manoeuvre; the exact cause remained under investigation." }
+      - { text: "After the ship was freed, Egypt held it over a compensation claim", why: "It was seized on 13 April; only at the end of June 2021 did the owners agree with the canal authority on its release." }
+      - { text: "The ship was operated by the Taiwanese company Evergreen", why: "It was owned by the Japanese firm Shoei Kisen Kaisha." }
+    wrong:
+      - { text: "The ship had to be unloaded before it could be freed", why: "Unloading the containers was only a backup plan; the ship was freed without it." }
+      - { text: "Crew members were injured in the accident", why: "Nobody was hurt." }
+      - { text: "The ship was registered in Egypt", why: "It sailed under the flag of Panama." }
+      - { text: "The canal was blocked for more than a month", why: "The blockage lasted from 23 to 29 March 2021." }
+      - { text: "The canal needed weeks of repairs after the ship was freed", why: "It was inspected and declared undamaged, and shipping resumed the same day." }
+
+  - id: preslapy-note7
+    basis: "650eb7e6"
+    type: pick
+    prompt: "Which statements about the Samsung Galaxy Note 7 phone of 2016 are true?"
+    difficulty: 1
+    tags: [výrobky, technika]
+    source: "https://www.pcworld.com/article/410652/samsung-discontinues-galaxy-note7-after-battery-debacle.html; https://www.techtimes.com/articles/193928/20170123/samsung-releases-official-results-of-galaxy-note-7-explosions-investigation-two-kinds-of-batteries-two-different-flaws.htm; https://news.samsung.com/global/infographic-galaxy-note7-what-we-discovered; https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_7"
+    correct:
+      - { text: "The first fires were caused by a manufacturing fault in batteries from Samsung SDI", why: "The negative electrode was bent in a corner of the battery, which could cause a short circuit." }
+      - { text: "Replacement phones started catching fire too", why: "Batteries from the second supplier, Amperex, had welding faults, so Samsung had to withdraw the phone completely." }
+      - { text: "Samsung discontinued the phone for good in October 2016", why: "It stopped production on 11 October, less than two months after the August launch." }
+      - { text: "The US Department of Transportation banned the Note 7 from aircraft", why: "The ban was announced on 14 October 2016 and also covered checked luggage." }
+      - { text: "Samsung eventually blamed the batteries, not the software or the design of the phone itself", why: "Three independent expert organisations confirmed this." }
+    wrong:
+      - { text: "The fires were caused by software that overcharged the battery", why: "Samsung found the cause in manufacturing faults in the batteries." }
+      - { text: "The phone was withdrawn after more than a year on sale", why: "It was discontinued after about seven weeks." }
+      - { text: "Replacing the phones solved the problem for Samsung", why: "The replacements brought more fires and it had to scrap the product altogether." }
+      - { text: "Samsung modified the phone and went on selling it as the Note 7", why: "It withdrew it from sale for good." }
+      - { text: "The phone was withdrawn from sale only in South Korea", why: "The withdrawal was worldwide; US carriers and authorities dealt with it too." }
+
+  - id: preslapy-pentium
+    basis: "53c07f51"
+    type: choice
+    prompt: "In which operation did Intel's Pentium processor make mistakes in 1994, leading Intel to recall it in the end?"
+    difficulty: 2
+    tags: [technika, počítače]
+    source: "http://boole.stanford.edu/pentium.html; https://en.wikipedia.org/wiki/Pentium_FDIV_bug"
+    correct: { text: "Division of decimal numbers", why: "Five values in a table used for division had been left at zero by mistake. The mathematician Thomas Nicely drew attention to the bug; replacing the processors cost Intel 475 million dollars." }
+    wrong:
+      - { text: "Addition", why: "The fault was in a table for the division algorithm, not in addition." }
+      - { text: "Multiplication", why: "Multiplication worked correctly; it was division that went wrong." }
+      - { text: "Saving data to the hard disk", why: "The bug was in the processor's unit for decimal numbers, not in handling the disk." }
+
+  - id: preslapy-ever-given-dni
+    basis: "0f53998a"
+    type: number
+    prompt: "For how many days did the ship Ever Given block the Suez Canal in March 2021?"
+    answer: 6
+    unit: "days"
+    scale: linear
+    tolerance: 1
+    why: "From 23 to 29 March 2021; the ship was 400 metres long and got wedged in the canal."
+    difficulty: 1
+    source: "https://porteconomicsmanagement.org/pemp/contents/part10/port-resilience/suez-canal-blockage-2021/; https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
+    tags: [doprava]
+
+  - id: preslapy-rok-moderne
+    basis: "13290d84"
+    type: order
+    prompt: "Put these blunders in order of the year they happened (oldest first)."
+    direction: asc
+    difficulty: 1
+    tags: [história]
+    source: "https://www.ostseewelle.de/programm/podcasts/Der-Mann-der-die-Mauer-%C3%B6ffnete-id773188.html; http://boole.stanford.edu/pentium.html; https://www.pcworld.com/article/410652/samsung-discontinues-galaxy-note7-after-battery-debacle.html; https://porteconomicsmanagement.org/pemp/contents/part10/port-resilience/suez-canal-blockage-2021/; https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
+    items:
+      - { text: "The press conference slip after which the Berlin Wall fell", value: 1989, why: "9 November 1989." }
+      - { text: "The division bug in the Pentium processor", value: 1994, why: "The mathematician Thomas Nicely drew attention to it on 30 October 1994." }
+      - { text: "The withdrawal of the Galaxy Note 7 phone over fires", value: 2016, why: "Samsung discontinued it for good in October 2016." }
+      - { text: "The blocking of the Suez Canal", value: 2021, why: "From 23 to 29 March 2021." }
