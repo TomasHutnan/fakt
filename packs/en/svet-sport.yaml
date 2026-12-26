@@ -1013,7 +1013,7 @@ questions:
 
   # ---------------------------------------------------------------- map
   - id: krajina-tejo
-    basis: "be66a925"
+    basis: "06bd7849"
     type: country
     map: world
     country: "CO"

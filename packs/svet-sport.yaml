@@ -1050,7 +1050,7 @@ questions:
     country: "CO"
     prompt: "V ktorej krajine je národným športom hádzanie kovového disku na terče s pušným prachom?"
     difficulty: 3
-    why: "V Kolumbii medzi Tichým oceánom a Karibským morom. Hra sa volá tejo, národným športom je zo zákona a za presný hod sa odmeňuje výbuchom."
+    why: "V Kolumbii medzi Tichým oceánom a Karibským morom. Hra sa volá tejo, národným športom je zo zákona a presný hod sa odmeňuje výbuchom."
     source: "https://colombia.justia.com/nacionales/leyes/ley-613-de-2000/gdoc/; https://www.radionacional.co/noticia/cultura/asi-se-juega-tejo-deporte-autoctono-colombia; https://www.fao.org/3/ca0572es/CA0572ES.pdf"
   - id: mapa-le-mans
     type: map
