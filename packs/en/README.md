@@ -24,7 +24,7 @@ questions:
 ```
 
 - Keep the **order of cards, options and items** as in the Slovak file. The check compares them line by line.
-- Copy `type`, `answer`, `scale`, `tolerance`, `direction`, `value`, `asOf` and `source` unchanged. Rate `difficulty` again: for a player from anywhere, not for a Slovak.
+- Copy `type`, `map`, `lat`, `lon`, `country`, `answer`, `scale`, `tolerance`, `direction`, `value`, `asOf` and `source` unchanged. Rate `difficulty` again: for a player from anywhere, not for a Slovak.
 - `node scripts/stamp-en.ts <id>` fills in missing `basis` lines. When the Slovak card changes later, `packs:check` warns; update the English text, then stamp that card by name: `node scripts/stamp-en.ts <id> <question-id>`.
 - `npm run packs:check` fails when facts differ and warns about numbers that do not match.
 

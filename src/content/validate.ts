@@ -1,5 +1,6 @@
 import { CATEGORIES, CONTENT_WARNINGS, type Category, type ContentWarning, type Difficulty, type Option, type OrderItem, type Pack, type Question } from "./types.ts";
 import { isLatLon, MAP_IDS, onMap, type MapId } from "../engine/geo.ts";
+import { canAsk, COUNTRY_MAPS, type CountryMapId } from "../engine/countries.ts";
 import { namedOptions } from "./spoilers.ts";
 
 // Validation shared by scripts/build-packs.ts and the in-app importer.
@@ -286,8 +287,20 @@ function validateQuestion(q: unknown, where: string, now: Date, spoilers: boolea
       question = { ...base, type: "map", map, place: place ?? "", lat: at.lat as number, lon: at.lon as number, ...(tolerance === undefined ? {} : { tolerance: tolerance as number }), why: why ?? "" };
       break;
     }
+    case "country": {
+      const map = q.map as CountryMapId;
+      const known = (COUNTRY_MAPS as readonly unknown[]).includes(map);
+      if (!known) err(m(`map musí byť jedno z: ${COUNTRY_MAPS.join(", ")}`, `map must be one of: ${COUNTRY_MAPS.join(", ")}`));
+      const country = str(q.country);
+      if (!country || !/^[A-Z]{2}$/.test(country)) err(m("country musí byť dvojpísmenový kód krajiny (napr. MD)", "country must be a two-letter country code (such as MD)"));
+      else if (known && !canAsk(map, country)) err(m(`krajina ${country} na mape ${map} nie je alebo je primalá`, `country ${country} is not on the ${map} map or too small there`));
+      const why = str(q.why);
+      if (!why) err(m("chýba vysvetlenie (why)", "the explanation (why) is missing"));
+      question = { ...base, type: "country", map, country: country ?? "", why: why ?? "" };
+      break;
+    }
     default:
-      err(m(`neznámy typ "${typeof q.type === "string" ? q.type : typeof q.type}" (pick, order, number, choice, map)`, `unknown type "${typeof q.type === "string" ? q.type : typeof q.type}" (pick, order, number, choice, map)`));
+      err(m(`neznámy typ "${typeof q.type === "string" ? q.type : typeof q.type}" (pick, order, number, choice, map, country)`, `unknown type "${typeof q.type === "string" ? q.type : typeof q.type}" (pick, order, number, choice, map, country)`));
   }
 
   return { question: errors.length ? null : question, errors, warnings };

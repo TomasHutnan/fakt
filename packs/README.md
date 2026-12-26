@@ -112,11 +112,26 @@ Maps: `slovakia`, `europe`, `world` (no names, only borders). Closest pin wins, 
   lat: 49.1628
   lon: 19.9994
   tolerance: 15         # optional, km that still count as spot on; default 15 / 120 / 400 by map,
-                        # more for large things (a desert, a country)
+                        # more for large things (a desert, a big lake)
   why: Vrch vo Vysokých Tatrách.
 ```
 
 Ask about things people know of but cannot place. Coordinates from Wikidata; check that the pin lands where the source says.
+
+### country — tap the right country
+
+Maps: `europe`, `world`. The whole country lights up when tapped. The right one scores fully, a wrong one by the gap between the borders (a neighbour is a near miss).
+
+```yaml
+- id: krajina-moldavsko
+  type: country
+  map: europe
+  country: MD           # two-letter ISO 3166-1 code; the app knows the names in both languages
+  prompt: Kde leží Moldavsko?
+  why: Medzi Rumunskom a Ukrajinou.
+```
+
+Also good for "In which country …?" with a surprising answer; then the `why` names the country. The check refuses countries that are too small to hit on that map or lie partly outside it. Leave out states whose status is disputed.
 
 ## Writing guide
 

@@ -2,6 +2,7 @@ import type { Pack } from "../content/types.ts";
 import { buildDeck, chainFound, chainUp, isStepped, numberDecimals, type Card, type ChainWords } from "./cards.ts";
 import { cardFor, scoreCard, typesFor, type Answer, type Mode, type TurnResult, type TurnStatus } from "./game.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
+import { canTap, type CountryMapId } from "./countries.ts";
 import { isLatLon, type LatLon, type MapId } from "./geo.ts";
 import { createRng } from "./rng.ts";
 import { pickPoints, type WipeRule } from "./scoring.ts";
@@ -14,12 +15,12 @@ import { roundRecord, socialLines, titles, type RoundRecord, type SocialLine, ty
 // Time comes in through actions (`now`), so the reducer stays pure and testable.
 
 export type Pace = "none" | "calm" | "fast";
-export type CardKind = "pick" | "order" | "number" | "choice" | "chain" | "map";
+export type CardKind = "pick" | "order" | "number" | "choice" | "chain" | "map" | "country";
 
 /** Seconds to answer, by pace and card kind. Starting guesses, to tune at a playtest. */
 export const ANSWER_SECONDS: Record<Exclude<Pace, "none">, Record<CardKind, number>> = {
-  calm: { pick: 60, order: 45, number: 30, choice: 20, chain: 45, map: 30 },
-  fast: { pick: 35, order: 25, number: 20, choice: 12, chain: 25, map: 20 },
+  calm: { pick: 60, order: 45, number: 30, choice: 20, chain: 45, map: 30, country: 30 },
+  fast: { pick: 35, order: 25, number: 20, choice: 12, chain: 25, map: 20, country: 20 },
 };
 
 /** Seconds the last player has to pick the pack, by pace. */
@@ -27,8 +28,8 @@ export const PACK_PICK_SECONDS: Record<Exclude<Pace, "none">, number> = { calm: 
 
 /** Seconds the answers stay up before the room moves on by itself, by pace and card kind. */
 export const REVEAL_SECONDS: Record<Exclude<Pace, "none">, Record<CardKind, number>> = {
-  calm: { pick: 30, order: 25, number: 20, choice: 20, chain: 25, map: 25 },
-  fast: { pick: 20, order: 15, number: 12, choice: 12, chain: 15, map: 15 },
+  calm: { pick: 30, order: 25, number: 20, choice: 20, chain: 25, map: 25, country: 25 },
+  fast: { pick: 20, order: 15, number: 12, choice: 12, chain: 15, map: 15, country: 15 },
 };
 
 /** After a pause, the answers stay up at least this long. */
@@ -141,8 +142,9 @@ export type ClientAction =
   | { type: "submitNumber"; value: number }
   | { type: "submitChoice"; option: number }
   | { type: "submitMap"; at: LatLon }
+  | { type: "submitCountry"; country: string }
   /** The phone's current unsent answer (one of the fields, matching the card); scored if time runs out. */
-  | { type: "draft"; arrangement?: number[]; value?: number; option?: number; at?: LatLon }
+  | { type: "draft"; arrangement?: number[]; value?: number; option?: number; at?: LatLon; country?: string }
   | { type: "close" }
   | { type: "ready" }
   | { type: "next" }
@@ -461,6 +463,9 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
       if (!Number.isInteger(a.option) || a.option < 0 || a.option >= s.card.options.length) return s;
       return answer(s, a.by, { type: "choice", option: a.option }, a.now, packs);
 
+    case "submitCountry":
+      if (!accepting(s, a) || s.card?.type !== "country" || s.answers[a.by] || !canTap(s.card.map, a.country)) return s;
+      return answer(s, a.by, { type: "country", pick: a.country }, a.now, packs);
     case "submitMap":
       if (!accepting(s, a) || s.card?.type !== "map" || s.answers[a.by] || !isLatLon(a.at)) return s;
       return answer(s, a.by, { type: "map", at: { lat: a.at.lat, lon: a.at.lon } }, a.now, packs);
@@ -532,7 +537,7 @@ export function reduceRoom(s: RoomState, a: RoomAction, packs: Pack[]): RoomStat
 }
 
 /** A draft that would be a valid submitted answer to this card, or null. */
-function validDraft(card: Card, a: { arrangement?: unknown; value?: unknown; option?: unknown; at?: unknown }): Answer | null {
+function validDraft(card: Card, a: { arrangement?: unknown; value?: unknown; option?: unknown; at?: unknown; country?: unknown }): Answer | null {
   if (card.type === "order") {
     const n = card.items.length;
     const arr = a.arrangement;
@@ -540,6 +545,7 @@ function validDraft(card: Card, a: { arrangement?: unknown; value?: unknown; opt
     return ok ? { type: "order", arrangement: (arr as number[]).slice() } : null;
   }
   if (card.type === "map") return isLatLon(a.at) ? { type: "map", at: { lat: a.at.lat, lon: a.at.lon } } : null;
+  if (card.type === "country") return canTap(card.map, a.country) ? { type: "country", pick: a.country } : null;
   if (card.type === "number") return typeof a.value === "number" && Number.isFinite(a.value) ? { type: "number", value: a.value } : null;
   if (card.type === "choice")
     return typeof a.option === "number" && Number.isInteger(a.option) && a.option >= 0 && a.option < card.options.length ? { type: "choice", option: a.option } : null;
@@ -707,6 +713,7 @@ export type HiddenCard = {
   /** The first item comes with its value; the others' values arrive with the player's own steps. */
   | { type: "chain"; words: ChainWords; items: { text: string }[]; first: string }
   | { type: "map"; map: MapId }
+  | { type: "country"; map: CountryMapId }
 );
 
 export function hideCard(card: Card, showCount: boolean): HiddenCard {
@@ -746,6 +753,8 @@ export function hideCard(card: Card, showCount: boolean): HiddenCard {
       return { ...base, type: "chain", words: card.words, items: card.items.map((it) => ({ text: it.text })), first: card.items[0].label };
     case "map":
       return { ...base, type: "map", map: card.map };
+    case "country":
+      return { ...base, type: "country", map: card.map };
   }
 }
 

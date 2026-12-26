@@ -13,7 +13,7 @@ import type { Mode } from "../engine/game.ts";
 import type { WipeRule } from "../engine/scoring.ts";
 import { useScrollTop } from "./scroll.ts";
 import { ChainBoard, ChainStart } from "./Chain.tsx";
-import { MapInput, MapView } from "./Map.tsx";
+import { CountryInput, MapInput, MapView } from "./Map.tsx";
 import { PLAYER_COLORS } from "./colors.ts";
 import { PackPicker, SocialList, TitleList } from "./Comeback.tsx";
 import { lang, ui } from "./i18n.ts";
@@ -579,6 +579,8 @@ function Question({ view, send, now, onLeave, banner }: Inner) {
               (mine ? <Sent /> : <NumberInput unit={card.unit} decimals={card.decimals} onSubmit={(value) => send({ type: "submitNumber", value })} onDraft={(value) => draft({ type: "draft", value })} />)}
             {card.type === "map" &&
               (mine ? <Sent /> : <MapInput map={card.map} color={view.players.find((p) => p.id === view.you)?.color ?? 0} onSubmit={(at) => send({ type: "submitMap", at })} onDraft={(at) => draft({ type: "draft", at })} />)}
+            {card.type === "country" &&
+              (mine ? <Sent /> : <CountryInput map={card.map} color={view.players.find((p) => p.id === view.you)?.color ?? 0} onSubmit={(country) => send({ type: "submitCountry", country })} onDraft={(country) => draft({ type: "draft", country })} />)}
             {card.type === "choice" && <ChoiceInput card={card} mine={mine} send={send} />}
           </>
         )}
@@ -1052,7 +1054,7 @@ function TvBody({ view, now, onLeave, banner }: Inner) {
                 ))}
               </ul>
             )}
-            {card.type === "map" && <MapView map={card.map} />}
+            {(card.type === "map" || card.type === "country") && <MapView map={card.map} />}
             {card.type === "number" && card.unit && <p class="q__hint">{card.unit}</p>}
           </AutoScroll>
         </section>

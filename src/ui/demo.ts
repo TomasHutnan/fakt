@@ -88,20 +88,30 @@ export const DEMO_PACK: Pack = {
       lon: 19.9994,
       why: "Vrch vo Vysokých Tatrách, je aj na slovenských eurominciach.",
     },
+    {
+      id: "moldavsko",
+      type: "country",
+      map: "europe",
+      prompt: "Kde leží Moldavsko?",
+      difficulty: 2,
+      source: "https://sk.wikipedia.org/wiki/Moldavsko",
+      country: "MD",
+      why: "Medzi Rumunskom a Ukrajinou.",
+    },
   ],
 };
 
 export type DemoScreen =
   | "home" | "setup" | "rules" | "packs" | "settings"
-  | "handover" | "play" | "order" | "number" | "choice" | "chain" | "map" | "mapAnswer" | "answer" | "busted" | "reveal" | "over";
+  | "handover" | "play" | "order" | "number" | "choice" | "chain" | "map" | "mapAnswer" | "country" | "countryAnswer" | "answer" | "busted" | "reveal" | "over";
 
 export const DEMO_SCREENS: DemoScreen[] = [
-  "home", "setup", "handover", "play", "busted", "order", "number", "choice", "chain", "map", "mapAnswer", "answer", "reveal", "over", "packs", "settings", "rules",
+  "home", "setup", "handover", "play", "busted", "order", "number", "choice", "chain", "map", "mapAnswer", "country", "countryAnswer", "answer", "reveal", "over", "packs", "settings", "rules",
 ];
 
 const players = ["Zuzka", "Maroš", "Ivka"];
 
-function game(type: "pick" | "order" | "number" | "choice" | "map"): GameState {
+function game(type: "pick" | "order" | "number" | "choice" | "map" | "country"): GameState {
   const pack: Pack = { ...DEMO_PACK, questions: DEMO_PACK.questions.filter((q) => q.type === type) };
   const s = newGame({
     players,
@@ -151,6 +161,15 @@ export function demoState(screen: DemoScreen): GameState | null {
       let s = game("map");
       for (const at of [{ lat: 49.05, lon: 20.4 }, { lat: 48.75, lon: 19.1 }, { lat: 49.25, lon: 19.2 }]) {
         for (const a of [{ type: "continue" }, { type: "submitMap", at }, { type: "endTurn" }] as const) s = reduce(s, a, packs);
+      }
+      return s;
+    }
+    case "country":
+      return reduce(game("country"), { type: "continue" }, packs);
+    case "countryAnswer": {
+      let s = game("country");
+      for (const country of ["RO", "MD", "MK"]) {
+        for (const a of [{ type: "continue" }, { type: "submitCountry", country }, { type: "endTurn" }] as const) s = reduce(s, a, packs);
       }
       return s;
     }

@@ -92,6 +92,12 @@ async function step(p: Page): Promise<boolean> {
     await p.locator(".q--map .actions .btn--primary:not([disabled])").click();
     return true;
   }
+  if (await p.locator(".q--country .map__frame--input").count()) {
+    const submit = p.locator(".q--country .actions .btn--primary:not([disabled])");
+    while (!(await submit.count())) await p.locator(".q--country .map__frame--input").click({ position: { x: 40 + Math.random() * 200, y: 30 + Math.random() * 90 } });
+    await submit.click();
+    return true;
+  }
   if (await p.locator(".q--order .order-item--draggable").count()) {
     await p.locator(".order-item--draggable").nth(1).press("ArrowUp");
     await p.locator(".q--order .actions .btn--primary").click();

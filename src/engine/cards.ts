@@ -1,5 +1,6 @@
 import type { Option, Pack, Question, QuestionType } from "../content/types.ts";
 import { MAPS, type MapId } from "./geo.ts";
+import type { CountryMapId } from "./countries.ts";
 import { int, shuffle, type Rng } from "./rng.ts";
 
 // A Card is one concrete play of a Question: options drawn and shuffled.
@@ -80,7 +81,15 @@ export interface MapCard extends CardBase {
   why: string;
 }
 
-export type Card = PickCard | OrderCard | NumberCard | ChoiceCard | ChainCard | MapCard;
+export interface CountryCard extends CardBase {
+  type: "country";
+  map: CountryMapId;
+  /** ISO 3166-1 alpha-2 code of the right country. */
+  country: string;
+  why: string;
+}
+
+export type Card = PickCard | OrderCard | NumberCard | ChoiceCard | ChainCard | MapCard | CountryCard;
 
 /** Cards played step by step: right steps add up, a wrong one ends the turn, and the player may stop any time. */
 export function isStepped(type: Card["type"]): boolean {
@@ -170,6 +179,8 @@ export function makeCard(pack: Pack, q: Question, rng: Rng): Card {
       };
     case "map":
       return { ...base, type: "map", map: q.map, place: q.place, lat: q.lat, lon: q.lon, tolerance: q.tolerance ?? MAPS[q.map].tolerance, why: q.why };
+    case "country":
+      return { ...base, type: "country", map: q.map, country: q.country, why: q.why };
     case "choice": {
       const wrong = shuffle(rng, q.wrong).slice(0, 3).map((o) => ({ ...o, correct: false }));
       return { ...base, type: "choice", options: shuffle(rng, [{ ...q.correct, correct: true }, ...wrong]) };

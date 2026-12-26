@@ -76,7 +76,7 @@ function build(files: string[], label: string): { index: PackMeta[]; outputs: [s
     ids.add(pack.id);
     const json = JSON.stringify(pack);
     const hash = createHash("sha256").update(json).digest("hex").slice(0, 12);
-    const counts = { pick: 0, order: 0, number: 0, choice: 0, map: 0 } as Record<QuestionType, number>;
+    const counts = { pick: 0, order: 0, number: 0, choice: 0, map: 0, country: 0 } as Record<QuestionType, number>;
     for (const q of pack.questions) counts[q.type]++;
     const { questions, ...meta } = pack;
     index.push({ ...meta, count: questions.length, counts, hash, file: `${pack.id}.${hash}.json` });

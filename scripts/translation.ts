@@ -90,7 +90,7 @@ const options = (q: Question): Option[] =>
 /** Texts of a card in a fixed order, to compare line by line. */
 function texts(q: Question): string[] {
   const own = [q.prompt, q.note ?? ""];
-  if (q.type === "number") return [...own, q.why];
+  if (q.type === "number" || q.type === "country") return [...own, q.why];
   if (q.type === "map") return [...own, q.place, q.why];
   if (q.type === "order") return [...own, ...q.items.map((i) => [i.text, i.label ?? "", i.why ?? ""].join(" "))];
   return [...own, ...options(q).map((o) => `${o.text} ${o.why}`)];
@@ -121,6 +121,9 @@ function factErrors(sk: Question, en: Question): string[] {
     same("map", sk.map, en.map);
     same("coordinates", [sk.lat, sk.lon], [en.lat, en.lon]);
     same("tolerance", sk.tolerance, en.tolerance);
+  } else if (sk.type === "country" && en.type === "country") {
+    same("map", sk.map, en.map);
+    same("country", sk.country, en.country);
   } else if (sk.type === "choice" && en.type === "choice") {
     same("number of wrong options", sk.wrong.length, en.wrong.length);
   }

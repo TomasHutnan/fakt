@@ -1,12 +1,14 @@
 import type { Pack, QuestionType } from "../content/types.ts";
 import { buildDeck, chainUp, isStepped, makeCard, makeChainCard, type Card } from "./cards.ts";
 import { bringForward, isPackPickRound, lastPlace, packOptions } from "./comeback.ts";
+import { canTap } from "./countries.ts";
 import { isLatLon, type LatLon } from "./geo.ts";
 import { createRng, type Rng } from "./rng.ts";
 import { roundRecord, type RoundRecord } from "./social.ts";
 import { tiebreakKey, tiebreakPoints, tiedLeaders } from "./tiebreak.ts";
 import {
   chainTurnPoints,
+  countryError,
   mapError,
   numberRankedPoints,
   numberSoloPoints,
@@ -77,7 +79,8 @@ export type Answer =
   | { type: "order"; arrangement: number[] }
   | { type: "number"; value: number | null }
   | { type: "choice"; option: number }
-  | { type: "map"; at: LatLon | null };
+  | { type: "map"; at: LatLon | null }
+  | { type: "country"; pick: string | null };
 
 export interface TurnResult {
   player: number;
@@ -126,12 +129,13 @@ export type Action =
   | { type: "submitNumber"; value: number }
   | { type: "submitChoice"; option: number }
   | { type: "submitMap"; at: LatLon }
+  | { type: "submitCountry"; country: string }
   | { type: "endTurn" } // turnEnd -> next handover or reveal
   | { type: "nextRound" } // reveal -> next round or over
   | { type: "choosePack"; packId: string }; // choosePack -> handover
 
 export function typesFor(mode: Mode): QuestionType[] {
-  return mode === "classic" ? ["pick"] : ["pick", "order", "number", "choice", "map"];
+  return mode === "classic" ? ["pick"] : ["pick", "order", "number", "choice", "map", "country"];
 }
 
 export interface NewGameInput {
@@ -204,6 +208,8 @@ function initialAnswer(card: Card): Answer {
       return { type: "choice", option: -1 };
     case "map":
       return { type: "map", at: null };
+    case "country":
+      return { type: "country", pick: null };
   }
 }
 
@@ -260,6 +266,9 @@ export function reduce(s: GameState, a: Action, packs: Pack[]): GameState {
       if (a.option < 0 || a.option >= s.card.options.length) return s;
       return finishTurn({ ...s, answer: { type: "choice", option: a.option } }, packs);
 
+    case "submitCountry":
+      if (s.phase !== "play" || s.card.type !== "country" || !canTap(s.card.map, a.country)) return s;
+      return finishTurn({ ...s, answer: { type: "country", pick: a.country } }, packs);
     case "submitMap":
       if (s.phase !== "play" || s.card.type !== "map" || !isLatLon(a.at)) return s;
       return finishTurn({ ...s, answer: { type: "map", at: { lat: a.at.lat, lon: a.at.lon } } }, packs);
@@ -398,6 +407,10 @@ export function scoreCard(card: Card, results: TurnResult[], wipe: WipeRule, pla
       return results.map((r) => (r.answer.type === "order" ? orderPoints(card, r.answer.arrangement).points : 0));
     case "map": {
       const errors = results.map((r) => mapError(card, r.answer.type === "map" ? r.answer.at : null));
+      return playerCount > 1 ? rankedPoints(errors) : errors.map(soloPoints);
+    }
+    case "country": {
+      const errors = results.map((r) => countryError(card, r.answer.type === "country" ? r.answer.pick : null));
       return playerCount > 1 ? rankedPoints(errors) : errors.map(soloPoints);
     }
     case "choice":

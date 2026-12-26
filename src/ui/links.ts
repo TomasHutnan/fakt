@@ -58,6 +58,7 @@ export function cardRef(card: Card): CardRef {
   }
   if (card.type === "chain") lines.push(...card.items.map((it) => `${it.text} (${it.label})`));
   if (card.type === "map") lines.push(`${card.place} (${card.lat}, ${card.lon})`);
+  if (card.type === "country") lines.push(card.country);
   return { key: card.key, version: card.packVersion, question: lines.join("\n") };
 }
 

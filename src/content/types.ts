@@ -1,4 +1,5 @@
 import type { MapId } from "../engine/geo.ts";
+import type { CountryMapId } from "../engine/countries.ts";
 
 // Pack format. Source files are YAML in packs/, built to JSON in public/packs/.
 // The same shape is accepted by the in-app importer (YAML or JSON).
@@ -80,7 +81,16 @@ export interface MapQuestion extends QuestionBase {
   why: string;
 }
 
-export type Question = PickQuestion | OrderQuestion | NumberQuestion | ChoiceQuestion | MapQuestion;
+/** Tap the right country on a blank map; the gap between the borders scores. */
+export interface CountryQuestion extends QuestionBase {
+  type: "country";
+  map: CountryMapId;
+  /** ISO 3166-1 alpha-2 code. Its name comes from the browser, in the player's language. */
+  country: string;
+  why: string;
+}
+
+export type Question = PickQuestion | OrderQuestion | NumberQuestion | ChoiceQuestion | MapQuestion | CountryQuestion;
 export type QuestionType = Question["type"];
 
 /** Topic sections of the pack list, in display order. 18+ and imported packs get their own sections. */

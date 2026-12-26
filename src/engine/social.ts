@@ -1,6 +1,6 @@
 import { chainFound, isStepped, type Card } from "./cards.ts";
 import type { Answer } from "./game.ts";
-import { mapError, numberError, pickPoints } from "./scoring.ts";
+import { countryError, mapError, numberError, pickPoints } from "./scoring.ts";
 
 // The jokes the table makes anyway: "only Dano picked Trenčín", end-of-game titles.
 // Pure and structured; the UI turns them into Slovak sentences (sk.ts).
@@ -12,9 +12,10 @@ export interface Scored {
   points: number;
 }
 
-/** How far off a number or map answer is, in tolerance units; Infinity without an answer. */
+/** How far off a number, map or country answer is, in tolerance units; Infinity without an answer. */
 function guessError(card: Card, a: Answer): number {
   if (card.type === "map" && a.type === "map") return mapError(card, a.at);
+  if (card.type === "country" && a.type === "country") return countryError(card, a.pick);
   return card.type === "number" && a.type === "number" && a.value != null ? numberError(card, a.value) : Infinity;
 }
 
@@ -90,6 +91,7 @@ export function socialLines(card: Card, results: Scored[], max = 2, tiebreak = f
       break;
     }
     case "map":
+    case "country":
     case "number": {
       const errs = results
         .map((r) => ({ r, e: guessError(card, r.answer) }))
@@ -163,7 +165,7 @@ export function roundRecord(card: Card, results: Scored[], tiebreak = false): Ro
         return { ...base, status: a.status, found: a.picks.filter((i) => card.options[i].correct).length };
       if (card.type === "chain" && a.type === "chain") return { ...base, status: a.status, found: chainFound(card, a.guesses) };
       if (card.type === "number" && a.type === "number") return { ...base, hit: a.value != null && numberError(card, a.value) <= 1 && (!tiebreak || r.points > 0) };
-      if (card.type === "map" && a.type === "map") return { ...base, hit: guessError(card, a) <= 1 };
+      if ((card.type === "map" && a.type === "map") || (card.type === "country" && a.type === "country")) return { ...base, hit: guessError(card, a) <= 1 };
       if (card.type === "choice" && a.type === "choice") return { ...base, hit: !!card.options[a.option]?.correct };
       if (card.type === "order" && a.type === "order") return { ...base, hit: a.arrangement.every((item, pos) => card.solution[pos] === item) };
       return base;
@@ -206,7 +208,7 @@ export function titles(history: RoundRecord[], scores: number[]): Title[] {
         if (r.status === "banked" && (r.found ?? 0) <= 2) p.banksLow++;
       } else if (r.hit) {
         p.hits++;
-        if (round.type === "number" || round.type === "map") p.numberHits++;
+        if (round.type === "number" || round.type === "map" || round.type === "country") p.numberHits++;
         if (round.type === "order") p.orderHits++;
       } else p.wrong++;
     }

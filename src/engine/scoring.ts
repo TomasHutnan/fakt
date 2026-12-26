@@ -1,5 +1,6 @@
-import { chainFound, type ChainCard, type MapCard, type NumberCard, type OrderCard, type PickCard } from "./cards.ts";
-import { distanceKm, type LatLon } from "./geo.ts";
+import { chainFound, type ChainCard, type CountryCard, type MapCard, type NumberCard, type OrderCard, type PickCard } from "./cards.ts";
+import { gapKm } from "./countries.ts";
+import { distanceKm, MAPS, type LatLon } from "./geo.ts";
 
 // All point values live here so they can be tuned after playtests.
 
@@ -68,6 +69,17 @@ export function numberError(card: Pick<NumberCard, "answer" | "scale" | "toleran
 /** Map pins: distance in tolerance units, so they score like number guesses. */
 export function mapError(card: Pick<MapCard, "lat" | "lon" | "tolerance">, at: LatLon | null): number {
   return at ? distanceKm(card, at) / card.tolerance : Infinity;
+}
+
+/**
+ * Country taps: only the right country is spot on. A neighbour is a near miss, further ones lose
+ * by the gap between the borders, and beyond ten units (2 800 km on the world map) nothing counts.
+ */
+export function countryError(card: Pick<CountryCard, "map" | "country">, pick: string | null): number {
+  if (!pick) return Infinity;
+  if (pick === card.country) return 0;
+  const e = 3 + gapKm(pick, card.country) / MAPS[card.map].tolerance;
+  return e < 10 ? e : Infinity;
 }
 
 export function numberSoloPoints(card: NumberCard, guess: number): number {
