@@ -2,7 +2,7 @@ import { createContext, type ComponentChildren } from "preact";
 import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { Pack } from "../content/types.ts";
 import type { Card, ChainWords, ChoiceCard, MapCard, NumberCard, OrderCard, PickCard } from "../engine/cards.ts";
-import { chainFound, formatNumber, numberDecimals } from "../engine/cards.ts";
+import { chainFound, formatValue, numberDecimals } from "../engine/cards.ts";
 import { parseNumber } from "./number.ts";
 import {
   currentPlayer,
@@ -589,7 +589,7 @@ function InPlaceAnswer({ card, result }: { card: Card; result: TurnResult }) {
                 class="input number-input__field"
                 readOnly
                 aria-label={card.unit ? `${ui.numberPlaceholder} (${card.unit})` : ui.numberPlaceholder}
-                value={a.type === "number" && a.value != null ? formatNumber(a.value, lang, card.unit) : ""}
+                value={a.type === "number" && a.value != null ? formatValue(a.value, lang, card.unit) : ""}
               />
               {card.unit && <span class="number-input__unit">{card.unit}</span>}
             </div>
@@ -662,7 +662,7 @@ export function CardAnswer({
         <div class="number-reveal">
           <span class="number-reveal__label">{ui.correctAnswer}</span>
           <strong class="number-reveal__value">
-            {formatNumber(card.answer, lang, card.unit)}
+            {formatValue(card.answer, lang, card.unit)}
             {card.unit ? ` ${card.unit}` : ""}
           </strong>
           <span class="number-reveal__why">{tie(card.why)}</span>
@@ -771,7 +771,7 @@ export function describe(card: Card, r: TurnResult): string {
   if (card.type === "order" && a.type === "order") {
     return ui.positions(orderPoints(card, a.arrangement).correctPositions, card.solution.length);
   }
-  if (card.type === "number" && a.type === "number") return ui.numberGuess(a.value == null ? "–" : formatNumber(a.value, lang, card.unit));
+  if (card.type === "number" && a.type === "number") return ui.numberGuess(a.value == null ? "–" : formatValue(a.value, lang, card.unit));
   if (card.type === "choice" && a.type === "choice") return card.options[a.option]?.text ?? ui.noAnswer;
   return "";
 }

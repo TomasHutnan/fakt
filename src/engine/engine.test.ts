@@ -152,6 +152,11 @@ describe("higher or lower", () => {
   it("calls years earlier and later, amounts more and less", () => {
     const year = makeChainCard(pack, { ...order, unit: "rok", items: order.items.map((it) => ({ ...it, value: 1990 + it.value })) }, createRng(1));
     expect(year.items.every((i) => i.label === String(i.value))).toBe(true); // 1996, not "1 996 rok"
+    // English packs leave the unit out.
+    const { unit: _, ...plain } = order;
+    const en = makeChainCard({ ...pack, lang: "en" }, { ...plain, direction: "desc", items: order.items.map((it) => ({ ...it, value: 1990 + it.value })) }, createRng(1));
+    expect(en).toMatchObject({ words: "time" });
+    expect(en.items.every((i) => i.label === String(i.value))).toBe(true);
     const words = (q: Partial<typeof order>) => makeChainCard(pack, { ...order, ...q }, createRng(1)).words;
     expect(words({ unit: "rok", direction: "asc" })).toBe("time");
     expect(words({ unit: "year of birth", direction: "asc" })).toBe("time");

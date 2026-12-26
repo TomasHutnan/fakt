@@ -380,6 +380,7 @@ export const sk = {
   clearData: "Vymazať všetky dáta",
   clearDataConfirm: "Vymazať nastavenia, rozohranú hru a importované balíčky?",
   about: "O hre",
+  version: (v: string) => `Verzia ${v}`,
   aboutText: "Fakt? je bezplatná hra bez reklám. Kód je pod licenciou MIT, otázky CC0.",
   sourceCode: "Zdrojový kód a otázky",
   reportQuestion: "Nahlásiť chybu v otázke",

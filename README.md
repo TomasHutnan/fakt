@@ -86,8 +86,10 @@ Play tests and screenshots (with `npx vite preview --port 4174` running): `node 
 
 ## Deploy
 
-Every push to `main` publishes `ghcr.io/tomashutnan/fakt` (amd64 and arm64), tagged `latest` and by
-commit (`sha-1a2b3c4`). The image holds the built app and the server that serves it and runs the rooms on port 8080,
+A version tag publishes `ghcr.io/tomashutnan/fakt` (amd64 and arm64) as `1.2.0`, `1.2` and `latest`, plus a
+GitHub release; pushes to `main` are only tested. To release: `npm version minor --no-git-tag-version` (`patch` for
+fixes), commit, then `git tag -a v1.2.0 -m "What is new"` and push both. The tag must be on `main` and match
+`package.json`; its message becomes the release notes. The image holds the built app and the server that serves it and runs the rooms on port 8080,
 with `/healthz` for health checks. The server runs from TypeScript through Node's type stripping;
 its only dependency is `ws`. Rooms live in memory and are written to `/data/rooms.json` on shutdown,
 so a restart or update does not end running games. Limits (rooms, connections, pack memory, room
@@ -104,7 +106,7 @@ nano .env
 docker compose up -d
 ```
 
-Update with `docker compose pull && docker compose up -d`; roll back by setting `FAKT_IMAGE_TAG`.
+Update with `docker compose pull && docker compose up -d`; roll back by setting `FAKT_IMAGE_TAG=1.1.0` in `.env`.
 Try the image locally with `docker build -t fakt . && docker run --rm -p 8080:8080 fakt`.
 
 ## Licence

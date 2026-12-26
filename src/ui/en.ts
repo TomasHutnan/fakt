@@ -382,6 +382,7 @@ export const en: Texts = {
   clearData: "Delete all data",
   clearDataConfirm: "Delete the settings, the game in progress and the imported packs?",
   about: "About",
+  version: (v) => `Version ${v}`,
   aboutText: "Fakt? is a free game without ads. The name is Slovak for “Really?”. The code is under the MIT licence, the questions are CC0.",
   sourceCode: "Source code and questions",
   reportQuestion: "Report a mistake in a question",

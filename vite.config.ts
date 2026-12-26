@@ -1,10 +1,12 @@
 import preact from "@preact/preset-vite";
 import { defineConfig } from "vitest/config";
 import { VitePWA } from "vite-plugin-pwa";
+import { version } from "./package.json" with { type: "json" };
 
 // base "./" keeps the build working under any path (the server, vite preview, a subfolder).
 export default defineConfig({
   base: "./",
+  define: { __APP_VERSION__: JSON.stringify(version) },
   // Rooms run in the Node server (npm start); the dev server forwards the socket to it.
   server: { proxy: { "/ws": { target: "ws://localhost:8080", ws: true } } },
   plugins: [

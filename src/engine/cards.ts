@@ -87,13 +87,17 @@ export function isStepped(type: Card["type"]): boolean {
   return type === "pick" || type === "chain";
 }
 
-/** Calendar years are written plainly: 1996, not "1 996". */
-export const isYear = (unit?: string) => /^(rok|year)(\s|$)/i.test(unit ?? "");
-
 /** `lang`: the pack's language for labels baked into a card, the UI language elsewhere. */
-export function formatNumber(n: number, lang = "sk", unit?: string): string {
-  if (isYear(unit)) return String(n);
+export function formatNumber(n: number, lang = "sk"): string {
   return n.toLocaleString(lang === "en" ? "en-GB" : "sk-SK", { maximumFractionDigits: 6 });
+}
+
+/** A calendar year: by its unit, or, where there is none (English packs leave it out), by its size. */
+export const isYear = (n: number, unit?: string) => (unit ? /^(rok|year)(\s|$)/i.test(unit) : Number.isInteger(n) && n >= 1000 && n <= 2100);
+
+/** A card's number: years plainly (1996, not "1 996"), everything else as formatNumber. */
+export function formatValue(n: number, lang: string, unit?: string): string {
+  return isYear(n, unit) ? String(n) : formatNumber(n, lang);
 }
 
 /**
@@ -126,7 +130,7 @@ function labelled(pack: Pack, q: OrderQ, it: OrderQ["items"][number]): OrderCard
   return {
     text: it.text,
     value: it.value,
-    label: it.label ?? (isYear(q.unit) ? String(it.value) : `${formatNumber(it.value, pack.lang)}${q.unit ? ` ${q.unit}` : ""}`),
+    label: it.label ?? (q.unit && !isYear(it.value, q.unit) ? `${formatNumber(it.value, pack.lang)} ${q.unit}` : formatValue(it.value, pack.lang ?? "sk", q.unit)),
     ...(it.why ? { why: it.why } : {}),
   };
 }
@@ -205,7 +209,7 @@ export function chainEase(ranks: number[]): number {
 
 /** Years, calendar days and film minutes come earlier or later; everything else is more or less. */
 function chainWords(q: OrderQ): ChainWords {
-  return q.unit ? (/^(rok|year|minúta|minute)(\s|$)/i.test(q.unit) ? "time" : "amount") : q.direction === "asc" ? "time" : "amount";
+  return q.unit ? (/^(rok|year|minúta|minute)(\s|$)/i.test(q.unit) ? "time" : "amount") : q.direction === "asc" || q.items.every((it) => isYear(it.value)) ? "time" : "amount";
 }
 
 /** Whether item `step + 1` has a higher value (or comes later) than item `step`. */

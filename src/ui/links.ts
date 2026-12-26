@@ -1,4 +1,5 @@
 import type { Card } from "../engine/cards.ts";
+import { APP_VERSION } from "./version.ts";
 
 export const REPO_URL = "https://github.com/TomasHutnan/fakt";
 
@@ -61,7 +62,7 @@ export function cardRef(card: Card): CardRef {
 }
 
 function refFields(ref: CardRef): Fields {
-  return { key: ref.key, version: ref.version != null ? String(ref.version) : "", question: ref.question };
+  return { key: ref.key, version: `${ref.version ?? "?"} (app ${APP_VERSION})`, question: ref.question };
 }
 
 /** Report form for one card, prefilled (fallback when sending in the background fails). */

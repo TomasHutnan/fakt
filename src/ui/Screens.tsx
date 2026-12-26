@@ -5,6 +5,7 @@ import type { WipeRule } from "../engine/scoring.ts";
 import { DESIGNS } from "../designs/index.ts";
 import { parsePackFile } from "./packs.ts";
 import { REPO_URL, REPORT_FORM_URL } from "./links.ts";
+import { APP_VERSION } from "./version.ts";
 import { designText, LANGS, lang, switchLang, ui, type Lang } from "./i18n.ts";
 import { groupPacks, searchPacks } from "./packGroups.ts";
 import { KEYS, load, save } from "./storage.ts";
@@ -656,6 +657,7 @@ export function SettingsScreen(props: {
         <fieldset class="field">
           <legend class="field__label">{ui.about}</legend>
           <p>{ui.aboutText}</p>
+          <p>{ui.version(APP_VERSION)}</p>
           <p>
             <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
               {ui.sourceCode}
