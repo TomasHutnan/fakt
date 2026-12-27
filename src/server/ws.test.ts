@@ -9,7 +9,7 @@ import { MAX_MESSAGE_BYTES, PROTOCOL, WS_PATH, type ServerMessage } from "../net
 import { Hub } from "./rooms.ts";
 import { PACK } from "./rooms.test.ts";
 import { allBut } from "../engine/game.ts";
-import { attachRooms } from "./ws.ts";
+import { attachRooms, DEFAULT_WS, SMALL_MESSAGE_BYTES } from "./ws.ts";
 
 const ORIGIN = "https://fakt.test";
 const SETTINGS: RoomSettings = { ...DEFAULT_ROOM_SETTINGS, offFormats: allBut("pick"), rounds: 2, packIds: ["t"], lastPicks: false };
@@ -37,8 +37,11 @@ class Phone {
   msgs: ServerMessage[] = [];
   waiters: (() => void)[] = [];
   opened: Promise<void>;
-  constructor(origin = ORIGIN) {
-    this.ws = new WebSocket(url, { origin });
+  closed: Promise<number>;
+  /** `ip`: the address the proxy would report. */
+  constructor(origin = ORIGIN, ip = "10.1.1.1", compress = true) {
+    this.ws = new WebSocket(url, { origin, headers: { "x-forwarded-for": ip }, perMessageDeflate: compress });
+    this.closed = new Promise((r) => this.ws.once("close", (code) => r(code)));
     this.ws.on("message", (d) => {
       this.msgs.push(JSON.parse(d.toString()));
       this.waiters.splice(0).forEach((w) => w());
@@ -76,6 +79,16 @@ class Phone {
     this.ws.close();
   }
 }
+
+const phone = async (ip: string, compress = true) => {
+  const p = new Phone(ORIGIN, ip, compress);
+  await p.opened;
+  p.ws.on("error", () => {});
+  return p;
+};
+const CREATE = { t: "create", v: PROTOCOL, name: "Jano", settings: SETTINGS, packs: [PACK], seen: [] };
+/** A create that is too big for a connection without the right to upload. */
+const BIG_CREATE = { ...CREATE, pad: "x".repeat(2 * SMALL_MESSAGE_BYTES) };
 
 describe("rooms over WebSocket", () => {
   it("refuses other origins and paths", async () => {
@@ -165,5 +178,146 @@ describe("rooms over WebSocket", () => {
     const closed = new Promise<number>((r) => p.ws.once("close", (code) => r(code)));
     p.ws.send(Buffer.from([1, 2, 3]));
     expect(await closed).toBe(4400);
+  });
+});
+
+describe("memory for uploads", () => {
+  /** Connections that start a message and never finish it. */
+  const hang = (n: number, ip: string) =>
+    Promise.all(
+      Array.from({ length: n }, async () => {
+        const p = await phone(ip);
+        p.ws.send("x".repeat(100_000), { fin: false });
+        return p;
+      }),
+    );
+  const drop = async (ps: Phone[]) => {
+    for (const p of ps) p.ws.terminate();
+    await Promise.all(ps.map((p) => p.closed));
+    // The server hears of it a moment later.
+    await new Promise((r) => setTimeout(r, 50));
+  };
+
+  it("one address gets only so many uploads at a time; joining and others' uploads still work", async () => {
+    const host = await phone("10.2.0.9");
+    host.send(BIG_CREATE);
+    const { code } = await host.until(() => host.seat);
+
+    const stuck = await hang(DEFAULT_WS.uploadsPerIp, "10.2.0.1");
+    const late = await phone("10.2.0.1");
+    late.send(BIG_CREATE);
+    expect(await late.closed).toBe(1009);
+    const guest = await phone("10.2.0.1");
+    guest.send({ t: "join", v: PROTOCOL, code, name: "Zuzka" });
+    await guest.until(() => guest.view?.players.length === 2);
+    const other = await phone("10.2.0.2");
+    other.send(BIG_CREATE);
+    await other.until(() => other.seat);
+
+    // A place is free again when one of them goes.
+    await drop(stuck.splice(0, 1));
+    const again = await phone("10.2.0.1");
+    again.send(BIG_CREATE);
+    await again.until(() => again.seat);
+    await drop([...stuck, host, guest, other, again]);
+  });
+
+  it("limits uploads in total", async () => {
+    const stuck = (await Promise.all(Array.from({ length: DEFAULT_WS.maxUploads / DEFAULT_WS.uploadsPerIp }, (_, i) => hang(DEFAULT_WS.uploadsPerIp, `10.3.0.${i}`)))).flat();
+    const late = await phone("10.3.0.99");
+    late.send(BIG_CREATE);
+    expect(await late.closed).toBe(1009);
+    await drop(stuck);
+    const next = await phone("10.3.0.99");
+    next.send(BIG_CREATE);
+    await next.until(() => next.seat);
+    await drop([next]);
+  });
+
+  it("the first message ends the right to upload, whatever became of it", async () => {
+    // Phones that show "no such game" stay connected; they must not keep others from creating one.
+    const lost: Phone[] = [];
+    for (let i = 0; i <= DEFAULT_WS.uploadsPerIp; i++) {
+      const p = await phone("10.4.0.1");
+      p.send({ t: "join", v: PROTOCOL, code: "ZZZZ", name: "X" });
+      await p.until(() => p.msgs.some((m) => m.t === "error" && m.error === "noRoom"));
+      lost.push(p);
+    }
+    const hosts: Phone[] = [];
+    for (let i = 0; i <= DEFAULT_WS.uploadsPerIp; i++) {
+      const p = await phone("10.4.0.1", i % 2 === 0);
+      p.send(BIG_CREATE);
+      await p.until(() => p.seat);
+      hosts.push(p);
+    }
+    // Compressed and not; compressed, this is a few hundred bytes on the wire.
+    for (const p of hosts.slice(0, 2)) {
+      p.send({ t: "ping", pad: "x".repeat(SMALL_MESSAGE_BYTES) });
+      expect(await p.closed).toBe(1009);
+    }
+    await drop([...hosts.slice(2), ...lost]);
+  });
+
+  it("a stalled upload loses its place after a while, a phone in a room does not", async () => {
+    const srv = createServer();
+    attachRooms(srv, hub, { publicOrigin: ORIGIN, maxUploads: 2, uploadMs: 300 });
+    await new Promise<void>((r) => srv.listen(0, "127.0.0.1", r));
+    const before = url;
+    url = `ws://127.0.0.1:${(srv.address() as AddressInfo).port}${WS_PATH}`;
+    try {
+      const host = await phone("10.6.0.1");
+      host.send(BIG_CREATE);
+      await host.until(() => host.seat);
+      const stuck = await hang(2, "10.6.0.1");
+      const start = Date.now();
+      await Promise.all(stuck.map((p) => p.closed));
+      expect(Date.now() - start).toBeLessThan(2000);
+      const next = await phone("10.6.0.1");
+      next.send(BIG_CREATE);
+      await next.until(() => next.seat);
+      expect(host.ws.readyState).toBe(WebSocket.OPEN);
+      await drop([host, next]);
+    } finally {
+      url = before;
+      srv.closeAllConnections();
+      await new Promise((r) => srv.close(r));
+    }
+  });
+
+  it("connections the hub refuses give their place back at once", async () => {
+    // Joins first, so that they hold no place themselves; then the address is full.
+    const all: Phone[] = [];
+    for (let i = 0; i < hub.limits.connectionsPerIp; i++) {
+      const p = await phone("10.7.0.1");
+      p.send({ t: "ping" });
+      await p.until(() => p.msgs.length);
+      all.push(p);
+    }
+    const refused: Phone[] = [];
+    for (let i = 0; i < DEFAULT_WS.uploadsPerIp; i++) {
+      const p = await phone("10.7.0.1");
+      p.ws.pause(); // never answers the close
+      refused.push(p);
+    }
+    await drop(all.splice(0, 1));
+    const host = await phone("10.7.0.1");
+    host.send(BIG_CREATE);
+    await host.until(() => host.seat);
+    await drop([...all, ...refused, host]);
+  });
+
+  it("cuts off an address that keeps opening connections beyond the limit", async () => {
+    const all: Phone[] = [];
+    for (let i = 0; i < 2 * hub.limits.connectionsPerIp; i++) {
+      const p = await phone("10.5.0.1");
+      // Never answers the server's close, so the refused ones stay half open.
+      p.ws.pause();
+      all.push(p);
+    }
+    await expect(phone("10.5.0.1")).rejects.toThrow();
+    const other = await phone("10.5.0.2");
+    await drop([...all, other]);
+    const back = await phone("10.5.0.1");
+    await drop([back]);
   });
 });

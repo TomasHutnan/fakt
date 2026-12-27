@@ -11,8 +11,8 @@ export const PROTOCOL = 5;
 export const WS_PATH = "/ws";
 
 /** Largest message the server reads, in bytes. `create` is the only big one: it carries every enabled
- *  pack (all 52 built-in ones are 1.7 MiB). Measured in the 256 MB container: at 3 MiB one address with
- *  all its 40 connections stuck in the middle of an upload still fits, at 4 MiB it does not. */
+ *  pack (all 52 built-in ones are 1.7 MiB). Raising it costs memory for every upload the server
+ *  allows at once (maxUploads in src/server/ws.ts), and the container has 256 MB. */
 export const MAX_MESSAGE_BYTES = 3 * 1024 * 1024;
 
 /** Room codes: 4 consonants, no vowels (no accidental words), no look-alikes. */
