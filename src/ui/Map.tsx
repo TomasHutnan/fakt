@@ -155,7 +155,9 @@ interface Gestures {
   start?: (e: PointerEvent) => void;
   /** The only finger moves; positions are shares of the frame. */
   move: (e: PointerEvent, from: Spot, to: Spot) => void;
-  /** A second finger has landed: from here on the two zoom and move the map. */
+  /** A second finger has landed next to the map: a pinch, or only a tap on a button there? */
+  second?: () => void;
+  /** From here on two fingers zoom and move the map. */
   pinch?: () => void;
   end?: (e: PointerEvent, cancelled: boolean) => void;
 }
@@ -186,18 +188,34 @@ function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boo
   useEffect(() => {
     const el = frame.current!;
     const fingers = new Map<number, { at: Spot; inside: boolean }>();
-    const pinching = () => fingers.size === 2 && [...fingers.values()].some((f) => f.inside);
+    /** Where the two fingers were when one landed next to the map; null once they have moved: a pinch. */
+    let landed: Spot[] | null = null;
+    const pair = () => fingers.size === 2 && [...fingers.values()].some((f) => f.inside);
+    const spots = () => [...fingers.values()].map((f) => f.at);
+    const pinch = () => {
+      landed = null;
+      latest.current.on.pinch?.();
+    };
     const inside = (e: Event) => el.contains(e.target as Node) && !onButton(e);
 
     const down = (e: PointerEvent) => {
       if (e.button !== 0) return;
       // The first finger on the screen: forget any whose end got lost.
-      if (e.isPrimary) fingers.clear();
+      if (e.isPrimary && fingers.size) {
+        if ([...fingers.values()].some((f) => f.inside)) latest.current.on.end?.(e, true);
+        fingers.clear();
+      }
       const mine = inside(e);
       if (fingers.size >= 2 || (!mine && (e.pointerType !== "touch" || el.contains(e.target as Node)))) return;
       fingers.set(e.pointerId, { at: share(e), inside: mine });
-      if (pinching()) latest.current.on.pinch?.();
-      else if (mine && fingers.size === 1) {
+      landed = null;
+      if (pair()) {
+        if ([...fingers.values()].every((f) => f.inside)) pinch();
+        else {
+          landed = spots();
+          latest.current.on.second?.();
+        }
+      } else if (mine && fingers.size === 1) {
         // Touches always come back to where they started; a mouse may let go outside.
         if (e.pointerType !== "touch") el.setPointerCapture(e.pointerId);
         latest.current.on.start?.(e);
@@ -209,7 +227,12 @@ function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boo
       if (e.pointerType === "mouse" && !e.buttons) return up(e);
       const [from, to] = [f.at, share(e)];
       f.at = to;
-      if (pinching()) {
+      if (pair()) {
+        if (landed) {
+          const { width, height } = el.getBoundingClientRect();
+          if (spots().every((s, i) => Math.hypot((s[0] - landed![i]![0]) * width, (s[1] - landed![i]![1]) * height) < 10)) return;
+          return pinch();
+        }
         const other = [...fingers].find(([id]) => id !== e.pointerId)![1].at;
         // In pixels: the frame is wider than it is high.
         const apart = (a: Spot) => Math.max(1, Math.hypot((a[0] - other[0]) * w, (a[1] - other[1]) * h));
@@ -219,13 +242,13 @@ function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boo
       } else if (f.inside) latest.current.on.move(e, from, to);
     };
     const up = (e: PointerEvent) => {
-      if (fingers.get(e.pointerId)?.inside) latest.current.on.end?.(e, e.type === "pointercancel");
+      if (fingers.get(e.pointerId)?.inside) latest.current.on.end?.(e, e.type !== "pointerup");
       fingers.delete(e.pointerId);
     };
     // Preact cannot attach non-passive listeners; without them the browser scrolls or zooms the whole page.
     const hold = (e: TouchEvent) => {
       const { view: v, zoomed } = now.current;
-      if (e.cancelable && (pinching() || (inside(e) && latest.current.owns(v, zoomed)))) e.preventDefault();
+      if (e.cancelable && ((e.type === "touchmove" && pair()) || (inside(e) && latest.current.owns(v, zoomed)))) e.preventDefault();
     };
     // A pinch on a trackpad arrives as a wheel with Ctrl.
     const wheel = (e: WheelEvent) => {
@@ -240,6 +263,7 @@ function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boo
     document.addEventListener("pointermove", move, opts);
     document.addEventListener("pointerup", up, opts);
     document.addEventListener("pointercancel", up, opts);
+    document.addEventListener("lostpointercapture", up, opts);
     document.addEventListener("touchstart", hold, opts);
     document.addEventListener("touchmove", hold, opts);
     el.addEventListener("wheel", wheel, opts);
@@ -392,6 +416,8 @@ function Surface(props: {
       press.current.last = e;
       if (press.current.placed) follow();
     },
+    // The pin waits until it is clear whether the two fingers pinch.
+    second: () => press.current?.timers.forEach(clearTimeout),
     pinch: () => {
       const p = press.current;
       if (p?.placed && !p.settled) p.back();
@@ -403,8 +429,8 @@ function Surface(props: {
       if (!cancelled) {
         p.last = e;
         if (!p.placed) follow();
-      }
-      if (p.placed) latest.current.onSettle();
+        latest.current.onSettle();
+      } else if (p.placed && !p.settled) p.back();
       lift();
     },
   });
@@ -500,7 +526,10 @@ export function MapInput({ map, color, onSubmit, onDraft }: { map: MapId; color:
       point={pin}
       onPoint={show}
       onSettle={() => latest.current && onDraft?.(unproject(...latest.current))}
-      keep={() => () => show(pin)}
+      keep={() => {
+        const before = latest.current;
+        return () => show(before);
+      }}
       marker={(view) => pin && <Marker map={map} view={view} at={pin} color={color} />}
     >
       <button type="button" class="btn btn--primary btn--block" disabled={!pin} onClick={() => pin && onSubmit(unproject(...pin))}>
@@ -539,11 +568,15 @@ const colorOf = (i: number) => PLAYER_COLORS[i % PLAYER_COLORS.length]!;
 
 export function CountryInput({ map, color, onSubmit, onDraft }: { map: CountryMapId; color: number; onSubmit: (country: string) => void; onDraft?: (country: string) => void }) {
   const shapes = useLoaded(`${map}-countries`, LOAD_COUNTRIES[map]);
-  const [point, setPoint] = useState<[number, number] | null>(null);
-  const [keys, setKeys] = useState(false);
-  const [pick, setPick] = useState<string | null>(null);
-  // Fingers move faster than renders: compare with the latest choice, not the drawn one.
-  const latest = useRef<string | null>(null);
+  type Choice = { point: [number, number] | null; keys: boolean; pick: string | null };
+  const [choice, setChoice] = useState<Choice>({ point: null, keys: false, pick: null });
+  const { point, keys, pick } = choice;
+  // Fingers move faster than renders: go on from the latest choice, not the drawn one.
+  const latest = useRef(choice);
+  const show = (next: Choice) => {
+    latest.current = next;
+    setChoice(next);
+  };
   /** The last draft. */
   const sent = useRef<string | null>(null);
   return (
@@ -553,24 +586,18 @@ export function CountryInput({ map, color, onSubmit, onDraft }: { map: CountryMa
       label={ui.countryLabel}
       point={point}
       onPoint={(p, reach, how) => {
-        setPoint(p);
-        setKeys(how === "keys");
         // On open sea the last choice stays.
-        const code = shapes && countryAt(shapes, p, reach);
-        if (!code || code === latest.current) return;
-        latest.current = code;
-        setPick(code);
+        show({ point: p, keys: how === "keys", pick: (shapes && countryAt(shapes, p, reach)) || latest.current.pick });
       }}
       onSettle={() => {
-        if (!latest.current || latest.current === sent.current) return;
-        sent.current = latest.current;
-        onDraft?.(latest.current);
+        const code = latest.current.pick;
+        if (!code || code === sent.current) return;
+        sent.current = code;
+        onDraft?.(code);
       }}
-      keep={() => () => {
-        setPoint(point);
-        setKeys(keys);
-        latest.current = pick;
-        setPick(pick);
+      keep={() => {
+        const before = latest.current;
+        return () => show(before);
       }}
       layer={shapes && pick && <path class="map__pick" d={shapes[pick]!.d} fill={colorOf(color)} />}
       marker={(view) => keys && point && <Marker map={map} view={view} at={point} />}
