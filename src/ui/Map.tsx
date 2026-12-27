@@ -9,8 +9,8 @@ import { lang, ui } from "./i18n.ts";
 import { tie } from "./typo.ts";
 
 // Map cards: put a pin on a blank map, or tap a whole country. While the finger is down, a
-// magnifier above it shows the spot it covers; the zoom button enlarges the map around it.
-// Once the answer is shown, the map can be zoomed and moved freely.
+// magnifier above it shows the spot it covers. Two fingers zoom and move the map, both here and once
+// the answer is shown; the buttons do the same for a mouse or a single hand.
 
 interface Shapes {
   land: string;
@@ -149,32 +149,84 @@ const onButton = (e: Event) => {
   return !!el?.closest("button");
 };
 
-/** A map to look at: pinch, double tap, + and − or the keyboard zoom it, a finger moves it once it was zoomed.
- *  `start` is the first window, `focus` the spot + goes for on the whole map. */
-function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: Window; focus?: [number, number]; children: (view: Window) => ComponentChildren }) {
+type Spot = [number, number];
+interface Gestures {
+  /** The first finger (or the mouse) lands on the map. */
+  start?: (e: PointerEvent) => void;
+  /** The only finger moves; positions are shares of the frame. */
+  move: (e: PointerEvent, from: Spot, to: Spot) => void;
+  /** A second finger has landed: from here on the two zoom and move the map. */
+  pinch?: () => void;
+  end?: (e: PointerEvent, cancelled: boolean) => void;
+}
+
+/** The visible part of a map and the fingers on it. Two fingers zoom and move it on every map (one of
+ *  them may lie next to the map, which is often low); what one finger does is up to the caller.
+ *  `owns`: a single finger on the map must not scroll the page. */
+function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boolean) => boolean, on: Gestures) {
   const { w, h } = MAPS[map];
-  /** Null until the player zooms: until then a swipe over the map scrolls the page. */
+  /** Null until the player zooms. */
   const [own, setOwn] = useState<Window | null>(null);
   const view = own ?? start;
-  const moves = own != null && own.zoom > 1;
-  // Fingers move faster than renders.
-  const now = useRef({ view, moves });
-  now.current = { view, moves };
   const frame = useRef<HTMLDivElement>(null);
-  const fingers = useRef(new Map<number, [number, number]>());
+  // Fingers move faster than renders.
+  const now = useRef({ view, zoomed: false });
+  now.current = { view, zoomed: own != null && own.zoom > 1 };
+  const latest = useRef({ on, owns });
+  latest.current = { on, owns };
   const set = (next: Window) => {
-    now.current = { view: next, moves: next.zoom > 1 };
+    now.current = { view: next, zoomed: next.zoom > 1 };
     setOwn(next);
   };
-
-  const share = (e: MouseEvent): [number, number] => {
+  const share = (e: MouseEvent): Spot => {
     const r = frame.current!.getBoundingClientRect();
     return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height];
   };
-  // Preact cannot attach non-passive listeners; without them the browser scrolls or zooms the whole page.
+
   useEffect(() => {
     const el = frame.current!;
-    const touch = (e: TouchEvent) => (e.touches.length > 1 || now.current.moves) && !onButton(e) && e.cancelable && e.preventDefault();
+    const fingers = new Map<number, { at: Spot; inside: boolean }>();
+    const pinching = () => fingers.size === 2 && [...fingers.values()].some((f) => f.inside);
+    const inside = (e: Event) => el.contains(e.target as Node) && !onButton(e);
+
+    const down = (e: PointerEvent) => {
+      if (e.button !== 0) return;
+      // The first finger on the screen: forget any whose end got lost.
+      if (e.isPrimary) fingers.clear();
+      const mine = inside(e);
+      if (fingers.size >= 2 || (!mine && (e.pointerType !== "touch" || el.contains(e.target as Node)))) return;
+      fingers.set(e.pointerId, { at: share(e), inside: mine });
+      if (pinching()) latest.current.on.pinch?.();
+      else if (mine && fingers.size === 1) {
+        // Touches always come back to where they started; a mouse may let go outside.
+        if (e.pointerType !== "touch") el.setPointerCapture(e.pointerId);
+        latest.current.on.start?.(e);
+      }
+    };
+    const move = (e: PointerEvent) => {
+      const f = fingers.get(e.pointerId);
+      if (!f) return;
+      if (e.pointerType === "mouse" && !e.buttons) return up(e);
+      const [from, to] = [f.at, share(e)];
+      f.at = to;
+      if (pinching()) {
+        const other = [...fingers].find(([id]) => id !== e.pointerId)![1].at;
+        // In pixels: the frame is wider than it is high.
+        const apart = (a: Spot) => Math.max(1, Math.hypot((a[0] - other[0]) * w, (a[1] - other[1]) * h));
+        const middle = (a: Spot): Spot => [(a[0] + other[0]) / 2, (a[1] + other[1]) / 2];
+        const v = now.current.view;
+        set(zoomAt(map, v, (v.zoom * apart(to)) / apart(from), ...middle(from), ...middle(to)));
+      } else if (f.inside) latest.current.on.move(e, from, to);
+    };
+    const up = (e: PointerEvent) => {
+      if (fingers.get(e.pointerId)?.inside) latest.current.on.end?.(e, e.type === "pointercancel");
+      fingers.delete(e.pointerId);
+    };
+    // Preact cannot attach non-passive listeners; without them the browser scrolls or zooms the whole page.
+    const hold = (e: TouchEvent) => {
+      const { view: v, zoomed } = now.current;
+      if (e.cancelable && (pinching() || (inside(e) && latest.current.owns(v, zoomed)))) e.preventDefault();
+    };
     // A pinch on a trackpad arrives as a wheel with Ctrl.
     const wheel = (e: WheelEvent) => {
       if (!e.ctrlKey) return;
@@ -182,51 +234,44 @@ function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: W
       const v = now.current.view;
       set(zoomAt(map, v, v.zoom * Math.exp(-clamp(e.deltaY, -50, 50) / 100), ...share(e)));
     };
-    el.addEventListener("touchmove", touch, { passive: false });
-    el.addEventListener("wheel", wheel, { passive: false });
-    return () => {
-      el.removeEventListener("touchmove", touch);
-      el.removeEventListener("wheel", wheel);
-    };
+    const off = new AbortController();
+    const opts = { signal: off.signal, passive: false };
+    document.addEventListener("pointerdown", down, opts);
+    document.addEventListener("pointermove", move, opts);
+    document.addEventListener("pointerup", up, opts);
+    document.addEventListener("pointercancel", up, opts);
+    document.addEventListener("touchstart", hold, opts);
+    document.addEventListener("touchmove", hold, opts);
+    el.addEventListener("wheel", wheel, opts);
+    return () => off.abort();
   }, [map]);
 
+  return { view, now, set, share, frame };
+}
+
+/** A map to look at: pinch, double tap, + and − or the keyboard zoom it, a finger moves it once it was zoomed.
+ *  `start` is the first window, `focus` the spot + goes for on the whole map. */
+function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: Window; focus?: [number, number]; children: (view: Window) => ComponentChildren }) {
   /** The last tap and the one under way, for the double tap (iOS sends no dblclick for touches). */
   const tap = useRef({ at: 0, x: 0, y: 0, down: 0, startX: 0, startY: 0, zoomed: 0 });
-  const onDown = (e: PointerEvent) => {
-    if (e.button !== 0 || onButton(e) || fingers.current.size >= 2) return;
-    fingers.current.set(e.pointerId, share(e));
-    Object.assign(tap.current, { down: fingers.current.size === 1 ? e.timeStamp : 0, startX: e.clientX, startY: e.clientY });
-    // A mouse may let go outside the frame; touches always come back to where they started.
-    if (e.pointerType !== "touch") frame.current!.setPointerCapture(e.pointerId);
-  };
-  const onMove = (e: PointerEvent) => {
-    const all = fingers.current;
-    const from = all.get(e.pointerId);
-    if (!from) return;
-    if (e.pointerType === "mouse" && !e.buttons) return void all.delete(e.pointerId);
-    const to = share(e);
-    const v = now.current.view;
-    const other = [...all].find(([id]) => id !== e.pointerId)?.[1];
-    if (other) {
-      // In pixels: the frame is wider than it is high.
-      const apart = (a: [number, number]) => Math.hypot((a[0] - other[0]) * w, (a[1] - other[1]) * h);
-      const middle = (a: [number, number]) => [(a[0] + other[0]) / 2, (a[1] + other[1]) / 2] as [number, number];
-      set(zoomAt(map, v, (v.zoom * apart(to)) / Math.max(1, apart(from)), ...middle(from), ...middle(to)));
-    } else if (now.current.moves) set(zoomAt(map, v, v.zoom, ...from, ...to));
-    all.set(e.pointerId, to);
-  };
-  const forget = (e: PointerEvent) => void fingers.current.delete(e.pointerId);
+  // Until the player zooms, a swipe over the map scrolls the page.
+  const { view, now, set, share, frame } = useGestures(map, start, (_, zoomed) => zoomed, {
+    start: (e) => Object.assign(tap.current, { down: e.timeStamp, startX: e.clientX, startY: e.clientY }),
+    move: (_, from, to) => now.current.zoomed && set(zoomAt(map, now.current.view, now.current.view.zoom, ...from, ...to)),
+    pinch: () => Object.assign(tap.current, { down: 0, at: 0 }),
+    end: (e, cancelled) => {
+      if (e.pointerType !== "touch") return;
+      const l = tap.current;
+      const short = !cancelled && l.down > 0 && e.timeStamp - l.down < 300 && Math.hypot(e.clientX - l.startX, e.clientY - l.startY) < 12;
+      if (!short) l.at = 0;
+      else if (l.at && e.timeStamp - l.at < 350 && Math.hypot(e.clientX - l.x, e.clientY - l.y) < 40) {
+        Object.assign(l, { at: 0, zoomed: e.timeStamp });
+        twice(e);
+      } else Object.assign(l, { at: e.timeStamp, x: e.clientX, y: e.clientY });
+    },
+  });
+  const moves = now.current.zoomed;
   const twice = (e: MouseEvent) => set(zoomAt(map, now.current.view, now.current.view.zoom * 2, ...share(e)));
-  const onUp = (e: PointerEvent) => {
-    if (!fingers.current.delete(e.pointerId) || e.pointerType !== "touch") return;
-    const l = tap.current;
-    const short = l.down > 0 && e.timeStamp - l.down < 300 && Math.hypot(e.clientX - l.startX, e.clientY - l.startY) < 12;
-    if (!short) l.at = 0;
-    else if (l.at && e.timeStamp - l.at < 350 && Math.hypot(e.clientX - l.x, e.clientY - l.y) < 40) {
-      Object.assign(l, { at: 0, zoomed: e.timeStamp });
-      twice(e);
-    } else Object.assign(l, { at: e.timeStamp, x: e.clientX, y: e.clientY });
-  };
   // Android sends one for touches as well: those were handled above.
   const onDouble = (e: MouseEvent) => !onButton(e) && (!tap.current.zoomed || e.timeStamp - tap.current.zoomed > 600) && twice(e);
 
@@ -258,14 +303,6 @@ function Zoomable({ map, start = ALL, focus, children }: { map: MapId; start?: W
       tabIndex={0}
       role="group"
       aria-label={ui.mapAnswerLabel}
-      onPointerDown={onDown}
-      onPointerMove={onMove}
-      onPointerUp={onUp}
-      onPointerCancel={(e) => {
-        forget(e);
-        tap.current.at = 0;
-      }}
-      onLostPointerCapture={forget}
       onDblClick={onDouble}
       onKeyDown={onKey}
     >
@@ -295,7 +332,13 @@ export function MapView({ map }: { map: MapId }) {
   );
 }
 
-/** The map one plays on: finger, magnifier, zoom and arrow keys. The point is in drawing units. */
+/** A second finger often lands a moment after the first: until then the pin waits. */
+const PIN_AFTER = 80;
+/** A second finger later than this no longer takes the pin back. */
+const PIN_STAYS = 300;
+
+/** The map one plays on: one finger puts the pin (with a magnifier), two fingers zoom and move the map,
+ *  arrow keys move the pin. The point is in drawing units. */
 function Surface(props: {
   map: MapId;
   hint: string;
@@ -303,6 +346,10 @@ function Surface(props: {
   point: [number, number] | null;
   /** `reach`: drawing units a fingertip covers. */
   onPoint: (p: [number, number], reach: number, how: "touch" | "keys") => void;
+  /** The point is meant and will not be taken back. */
+  onSettle: () => void;
+  /** Remembers the present state and returns a function that brings it back. */
+  keep: () => () => void;
   /** Highlights inside the drawing, also in the magnifier. */
   layer?: ComponentChildren;
   marker?: (view: Window) => ComponentChildren;
@@ -310,34 +357,74 @@ function Surface(props: {
 }) {
   const { map, point } = props;
   const { w, h } = MAPS[map];
-  const [view, setView] = useState<Window>(ALL);
+  /** The magnifier is shown. */
   const [down, setDown] = useState(false);
-  const frame = useRef<HTMLDivElement>(null);
-  // Without this the browser takes a quick flick for a scroll and swallows the next tap (on Confirm).
-  // Preact cannot attach non-passive listeners; pointer events still arrive.
-  useEffect(() => {
-    const el = frame.current!;
-    const own = (e: TouchEvent) => !(e.target as Element).closest("button") && e.preventDefault();
-    el.addEventListener("touchstart", own, { passive: false });
-    return () => el.removeEventListener("touchstart", own);
-  }, []);
+  const latest = useRef(props);
+  latest.current = props;
+  /** The finger placing the pin; null while two fingers zoom. */
+  const press = useRef<{ last: PointerEvent; placed: boolean; settled: boolean; back: () => void; timers: number[] } | null>(null);
+  const lift = () => {
+    press.current?.timers.forEach(clearTimeout);
+    press.current = null;
+    setDown(false);
+  };
+  useEffect(() => lift, []);
+
+  const { view, now, set, share, frame } = useGestures(map, ALL, () => true, {
+    start: (e) => {
+      lift();
+      const p = { last: e, placed: false, settled: false, back: props.keep(), timers: [] as number[] };
+      press.current = p;
+      if (e.pointerType !== "touch") {
+        p.settled = true;
+        return follow();
+      }
+      p.timers = [
+        window.setTimeout(follow, PIN_AFTER),
+        window.setTimeout(() => {
+          p.settled = true;
+          latest.current.onSettle();
+        }, PIN_STAYS),
+      ];
+    },
+    move: (e) => {
+      if (!press.current) return;
+      press.current.last = e;
+      if (press.current.placed) follow();
+    },
+    pinch: () => {
+      const p = press.current;
+      if (p?.placed && !p.settled) p.back();
+      lift();
+    },
+    end: (e, cancelled) => {
+      const p = press.current;
+      if (!p) return;
+      if (!cancelled) {
+        p.last = e;
+        if (!p.placed) follow();
+      }
+      if (p.placed) latest.current.onSettle();
+      lift();
+    },
+  });
 
   const put = (x: number, y: number, how: "touch" | "keys") => {
     const next: [number, number] = [clamp(x, 0, w), clamp(y, 0, h)];
-    props.onPoint(next, (12 * w) / view.zoom / Math.max(1, frame.current!.getBoundingClientRect().width), how);
+    latest.current.onPoint(next, (12 * w) / now.current.view.zoom / Math.max(1, frame.current!.getBoundingClientRect().width), how);
     return next;
   };
-  const follow = (e: PointerEvent) => {
-    const r = frame.current!.getBoundingClientRect();
-    // The finger may leave the frame while dragging; the pin stops at the edge of the window.
-    const [fx, fy] = [clamp((e.clientX - r.left) / r.width, 0, 1), clamp((e.clientY - r.top) / r.height, 0, 1)];
-    put(view.x + (fx * w) / view.zoom, view.y + (fy * h) / view.zoom, "touch");
-  };
-  const onDown = (e: PointerEvent) => {
-    if (!e.isPrimary || e.button !== 0 || (e.target as HTMLElement).closest("button")) return;
-    frame.current!.setPointerCapture(e.pointerId);
+  /** Puts the pin under the finger. */
+  const follow = () => {
+    const p = press.current;
+    if (!p) return;
+    p.placed = true;
     setDown(true);
-    follow(e);
+    // The finger may leave the frame while dragging; the pin stops at the edge of the window.
+    const [fx, fy] = share(p.last).map((v) => clamp(v, 0, 1)) as [number, number];
+    const v = now.current.view;
+    put(v.x + (fx * w) / v.zoom, v.y + (fy * h) / v.zoom, "touch");
+    if (p.settled) latest.current.onSettle();
   };
   const onKey = (e: KeyboardEvent) => {
     const step = (e.shiftKey ? 40 : 8) / view.zoom;
@@ -346,7 +433,8 @@ function Surface(props: {
     e.preventDefault();
     const [x, y] = point ?? [w / 2, h / 2];
     const next = put(x + d[0]!, y + d[1]!, "keys");
-    if (view.zoom > 1) setView(around(map, next, view.zoom));
+    props.onSettle();
+    if (view.zoom > 1) set(around(map, next, view.zoom));
   };
 
   // Magnifier: above the finger, or below it when that would leave the screen.
@@ -359,7 +447,7 @@ function Surface(props: {
   })();
   return (
     <div class="map">
-      <p class="q__hint" id="map-hint">{props.hint}</p>
+      <p class="q__hint" id="map-hint">{matchMedia("(any-pointer: coarse)").matches ? `${props.hint} ${ui.mapPinch}` : props.hint}</p>
       <div
         class={`map__frame map__frame--input map__frame--${props.map}`}
         style={ratio(map)}
@@ -368,15 +456,10 @@ function Surface(props: {
         role="application"
         aria-label={props.label}
         aria-describedby="map-hint"
-        onPointerDown={onDown}
-        onPointerMove={(e) => down && e.isPrimary && follow(e)}
-        onPointerUp={(e) => e.isPrimary && setDown(false)}
-        onPointerCancel={(e) => e.isPrimary && setDown(false)}
-        onLostPointerCapture={(e) => e.isPrimary && setDown(false)}
         onKeyDown={onKey}
       >
         <div class="map__window">
-          <Drawing map={map} view={`${view.x} ${view.y} ${w / view.zoom} ${h / view.zoom}`}>{props.layer}</Drawing>
+          <Drawing map={map} view={viewBox(map, view)}>{props.layer}</Drawing>
         </div>
         {props.marker?.(view)}
         {!down && (
@@ -384,7 +467,7 @@ function Surface(props: {
             type="button"
             class="map__zoom"
             aria-label={view.zoom > 1 ? ui.mapZoomOut : ui.mapZoomIn}
-            onClick={() => setView(view.zoom > 1 ? ALL : around(map, point ?? [w / 2, h / 2], ZOOM))}
+            onClick={() => set(view.zoom > 1 ? ALL : around(map, point ?? [w / 2, h / 2], ZOOM))}
           >
             {view.zoom > 1 ? "−" : "+"}
           </button>
@@ -404,16 +487,20 @@ export function MapInput({ map, color, onSubmit, onDraft }: { map: MapId; color:
   const { unproject } = MAPS[map];
   /** The pin in drawing units. */
   const [pin, setPin] = useState<[number, number] | null>(null);
+  const latest = useRef(pin);
+  const show = (p: [number, number] | null) => {
+    latest.current = p;
+    setPin(p);
+  };
   return (
     <Surface
       map={map}
       hint={ui.mapHint}
       label={ui.mapLabel}
       point={pin}
-      onPoint={(p) => {
-        setPin(p);
-        onDraft?.(unproject(...p));
-      }}
+      onPoint={show}
+      onSettle={() => latest.current && onDraft?.(unproject(...latest.current))}
+      keep={() => () => show(pin)}
       marker={(view) => pin && <Marker map={map} view={view} at={pin} color={color} />}
     >
       <button type="button" class="btn btn--primary btn--block" disabled={!pin} onClick={() => pin && onSubmit(unproject(...pin))}>
@@ -457,6 +544,8 @@ export function CountryInput({ map, color, onSubmit, onDraft }: { map: CountryMa
   const [pick, setPick] = useState<string | null>(null);
   // Fingers move faster than renders: compare with the latest choice, not the drawn one.
   const latest = useRef<string | null>(null);
+  /** The last draft. */
+  const sent = useRef<string | null>(null);
   return (
     <Surface
       map={map}
@@ -471,7 +560,17 @@ export function CountryInput({ map, color, onSubmit, onDraft }: { map: CountryMa
         if (!code || code === latest.current) return;
         latest.current = code;
         setPick(code);
-        onDraft?.(code);
+      }}
+      onSettle={() => {
+        if (!latest.current || latest.current === sent.current) return;
+        sent.current = latest.current;
+        onDraft?.(latest.current);
+      }}
+      keep={() => () => {
+        setPoint(point);
+        setKeys(keys);
+        latest.current = pick;
+        setPick(pick);
       }}
       layer={shapes && pick && <path class="map__pick" d={shapes[pick]!.d} fill={colorOf(color)} />}
       marker={(view) => keys && point && <Marker map={map} view={view} at={point} />}
