@@ -18,11 +18,13 @@ export interface WsOptions {
    *  their create; after it, and without the right, SMALL_MESSAGE_BYTES is the limit. */
   maxUploads: number;
   uploadsPerIp: number;
+  /** The first message must be complete by then, or a stalled upload would keep its place for good. */
+  uploadMs: number;
   /** Interval of protocol pings that detect dead connections. */
   heartbeatMs: number;
 }
 
-export const DEFAULT_WS: WsOptions = { publicOrigin: "", maxPayload: MAX_MESSAGE_BYTES, maxUploads: 12, uploadsPerIp: 6, heartbeatMs: 25_000 };
+export const DEFAULT_WS: WsOptions = { publicOrigin: "", maxPayload: MAX_MESSAGE_BYTES, maxUploads: 12, uploadsPerIp: 6, uploadMs: 120_000, heartbeatMs: 25_000 };
 
 /** Plenty for every message but `create` (the hub takes 16 K characters). Every connection may hold
  *  this much, so it counts too. */
@@ -55,9 +57,15 @@ export function attachRooms(server: Server, hub: Hub, opts: Partial<WsOptions> =
       let uploading = (uploads.get(ip) ?? 0) < o.uploadsPerIp && allUploads() < o.maxUploads;
       if (uploading) count(uploads, ip, 1);
       else limitMessages(ws);
+      const late = uploading ? setTimeout(() => ws.terminate(), o.uploadMs) : undefined;
+      late?.unref();
       const release = () => {
+        clearTimeout(late);
         if (uploading) count(uploads, ip, -1);
         uploading = false;
+      };
+      const endUpload = () => {
+        if (uploading && limitMessages(ws)) release();
       };
       ws.on("pong", () => alive.set(ws, true));
       const handlers = hub.connect({
@@ -65,10 +73,14 @@ export function attachRooms(server: Server, hub: Hub, opts: Partial<WsOptions> =
         send: (data) => {
           if (ws.readyState === ws.OPEN) ws.send(data);
         },
-        close: (code, reason) => ws.close(code, reason),
+        close: (code, reason) => {
+          // Refused: nothing big will be read from it, however long it takes to close.
+          endUpload();
+          ws.close(code, reason);
+        },
       });
       ws.on("message", (data, isBinary) => {
-        if (uploading && limitMessages(ws)) release();
+        endUpload();
         if (isBinary) return ws.close(4400, "binary");
         try {
           handlers.message(data.toString());

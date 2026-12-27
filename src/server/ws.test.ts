@@ -258,6 +258,54 @@ describe("memory for uploads", () => {
     await drop([...hosts.slice(2), ...lost]);
   });
 
+  it("a stalled upload loses its place after a while, a phone in a room does not", async () => {
+    const srv = createServer();
+    attachRooms(srv, hub, { publicOrigin: ORIGIN, maxUploads: 2, uploadMs: 300 });
+    await new Promise<void>((r) => srv.listen(0, "127.0.0.1", r));
+    const before = url;
+    url = `ws://127.0.0.1:${(srv.address() as AddressInfo).port}${WS_PATH}`;
+    try {
+      const host = await phone("10.6.0.1");
+      host.send(BIG_CREATE);
+      await host.until(() => host.seat);
+      const stuck = await hang(2, "10.6.0.1");
+      const start = Date.now();
+      await Promise.all(stuck.map((p) => p.closed));
+      expect(Date.now() - start).toBeLessThan(2000);
+      const next = await phone("10.6.0.1");
+      next.send(BIG_CREATE);
+      await next.until(() => next.seat);
+      expect(host.ws.readyState).toBe(WebSocket.OPEN);
+      await drop([host, next]);
+    } finally {
+      url = before;
+      srv.closeAllConnections();
+      await new Promise((r) => srv.close(r));
+    }
+  });
+
+  it("connections the hub refuses give their place back at once", async () => {
+    // Joins first, so that they hold no place themselves; then the address is full.
+    const all: Phone[] = [];
+    for (let i = 0; i < hub.limits.connectionsPerIp; i++) {
+      const p = await phone("10.7.0.1");
+      p.send({ t: "ping" });
+      await p.until(() => p.msgs.length);
+      all.push(p);
+    }
+    const refused: Phone[] = [];
+    for (let i = 0; i < DEFAULT_WS.uploadsPerIp; i++) {
+      const p = await phone("10.7.0.1");
+      p.ws.pause(); // never answers the close
+      refused.push(p);
+    }
+    await drop(all.splice(0, 1));
+    const host = await phone("10.7.0.1");
+    host.send(BIG_CREATE);
+    await host.until(() => host.seat);
+    await drop([...all, ...refused, host]);
+  });
+
   it("cuts off an address that keeps opening connections beyond the limit", async () => {
     const all: Phone[] = [];
     for (let i = 0; i < 2 * hub.limits.connectionsPerIp; i++) {
