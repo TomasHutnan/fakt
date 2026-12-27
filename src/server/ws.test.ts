@@ -1,10 +1,11 @@
+import { randomBytes } from "node:crypto";
 import { createServer, type Server } from "node:http";
 import type { AddressInfo } from "node:net";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import WebSocket from "ws";
 import type { PickCard } from "../engine/cards.ts";
 import { DEFAULT_ROOM_SETTINGS, type RoomSettings, type RoomView } from "../engine/room.ts";
-import { PROTOCOL, WS_PATH, type ServerMessage } from "../net/protocol.ts";
+import { MAX_MESSAGE_BYTES, PROTOCOL, WS_PATH, type ServerMessage } from "../net/protocol.ts";
 import { Hub } from "./rooms.ts";
 import { PACK } from "./rooms.test.ts";
 import { allBut } from "../engine/game.ts";
@@ -135,6 +136,27 @@ describe("rooms over WebSocket", () => {
     p.send({ t: "join", v: 999, code: "BCDF", name: "X" });
     await p.until(() => p.msgs.find((m) => m.t === "error" && m.error === "proto"));
     p.close();
+  });
+
+  it("takes a create just under the size limit", async () => {
+    const p = new Phone();
+    await p.opened;
+    const msg = { t: "create", v: PROTOCOL, name: "Jano", settings: SETTINGS, packs: [PACK], seen: [], pad: "" };
+    p.send({ ...msg, pad: "x".repeat(MAX_MESSAGE_BYTES - Buffer.byteLength(JSON.stringify(msg))) });
+    await p.until(() => p.seat);
+    p.close();
+  });
+
+  it("tells a client that its message is too big, also when the upload is far from finished", async () => {
+    // Random text barely compresses, so most of it is still on its way when the server gives up.
+    for (const pad of ["x".repeat(MAX_MESSAGE_BYTES), randomBytes(12 * 1024 * 1024).toString("base64")]) {
+      const p = new Phone();
+      await p.opened;
+      const closed = new Promise<number>((r) => p.ws.once("close", (code) => r(code)));
+      p.ws.on("error", () => {});
+      p.send({ t: "create", pad });
+      expect(await closed).toBe(1009);
+    }
   });
 
   it("closes connections that send binary frames or garbage", async () => {

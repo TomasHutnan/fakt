@@ -1,5 +1,5 @@
 import type { ClientAction, RoomView } from "../engine/room.ts";
-import { PROTOCOL, WS_PATH, type ClientMessage, type ErrorCode, type ServerMessage } from "./protocol.ts";
+import { MAX_MESSAGE_BYTES, PROTOCOL, WS_PATH, type BusyInfo, type ClientMessage, type ErrorCode, type ServerMessage } from "./protocol.ts";
 
 // One device's connection to a room. Reconnects on its own (phones lock, Wi-Fi drops)
 // and rejoins with the seat token; the room resends the full view each time.
@@ -13,6 +13,9 @@ export interface StoredSeat {
   role: Role;
 }
 
+/** The server's errors, plus `tooBig`: the enabled packs do not fit into one message. */
+export type ClientError = ErrorCode | "tooBig";
+
 export interface ClientState {
   status: "connecting" | "open" | "closed";
   code: string | null;
@@ -21,19 +24,21 @@ export interface ClientState {
   /** Server clock minus local clock, in ms. */
   offset: number;
   /** Last error; fatal ones stop reconnecting. */
-  error: ErrorCode | null;
+  error: ClientError | null;
+  /** What exactly is full, when the error is "busy" and the server says so. */
+  busy: BusyInfo | null;
 }
 
 /** Errors after which reconnecting cannot help. */
-const FATAL: ErrorCode[] = ["proto", "noRoom", "kicked", "expired", "full", "nameTaken", "badName", "needName", "noQuestions", "badPacks", "busy", "invalid"];
+const FATAL: ClientError[] = ["tooBig", "proto", "noRoom", "kicked", "expired", "full", "nameTaken", "badName", "needName", "noQuestions", "badPacks", "busy", "invalid"];
 
 /** How long a first connection may take before the UI offers a retry. */
 export const CONNECT_TIMEOUT_MS = 12_000;
 
 /** Errors after which this device no longer has a seat in the room (a seat that cannot be rejoined). */
-const DEAD_SEAT: ErrorCode[] = ["noRoom", "kicked", "expired", "needName"];
+const DEAD_SEAT: ClientError[] = ["noRoom", "kicked", "expired", "needName"];
 
-export function seatIsDead(error: ErrorCode | null): boolean {
+export function seatIsDead(error: ClientError | null): boolean {
   return error != null && DEAD_SEAT.includes(error);
 }
 
@@ -41,8 +46,16 @@ export function roomUrl(): string {
   return `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}${WS_PATH}`;
 }
 
+/** Close code of a message over the server's size limit. */
+const TOO_BIG = 1009;
+
+/** 128 random bits. Not randomUUID, which needs HTTPS (the dev server on a phone has none). */
+function newKey(): string {
+  return Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
 export class RoomClient {
-  state: ClientState = { status: "connecting", code: null, you: null, view: null, offset: 0, error: null };
+  state: ClientState = { status: "connecting", code: null, you: null, view: null, offset: 0, error: null, busy: null };
   private ws: WebSocket | null = null;
   private hello: ClientMessage;
   private stopped = false;
@@ -58,8 +71,16 @@ export class RoomClient {
     private onSeat: (seat: StoredSeat) => void,
     private url = roomUrl(),
   ) {
-    this.hello = hello;
+    // One key for all resends of this create, so that they cannot make a second room.
+    this.hello = hello.t === "create" ? { ...hello, key: newKey() } : hello;
     this.state.code = "code" in hello ? hello.code : null;
+    // Checked here as well as by the server: a proxy may drop the connection before its close code arrives,
+    // and that looks like a bad network, worth uploading everything again.
+    if (hello.t === "create" && new TextEncoder().encode(JSON.stringify(this.hello)).length > MAX_MESSAGE_BYTES) {
+      this.stopped = true;
+      this.state = { ...this.state, status: "closed", error: "tooBig" };
+      return;
+    }
     this.open();
     document.addEventListener("visibilitychange", this.onVisible);
     window.addEventListener("online", this.onVisible);
@@ -131,7 +152,7 @@ export class RoomClient {
       this.retries = 0;
       this.offsets = [];
       this.lastMessage = Date.now();
-      this.set({ status: "open", error: null });
+      this.set({ status: "open", error: null, busy: null });
       ws.send(JSON.stringify(this.hello));
       if (this.pingTimer) clearInterval(this.pingTimer);
       this.pingTimer = setInterval(() => {
@@ -159,6 +180,11 @@ export class RoomClient {
       if (e.code === 4429) this.retries = 10;
       this.ws = null;
       if (this.pingTimer) clearInterval(this.pingTimer);
+      if (e.code === TOO_BIG) {
+        // Sending the same message again cannot help.
+        this.stopped = true;
+        return this.set({ status: "closed", error: "tooBig" });
+      }
       this.set({ status: "closed" });
       if (!this.state.error || !FATAL.includes(this.state.error)) this.retry();
     };
@@ -181,7 +207,7 @@ export class RoomClient {
         this.clock(msg.now);
         return;
       case "error":
-        this.set({ error: msg.error });
+        this.set({ error: msg.error, busy: msg.busy ?? null });
         if (FATAL.includes(msg.error)) this.stopped = true;
         return;
     }

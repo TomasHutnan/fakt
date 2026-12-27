@@ -7,6 +7,9 @@ const ordinal = (n: number): string => {
   return `${n}${teen ? "th" : (["th", "st", "nd", "rd"][n % 10] ?? "th")}`;
 };
 
+const SHARED = "Everyone on the same Wi-Fi or mobile network shares this limit.";
+const minutes = (n: number): string => s(n, "minute");
+
 export const en: Texts = {
   appName: "Fakt?",
   tagline: "A trivia game for a group of friends, or just for you",
@@ -268,9 +271,16 @@ export const en: Texts = {
     needName: "Enter your name.",
     noQuestions: "There are no questions for this selection. Turn on more packs, difficulties or question types.",
     badPacks: "The packs could not be sent to the server.",
-    busy: "The server is overloaded, or you have created many games at once. Try again in a moment.",
+    busy: "The server is full, or too many games have been created from your network. Try again in about 10 minutes.",
+    tooBig: "The packs you have on are too big to send together. Turn some off, large imported ones first, and try again.",
     kicked: "The host removed you from the game.",
     expired: "The game reached its one-hour time limit and ended. Start a new one.",
+  },
+  busyErrors: {
+    server: (min) => `The server is full right now. Try again in ${min ? `about ${minutes(min)}` : "a few minutes"}.`,
+    rooms: () => `Your network already has as many games running as the server allows. You can create a new one once everybody leaves one of them. ${SHARED}`,
+    creates: (min) => `Too many games have been created from your network in a short time. Try again in about ${min ? minutes(min) : "10 minutes"}. ${SHARED}`,
+    connections: () => `Too many devices are connected from your network. Close the game tabs you do not need and try again in about a minute. ${SHARED}`,
   },
   seatLost: "Your place in the game is no longer valid. Join again with the game code.",
   answered: (n, total) => `${n} of ${total} answered`,
