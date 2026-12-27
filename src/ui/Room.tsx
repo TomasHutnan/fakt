@@ -142,7 +142,7 @@ function errorText({ error, busy }: ClientState): string {
 }
 
 /** Errors after which this device is no longer in the room (an action refused as invalid is not one). */
-const LOST_SEAT: string[] = ["kicked", "expired", "noRoom", "needName", "full", "nameTaken", "badName", "proto", "busy"];
+const LOST_SEAT: string[] = ["kicked", "expired", "noRoom", "needName", "full", "nameTaken", "badName", "proto", "busy", "tooBig"];
 
 export function RoomBody(props: RoomBodyProps) {
   const { view } = props;

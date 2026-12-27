@@ -214,7 +214,7 @@ describe("creating rooms", () => {
     vi.advanceTimersByTime(3.5 * 60_000);
     const refused = create(h, "J", SETTINGS, IP);
     expect(refused.lastError).toBe("busy");
-    expect(refused.busy).toEqual({ why: "creates", minutes: 7 });
+    expect(refused.busy).toEqual({ why: "creates", minutes: 8 });
     expect(h.roomCount).toBe(h.limits.createsPerWindow);
     vi.advanceTimersByTime(8 * 60_000);
     expect(create(h, "J", SETTINGS, IP).seat).not.toBeNull();
@@ -230,6 +230,7 @@ describe("creating rooms", () => {
       return c.seat!;
     });
     vi.advanceTimersByTime(8 * 60_000);
+    expect(create(h, "J", SETTINGS, IP).busy).toEqual({ why: "creates", minutes: 3 });
     for (const s of seats) join(h, s.code, undefined, s.token!).drop();
     // The creations are out of the window by now, the rooms are not gone.
     vi.advanceTimersByTime(4 * 60_000);
@@ -277,6 +278,10 @@ describe("creating rooms", () => {
     const c = new FakeConn(tight, "1.0.0.2");
     c.msg({ t: "create", v: PROTOCOL, name: "B", settings: SETTINGS, packs: [other], seen: [] });
     expect(c.lastError).toBe("busy");
+    // With no room that could go, there is no wait to tell.
+    const tiny = new Hub({ maxPackBytes: size - 1 });
+    expect(create(tiny, "A").sent).toEqual([{ t: "error", error: "busy", busy: { why: "server" } }]);
+    tiny.close();
     // Freed when the room goes.
     tight.sweep(Date.now() + tight.limits.idleMs + 1);
     expect(tight.storedPackBytes).toBe(0);

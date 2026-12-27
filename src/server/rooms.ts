@@ -295,17 +295,19 @@ export class Hub {
     if (inUse(own) >= roomsPerIp) return { log: `${inUse(own)} rooms in use from one address`, busy: { why: "rooms" } };
     const recent = (this.creates.get(ip) ?? []).filter((t) => now - t < createWindowMs);
     this.creates.set(ip, recent);
-    if (recent.length >= createsPerWindow)
-      return { log: `${recent.length} creations from one address in the window`, busy: { why: "creates", minutes: minutes(recent[0] + createWindowMs - now) } };
-    // Reconnecting now and then keeps an empty room for its whole lifetime, so without this
-    // one address could pile up several windows' worth of them.
-    if (own.length >= createsPerWindow)
-      return { log: `${own.length} rooms from one address, ${inUse(own)} in use`, busy: { why: "creates", minutes: this.freesIn(own, now) } };
-    return null;
+    // Reconnecting now and then keeps an empty room for its whole lifetime, so without the second
+    // check one address could pile up several windows' worth of them.
+    const tooMany = recent.length >= createsPerWindow;
+    const tooFull = own.length >= createsPerWindow;
+    if (!tooMany && !tooFull) return null;
+    // Both may hold: the longer wait is the true one.
+    const wait = Math.max(tooMany ? minutes(recent[0] + createWindowMs - now) : 0, tooFull ? (this.freesIn(own, now) ?? 0) : 0);
+    return { log: `${recent.length} creations in the window, ${own.length} rooms from one address`, busy: { why: "creates", minutes: wait } };
   }
 
-  /** Minutes until the first of these rooms goes if nobody touches it. */
-  private freesIn(rooms: Room[], now: number): number {
+  /** Minutes until the first of these rooms goes if nobody touches it; undefined without rooms. */
+  private freesIn(rooms: Room[], now: number): number | undefined {
+    if (!rooms.length) return undefined;
     const { idleEmptyMs, idleMs, roomTtlMs } = this.limits;
     const ends = rooms.map((r) => Math.min(r.lastActive + (r.clients.size ? idleMs : idleEmptyMs), r.born + roomTtlMs));
     return minutes(Math.min(...ends) + SWEEP_MS - now);
