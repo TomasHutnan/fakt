@@ -524,10 +524,10 @@ questions:
     type: country
     map: world
     country: AR
-    prompt: Seriál Oteckovia vychádza z čilskej verzie. V ktorej krajine vznikol pôvodný formát?
+    prompt: Seriál Oteckovia vznikol podľa čilského seriálu, ale aj ten bol len prerábkou. Z ktorej krajiny pochádza originál?
     difficulty: 3
-    source: "https://oteckovia.markiza.sk/aktualne/2055322_koniec-oteckov-jeden-z-najuspesnejsich-serialov-markizy-sa-blizi-do-finale; https://sk.wikipedia.org/wiki/Oteckovia"
-    why: V Argentíne. Na Slovensku sa z toho stal denný seriál o štyroch mladých otcoch.
+    source: "https://oteckovia.markiza.sk/aktualne/2055322_koniec-oteckov-jeden-z-najuspesnejsich-serialov-markizy-sa-blizi-do-finale; https://senalnews.com/es/contenidos/telefe-studios-lleva-a-grecia-y-chipre-su-formato-sres-papis-; https://sk.wikipedia.org/wiki/Oteckovia; https://en.wikipedia.org/wiki/Sres._Papis_(Chilean_TV_series)"
+    why: Z Argentíny, kde sa v roku 2014 vysielal seriál Señores Papis. Čile ho prerobilo v roku 2016 a slovenskí Oteckovia prišli v roku 2018.
 
   - id: tv-mapa-nova-lehota
     type: map
