@@ -148,6 +148,7 @@ export const en: Texts = {
   countryOff: (name, km) => `${name}: about ${km} km off`,
   countryFar: (name, km) => `${name}: over ${km} km off`,
   mapHint: "Tap the map, then drag the pin to the exact spot.",
+  mapPinch: "Pinch to zoom.",
   mapLabel: "Map: you can also move the pin with the arrow keys",
   mapAnswerLabel: "Map with the answer. Plus and minus zoom in and out, the arrow keys move it.",
   mapZoomIn: "Zoom in",
