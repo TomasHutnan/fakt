@@ -235,7 +235,8 @@
 .map__frame { position: relative; width: 100%; border: 1px solid color-mix(in srgb, currentColor 30%, transparent); border-radius: 4px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .map__frame--input { touch-action: none; cursor: crosshair; }
 .map__window { position: absolute; inset: 0; overflow: hidden; border-radius: 3px; }
-.map__svg { display: block; width: 100%; height: 100%; }
+/* A margin around the visible part, so that the finished picture can be moved (MARGIN in Map.tsx). */
+.map__svg { position: absolute; left: -30%; top: -30%; width: 160%; height: 160%; transform-origin: 18.75% 18.75%; will-change: transform; }
 .map__sea { fill: color-mix(in srgb, currentColor 5%, transparent); }
 .map__land { fill: color-mix(in srgb, currentColor 20%, transparent); }
 .map__home { fill: color-mix(in srgb, currentColor 22%, transparent); stroke: currentColor; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
@@ -243,8 +244,11 @@
 .map__pick { fill-opacity: 0.8; }
 .map__right { fill: #22a35a; stroke: #fff; stroke-width: 2px; vector-effect: non-scaling-stroke; paint-order: stroke; }
 .map__line { fill: none; stroke-width: 1.5px; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
-.map__pin { position: absolute; width: 0; height: 0; pointer-events: none; }
-.map__pin svg { position: absolute; left: -12px; top: -31px; width: 24px; height: 32px; overflow: visible; filter: drop-shadow(0 1px 1.5px rgb(0 0 0 / 0.45)); }
+/* A layer of its own: Safari repaints only a strip of a moved pin and leaves pieces of it behind.
+   For the same reason no filter (the rim stands in for a shadow). */
+.map__pin { position: absolute; width: 0; height: 0; pointer-events: none; will-change: transform; }
+.map__pin svg { position: absolute; left: -12px; top: -31px; width: 24px; height: 32px; overflow: visible; }
+.map__rim { fill: none; stroke: rgb(0 0 0 / 0.35); stroke-width: 4; }
 .map__target { position: absolute; left: -8px; top: -8px; width: 16px; height: 16px; border-radius: 50%; border: 3px solid #fff; background: #111; box-shadow: 0 0 0 2px #111; }
 .map__name { position: absolute; top: 8px; transform: translateX(-50%); padding: 1px 6px; border-radius: 4px; white-space: nowrap; font: 600 12px/1.35 system-ui, sans-serif; color: #fff; background: #111; box-shadow: 0 1px 2px rgb(0 0 0 / 0.4); }
 .map__pin text { font: 700 13px/1 system-ui, sans-serif; fill: #fff; }
@@ -256,7 +260,6 @@
 .map__frame--answer { touch-action: pan-y; }
 .map__frame--moves { touch-action: none; cursor: grab; }
 .map__frame--moves:active { cursor: grabbing; }
-.map__lines { position: absolute; inset: 0; }
 .map__buttons { position: absolute; right: 6px; bottom: 6px; z-index: 3; display: flex; gap: 6px; }
 .map__buttons .map__zoom { position: static; opacity: 0.92; }
 .map__buttons .map__zoom[aria-disabled="true"] { opacity: 0.5; }
@@ -264,7 +267,7 @@
 .map__frame--world > :is(.map__zoom, .map__buttons) { right: auto; left: 6px; }
 /* On the big screen nobody taps the map; with a mouse the buttons come up over it. */
 .screen--tv .map__frame--answer:not(:hover, :focus-within) .map__buttons { visibility: hidden; }
-.map__loupe { position: absolute; z-index: 4; width: 128px; height: 128px; margin: -64px 0 0 -64px; border-radius: 50%; overflow: hidden; border: 3px solid #fff; box-shadow: 0 2px 10px rgb(0 0 0 / 0.5); pointer-events: none; background: var(--paper, var(--panel, var(--surface, var(--bg, Canvas)))); }
+.map__loupe { position: absolute; z-index: 4; width: 128px; height: 128px; margin: -64px 0 0 -64px; border-radius: 50%; overflow: hidden; border: 3px solid #fff; box-shadow: 0 2px 10px rgb(0 0 0 / 0.5); pointer-events: none; will-change: transform; background: var(--paper, var(--panel, var(--surface, var(--bg, Canvas)))); }
 .map__loupe::before, .map__loupe::after { content: ""; position: absolute; left: 50%; top: 50%; background: #d3202a; }
 .map__loupe::before { width: 2px; height: 26px; margin: -13px 0 0 -1px; }
 .map__loupe::after { width: 26px; height: 2px; margin: -1px 0 0 -13px; }

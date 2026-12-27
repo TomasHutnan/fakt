@@ -75,17 +75,60 @@ const ZOOM = 3;
 const LOUPE = 3;
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 
-/** `children`: highlighted countries, under the borders. */
-function Drawing({ map, view, children }: { map: MapId; view: string; children?: ComponentChildren }) {
+/** A part of the drawing, in its units. */
+interface Box {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+/** The drawing reaches this far beyond the visible part on each side, as a share of it. */
+const MARGIN = 0.3;
+const DRAWN = 1 + 2 * MARGIN;
+/** Zoomed further than this from how it was drawn, the picture gets too coarse or too fine. */
+const [MIN_SCALE, MAX_SCALE] = [0.6, 1.8];
+
+/** Whether a picture drawn for `from` can also show `to`. */
+function covers(from: Box, to: Box): boolean {
+  const s = from.w / to.w;
+  const [mx, my] = [MARGIN * from.w, MARGIN * from.h];
+  return s >= MIN_SCALE && s <= MAX_SCALE && to.x >= from.x - mx && to.x + to.w <= from.x + from.w + mx && to.y >= from.y - my && to.y + to.h <= from.y + from.h + my;
+}
+
+/** `children`: highlighted countries, under the borders; `over`: lines above them.
+ *  Phones need too long to draw the outlines for every step of a finger (Safari above all), so a moving map
+ *  only shifts and scales the finished picture, and is drawn anew when it rests or runs out of the picture. */
+function Drawing({ map, view, over, children }: { map: MapId; view: Box; over?: ComponentChildren; children?: ComponentChildren }) {
   const { w, h } = MAPS[map];
   const s = useLoaded(map, LOAD[map]);
+  const drawn = useRef(view);
+  if (!covers(drawn.current, view)) drawn.current = view;
+  const d = drawn.current;
+  const [, redraw] = useState(0);
+  const rests = d.x === view.x && d.y === view.y && d.w === view.w;
+  useEffect(() => {
+    if (rests) return;
+    const t = setTimeout(() => {
+      drawn.current = view;
+      redraw((n) => n + 1);
+    }, 150);
+    return () => clearTimeout(t);
+  }, [view.x, view.y, view.w, rests]);
+  const share = (v: number) => `${((v / DRAWN) * 100).toFixed(4)}%`;
   return (
-    <svg class="map__svg" viewBox={view} preserveAspectRatio="none" aria-hidden="true">
+    <svg
+      class="map__svg"
+      viewBox={`${d.x - MARGIN * d.w} ${d.y - MARGIN * d.h} ${DRAWN * d.w} ${DRAWN * d.h}`}
+      preserveAspectRatio="none"
+      aria-hidden="true"
+      style={{ transform: rests ? "none" : `translate(${share((d.x - view.x) / view.w)}, ${share((d.y - view.y) / view.h)}) scale(${d.w / view.w})` }}
+    >
       <rect class="map__sea" x={-w} y={-h} width={3 * w} height={3 * h} />
       {s && <path class="map__land" d={s.land} />}
       {s?.home && <path class="map__home" d={s.home} />}
       {children}
       {s && <path class="map__borders" d={s.borders} />}
+      {over}
     </svg>
   );
 }
@@ -95,6 +138,8 @@ function around(map: MapId, [x, y]: [number, number], zoom: number): Window {
   const { w, h } = MAPS[map];
   return { x: clamp(x - w / zoom / 2, 0, w - w / zoom), y: clamp(y - h / zoom / 2, 0, h - h / zoom), zoom };
 }
+
+const PIN = "M12 31C10 24 2 19 2 11.5a10 10 0 0 1 20 0C22 19 14 24 12 31z";
 
 /** A pin (with a colour) or the right spot with its name; `at` in drawing units, `shift` in pixels to the side. */
 function Marker({ map, view, at, name, color, shift = 0, ring = true }: { map: MapId; view: Window; at: [number, number]; name?: string; color?: number; shift?: number; ring?: boolean }) {
@@ -110,7 +155,8 @@ function Marker({ map, view, at, name, color, shift = 0, ring = true }: { map: M
     >
       {fill ? (
         <svg viewBox="0 0 24 32" aria-hidden="true">
-          <path d="M12 31C10 24 2 19 2 11.5a10 10 0 0 1 20 0C22 19 14 24 12 31z" fill={fill} stroke="#fff" stroke-width="2" />
+          <path class="map__rim" d={PIN} />
+          <path d={PIN} fill={fill} stroke="#fff" stroke-width="2" />
           {name ? (
             <text x="12" y="16" text-anchor="middle">
               {[...name.trim()][0]?.toLocaleUpperCase(lang)}
@@ -133,7 +179,7 @@ const ratio = (map: MapId) => ({ aspectRatio: `${MAPS[map].w} / ${MAPS[map].h}`,
 
 /** How far the answer can be enlarged; beyond this the outlines are too coarse. */
 const MAX_ZOOM: Record<MapId, number> = { slovakia: 6, europe: 8, world: 12 };
-const viewBox = (map: MapId, v: Window) => `${v.x} ${v.y} ${MAPS[map].w / v.zoom} ${MAPS[map].h / v.zoom}`;
+const boxOf = (map: MapId, v: Window): Box => ({ x: v.x, y: v.y, w: MAPS[map].w / v.zoom, h: MAPS[map].h / v.zoom });
 
 /** The window at another zoom, with the spot at (fx, fy) (shares of the frame) moved to (tx, ty). */
 export function zoomAt(map: MapId, v: Window, zoom: number, fx = 0.5, fy = 0.5, tx = fx, ty = fy): Window {
@@ -361,7 +407,7 @@ export function MapView({ map }: { map: MapId }) {
   return (
     <div class="map__frame" style={ratio(map)}>
       <div class="map__window">
-        <Drawing map={map} view={viewBox(map, ALL)} />
+        <Drawing map={map} view={boxOf(map, ALL)} />
       </div>
     </div>
   );
@@ -480,7 +526,7 @@ function Surface(props: {
     const { width, height, top } = frame.current.getBoundingClientRect();
     const [x, y] = [((point[0] - view.x) * view.zoom * width) / w, ((point[1] - view.y) * view.zoom * height) / h];
     const size = (128 / LOUPE / width) * (w / view.zoom);
-    return { left: `${clamp(x, 50, width - 50)}px`, top: `${top + y < 172 ? y + 104 : y - 104}px`, view: `${point[0] - size / 2} ${point[1] - size / 2} ${size} ${size}` };
+    return { left: `${clamp(x, 50, width - 50)}px`, top: `${top + y < 172 ? y + 104 : y - 104}px`, view: { x: point[0] - size / 2, y: point[1] - size / 2, w: size, h: size } };
   })();
   return (
     <div class="map">
@@ -496,7 +542,7 @@ function Surface(props: {
         onKeyDown={onKey}
       >
         <div class="map__window">
-          <Drawing map={map} view={viewBox(map, view)}>{props.layer}</Drawing>
+          <Drawing map={map} view={boxOf(map, view)}>{props.layer}</Drawing>
         </div>
         {props.marker?.(view)}
         {!down && (
@@ -630,14 +676,15 @@ export function MapAnswer({ card, pins }: { card: MapCard; pins: MapPin[] }) {
         {(view) => (
           <>
             <div class="map__window">
-              <Drawing map={card.map} view={viewBox(card.map, view)} />
-              <svg class="map__svg map__lines" viewBox={viewBox(card.map, view)} preserveAspectRatio="none" aria-hidden="true">
-                {pins.flatMap((p) =>
+              <Drawing
+                map={card.map}
+                view={boxOf(card.map, view)}
+                over={pins.flatMap((p) =>
                   linesBetween(card.map, p.at, card).map((line) => (
                     <polyline class="map__line" points={line.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ")} stroke={colorOf(p.color)} />
                   )),
                 )}
-              </svg>
+              />
             </div>
             {pins.map((p) => (
               <Marker map={card.map} view={view} at={project(p.at)} color={p.color} name={p.name} />
@@ -701,8 +748,8 @@ export function CountryAnswer({ card, picks }: { card: CountryCard; picks: Count
         {(view) => (
           <>
             <div class="map__window">
-              <Drawing map={card.map} view={viewBox(card.map, view)}>
-                {shapes && chosen.filter((c) => c !== card.country).map((c) => <Striped key={c} d={shapes[c]?.d} color={colorOf(picks.find((p) => p.country === c)!.color)} step={16 / view.zoom} />)}
+              <Drawing map={card.map} view={boxOf(card.map, view)}>
+                {shapes && chosen.filter((c) => c !== card.country).map((c) => <Striped key={c} d={shapes[c]?.d} color={colorOf(picks.find((p) => p.country === c)!.color)} step={16 / 2 ** Math.round(Math.log2(view.zoom))} />)}
                 {right && <path class="map__right" d={right.d} />}
               </Drawing>
             </div>
