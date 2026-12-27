@@ -102,7 +102,9 @@ function Drawing({ map, view, over, children }: { map: MapId; view: Box; over?: 
   const { w, h } = MAPS[map];
   const s = useLoaded(map, LOAD[map]);
   const drawn = useRef(view);
-  if (!covers(drawn.current, view)) drawn.current = view;
+  const shape = useRef(map);
+  if (shape.current !== map || !covers(drawn.current, view)) drawn.current = view;
+  shape.current = map;
   const d = drawn.current;
   const [, redraw] = useState(0);
   const rests = d.x === view.x && d.y === view.y && d.w === view.w;
