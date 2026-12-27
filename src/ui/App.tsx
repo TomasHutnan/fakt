@@ -299,7 +299,7 @@ export function App() {
             client.close();
             setClient(null);
             // A seat that no longer works is forgotten.
-            if (client.state.error && client.state.error !== "busy") storeSeat(null);
+            if (client.state.error && client.state.error !== "busy" && client.state.error !== "tooBig") storeSeat(null);
             setScreen(roomReturn);
           }}
         />

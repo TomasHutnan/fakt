@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Pack } from "../content/types.ts";
 import type { PickCard } from "../engine/cards.ts";
 import { ANSWER_SECONDS, DEFAULT_ROOM_SETTINGS, GRACE_MS, type ClientAction, type RoomSettings, type RoomView } from "../engine/room.ts";
-import { CODE_ALPHABET, PROTOCOL, type ServerMessage } from "../net/protocol.ts";
+import { CODE_ALPHABET, PROTOCOL, type BusyInfo, type ServerMessage } from "../net/protocol.ts";
 import { cleanSettings } from "../engine/room.ts";
 import { allBut } from "../engine/game.ts";
 import { CLOSE, Hub } from "./rooms.ts";
@@ -67,6 +67,10 @@ class FakeConn {
     const e = [...this.sent].reverse().find((m) => m.t === "error");
     return e?.t === "error" ? e.error : null;
   }
+  get busy(): BusyInfo | undefined {
+    const e = [...this.sent].reverse().find((m) => m.t === "error");
+    return e?.t === "error" ? e.busy : undefined;
+  }
 }
 
 function create(hub: Hub, name = "Jano", settings: RoomSettings = SETTINGS, ip?: string) {
@@ -81,13 +85,29 @@ function join(hub: Hub, code: string, name?: string, token?: string) {
   return c;
 }
 
+const KEY = "0123456789abcdef0123456789abcdef";
+const IP = "7.7.7.7";
+
+/** A create with a key, as clients after 1.6.1 send it (and send again after a dropped connection). */
+function createKeyed(hub: Hub, key: unknown = KEY, ip = IP) {
+  const c = new FakeConn(hub, ip);
+  c.msg({ t: "create", v: PROTOCOL, name: "Jano", settings: SETTINGS, packs: [PACK], seen: [], key });
+  return c;
+}
+
 let hub: Hub;
+let logged: string[];
 beforeEach(() => {
+  logged = [];
+  const keep = (...a: unknown[]) => void logged.push(a.join(" "));
+  vi.spyOn(console, "log").mockImplementation(keep);
+  vi.spyOn(console, "warn").mockImplementation(keep);
   hub = new Hub();
 });
 afterEach(() => {
   hub.close();
   vi.useRealTimers();
+  vi.restoreAllMocks();
 });
 
 describe("creating rooms", () => {
@@ -148,14 +168,74 @@ describe("creating rooms", () => {
     h.close();
   });
 
-  it("limits open rooms per address; a removed room frees the slot", () => {
-    const rooms = Array.from({ length: hub.limits.roomsPerIp }, () => create(hub, "J", SETTINGS, "7.7.7.7"));
+  it("limits rooms in use per address; a room everyone left frees the slot at once", () => {
+    const rooms = Array.from({ length: hub.limits.roomsPerIp }, () => create(hub, "J", SETTINGS, IP));
     expect(rooms.every((r) => r.seat)).toBe(true);
-    expect(create(hub, "J", SETTINGS, "7.7.7.7").lastError).toBe("busy");
+    const refused = create(hub, "J", SETTINGS, IP);
+    expect(refused.lastError).toBe("busy");
+    expect(refused.busy).toEqual({ why: "rooms" });
     rooms[0].drop();
-    hub.sweep(Date.now() + hub.limits.idleEmptyMs + 1);
-    // All three expired (idle and empty or idle too long); a new one fits.
-    expect(create(hub, "J", SETTINGS, "7.7.7.7").seat).not.toBeNull();
+    expect(create(hub, "J", SETTINGS, IP).seat).not.toBeNull();
+    // The empty room is still there for its player.
+    expect(join(hub, rooms[0].seat!.code, undefined, rooms[0].seat!.token!).seat!.id).toBe(rooms[0].seat!.id);
+  });
+
+  it("a big screen alone keeps a room in use", () => {
+    const h = new Hub({ roomsPerIp: 1 });
+    const host = create(h, "J", SETTINGS, IP);
+    const tv = new FakeConn(h, IP);
+    tv.msg({ t: "watch", v: PROTOCOL, code: host.seat!.code });
+    host.drop();
+    expect(create(h, "J", SETTINGS, IP).busy).toEqual({ why: "rooms" });
+    tv.drop();
+    expect(create(h, "J", SETTINGS, IP).seat).not.toBeNull();
+    h.close();
+  });
+
+  it("empty rooms count towards the total", () => {
+    const small = new Hub({ maxRooms: 2 });
+    create(small, "A", SETTINGS, "1.1.1.1").drop();
+    create(small, "B", SETTINGS, "1.1.1.2").drop();
+    const refused = create(small, "C", SETTINGS, "1.1.1.3");
+    expect(refused.lastError).toBe("busy");
+    // Ten minutes empty, and up to one more until the sweep.
+    expect(refused.busy).toEqual({ why: "server", minutes: 11 });
+    small.close();
+  });
+
+  it("limits creations also when every room is abandoned, and says how long to wait", () => {
+    vi.useFakeTimers();
+    const h = new Hub();
+    for (let i = 0; i < h.limits.createsPerWindow; i++) {
+      const c = create(h, "J", SETTINGS, IP);
+      expect(c.seat).not.toBeNull();
+      c.drop();
+    }
+    vi.advanceTimersByTime(3.5 * 60_000);
+    const refused = create(h, "J", SETTINGS, IP);
+    expect(refused.lastError).toBe("busy");
+    expect(refused.busy).toEqual({ why: "creates", minutes: 7 });
+    expect(h.roomCount).toBe(h.limits.createsPerWindow);
+    vi.advanceTimersByTime(8 * 60_000);
+    expect(create(h, "J", SETTINGS, IP).seat).not.toBeNull();
+    h.close();
+  });
+
+  it("an address cannot pile up empty rooms by looking into each now and then", () => {
+    vi.useFakeTimers();
+    const h = new Hub();
+    const seats = Array.from({ length: h.limits.createsPerWindow }, () => {
+      const c = create(h, "J", SETTINGS, IP);
+      c.drop();
+      return c.seat!;
+    });
+    vi.advanceTimersByTime(8 * 60_000);
+    for (const s of seats) join(h, s.code, undefined, s.token!).drop();
+    // The creations are out of the window by now, the rooms are not gone.
+    vi.advanceTimersByTime(4 * 60_000);
+    expect(h.roomCount).toBe(seats.length);
+    expect(create(h, "J", SETTINGS, IP).busy).toEqual({ why: "creates", minutes: 7 });
+    h.close();
   });
 
   it("counts only creations that made a room", () => {
@@ -175,11 +255,14 @@ describe("creating rooms", () => {
     expect(a.every((c) => !c.closed)).toBe(true);
     const extra = new FakeConn(h, "5.5.5.5");
     expect(extra.closed?.code).toBe(CLOSE.busy);
+    expect(extra.busy).toEqual({ why: "connections" });
     a[0].drop();
     expect(new FakeConn(h, "5.5.5.5").closed).toBeNull();
     new FakeConn(h, "6.6.6.6");
     new FakeConn(h, "6.6.6.7");
-    expect(new FakeConn(h, "6.6.6.8").closed?.code).toBe(CLOSE.busy);
+    const last = new FakeConn(h, "6.6.6.8");
+    expect(last.closed?.code).toBe(CLOSE.busy);
+    expect(last.busy).toEqual({ why: "server" });
     h.close();
   });
 
@@ -226,6 +309,116 @@ describe("creating rooms", () => {
     const host = create(hub);
     host.act({ type: "kick", id: "x".repeat(20_000) });
     expect(host.closed?.code).toBe(CLOSE.invalid);
+  });
+});
+
+describe("a create sent again", () => {
+  it("returns the same room and host seat", () => {
+    const first = createKeyed(hub);
+    first.drop();
+    const again = createKeyed(hub);
+    expect(again.seat).toEqual(first.seat);
+    expect(again.view.controller).toBe(first.seat!.id);
+    expect(again.view.players).toHaveLength(1);
+    expect(again.view.players[0].connected).toBe(true);
+    expect(hub.roomCount).toBe(1);
+  });
+
+  it("works while the server still thinks the first connection is open, and from another address", () => {
+    const first = createKeyed(hub);
+    const again = createKeyed(hub, KEY, "8.8.8.8");
+    expect(again.seat).toEqual(first.seat);
+    first.drop();
+    expect(again.view.players[0].connected).toBe(true);
+    expect(hub.roomCount).toBe(1);
+  });
+
+  it("works at every limit", () => {
+    for (const limits of [{ roomsPerIp: 1 }, { createsPerWindow: 1 }, { maxRooms: 1 }, { maxPackBytes: JSON.stringify(PACK).length }]) {
+      const h = new Hub(limits);
+      const first = createKeyed(h);
+      expect(createKeyed(h).seat, JSON.stringify(limits)).toEqual(first.seat);
+      expect(h.roomCount).toBe(1);
+      h.close();
+    }
+  });
+
+  it("works after a restart", () => {
+    const first = createKeyed(hub);
+    const h = new Hub({ createsPerWindow: 1, maxRooms: 1 }, JSON.parse(JSON.stringify(hub.snapshot())));
+    expect(createKeyed(h).seat).toEqual(first.seat);
+    expect(h.roomCount).toBe(1);
+    h.close();
+  });
+
+  it("makes a new room once the first one is gone", () => {
+    const first = createKeyed(hub);
+    first.drop();
+    hub.sweep(Date.now() + hub.limits.idleEmptyMs + 1000);
+    const again = createKeyed(hub);
+    expect(again.seat).not.toBeNull();
+    expect(again.seat!.token).not.toBe(first.seat!.token);
+  });
+
+  it("does not bring back a creator who was removed from the room", () => {
+    const host = createKeyed(hub);
+    const guest = join(hub, host.seat!.code, "Zuzka");
+    host.drop();
+    guest.act({ type: "kick", id: host.seat!.id! });
+    const again = createKeyed(hub);
+    expect(again.lastError).toBe("kicked");
+    expect(again.seat).toBeNull();
+    expect(hub.roomCount).toBe(1);
+  });
+
+  it("other keys, and creates without one, make their own rooms", () => {
+    const seats = [createKeyed(hub), createKeyed(hub, `${KEY}0`), create(hub), create(hub)].map((c) => c.seat!.code);
+    expect(new Set(seats).size).toBe(4);
+  });
+
+  it("refuses bad keys", () => {
+    for (const key of [5, null, {}, [KEY], "", "short", "x".repeat(65), `${KEY} `, `${KEY}\n`]) {
+      const c = createKeyed(hub, key);
+      expect(c.lastError, JSON.stringify(key)).toBe("invalid");
+    }
+    expect(hub.roomCount).toBe(0);
+  });
+
+  it("the key reaches nobody", () => {
+    const host = createKeyed(hub);
+    const guest = join(hub, host.seat!.code, "Zuzka");
+    const tv = new FakeConn(hub);
+    tv.msg({ t: "watch", v: PROTOCOL, code: host.seat!.code });
+    host.act({ type: "start" });
+    expect(JSON.stringify([host.sent, guest.sent, tv.sent, logged])).not.toContain(KEY);
+  });
+});
+
+describe("the log", () => {
+  it("has one line for each room made and removed, with the reason and no secrets", () => {
+    vi.useFakeTimers();
+    const h = new Hub({ roomTtlMs: 25 * 60_000 });
+    const a = createKeyed(h);
+    a.drop();
+    createKeyed(h); // resent: no new room, no line
+    const b = create(h, "Zuzka", SETTINGS, IP);
+    b.drop();
+    expect(logged).toEqual([
+      `fakt: room created (1 rooms from one address, 1 in use, 1 in total, ${IP})`,
+      `fakt: room created (2 rooms from one address, 2 in use, 2 in total, ${IP})`,
+    ]);
+    const start = Date.now();
+    h.sweep(start + h.limits.idleEmptyMs + 1);
+    h.sweep(start + h.limits.idleMs + 1);
+    expect(logged.slice(2)).toEqual([
+      `fakt: room removed: empty (1 rooms from one address, 1 in use, 1 in total, ${IP})`,
+      `fakt: room removed: idle (0 rooms from one address, 0 in use, 0 in total, ${IP})`,
+    ]);
+    create(h, "Miro", SETTINGS, IP);
+    h.sweep(start + h.limits.roomTtlMs + 1);
+    expect(logged.at(-1)).toContain("fakt: room removed: time limit (");
+    for (const secret of [KEY, "Jano", "Zuzka", "Miro", a.seat!.code, a.seat!.token!, b.seat!.code]) expect(logged.join("\n")).not.toContain(secret);
+    h.close();
   });
 });
 
@@ -659,6 +852,18 @@ describe("snapshots from disk", () => {
     expect(restored("classic").offFormats).toEqual(allBut("pick"));
     expect(restored("mix").offFormats).toBeUndefined();
     expect(restored("classic")).not.toHaveProperty("mode");
+  });
+
+  it("restores rooms saved without a creation key", () => {
+    const host = create(hub);
+    const snap = JSON.parse(JSON.stringify(hub.snapshot()));
+    for (const r of snap.rooms) delete r.createKey;
+    const h = new Hub({}, snap);
+    const back = new FakeConn(h);
+    back.msg({ t: "join", v: PROTOCOL, code: host.seat!.code, token: host.seat!.token });
+    expect(back.seat).toEqual(host.seat);
+    expect(createKeyed(h).seat!.code).not.toBe(host.seat!.code);
+    h.close();
   });
 
   it("skips broken rooms instead of failing to start", () => {

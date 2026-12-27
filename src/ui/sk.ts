@@ -2,6 +2,9 @@
 import type { Category, ContentWarning } from "../content/types.ts";
 import type { DemoScreen } from "./demo.ts";
 
+const SHARED = "Limit platí spolu pre všetkých na rovnakej Wi-Fi alebo mobilnej sieti.";
+const minutes = (n: number): string => `${n} ${plural(n, "minútu", "minúty", "minút")}`;
+
 export const sk = {
   appName: "Fakt?",
   tagline: "Vedomostná hra pre partiu aj pre jedného",
@@ -266,10 +269,18 @@ export const sk = {
     needName: "Napíš svoje meno.",
     noQuestions: "Pre tento výber nie sú žiadne otázky. Zapni viac balíčkov, obtiažností alebo typov otázok.",
     badPacks: "Balíčky sa nepodarilo poslať na server.",
-    busy: "Server je práve preťažený alebo si vytvoril veľa hier naraz. Skús to o chvíľu.",
+    busy: "Server je práve plný alebo z tvojej siete vzniklo priveľa hier. Skús to znova asi o 10 minút.",
+    tooBig: "Zapnuté balíčky sú spolu príliš veľké na odoslanie. Vypni niektoré, najmä veľké importované, a skús to znova.",
     kicked: "Zakladateľ hry ťa z nej odstránil.",
     expired: "Hra dosiahla časový limit hodinu a skončila. Založ novú.",
   } as Record<string, string>,
+  /** "busy" with the reason from the server; `min` is missing when the wait is not known. */
+  busyErrors: {
+    server: (min?: number) => `Server je teraz plný. Skús to znova asi o ${min ? minutes(min) : "pár minút"}.`,
+    rooms: () => `Z tvojej siete sa už hrá najviac hier, koľko server dovolí. Novú môžeš založiť, keď všetci opustia niektorú z nich. ${SHARED}`,
+    creates: (min?: number) => `Z tvojej siete vzniklo za krátky čas priveľa hier. Skús to znova asi o ${min ? minutes(min) : "10 minút"}. ${SHARED}`,
+    connections: () => `Z tvojej siete je pripojených priveľa zariadení. Zatvor karty s hrou, ktoré nepotrebuješ, a skús to znova asi o minútu. ${SHARED}`,
+  } as Record<string, (min?: number) => string>,
   seatLost: "Tvoje miesto v hre už neplatí. Pripoj sa znova s kódom hry.",
   answered: (n: number, total: number) => `Odpovedali ${n} z ${total}`,
   readyCount: (n: number, total: number) => `Pripravení ${n} z ${total}`,

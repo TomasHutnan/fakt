@@ -1,7 +1,7 @@
 import type { IncomingMessage, Server } from "node:http";
 import type { Duplex } from "node:stream";
 import { WebSocketServer, type WebSocket } from "ws";
-import { WS_PATH } from "../net/protocol.ts";
+import { MAX_MESSAGE_BYTES, WS_PATH } from "../net/protocol.ts";
 import type { Hub } from "./rooms.ts";
 
 // Connects WebSocket clients at /ws to the hub. Caddy terminates TLS and forwards
@@ -16,7 +16,7 @@ export interface WsOptions {
   heartbeatMs: number;
 }
 
-export const DEFAULT_WS: WsOptions = { publicOrigin: "", maxPayload: 2 * 1024 * 1024, heartbeatMs: 25_000 };
+export const DEFAULT_WS: WsOptions = { publicOrigin: "", maxPayload: MAX_MESSAGE_BYTES, heartbeatMs: 25_000 };
 
 export function attachRooms(server: Server, hub: Hub, opts: Partial<WsOptions> = {}): WebSocketServer {
   const o = { ...DEFAULT_WS, ...opts };
@@ -50,7 +50,11 @@ export function attachRooms(server: Server, hub: Hub, opts: Partial<WsOptions> =
         }
       });
       ws.on("close", handlers.close);
-      ws.on("error", () => ws.terminate());
+      ws.on("error", (err) => {
+        // A message over maxPayload: ws has sent close code 1009 and discards the rest of the upload.
+        // Cutting the socket now would lose that code, and the client would send it all again.
+        if ((err as NodeJS.ErrnoException).code !== "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH") ws.terminate();
+      });
     });
   });
 

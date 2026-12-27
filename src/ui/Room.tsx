@@ -82,7 +82,7 @@ export function RoomScreen({
       return (
         <div class="screen screen--room">
           <p class="error" role="alert">
-            {ui.roomErrors[state.error] ?? ui.roomErrors.invalid}
+            {errorText(state)}
           </p>
           <div class="actions">
             <button type="button" class="btn btn--primary btn--block" onClick={onBack}>
@@ -120,7 +120,7 @@ export function RoomScreen({
       {state.error && LOST_SEAT.includes(state.error) ? (
         <div class="screen screen--room">
           <p class="error" role="alert">
-            {state.error === "needName" ? ui.seatLost : ui.roomErrors[state.error]}
+            {state.error === "needName" ? ui.seatLost : errorText(state)}
           </p>
           <div class="actions">
             <button type="button" class="btn btn--primary btn--block" onClick={onLeave}>
@@ -133,6 +133,12 @@ export function RoomScreen({
       )}
     </>
   );
+}
+
+/** What to tell the player about an error; "busy" says what is full if the server told us. */
+function errorText({ error, busy }: ClientState): string {
+  const why = error === "busy" && busy ? ui.busyErrors[busy.why] : undefined;
+  return why ? why(busy?.minutes) : (ui.roomErrors[error ?? "invalid"] ?? ui.roomErrors.invalid);
 }
 
 /** Errors after which this device is no longer in the room (an action refused as invalid is not one). */
@@ -1291,7 +1297,7 @@ export function JoinScreen({
         rc.close();
         client.current = null;
         setBusy(false);
-        setError(ui.roomErrors[st.error] ?? ui.roomErrors.invalid);
+        setError(errorText(st));
       }
     });
   };

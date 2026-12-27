@@ -14,7 +14,7 @@ import {
   type RoomState,
 } from "../engine/room.ts";
 import { allBut } from "../engine/game.ts";
-import { CODE_ALPHABET, CODE_LENGTH, isCode, normalizeCode, PROTOCOL, type ClientMessage, type ErrorCode, type ServerMessage } from "../net/protocol.ts";
+import { CODE_ALPHABET, CODE_LENGTH, isCode, normalizeCode, PROTOCOL, type BusyInfo, type ClientMessage, type ErrorCode, type ServerMessage } from "../net/protocol.ts";
 
 // All rooms of this process. Transport-agnostic: a connection is anything that can
 // send a string and close, so tests drive it without sockets.
@@ -28,7 +28,7 @@ export interface Conn {
 
 export interface Limits {
   maxRooms: number;
-  /** Rooms one address may have open at once. */
+  /** Rooms one address may have in use (somebody connected) at once. */
   roomsPerIp: number;
   /** Open connections in total and per address (a party on one Wi-Fi shares an address). */
   maxConnections: number;
@@ -39,7 +39,7 @@ export interface Limits {
   roomTtlMs: number;
   /** Big screens per room. */
   maxWatchers: number;
-  /** Rooms one address may create per window. */
+  /** Rooms one address may create per window, and the most it may have in all, empty ones included. */
   createsPerWindow: number;
   createWindowMs: number;
   /** Messages per second per connection (token bucket, burst = 2×). */
@@ -56,14 +56,14 @@ export interface Limits {
 
 export const DEFAULT_LIMITS: Limits = {
   maxRooms: 200,
-  roomsPerIp: 3,
+  roomsPerIp: 10,
   maxConnections: 600,
   connectionsPerIp: 40,
   // Counted as JSON; parsed objects take a few times more heap.
   maxPackBytes: 12 * 1024 * 1024,
   roomTtlMs: 60 * 60 * 1000,
   maxWatchers: 4,
-  createsPerWindow: 6,
+  createsPerWindow: 20,
   createWindowMs: 10 * 60 * 1000,
   messagesPerSecond: 20,
   maxMessage: 16 * 1024,
@@ -87,6 +87,8 @@ interface Room {
   born: number;
   /** Address that created the room. */
   ip: string;
+  /** The creator's key: a resent create with it gets the host's seat. Secret like a seat token. */
+  createKey: string | null;
   /** Interned pack keys, released when the room goes. */
   packKeys: string[];
 }
@@ -105,13 +107,18 @@ export interface Snapshot {
   savedAt: number;
   /** Distinct packs by content hash (older snapshots keep packs inside each room). */
   packs?: Record<string, Pack>;
-  rooms: { state: RoomState; packs?: Pack[]; packKeys?: string[]; tokens: [string, string][]; lastActive: number; born?: number; ip?: string }[];
+  rooms: { state: RoomState; packs?: Pack[]; packKeys?: string[]; tokens: [string, string][]; lastActive: number; born?: number; ip?: string; createKey?: string | null }[];
 }
 
 /** Largest pack a room accepts: real packs have a few dozen questions of up to 12 options. */
 const MAX_QUESTIONS_PER_PACK = 2000;
 const MAX_QUESTIONS_TOTAL = 10_000;
 const MAX_OPTIONS = 40;
+
+/** How often idle rooms are looked for. */
+const SWEEP_MS = 60_000;
+
+const isCreateKey = (v: unknown): v is string => typeof v === "string" && /^[\w-]{16,64}$/.test(v);
 
 export class Hub {
   private rooms = new Map<string, Room>();
@@ -127,7 +134,7 @@ export class Hub {
   constructor(limits: Partial<Limits> = {}, snapshot?: Snapshot) {
     this.limits = { ...DEFAULT_LIMITS, ...limits };
     if (snapshot) this.restore(snapshot);
-    this.sweeper = setInterval(() => this.sweep(), 60_000);
+    this.sweeper = setInterval(() => this.sweep(), SWEEP_MS);
     this.sweeper.unref?.();
   }
 
@@ -145,7 +152,8 @@ export class Hub {
     const perIp = this.connections.get(conn.ip) ?? 0;
     if (this.connectionCount >= this.limits.maxConnections || perIp >= this.limits.connectionsPerIp) {
       console.warn(`fakt: busy (connections ${this.connectionCount}, ${perIp} from ${conn.ip})`);
-      conn.send(JSON.stringify({ t: "error", error: "busy" } satisfies ServerMessage));
+      const busy: BusyInfo = { why: this.connectionCount >= this.limits.maxConnections ? "server" : "connections" };
+      conn.send(JSON.stringify({ t: "error", error: "busy", busy } satisfies ServerMessage));
       conn.close(CLOSE.busy, "busy");
       return { message: () => {}, close: () => {} };
     }
@@ -218,10 +226,15 @@ export class Hub {
   private create(c: Client, msg: Extract<ClientMessage, { t: "create" }>): void {
     if (msg.v !== PROTOCOL) return this.fail(c, "proto");
     if (c.room) return this.fail(c, "invalid");
-    const busy = this.createBlocked(c.conn.ip);
-    if (busy) {
-      console.warn(`fakt: busy (${busy}, ${c.conn.ip})`);
-      return this.fail(c, "busy");
+    if (msg.key !== undefined && !isCreateKey(msg.key)) return this.fail(c, "invalid");
+    const key = msg.key ?? null;
+    // Sent again because the connection dropped before the seat arrived: no new room, so no limit applies.
+    const made = key ? [...this.rooms.values()].find((r) => r.createKey === key) : undefined;
+    if (made) return this.reseatHost(c, made);
+    const blocked = this.createBlocked(c.conn.ip);
+    if (blocked) {
+      console.warn(`fakt: busy (${blocked.log}, ${c.conn.ip})`);
+      return this.fail(c, "busy", false, blocked.busy);
     }
     const settings = cleanSettings(msg.settings);
     if (!settings || typeof msg.name !== "string") return this.fail(c, "invalid");
@@ -235,7 +248,7 @@ export class Hub {
     const interned = this.intern(cleaned);
     if (!interned) {
       console.warn(`fakt: busy (pack memory ${this.packBytes} bytes)`);
-      return this.fail(c, "busy");
+      return this.fail(c, "busy", false, { why: "server", minutes: this.freesIn([...this.rooms.values()], Date.now()) });
     }
     const now = Date.now();
     this.noteCreate(c.conn.ip, now);
@@ -249,20 +262,53 @@ export class Hub {
       lastActive: now,
       born: now,
       ip: c.conn.ip,
+      createKey: key,
     };
     this.rooms.set(state.code, room);
     this.seat(c, room, hostId);
+    this.logRoom("created", room.ip);
+  }
+
+  /** Gives the creator the seat they already have, with the same token. */
+  private reseatHost(c: Client, room: Room): void {
+    const { hostId } = room.state;
+    const token = [...room.tokens].find(([, id]) => id === hostId)?.[0];
+    // Removed from the room in the meantime: their tokens are gone.
+    if (!token) return this.fail(c, "kicked");
+    this.seat(c, room, hostId, token);
+  }
+
+  /** One line per room made or removed: no names, codes, tokens or keys. */
+  private logRoom(what: string, ip: string): void {
+    const own = this.roomsOf(ip);
+    console.log(`fakt: room ${what} (${own.length} rooms from one address, ${inUse(own)} in use, ${this.rooms.size} in total, ${ip})`);
   }
 
   /** Why a new room is refused, or null. */
-  private createBlocked(ip: string): string | null {
-    if (this.rooms.size >= this.limits.maxRooms) return `${this.rooms.size} rooms`;
-    if (this.roomsOf(ip) >= this.limits.roomsPerIp) return `${this.roomsOf(ip)} rooms from one address`;
+  private createBlocked(ip: string): { log: string; busy: BusyInfo } | null {
     const now = Date.now();
-    const recent = (this.creates.get(ip) ?? []).filter((t) => now - t < this.limits.createWindowMs);
+    const { maxRooms, roomsPerIp, createsPerWindow, createWindowMs } = this.limits;
+    if (this.rooms.size >= maxRooms)
+      return { log: `${this.rooms.size} rooms`, busy: { why: "server", minutes: this.freesIn([...this.rooms.values()], now) } };
+    // Empty rooms wait for their players to come back, but do not count here.
+    const own = this.roomsOf(ip);
+    if (inUse(own) >= roomsPerIp) return { log: `${inUse(own)} rooms in use from one address`, busy: { why: "rooms" } };
+    const recent = (this.creates.get(ip) ?? []).filter((t) => now - t < createWindowMs);
     this.creates.set(ip, recent);
-    if (recent.length >= this.limits.createsPerWindow) return `${recent.length} creations from one address in the window`;
+    if (recent.length >= createsPerWindow)
+      return { log: `${recent.length} creations from one address in the window`, busy: { why: "creates", minutes: minutes(recent[0] + createWindowMs - now) } };
+    // Reconnecting now and then keeps an empty room for its whole lifetime, so without this
+    // one address could pile up several windows' worth of them.
+    if (own.length >= createsPerWindow)
+      return { log: `${own.length} rooms from one address, ${inUse(own)} in use`, busy: { why: "creates", minutes: this.freesIn(own, now) } };
     return null;
+  }
+
+  /** Minutes until the first of these rooms goes if nobody touches it. */
+  private freesIn(rooms: Room[], now: number): number {
+    const { idleEmptyMs, idleMs, roomTtlMs } = this.limits;
+    const ends = rooms.map((r) => Math.min(r.lastActive + (r.clients.size ? idleMs : idleEmptyMs), r.born + roomTtlMs));
+    return minutes(Math.min(...ends) + SWEEP_MS - now);
   }
 
   /** Counts a creation against the address once the room exists (failed attempts do not count). */
@@ -270,10 +316,8 @@ export class Hub {
     this.creates.set(ip, [...(this.creates.get(ip) ?? []), now]);
   }
 
-  private roomsOf(ip: string): number {
-    let n = 0;
-    for (const r of this.rooms.values()) if (r.ip === ip) n++;
-    return n;
+  private roomsOf(ip: string): Room[] {
+    return [...this.rooms.values()].filter((r) => r.ip === ip);
   }
 
   /** Stores packs once per content; null when the memory budget would be exceeded. */
@@ -465,8 +509,8 @@ export class Hub {
     c.conn.send(JSON.stringify(msg));
   }
 
-  private fail(c: Client, error: ErrorCode, close = false): void {
-    this.send(c, { t: "error", error });
+  private fail(c: Client, error: ErrorCode, close = false, busy?: BusyInfo): void {
+    this.send(c, { t: "error", error, ...(busy ? { busy } : {}) });
     if (close) c.conn.close(CLOSE.invalid, error);
   }
 
@@ -475,7 +519,8 @@ export class Hub {
     for (const [code, room] of this.rooms) {
       const idle = now - room.lastActive;
       const expired = now - room.born > this.limits.roomTtlMs;
-      if ((room.clients.size === 0 && idle > this.limits.idleEmptyMs) || idle > this.limits.idleMs || expired) {
+      const empty = room.clients.size === 0 && idle > this.limits.idleEmptyMs;
+      if (empty || idle > this.limits.idleMs || expired) {
         for (const c of [...room.clients]) {
           if (expired) this.send(c, { t: "error", error: "expired" });
           c.room = null;
@@ -484,6 +529,7 @@ export class Hub {
         if (room.timer) clearTimeout(room.timer);
         this.release(room);
         this.rooms.delete(code);
+        this.logRoom(`removed: ${expired ? "time limit" : empty ? "empty" : "idle"}`, room.ip);
       }
     }
     for (const [ip, times] of this.creates) {
@@ -498,7 +544,7 @@ export class Hub {
     return {
       savedAt: Date.now(),
       packs,
-      rooms: [...this.rooms.values()].map((r) => ({ state: r.state, packKeys: r.packKeys, tokens: [...r.tokens], lastActive: r.lastActive, born: r.born, ip: r.ip })),
+      rooms: [...this.rooms.values()].map((r) => ({ state: r.state, packKeys: r.packKeys, tokens: [...r.tokens], lastActive: r.lastActive, born: r.born, ip: r.ip, createKey: r.createKey })),
     };
   }
 
@@ -548,6 +594,7 @@ export class Hub {
       lastActive: now,
       born: typeof r.born === "number" ? r.born : now,
       ip: typeof r.ip === "string" ? r.ip : "",
+      createKey: isCreateKey(r.createKey) ? r.createKey : null,
     };
     this.rooms.set(state.code, room);
     this.schedule(room);
@@ -561,6 +608,16 @@ export class Hub {
       for (const c of room.clients) c.conn.close(CLOSE.shutdown, "restart");
     }
   }
+}
+
+/** Rooms with somebody connected; a big screen counts. */
+function inUse(rooms: Room[]): number {
+  return rooms.filter((r) => r.clients.size > 0).length;
+}
+
+/** Whole minutes, rounded up, at least one. */
+function minutes(ms: number): number {
+  return Math.max(1, Math.ceil(ms / 60_000));
 }
 
 function newPlayerId(): string {
