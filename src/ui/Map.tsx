@@ -151,7 +151,7 @@ const onButton = (e: Event) => {
 
 type Spot = [number, number];
 interface Gestures {
-  /** The first finger (or the mouse) lands on the map. */
+  /** The first finger (or the mouse) lands on the map, or is alone again after a tap next to the map. */
   start?: (e: PointerEvent) => void;
   /** The only finger moves; positions are shares of the frame. */
   move: (e: PointerEvent, from: Spot, to: Spot) => void;
@@ -187,13 +187,16 @@ function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boo
 
   useEffect(() => {
     const el = frame.current!;
-    const fingers = new Map<number, { at: Spot; inside: boolean }>();
+    const fingers = new Map<number, { at: Spot; inside: boolean; last: PointerEvent }>();
     /** Where the two fingers were when one landed next to the map; null once they have moved: a pinch. */
     let landed: Spot[] | null = null;
+    /** Two fingers have pinched since the screen was last untouched. */
+    let pinched = false;
     const pair = () => fingers.size === 2 && [...fingers.values()].some((f) => f.inside);
     const spots = () => [...fingers.values()].map((f) => f.at);
     const pinch = () => {
       landed = null;
+      pinched = true;
       latest.current.on.pinch?.();
     };
     const inside = (e: Event) => el.contains(e.target as Node) && !onButton(e);
@@ -205,9 +208,10 @@ function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boo
         if ([...fingers.values()].some((f) => f.inside)) latest.current.on.end?.(e, true);
         fingers.clear();
       }
+      if (e.isPrimary) pinched = false;
       const mine = inside(e);
       if (fingers.size >= 2 || (!mine && (e.pointerType !== "touch" || el.contains(e.target as Node)))) return;
-      fingers.set(e.pointerId, { at: share(e), inside: mine });
+      fingers.set(e.pointerId, { at: share(e), inside: mine, last: e });
       landed = null;
       if (pair()) {
         if ([...fingers.values()].every((f) => f.inside)) pinch();
@@ -227,6 +231,7 @@ function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boo
       if (e.pointerType === "mouse" && !e.buttons) return up(e);
       const [from, to] = [f.at, share(e)];
       f.at = to;
+      f.last = e;
       if (pair()) {
         if (landed) {
           const { width, height } = el.getBoundingClientRect();
@@ -243,8 +248,13 @@ function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boo
     };
     const up = (e: PointerEvent) => {
       if (fingers.get(e.pointerId)?.inside) latest.current.on.end?.(e, e.type !== "pointerup");
-      fingers.delete(e.pointerId);
+      if (!fingers.delete(e.pointerId) || !landed) return;
+      landed = null;
+      const [left] = fingers.values();
+      if (left?.inside) latest.current.on.start?.(left.last);
     };
+    // A finger that rested on a button during the pinch does not press it.
+    const release = (e: TouchEvent) => pinched && e.cancelable && e.preventDefault();
     // Preact cannot attach non-passive listeners; without them the browser scrolls or zooms the whole page.
     const hold = (e: TouchEvent) => {
       const { view: v, zoomed } = now.current;
@@ -266,6 +276,7 @@ function useGestures(map: MapId, start: Window, owns: (view: Window, zoomed: boo
     document.addEventListener("lostpointercapture", up, opts);
     document.addEventListener("touchstart", hold, opts);
     document.addEventListener("touchmove", hold, opts);
+    document.addEventListener("touchend", release, opts);
     el.addEventListener("wheel", wheel, opts);
     return () => off.abort();
   }, [map]);
