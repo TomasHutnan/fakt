@@ -109,13 +109,13 @@ describe("RoomClient", () => {
     expect(keyOf(FakeSocket.last)).not.toBe(first);
   });
 
-  it("stops when the server closes the connection because the message is too big", () => {
+  it("stops when the server has no room for the upload (close code 1009)", () => {
     const c = connect(create());
     FakeSocket.last.open();
     FakeSocket.last.close(1009);
     vi.advanceTimersByTime(60_000);
     expect(FakeSocket.all).toHaveLength(1);
-    expect(c.state).toMatchObject({ status: "closed", error: "tooBig" });
+    expect(c.state).toMatchObject({ status: "closed", error: "busy", busy: { why: "server", minutes: 1 } });
   });
 
   it("does not even connect with a create over the limit, counted in bytes", () => {

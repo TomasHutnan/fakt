@@ -10,18 +10,33 @@ import type { Hub } from "./rooms.ts";
 export interface WsOptions {
   /** Exact allowed Origin (https://fakt.hutnan.dev). Empty: the Origin's host must equal the Host header. */
   publicOrigin: string;
-  /** Largest frame; `create` carries the room's packs. */
+  /** Largest message; `create` carries the room's packs. */
   maxPayload: number;
+  /** Connections that may send one that big at the same time, in total and per address. Unfinished
+   *  messages stay in memory, and a few compressed kilobytes can unpack to the full size, so each
+   *  one counts as maxPayload. The right ends with the first message, which is where clients send
+   *  their create; after it, and without the right, SMALL_MESSAGE_BYTES is the limit. */
+  maxUploads: number;
+  uploadsPerIp: number;
   /** Interval of protocol pings that detect dead connections. */
   heartbeatMs: number;
 }
 
-export const DEFAULT_WS: WsOptions = { publicOrigin: "", maxPayload: MAX_MESSAGE_BYTES, heartbeatMs: 25_000 };
+export const DEFAULT_WS: WsOptions = { publicOrigin: "", maxPayload: MAX_MESSAGE_BYTES, maxUploads: 12, uploadsPerIp: 6, heartbeatMs: 25_000 };
+
+/** Plenty for every message but `create` (the hub takes 16 K characters). Every connection may hold
+ *  this much, so it counts too. */
+export const SMALL_MESSAGE_BYTES = 32 * 1024;
 
 export function attachRooms(server: Server, hub: Hub, opts: Partial<WsOptions> = {}): WebSocketServer {
   const o = { ...DEFAULT_WS, ...opts };
   const wss = new WebSocketServer({ noServer: true, maxPayload: o.maxPayload, perMessageDeflate: { threshold: 1024 } });
   const alive = new WeakMap<WebSocket, boolean>();
+  /** Connections with the right to a big message, by address. */
+  const uploads = new Map<string, number>();
+  /** All sockets by address, also those the hub refused, until they are really closed. */
+  const sockets = new Map<string, number>();
+  const allUploads = () => [...uploads.values()].reduce((a, b) => a + b, 0);
 
   server.on("upgrade", (req: IncomingMessage, socket: Duplex, head: Buffer) => {
     const path = (req.url ?? "").split("?")[0];
@@ -30,17 +45,30 @@ export function attachRooms(server: Server, hub: Hub, opts: Partial<WsOptions> =
       socket.destroy();
       return;
     }
+    // The hub refuses connections politely (with a reason), and until such a socket closes it still
+    // reads. An address that keeps opening more is cut off here.
+    const ip = clientIp(req);
+    if ((sockets.get(ip) ?? 0) >= 2 * hub.limits.connectionsPerIp) return void socket.destroy();
     wss.handleUpgrade(req, socket, head, (ws) => {
       alive.set(ws, true);
+      count(sockets, ip, 1);
+      let uploading = (uploads.get(ip) ?? 0) < o.uploadsPerIp && allUploads() < o.maxUploads;
+      if (uploading) count(uploads, ip, 1);
+      else limitMessages(ws);
+      const release = () => {
+        if (uploading) count(uploads, ip, -1);
+        uploading = false;
+      };
       ws.on("pong", () => alive.set(ws, true));
       const handlers = hub.connect({
-        ip: clientIp(req),
+        ip,
         send: (data) => {
           if (ws.readyState === ws.OPEN) ws.send(data);
         },
         close: (code, reason) => ws.close(code, reason),
       });
       ws.on("message", (data, isBinary) => {
+        if (uploading && limitMessages(ws)) release();
         if (isBinary) return ws.close(4400, "binary");
         try {
           handlers.message(data.toString());
@@ -49,7 +77,11 @@ export function attachRooms(server: Server, hub: Hub, opts: Partial<WsOptions> =
           ws.close(4400, "invalid");
         }
       });
-      ws.on("close", handlers.close);
+      ws.on("close", () => {
+        count(sockets, ip, -1);
+        release();
+        handlers.close();
+      });
       ws.on("error", (err) => {
         // A message over maxPayload: ws has sent close code 1009 and discards the rest of the upload.
         // Cutting the socket now would lose that code, and the client would send it all again.
@@ -71,6 +103,24 @@ export function attachRooms(server: Server, hub: Hub, opts: Partial<WsOptions> =
   beat.unref();
   wss.on("close", () => clearInterval(beat));
   return wss;
+}
+
+function count(map: Map<string, number>, ip: string, by: number): void {
+  const n = (map.get(ip) ?? 0) + by;
+  if (n > 0) map.set(ip, n);
+  else map.delete(ip);
+}
+
+/** Lowers one connection's size limit to SMALL_MESSAGE_BYTES. ws has a limit per server only, so this
+ *  sets its internal fields; false when they are not there (a test notices if an update of ws moves them). */
+function limitMessages(ws: WebSocket): boolean {
+  type Limited = { _maxPayload?: number } | undefined;
+  const receiver = (ws as unknown as { _receiver?: Limited & { _extensions?: Record<string, Limited> } })._receiver;
+  // The compression extension has its own copy for unpacked data; there is none without compression.
+  const parts: Limited[] = [receiver, ...Object.values(receiver?._extensions ?? {})];
+  if (parts.some((p) => typeof p?._maxPayload !== "number")) return false;
+  for (const p of parts) p!._maxPayload = SMALL_MESSAGE_BYTES;
+  return true;
 }
 
 export function originAllowed(req: IncomingMessage, publicOrigin: string): boolean {

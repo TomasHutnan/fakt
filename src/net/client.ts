@@ -46,7 +46,8 @@ export function roomUrl(): string {
   return `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}${WS_PATH}`;
 }
 
-/** Close code of a message over the server's size limit. */
+/** Close code of a message over the server's size limit. A create over the real limit is never sent, so
+ *  it means that too many others are uploading: the server then takes only small messages. */
 const TOO_BIG = 1009;
 
 /** 128 random bits. Not randomUUID, which needs HTTPS (the dev server on a phone has none). */
@@ -181,9 +182,9 @@ export class RoomClient {
       this.ws = null;
       if (this.pingTimer) clearInterval(this.pingTimer);
       if (e.code === TOO_BIG) {
-        // Sending the same message again cannot help.
+        // Uploading everything again right away would not help.
         this.stopped = true;
-        return this.set({ status: "closed", error: "tooBig" });
+        return this.set({ status: "closed", error: "busy", busy: { why: "server", minutes: 1 } });
       }
       this.set({ status: "closed" });
       if (!this.state.error || !FATAL.includes(this.state.error)) this.retry();
